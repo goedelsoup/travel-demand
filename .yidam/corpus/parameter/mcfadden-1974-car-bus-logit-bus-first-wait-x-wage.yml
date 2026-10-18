@@ -1,0 +1,24 @@
+class: parameter
+label: McFadden 1974 car–bus logit bus first wait coefficient (Model 1)
+description: |
+  The coefficient on bus first wait time times the after-tax wage in [McFadden's 1974 car–bus
+  logit](../model/mcfadden-1974-car-bus-logit.yml), Model 1: −0.01713, t = 0.771. [verified]
+  Source: [McFadden 1974](../../catalog/mcfadden-1974-measurement-urban-travel-demand.md) Table 2,
+  p. 319. First wait was taken as half the headway, capped at fifteen minutes. [verified]
+properties:
+  symbol: bus_first_wait_x_wage
+  parameter_set: Table 2 Model 1
+  value: -0.01713
+  unit: per (min per 1-way × $/hr)
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/mcfadden-1974-car-bus-logit.yml
+    relationship: parameter-of
+  - target: ../segment/commuters.yml
+    relationship: expresses
+  - target: ../../catalog/mcfadden-1974-measurement-urban-travel-demand.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

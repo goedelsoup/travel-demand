@@ -1,0 +1,24 @@
+class: parameter
+label: McFadden 1974 car–bus logit cost coefficient (Model 1)
+description: |
+  The coefficient on the car–bus cost difference, in cents per round trip in [McFadden's 1974
+  car–bus logit](../model/mcfadden-1974-car-bus-logit.yml), Model 1: −0.00920, t = 3.085.
+  [verified] Source: [McFadden
+  1974](../../catalog/mcfadden-1974-measurement-urban-travel-demand.md) Table 2, p. 319.
+properties:
+  symbol: car_bus_cost
+  parameter_set: Table 2 Model 1
+  value: -0.00920
+  unit: per (cents per round trip)
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/mcfadden-1974-car-bus-logit.yml
+    relationship: parameter-of
+  - target: ../segment/commuters.yml
+    relationship: expresses
+  - target: ../../catalog/mcfadden-1974-measurement-urban-travel-demand.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
