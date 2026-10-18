@@ -3,12 +3,18 @@ label: TAG Walk and Wait Time Multiplier (UK)
 description: |
   UK appraisal values time spent waiting for public transport, and walking or cycling to reach
   or change between modes, at 2 times in-vehicle time, for all journey purposes. [verified]
-  TAG's stated basis is a meta-analysis of over 130 European wait-time multipliers, Wardman et
-  al. (2013), which has not been read here. [verified] Source:
-  [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) para 4.4.1, p. 16.
-  The abstract of Abrantes & Wardman's 2011 UK meta-analysis, which has not been obtained, calls UK walk and wait ratios "substantially lower than the commonly used value of two".
-  [verified] So the official value and a UK meta-analysis appear to disagree; whether the 2013
-  European evidence centres on 2 is unread. [open]
+  Source: [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md)
+  para 4.4.1, p. 16.
+  TAG's stated basis, "over 130 estimates of wait time multipliers across Europe", matches the
+  138 wait values in [Wardman 2013](../../catalog/wardman-2013-value-of-time-multipliers-europe.md),
+  which TAG cites as "Wardman et al" though it has one author. [inference] That study's mean
+  wait multiplier is 1.80, and it recommends 2 for walk but 1.75 for wait. [verified]
+  The worldwide update, [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md),
+  finds means of 1.67 for walk and 1.72 for wait, falling over time. It supports 2 only on older
+  revealed preference evidence: about 1.75 for walk (wait near 2) on recent RP, about 1.5 for both
+  on recent SP. [verified] So TAG's 2 for wait outruns its own cited source, and its 2 for walk
+  holds only if revealed preference evidence is preferred and the fall over time is ignored.
+  [inference]
 properties:
   valuation_kind: out-of-vehicle-multiplier
   value: 2
@@ -22,6 +28,10 @@ links:
   - target: ../jurisdiction/united-kingdom.yml
     relationship: applies-in
   - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
+    relationship: cites
+  - target: ../../catalog/wardman-2013-value-of-time-multipliers-europe.md
+    relationship: cites
+  - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
     relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of

@@ -1,0 +1,29 @@
+class: finding
+label: Wardman 2013 — European walk and wait multipliers average 1.68 and 1.80, below 2
+description: |
+  A meta-analysis of 1389 time multipliers from 244 European studies. Mean walk time is 1.68
+  times in-vehicle time and mean wait time 1.80; both are significantly below 2, though "not
+  large" differences. [verified] Its meta-model, which uplifts for revealed preference evidence,
+  supports a central walk multiplier of 2 and suggests 1.75 for wait. [verified] Source:
+  [Wardman 2013](../../catalog/wardman-2013-value-of-time-multipliers-europe.md) Table 3, p. 8,
+  and conclusions, p. 17.
+  This is the study TAG cites for a factor of 2 on both walk and wait, but it recommends 2 only
+  for walk. [inference]
+properties:
+  method: meta-analysis
+  effect_value: 1.80
+  effect_unit: mean wait time multiplier, ratio to in-vehicle time
+  conditions: |
+    18 European countries, with UK valuations 63% of the evidence. Revealed preference values
+    for time and out-of-vehicle variables come out 20% larger than stated preference ones. The
+    means are raw averages; the recommended values come from the meta-model. [verified]
+  standing: verified
+links:
+  - target: ../valuation/tag-walk-wait-multiplier.yml
+    relationship: supports
+    claim_tag: inference
+    source: wardman-2013-value-of-time-multipliers-europe
+  - target: ../../catalog/wardman-2013-value-of-time-multipliers-europe.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

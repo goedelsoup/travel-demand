@@ -42,9 +42,11 @@ Sorted by: kind, then alphabetically.
 | [paulley-2006-fare-elasticities.yml](finding/paulley-2006-fare-elasticities.yml) | finding | Paulley et al. 2006 — UK bus fare elasticity about −0.4 short run, −1.0 long run | 6 | 3v / 0i / 0o | 2v / 0i / 0o | 34 |
 | [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 6 | 6v / 1i / 0o | 2v / 1i / 0o | 43 |
 | [spitsmijden-peak-avoidance-reward.yml](finding/spitsmijden-peak-avoidance-reward.yml) | finding | Spitsmijden — paying volunteers to avoid the peak halved their peak passages, mostly by retiming | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 31 |
+| [wardman-2013-european-time-multipliers.yml](finding/wardman-2013-european-time-multipliers.yml) | finding | Wardman 2013 — European walk and wait multipliers average 1.68 and 1.80, below 2 | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 29 |
+| [wardman-et-al-2026-worldwide-time-multipliers.yml](finding/wardman-et-al-2026-worldwide-time-multipliers.yml) | finding | Wardman et al. 2026 — worldwide walk and wait multipliers average 1.67 and 1.72, and are falling | 5 | 4v / 1i / 0o | 3v / 0i / 0o | 39 |
 | [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 3 | 0v / 2i / 0o | — | 16 |
 | [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
-| [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 4 | 4v / 1i / 1o | — | 32 |
+| [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 5 | 5v / 1i / 1o | — | 39 |
 | [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 4 | 4v / 1i / 0o | — | 26 |
 | [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 2 | 0v / 2i / 2o | — | 17 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 1v / 0i / 0o | — | 14 |
@@ -91,8 +93,10 @@ Sorted by: kind, then alphabetically.
 | [tag-business-value-of-time.yml](valuation/tag-business-value-of-time.yml) | valuation | TAG Employers' Business Value of Time (UK, 2023) | 6 | 4v / 0i / 0o | — | 35 |
 | [tag-commuting-value-of-time.yml](valuation/tag-commuting-value-of-time.yml) | valuation | TAG Commuting Value of Time (UK, 2023) | 6 | 4v / 0i / 0o | — | 32 |
 | [tag-other-non-work-value-of-time.yml](valuation/tag-other-non-work-value-of-time.yml) | valuation | TAG Other Non-Work Value of Time (UK, 2023) | 6 | 2v / 1i / 0o | — | 30 |
-| [tag-walk-wait-multiplier.yml](valuation/tag-walk-wait-multiplier.yml) | valuation | TAG Walk and Wait Time Multiplier (UK) | 4 | 3v / 0i / 1o | — | 27 |
+| [tag-walk-wait-multiplier.yml](valuation/tag-walk-wait-multiplier.yml) | valuation | TAG Walk and Wait Time Multiplier (UK) | 6 | 4v / 2i / 0o | — | 37 |
 | [vkt-lane-km-elasticity.yml](valuation/vkt-lane-km-elasticity.yml) | valuation | Elasticity of VKT with Respect to Lane-Kilometres | 4 | 2v / 2i / 1o | — | 26 |
+| [wardman-et-al-2026-wait-time-multiplier.yml](valuation/wardman-et-al-2026-wait-time-multiplier.yml) | valuation | Wait Time Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026) | 4 | 3v / 0i / 0o | — | 25 |
+| [wardman-et-al-2026-walk-time-multiplier.yml](valuation/wardman-et-al-2026-walk-time-multiplier.yml) | valuation | Walk Time Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026) | 4 | 3v / 0i / 0o | — | 25 |
 <!-- /REGEN -->
 
 ## Semantic index status

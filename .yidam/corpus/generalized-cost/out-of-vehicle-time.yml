@@ -14,10 +14,15 @@ description: |
   in-vehicle time for all purposes, on a meta-analysis of over 130 European wait-time
   multipliers. [verified] Source:
   [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) para 4.4.1.
-  The abstract of Abrantes & Wardman's 2011 meta-analysis of UK values finds the walk and wait
-  multiplier "substantially lower than the commonly used value of two". [verified] The
-  official value and that meta-analysis therefore appear to disagree. Abrantes & Wardman's own
-  multipliers, and the 2013 evidence behind TAG's 2, are both unread. [open]
+  The evidence averages below 2. Across 2872 multipliers worldwide, walk time averages 1.67
+  and wait time 1.72; both have fallen over time, and revealed preference studies give larger
+  values than stated preference ones. [verified] Source:
+  [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5,
+  sections 4.4–4.5. The abstract of Abrantes & Wardman's 2011 UK meta-analysis agrees, calling
+  the ratio "substantially lower than the commonly used value of two". [verified]
+  Which multiplier to use turns on whether revealed or stated preference evidence is trusted:
+  about 1.75 for walk and near 2 for wait on recent RP, about 1.5 for both on recent SP. The
+  authors leave that choice open, and so does this corpus. [open]
 properties:
   component_kind: out-of-vehicle-time
   natural_unit: minutes walking or waiting
@@ -27,6 +32,8 @@ links:
   - target: ../../catalog/mcfadden-1974-measurement-urban-travel-demand.md
     relationship: cites
   - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
+    relationship: cites
+  - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
     relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of

@@ -1,0 +1,25 @@
+class: valuation
+label: Wait Time Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026)
+description: |
+  Across 408 estimates from 185 studies worldwide, waiting time is valued at 1.72 times
+  in-vehicle time on average (95% CI 1.64–1.80; median 1.53). [verified] Source:
+  [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5,
+  p. 10. Revealed preference wait multipliers are a third larger than stated preference ones,
+  and recent RP evidence for car and bus users implies 2.09. [verified]
+properties:
+  valuation_kind: out-of-vehicle-multiplier
+  value: 1.72
+  value_unit: ratio to the in-vehicle value of time
+  range: |
+    95% CI of the mean 1.64–1.80. Implied by the meta-model across mode, data type and period
+    (Table 8): 1.37 (rail/metro, SP, 2001+) to 2.46 (car/bus, RP, up to 2000). [verified]
+  standing: verified
+links:
+  - target: ../generalized-cost/out-of-vehicle-time.yml
+    relationship: prices
+  - target: ../finding/wardman-et-al-2026-worldwide-time-multipliers.yml
+    relationship: estimated-in
+  - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of

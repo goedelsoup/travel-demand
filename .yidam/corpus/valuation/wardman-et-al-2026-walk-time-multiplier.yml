@@ -1,0 +1,25 @@
+class: valuation
+label: Walk Time Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026)
+description: |
+  Across 549 estimates from 215 studies worldwide, walk time is valued at 1.67 times in-vehicle
+  time on average (95% CI 1.61–1.73; median 1.55). [verified] Source:
+  [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5,
+  p. 10. The authors' meta-model puts walk at about 1.75 on recent revealed preference evidence
+  and about 1.5 on recent stated preference. [verified]
+properties:
+  valuation_kind: out-of-vehicle-multiplier
+  value: 1.67
+  value_unit: ratio to the in-vehicle value of time
+  range: |
+    95% CI of the mean 1.61–1.73. Implied by the meta-model across mode, data type and period
+    (Table 8): 1.39 (rail/metro, SP, 1991+) to 2.17 (car/bus, RP, up to 1990). [verified]
+  standing: verified
+links:
+  - target: ../generalized-cost/out-of-vehicle-time.yml
+    relationship: prices
+  - target: ../finding/wardman-et-al-2026-worldwide-time-multipliers.yml
+    relationship: estimated-in
+  - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of
