@@ -1,0 +1,9 @@
+format_version: 1
+phase: anchor-the-recalled-claims
+type: Investigation
+input:
+  commit: 1e97def52a7886a3b63bff1e627c76f0b3fc2cf7
+  manifest_sha256: 23493811524348827f5e890ff3f7389a0d86e6687e16ab20e5e4164876304977
+  config_sha256: d43b8f938316e1d87cff0ae7d380622dc3766c08794277460b45476ccfac2deb
+  kuten: inquiry
+  kuten_revision: 2
