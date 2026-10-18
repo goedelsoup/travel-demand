@@ -29,10 +29,10 @@ Sorted by: kind, then alphabetically.
 | [parking-choice.yml](choice/parking-choice.yml) | choice | ? Whether cruising for parking belongs here or in traffic-design | 2 | 0v / 2i / 1o | — | 17 |
 | [route-choice.yml](choice/route-choice.yml) | choice | ? Where route-choice evidence is held — here or in traffic-design | 2 | 0v / 2i / 1o | — | 19 |
 | [rain.yml](context/rain.yml) | context | Rain | 2 | 0v / 1i / 1o | — | 13 |
-| [duranton-turner-2011-fundamental-law.yml](finding/duranton-turner-2011-fundamental-law.yml) | finding | Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km | 6 | 7v / 0i / 0o | 2v / 0i / 0o | 37 |
-| [eliasson-2009-stockholm-trial.yml](finding/eliasson-2009-stockholm-trial.yml) | finding | Eliasson et al. 2009 — Stockholm trial cut cordon traffic by about a fifth | 3 | 0v / 3i / 0o | 0v / 1i / 0o | 23 |
-| [mcfadden-bart-forecast.yml](finding/mcfadden-bart-forecast.yml) | finding | McFadden — pre-BART logit forecast matched observed BART share | 4 | 0v / 4i / 0o | 0v / 1i / 0o | 27 |
-| [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 6 | 6v / 1i / 0o | 2v / 1i / 0o | 42 |
+| [duranton-turner-2011-fundamental-law.yml](finding/duranton-turner-2011-fundamental-law.yml) | finding | Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km | 6 | 7v / 0i / 0o | 2v / 0i / 0o | 38 |
+| [eliasson-stockholm-trial.yml](finding/eliasson-stockholm-trial.yml) | finding | Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held | 5 | 6v / 1i / 0o | 1v / 0i / 0o | 37 |
+| [mcfadden-bart-forecast.yml](finding/mcfadden-bart-forecast.yml) | finding | McFadden — pre-BART logit forecast matched observed BART share | 5 | 6v / 1i / 0o | 1v / 0i / 0o | 37 |
+| [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 6 | 6v / 1i / 0o | 2v / 1i / 0o | 43 |
 | [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 3 | 0v / 2i / 0o | — | 16 |
 | [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
 | [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 2 | 0v / 2i / 2o | — | 17 |
@@ -42,9 +42,9 @@ Sorted by: kind, then alphabetically.
 | [activity-based.yml](model/activity-based.yml) | model | ? Where activity scheduling ends and the tour that serves it begins | 2 | 0v / 2i / 1o | — | 19 |
 | [mixed-logit.yml](model/mixed-logit.yml) | model | Mixed Logit | 2 | 0v / 1i / 0o | — | 16 |
 | [multinomial-logit.yml](model/multinomial-logit.yml) | model | Multinomial Logit | 2 | 0v / 2i / 0o | — | 18 |
-| [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 4 | 0v / 3i / 0o | — | 24 |
+| [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 6 | 2v / 2i / 0o | — | 53 |
 | [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 4 | 1v / 2i / 0o | — | 33 |
-| [stockholm-congestion-tax.yml](policy-instrument/stockholm-congestion-tax.yml) | policy-instrument | Stockholm Congestion Tax | 4 | 0v / 3i / 0o | — | 21 |
+| [stockholm-congestion-tax.yml](policy-instrument/stockholm-congestion-tax.yml) | policy-instrument | Stockholm Congestion Tax | 6 | 4v / 0i / 0o | — | 31 |
 | [commuters.yml](segment/commuters.yml) | segment | Commuters | 3 | 0v / 4i / 0o | — | 20 |
 | [logsum-accessibility.yml](travel-measure/logsum-accessibility.yml) | travel-measure | Logsum Accessibility | 3 | 0v / 2i / 0o | — | 19 |
 | [mode-share.yml](travel-measure/mode-share.yml) | travel-measure | Mode Share | 3 | 0v / 1i / 0o | — | 19 |
