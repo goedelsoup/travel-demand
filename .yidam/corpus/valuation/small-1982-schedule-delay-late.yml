@@ -1,0 +1,32 @@
+class: valuation
+label: Small 1982 Late-Arrival Penalty
+description: |
+  Each minute of arriving late at work costs commuters about 2.38 times as much as a minute of
+  travel time: γ = $15.21/h against α = $6.40/h, so a late minute costs about 3.9 times an
+  early one. [verified] Being late at all adds a fixed penalty, θ = 0.58, in units the
+  restatement does not give. [verified] The values are Small's 1982 estimates as restated in
+  [Noland & Small 1995](../../catalog/noland-small-1995-travel-time-uncertainty-departure-time.md);
+  Small 1982 itself has not been read. [open]
+  The ratio is often rounded to γ/α = 2. [verified] Source:
+  [Small 2015](../../catalog/small-2015-bottleneck-model-assessment.md).
+properties:
+  valuation_kind: schedule-delay-late
+  value: 2.38
+  value_unit: ratio to the value of travel time
+  range: |
+    $15.21/h at α = $6.40/h, plus a lateness dummy θ = 0.58 (Small 1982, Table 2 Model 1, as
+    restated). Commonly approximated as 2. [verified]
+  standing: verified
+links:
+  - target: ../generalized-cost/schedule-delay.yml
+    relationship: prices
+  - target: ../segment/commuters.yml
+    relationship: holds-for
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../../catalog/noland-small-1995-travel-time-uncertainty-departure-time.md
+    relationship: cites
+  - target: ../../catalog/small-2015-bottleneck-model-assessment.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of

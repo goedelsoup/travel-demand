@@ -1,0 +1,28 @@
+class: valuation
+label: McFadden 1974 Commuter Value of Time
+description: |
+  Pre-BART Bay Area commuters valued on-vehicle time at 32% of the after-tax wage, $1.23/h at
+  the sample mean wage of $3.87/h. [verified] Source:
+  [McFadden 1974](../../catalog/mcfadden-1974-measurement-urban-travel-demand.md).
+  The time coefficient has t = 1.26, so the value is imprecise. [verified] The paper states no
+  price year; dollars of about 1972 is a reading. [open]
+properties:
+  valuation_kind: value-of-time
+  value: 1.23
+  value_unit: USD per hour
+  range: |
+    28–45% of the after-tax wage across the four specifications of Table 2. [verified]
+  standing: verified
+links:
+  - target: ../generalized-cost/in-vehicle-time.yml
+    relationship: prices
+  - target: ../segment/commuters.yml
+    relationship: holds-for
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../model/mcfadden-1974-car-bus-logit.yml
+    relationship: estimated-with
+  - target: ../../catalog/mcfadden-1974-measurement-urban-travel-demand.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of

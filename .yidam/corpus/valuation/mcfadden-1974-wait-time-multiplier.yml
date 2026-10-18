@@ -1,0 +1,30 @@
+class: valuation
+label: McFadden 1974 Wait-Time Multiplier
+description: |
+  At the sample mean after-tax wage of $3.87/h, McFadden's Model 1 values on-vehicle time at
+  $1.23/h and wait time at $2.32/h. [verified] Source:
+  [McFadden 1974](../../catalog/mcfadden-1974-measurement-urban-travel-demand.md).
+  Wait time is therefore worth about 1.9 times on-vehicle time; the paper prints the two values,
+  not the ratio. [inference] The difference is not significant: equal weighting cannot be
+  rejected at 10%. [verified] Walk time has no usable value in this model. [verified]
+properties:
+  valuation_kind: out-of-vehicle-multiplier
+  value: 1.9
+  value_unit: ratio of wait-time value to on-vehicle-time value
+  range: |
+    1.75–2.1 from the Table 2 percentages of the after-tax wage (wait 56–62%, on-vehicle 32%).
+    [inference]
+  standing: inference
+links:
+  - target: ../generalized-cost/out-of-vehicle-time.yml
+    relationship: prices
+  - target: ../segment/commuters.yml
+    relationship: holds-for
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../model/mcfadden-1974-car-bus-logit.yml
+    relationship: estimated-with
+  - target: ../../catalog/mcfadden-1974-measurement-urban-travel-demand.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of
