@@ -1,0 +1,42 @@
+class: finding
+label: Holland & Watson — Singapore's area licence pushed cars into the shoulder before the window
+description: |
+  After the Area Licence Scheme began in 1975, cars entering the zone during the charged window
+  fell 73%, and cars entering in the half hour before it rose 23% "as people started their
+  trips earlier to avoid paying". [verified] Congestion formed after the planned 09:30 close, so
+  the window was extended to 10:15. [verified] Among car drivers commuting to the zone, the
+  share starting before 07:30 rose from 27% to 40%. Retiming was chosen by about as many people
+  as switching to bus or car pools. [verified] Source:
+  [Holland & Watson 1978](../../catalog/holland-watson-1978-singapore-area-licence-scheme.md).
+  Secondary accounts give 28→42% and a 13% rise in all vehicles; the primary figures are used
+  here. [verified]
+  It is the clearest observed peak spreading read here, because the charge had a hard edge in
+  time and a free shoulder beside it. [inference]
+properties:
+  method: before-after
+  effect_value: 23
+  effect_unit: percent change in cars entering the Restricted Zone in the half hour before 07:30
+  conditions: |
+    Singapore Restricted Zone, March 1975 against September–October 1975; household survey of
+    2,053 households before and 4–6 months after. Short-run only. [verified]
+  study_period: "1975"
+  standing: verified
+links:
+  - target: ../pathway/peak-spreading.yml
+    relationship: supports
+    claim_tag: verified
+    source: holland-watson-1978-singapore-area-licence-scheme
+  - target: ../pathway/cordon-charge-trip-reduction.yml
+    relationship: supports
+    claim_tag: verified
+    source: holland-watson-1978-singapore-area-licence-scheme
+  - target: ../travel-measure/peak-share.yml
+    relationship: observes
+  - target: ../travel-measure/screenline-traffic.yml
+    relationship: observes
+  - target: ../jurisdiction/singapore.yml
+    relationship: observed-in
+  - target: ../../catalog/holland-watson-1978-singapore-area-licence-scheme.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

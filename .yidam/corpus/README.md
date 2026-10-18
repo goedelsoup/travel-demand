@@ -25,7 +25,7 @@ Sorted by: kind, then alphabetically.
 | [car-driver.yml](alternative/car-driver.yml) | alternative | Car Driver | 4 | 0v / 1i / 0o | — | 18 |
 | [rapid-transit.yml](alternative/rapid-transit.yml) | alternative | Rapid Transit | 3 | 0v / 1i / 0o | — | 16 |
 | [stochastic-user-equilibrium.yml](assignment/stochastic-user-equilibrium.yml) | assignment | Stochastic User Equilibrium | 4 | 0v / 2i / 1o | — | 23 |
-| [departure-time-choice.yml](choice/departure-time-choice.yml) | choice | Departure-Time Choice | 2 | 1v / 2i / 0o | — | 18 |
+| [departure-time-choice.yml](choice/departure-time-choice.yml) | choice | Departure-Time Choice | 3 | 2v / 3i / 1o | — | 26 |
 | [destination-choice.yml](choice/destination-choice.yml) | choice | Destination Choice | 2 | 1v / 2i / 0o | — | 19 |
 | [mode-choice.yml](choice/mode-choice.yml) | choice | Mode Choice | 4 | 0v / 1i / 0o | — | 18 |
 | [parking-choice.yml](choice/parking-choice.yml) | choice | ? Whether cruising for parking belongs here or in traffic-design | 2 | 0v / 2i / 1o | — | 17 |
@@ -34,16 +34,21 @@ Sorted by: kind, then alphabetically.
 | [rain.yml](context/rain.yml) | context | Rain | 3 | 0v / 2i / 1o | — | 17 |
 | [cairns-2002-disappearing-traffic.yml](finding/cairns-2002-disappearing-traffic.yml) | finding | Cairns, Atkins & Goodwin 2002 — a median 11% of traffic disappears when roadspace is cut | 5 | 4v / 0i / 0o | 1v / 0i / 0o | 31 |
 | [duranton-turner-2011-fundamental-law.yml](finding/duranton-turner-2011-fundamental-law.yml) | finding | Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km | 6 | 7v / 0i / 0o | 2v / 0i / 0o | 38 |
-| [eliasson-stockholm-trial.yml](finding/eliasson-stockholm-trial.yml) | finding | Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held | 7 | 6v / 1i / 0o | 1v / 0i / 0o | 41 |
+| [eliasson-stockholm-trial.yml](finding/eliasson-stockholm-trial.yml) | finding | Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held | 7 | 8v / 2i / 0o | 1v / 0i / 0o | 47 |
+| [holland-watson-1978-singapore-shoulder.yml](finding/holland-watson-1978-singapore-shoulder.yml) | finding | Holland & Watson — Singapore's area licence pushed cars into the shoulder before the window | 7 | 5v / 1i / 0o | 2v / 0i / 0o | 42 |
 | [hymel-small-van-dender-2010-state-vmt.yml](finding/hymel-small-van-dender-2010-state-vmt.yml) | finding | Hymel, Small & Van Dender 2010 — statewide induced demand about 0.16 in the long run | 6 | 3v / 1i / 0o | 1v / 1i / 0o | 39 |
+| [lee-county-off-peak-discount.yml](finding/lee-county-off-peak-discount.yml) | finding | Lee County — a 50% shoulder discount moved eligible drivers, not the bridge's profile | 5 | 5v / 1i / 0o | 1v / 0i / 0o | 36 |
 | [mcfadden-bart-forecast.yml](finding/mcfadden-bart-forecast.yml) | finding | McFadden — pre-BART logit forecast matched observed BART share | 6 | 7v / 2i / 0o | 1v / 0i / 0o | 43 |
 | [paulley-2006-fare-elasticities.yml](finding/paulley-2006-fare-elasticities.yml) | finding | Paulley et al. 2006 — UK bus fare elasticity about −0.4 short run, −1.0 long run | 6 | 3v / 0i / 0o | 2v / 0i / 0o | 34 |
 | [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 6 | 6v / 1i / 0o | 2v / 1i / 0o | 43 |
+| [spitsmijden-peak-avoidance-reward.yml](finding/spitsmijden-peak-avoidance-reward.yml) | finding | Spitsmijden — paying volunteers to avoid the peak halved their peak passages, mostly by retiming | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 31 |
 | [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 3 | 0v / 2i / 0o | — | 16 |
 | [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
 | [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 3 | 3v / 1i / 1o | — | 25 |
 | [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 4 | 4v / 1i / 0o | — | 26 |
 | [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 2 | 0v / 2i / 2o | — | 17 |
+| [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 1v / 0i / 0o | — | 14 |
+| [singapore.yml](jurisdiction/singapore.yml) | jurisdiction | Singapore | 2 | 1v / 1i / 0o | — | 16 |
 | [stockholm.yml](jurisdiction/stockholm.yml) | jurisdiction | Stockholm | 2 | 0v / 2i / 0o | — | 14 |
 | [sweden.yml](jurisdiction/sweden.yml) | jurisdiction | Sweden | 1 | 0v / 1i / 0o | — | 11 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 1 | 1v / 0i / 0o | — | 14 |
@@ -55,8 +60,9 @@ Sorted by: kind, then alphabetically.
 | [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 8 | 2v / 2i / 1o | — | 59 |
 | [fare-mode-shift.yml](pathway/fare-mode-shift.yml) | pathway | Fare Change and Transit Patronage | 6 | 2v / 1i / 0o | — | 44 |
 | [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 6 | 1v / 3i / 0o | — | 39 |
-| [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 6 | 3v / 4i / 1o | — | 33 |
+| [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 10 | 7v / 4i / 0o | — | 72 |
 | [suppressed-demand.yml](pathway/suppressed-demand.yml) | pathway | Suppressed Demand from Reduced Road Capacity | 8 | 3v / 0i / 0o | — | 42 |
+| [singapore-area-licence-scheme.yml](policy-instrument/singapore-area-licence-scheme.yml) | policy-instrument | Singapore Area Licence Scheme | 6 | 1v / 1i / 1o | — | 27 |
 | [stockholm-congestion-tax.yml](policy-instrument/stockholm-congestion-tax.yml) | policy-instrument | Stockholm Congestion Tax | 6 | 4v / 0i / 0o | — | 31 |
 | [business-travellers.yml](segment/business-travellers.yml) | segment | Business Travellers | 2 | 0v / 2i / 1o | — | 16 |
 | [commuters.yml](segment/commuters.yml) | segment | Commuters | 4 | 0v / 4i / 0o | — | 23 |

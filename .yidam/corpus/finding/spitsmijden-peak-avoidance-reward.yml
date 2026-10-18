@@ -1,0 +1,31 @@
+class: finding
+label: Spitsmijden — paying volunteers to avoid the peak halved their peak passages, mostly by retiming
+description: |
+  Regular A12 users paid €3–7 per avoided morning-peak trip (07:30–09:30) roughly halved their
+  peak camera registrations against before and after measurements, and departure-time change
+  was about four-fifths of the adjusted trips. [verified] The authors note that voluntary
+  participation makes strong effects unsurprising. [verified] Source:
+  [Rouwendal, Verhoef & Knockaert 2010](../../catalog/rouwendal-verhoef-knockaert-2010-rewards-vs-charges.md),
+  summarising their own experiment; its full reports were not obtained.
+  The result describes travellers who chose to take part and had flexible hours; it does not
+  give the change in the road's peak share. [inference]
+properties:
+  method: before-after
+  effect_value: 80
+  effect_unit: percent of participants' adjusted trips that were departure-time changes (approximate)
+  conditions: |
+    A12 Zoetermeer–The Hague, self-selected regular users, reward period against pre- and
+    post-measurement. [verified]
+  study_period: "2006"
+  standing: verified
+links:
+  - target: ../pathway/peak-spreading.yml
+    relationship: supports
+    claim_tag: verified
+    source: rouwendal-verhoef-knockaert-2010-rewards-vs-charges
+  - target: ../jurisdiction/netherlands.yml
+    relationship: observed-in
+  - target: ../../catalog/rouwendal-verhoef-knockaert-2010-rewards-vs-charges.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

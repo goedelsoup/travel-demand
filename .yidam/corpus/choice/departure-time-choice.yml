@@ -5,7 +5,13 @@ description: |
   [verified] Source:
   [Cairns, Atkins & Goodwin 2002](../../catalog/cairns-atkins-goodwin-2002-disappearing-traffic.md).
   The choice trades congested travel time against arriving earlier or later than preferred,
-  which is why time-varying charges move trips out of the peak. [inference]
+  which is why time-varying charges move trips out of the peak. [inference] Under Singapore's
+  1975 area licence, the share of car-driver commutes to the zone starting before the charge
+  rose from 27% to 40%. [verified] Source:
+  [Holland & Watson 1978](../../catalog/holland-watson-1978-singapore-area-licence-scheme.md).
+  Commuters with fixed hours retime least: in Stockholm, the little retiming there was went
+  with flexible working hours. [inference] That rests on the authors' slides; their paper,
+  Karlström & Franklin 2009, was not obtained. [open]
 properties:
   dimension: departure-time
   decision_attributes: |
@@ -14,5 +20,7 @@ properties:
 links:
   - target: ../segment/commuters.yml
     relationship: made-by
+  - target: ../../catalog/holland-watson-1978-singapore-area-licence-scheme.md
+    relationship: cites
   - target: ../choice.ont.yml
     relationship: instance-of

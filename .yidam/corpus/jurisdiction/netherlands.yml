@@ -1,0 +1,14 @@
+class: jurisdiction
+label: Netherlands
+description: |
+  The Netherlands, where the Spitsmijden experiments paid commuters to avoid the morning peak
+  on the A12 between Zoetermeer and The Hague. [verified] Source:
+  [Rouwendal, Verhoef & Knockaert 2010](../../catalog/rouwendal-verhoef-knockaert-2010-rewards-vs-charges.md).
+properties:
+  level: national
+  currency: EUR
+links:
+  - target: ../../catalog/rouwendal-verhoef-knockaert-2010-rewards-vs-charges.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

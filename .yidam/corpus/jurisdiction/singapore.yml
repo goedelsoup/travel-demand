@@ -1,0 +1,16 @@
+class: jurisdiction
+label: Singapore
+description: |
+  Singapore, a city-state, where the 1975 Area Licence Scheme was the first urban congestion
+  charge. [verified] Source:
+  [Holland & Watson 1978](../../catalog/holland-watson-1978-singapore-area-licence-scheme.md).
+  It is national and municipal at once, so its evidence nests under no larger place here.
+  [inference]
+properties:
+  level: national
+  currency: SGD
+links:
+  - target: ../../catalog/holland-watson-1978-singapore-area-licence-scheme.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
