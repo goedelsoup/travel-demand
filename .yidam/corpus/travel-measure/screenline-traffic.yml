@@ -1,0 +1,19 @@
+class: travel-measure
+label: Screenline Traffic
+description: |
+  Vehicles crossing a cordon or screenline, or using a treated road and its alternative routes,
+  over a period. It is what before-after studies of road charges and roadspace changes count.
+  [verified] Sources:
+  [Eliasson 2014](../../catalog/eliasson-2014-stockholm-charges-overview.md),
+  [Cairns, Atkins & Goodwin 2002](../../catalog/cairns-atkins-goodwin-2002-disappearing-traffic.md).
+  It is not VKT: a fall in crossings can be offset by longer trips elsewhere. [inference]
+properties:
+  measure_kind: traffic-volume
+  unit: vehicle crossings per weekday, or vehicles per day on treated and alternative routes
+  definition: |
+    A count at fixed points. Stockholm counts weekday 06:00–19:00 cordon passages. Cairns et
+    al. take traffic on the treated road plus alternative routes, as a percentage of the
+    treated road's prior traffic. [verified]
+links:
+  - target: ../travel-measure.ont.yml
+    relationship: instance-of

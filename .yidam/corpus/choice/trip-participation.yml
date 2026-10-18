@@ -1,0 +1,23 @@
+class: choice
+label: Trip Participation
+description: |
+  Whether a trip is made at all, given its generalized cost. When the cost of a trip rises,
+  some trips are combined, made less often or not made. [verified] Source:
+  [Cairns, Atkins & Goodwin 2002](../../catalog/cairns-atkins-goodwin-2002-disappearing-traffic.md).
+  In Stockholm, about half the car trips removed by the charge were discretionary, and almost
+  none of those moved to transit. [verified] Source:
+  [Eliasson 2007](../../catalog/eliasson-2007-stockholm-effects-summary.md).
+  The number of trips that activities generate belongs to land-use-activity. This node holds
+  only how trip-making responds to cost. Where one ends and the other begins is [open].
+properties:
+  dimension: participation
+  decision_attributes: |
+    Total generalized cost of the trip against the value of the activity at its end, and
+    whether the trip can be chained with another. [inference]
+links:
+  - target: ../segment/commuters.yml
+    relationship: made-by
+  - target: ../segment/business-travellers.yml
+    relationship: made-by
+  - target: ../choice.ont.yml
+    relationship: instance-of

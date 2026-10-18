@@ -1,0 +1,19 @@
+class: pathway
+label: Peak Spreading
+description: |
+  When the peak is congested or charged, some travellers depart earlier or later, and the
+  peak grows wider and flatter. [inference] It is the departure-time response, traded against
+  schedule delay. [inference] No source measuring it has been read here, and this corpus has no
+  measure of the peak's share of daily traffic yet. [open]
+properties:
+  chain: |
+    Peak travel time or a peak charge rises. Travellers whose schedules allow it shift
+    departure toward the shoulders until the extra schedule delay matches the saving.
+    [inference]
+  direction_of_effect: ambiguous
+  standing: inference
+links:
+  - target: ../choice/departure-time-choice.yml
+    relationship: operates-through
+  - target: ../pathway.ont.yml
+    relationship: instance-of

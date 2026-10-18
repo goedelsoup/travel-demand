@@ -1,0 +1,17 @@
+class: travel-measure
+label: Transit Patronage
+description: |
+  The number of passenger trips on public transport over a period. Fare and service
+  elasticities are stated against it, not against mode share. [verified] Source:
+  [Paulley et al. 2006](../../catalog/paulley-2006-demand-for-public-transport.md).
+properties:
+  measure_kind: travel-volume
+  unit: passenger trips per period
+  definition: |
+    Boardings or linked passenger trips from ticketing or counts. Patronage can rise while
+    transit's mode share falls, if total travel grows faster. [inference]
+links:
+  - target: ../generalized-cost/monetary-cost.yml
+    relationship: computed-from
+  - target: ../travel-measure.ont.yml
+    relationship: instance-of

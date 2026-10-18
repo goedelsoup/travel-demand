@@ -1,0 +1,31 @@
+class: finding
+label: Cairns, Atkins & Goodwin 2002 — a median 11% of traffic disappears when roadspace is cut
+description: |
+  Over 70 cases of roadspace reallocation from eleven countries, 62 of them quantified. The
+  median change in traffic on the treated road plus alternative routes was −10.6% of the
+  treated road's prior traffic, and the mean −21.9%. The range ran from −146.6% to +25.5%.
+  [verified] Town-centre schemes: median −13.7%. Bus lanes cluster around −5%. [verified]
+  Source: [Cairns, Atkins & Goodwin 2002](../../catalog/cairns-atkins-goodwin-2002-disappearing-traffic.md).
+  Reductions above 100% reflect wider policy packages, not the scheme alone. [verified]
+properties:
+  method: meta-analysis
+  effect_value: -10.6
+  effect_unit: median percent change in treated plus alternative-route traffic, of the treated road's prior traffic
+  conditions: |
+    Planned schemes, maintenance closures and disasters, mostly European, to about 2001.
+    Individual results are subject to natural traffic variability, and some cases saw traffic
+    return. [verified]
+  standing: verified
+links:
+  - target: ../pathway/suppressed-demand.yml
+    relationship: supports
+    claim_tag: verified
+    source: cairns-atkins-goodwin-2002-disappearing-traffic
+  - target: ../travel-measure/screenline-traffic.yml
+    relationship: observes
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: observed-in
+  - target: ../../catalog/cairns-atkins-goodwin-2002-disappearing-traffic.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

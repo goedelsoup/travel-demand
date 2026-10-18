@@ -1,0 +1,15 @@
+class: segment
+label: Business Travellers
+description: |
+  Travellers on employer's business, whose time is paid working time. Appraisal practice
+  values their time at or near the wage cost to the employer, well above commuting and leisure
+  values. [inference] No source on business values has been read here. [open]
+properties:
+  segmenting_dimension: trip-purpose
+  definition: |
+    Trips made in the course of work, excluding the commute to the usual workplace. [inference]
+links:
+  - target: ../generalized-cost/in-vehicle-time.yml
+    relationship: sensitive-to
+  - target: ../segment.ont.yml
+    relationship: instance-of

@@ -1,0 +1,39 @@
+class: finding
+label: Hymel, Small & Van Dender 2010 — statewide induced demand about 0.16 in the long run
+description: |
+  A simultaneous model of US state VMT, fleet, fuel efficiency and congestion, 1966–2004,
+  estimated by 3SLS. The long-run elasticity of VMT with respect to road extent is about 0.16:
+  0.066 through urban lane-miles and congestion, 0.094 through road-miles per land area. The
+  short-run total is 0.032. [verified] The authors put it "at the low end of the range
+  expected", because state totals net out traffic diverted from nearby areas and most of the
+  effect falls in congested urban areas. [verified]
+  Source: [Hymel, Small & Van Dender 2010](../../catalog/hymel-small-van-dender-2010-induced-demand-rebound.md).
+  It confirms the sign of induced demand but not the near-unit magnitude Duranton & Turner
+  find for metropolitan interstates. The two measure different roads at different scales, so
+  the gap may be one of scope rather than a contradiction. [inference]
+properties:
+  method: panel
+  effect_value: 0.16
+  effect_unit: long-run elasticity of state VMT with respect to road extent, at sample means
+  conditions: |
+    US states plus DC, 1966–2004. At 2004 levels the long-run total is 0.186. Restricting the
+    sample lowers it to 0.114. [verified]
+  study_period: "1966"
+  standing: verified
+links:
+  - target: ../pathway/induced-demand.yml
+    relationship: supports
+    claim_tag: verified
+    source: hymel-small-van-dender-2010-induced-demand-rebound
+  - target: ../valuation/vkt-lane-km-elasticity.yml
+    relationship: contests
+    claim_tag: inference
+    source: hymel-small-van-dender-2010-induced-demand-rebound
+  - target: ../travel-measure/vehicle-kilometres-travelled.yml
+    relationship: observes
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/hymel-small-van-dender-2010-induced-demand-rebound.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

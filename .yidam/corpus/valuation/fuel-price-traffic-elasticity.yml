@@ -1,0 +1,25 @@
+class: valuation
+label: Fuel-Price Elasticity of Road Traffic
+description: |
+  The elasticity of total vehicle-km with respect to real fuel price, from dynamic models:
+  −0.10 within about a year and −0.29 in the longer run (about five years). [verified] Each
+  rests on only three estimates. [verified] Fuel consumption responds more than traffic,
+  −0.25 and −0.64, because drivers also buy more efficient vehicles. [verified]
+  Source: [Hanly, Dargay & Goodwin 2002](../../catalog/hanly-dargay-goodwin-2002-income-price-elasticities.md),
+  the report behind Goodwin, Dargay & Hanly 2004, whose journal text was not obtained.
+properties:
+  valuation_kind: elasticity
+  value: -0.29
+  value_unit: dimensionless
+  range: |
+    Short term −0.10, long term −0.29, n=3 each, dynamic time-series models. Fuel consumption
+    −0.25 (n=46) and −0.64 (n=51). [verified]
+  horizon: long-run
+  standing: verified
+links:
+  - target: ../generalized-cost/monetary-cost.yml
+    relationship: prices
+  - target: ../../catalog/hanly-dargay-goodwin-2002-income-price-elasticities.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of

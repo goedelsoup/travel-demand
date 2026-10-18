@@ -1,0 +1,14 @@
+class: jurisdiction
+label: United Kingdom
+description: |
+  The United Kingdom, where most of the public-transport fare and service elasticities in
+  Paulley et al. were estimated, and the second-largest source of road traffic and fuel price
+  elasticities after the US. [verified] Sources:
+  [Paulley et al. 2006](../../catalog/paulley-2006-demand-for-public-transport.md),
+  [Hanly, Dargay & Goodwin 2002](../../catalog/hanly-dargay-goodwin-2002-income-price-elasticities.md).
+properties:
+  level: national
+  currency: GBP
+links:
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

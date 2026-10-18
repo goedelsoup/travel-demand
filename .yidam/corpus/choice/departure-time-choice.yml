@@ -1,0 +1,18 @@
+class: choice
+label: Departure-Time Choice
+description: |
+  When to set out. Under roadspace reduction, people retime trips as well as rerouting them.
+  [verified] Source:
+  [Cairns, Atkins & Goodwin 2002](../../catalog/cairns-atkins-goodwin-2002-disappearing-traffic.md).
+  The choice trades congested travel time against arriving earlier or later than preferred,
+  which is why time-varying charges move trips out of the peak. [inference]
+properties:
+  dimension: departure-time
+  decision_attributes: |
+    In-vehicle time by departure time, its reliability, the charge by time of day, and the
+    schedule delay of arriving early or late. [inference]
+links:
+  - target: ../segment/commuters.yml
+    relationship: made-by
+  - target: ../choice.ont.yml
+    relationship: instance-of

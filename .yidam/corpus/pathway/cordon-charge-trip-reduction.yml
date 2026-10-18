@@ -6,6 +6,8 @@ description: |
   across the cordon falls as a result. [inference] In Stockholm the reduction was about a
   fifth and held for seven years after the charge became permanent. [verified]
   Source: [Eliasson 2014](../../catalog/eliasson-2014-stockholm-charges-overview.md).
+  Whether area-wide VKT fell by as much as cordon crossings is not shown by these sources.
+  [open]
   Part of the reduction operates through mode choice: commute trips leaving the car mostly
   moved to transit, while discretionary trips almost never did. [verified]
   Source: [Eliasson 2007](../../catalog/eliasson-2007-stockholm-effects-summary.md).
@@ -16,21 +18,21 @@ properties:
     fall. [inference]
   direction_of_effect: decreases
   effect:
-    - measure: vehicle-kilometres-travelled
+    - measure: screenline-traffic
       sign: decreases
       magnitude: -21.0
       unit: percent change in weekday cordon crossings, Stockholm 2006 trial versus 2005
       horizon: short-run
       claim_tag: verified
       source: eliasson-2014-stockholm-charges-overview
-    - measure: vehicle-kilometres-travelled
+    - measure: screenline-traffic
       sign: decreases
       magnitude: -22.1
       unit: percent change in weekday cordon crossings, Stockholm 2013 versus 2005
       horizon: long-run
       claim_tag: verified
       source: eliasson-2014-stockholm-charges-overview
-    - measure: mode-share
+    - measure: transit-patronage
       sign: increases
       magnitude: 4.5
       unit: percent change in public transport passengers, Stockholm 2006 (range 4–5)
@@ -39,6 +41,10 @@ properties:
       source: eliasson-2014-stockholm-charges-overview
   standing: verified
 links:
+  - target: ../travel-measure/screenline-traffic.yml
+    relationship: changes
+  - target: ../travel-measure/transit-patronage.yml
+    relationship: changes
   - target: ../travel-measure/vehicle-kilometres-travelled.yml
     relationship: changes
   - target: ../travel-measure/mode-share.yml

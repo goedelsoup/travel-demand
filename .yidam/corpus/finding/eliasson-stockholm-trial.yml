@@ -27,6 +27,10 @@ links:
     relationship: supports
     claim_tag: verified
     source: eliasson-2014-stockholm-charges-overview
+  - target: ../travel-measure/screenline-traffic.yml
+    relationship: observes
+  - target: ../travel-measure/transit-patronage.yml
+    relationship: observes
   - target: ../jurisdiction/stockholm.yml
     relationship: observed-in
   - target: ../../catalog/eliasson-2014-stockholm-charges-overview.md

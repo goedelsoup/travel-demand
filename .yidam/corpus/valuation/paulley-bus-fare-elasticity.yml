@@ -1,0 +1,29 @@
+class: valuation
+label: UK Bus Fare Elasticity
+description: |
+  The elasticity of UK bus patronage with respect to fare: −0.42 in the short run (1–2 years),
+  the mean of 33 studies ranging from −0.07 to −0.86. [verified] Source:
+  [Paulley et al. 2006](../../catalog/paulley-2006-demand-for-public-transport.md).
+  The medium- and long-run means rest on two and three studies, so they are much less
+  certain than the short-run value. [verified]
+properties:
+  valuation_kind: elasticity
+  value: -0.42
+  value_unit: dimensionless
+  range: |
+    Short run −0.07 to −0.86 (33 studies). Medium run (5–7 years) −0.56, 2 studies. Long run
+    (12–15 years) −1.01, range −0.85 to −1.32, 3 studies. Peak −0.26, off-peak −0.48.
+    [verified]
+  horizon: short-run
+  standing: verified
+links:
+  - target: ../generalized-cost/monetary-cost.yml
+    relationship: prices
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: applies-in
+  - target: ../finding/paulley-2006-fare-elasticities.yml
+    relationship: estimated-in
+  - target: ../../catalog/paulley-2006-demand-for-public-transport.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of

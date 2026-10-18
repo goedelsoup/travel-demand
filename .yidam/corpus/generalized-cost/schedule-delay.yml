@@ -1,0 +1,15 @@
+class: generalized-cost
+label: Schedule Delay
+description: |
+  The cost of arriving earlier or later than preferred. Late arrival costs more per minute than
+  early arrival, which is why travellers with fixed start times leave early when travel time is
+  uncertain. [inference] Schedule delay is what departure-time choice trades against peak
+  congestion. [inference] Neither has been read against a source here. [open]
+properties:
+  component_kind: schedule-delay
+  natural_unit: minutes early or late against the preferred arrival time
+links:
+  - target: ../choice/departure-time-choice.yml
+    relationship: weighs-on
+  - target: ../generalized-cost.ont.yml
+    relationship: instance-of

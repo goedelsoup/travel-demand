@@ -1,0 +1,42 @@
+class: pathway
+label: Suppressed Demand from Reduced Road Capacity
+description: |
+  The reverse of induced demand. When roadspace is taken away, by pedestrianisation, bus
+  lanes, closures or disasters, not all the traffic reappears on other roads. Across 62
+  results the median reduction was 10.6% and the mean 21.9% of the treated road's prior
+  traffic, counting alternative routes. 51 showed a decrease and 11 an increase. [verified]
+  Source: [Cairns, Atkins & Goodwin 2002](../../catalog/cairns-atkins-goodwin-2002-disappearing-traffic.md).
+  Results vary widely, and where capacity is offset elsewhere, traffic only reroutes. [verified]
+properties:
+  chain: |
+    Reduced capacity raises congested travel time on the treated route. People reroute and
+    retime, then change mode, destination and trip frequency, combine trips or stop making
+    them. Over years, jobs, homes and development move. Traffic on the treated road and its
+    alternatives falls. [verified]
+  direction_of_effect: decreases
+  effect:
+    - measure: screenline-traffic
+      sign: decreases
+      magnitude: -10.6
+      unit: median percent change in treated plus alternative-route traffic, of the treated road's prior traffic
+      horizon: unstated
+      claim_tag: verified
+      source: cairns-atkins-goodwin-2002-disappearing-traffic
+  standing: verified
+links:
+  - target: ../travel-measure/screenline-traffic.yml
+    relationship: changes
+  - target: ../choice/route-choice.yml
+    relationship: operates-through
+  - target: ../choice/departure-time-choice.yml
+    relationship: operates-through
+  - target: ../choice/mode-choice.yml
+    relationship: operates-through
+  - target: ../choice/destination-choice.yml
+    relationship: operates-through
+  - target: ../choice/trip-participation.yml
+    relationship: operates-through
+  - target: ../../catalog/cairns-atkins-goodwin-2002-disappearing-traffic.md
+    relationship: cites
+  - target: ../pathway.ont.yml
+    relationship: instance-of

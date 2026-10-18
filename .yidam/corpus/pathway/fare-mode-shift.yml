@@ -1,0 +1,44 @@
+class: pathway
+label: Fare Change and Transit Patronage
+description: |
+  A fare change moves transit patronage in the opposite direction. UK bus patronage falls
+  about 0.4% for each 1% fare rise in the first year or two, and about 1% after twelve to
+  fifteen years. Off-peak riders respond about twice as much as peak riders. [verified]
+  Source: [Paulley et al. 2006](../../catalog/paulley-2006-demand-for-public-transport.md).
+  Long-run fare elasticities can exceed −1 in magnitude, so fare rises alone eventually lose
+  revenue. [verified]
+properties:
+  chain: |
+    The fare changes the monetary cost of transit trips. Some trips switch mode, some are made
+    more or less often, and over years car ownership and location adjust. Patronage moves
+    against the fare. [inference]
+  direction_of_effect: decreases
+  effect:
+    - measure: transit-patronage
+      sign: decreases
+      magnitude: -0.42
+      unit: elasticity of UK bus patronage with respect to fare
+      horizon: short-run
+      claim_tag: verified
+      source: paulley-2006-demand-for-public-transport
+    - measure: transit-patronage
+      sign: decreases
+      magnitude: -1.01
+      unit: elasticity of UK bus patronage with respect to fare (3 studies)
+      horizon: long-run
+      claim_tag: verified
+      source: paulley-2006-demand-for-public-transport
+  standing: verified
+links:
+  - target: ../travel-measure/transit-patronage.yml
+    relationship: changes
+  - target: ../choice/mode-choice.yml
+    relationship: operates-through
+  - target: ../choice/trip-participation.yml
+    relationship: operates-through
+  - target: ../valuation/paulley-bus-fare-elasticity.yml
+    relationship: quantified-by
+  - target: ../../catalog/paulley-2006-demand-for-public-transport.md
+    relationship: cites
+  - target: ../pathway.ont.yml
+    relationship: instance-of

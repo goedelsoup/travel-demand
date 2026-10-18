@@ -1,0 +1,19 @@
+class: generalized-cost
+label: Out-of-Vehicle Time
+description: |
+  Time spent walking to and from a stop or a car, and waiting. Bus demand falls with waiting
+  time, with an elasticity of −0.64. [verified] Source:
+  [Paulley et al. 2006](../../catalog/paulley-2006-demand-for-public-transport.md).
+  McFadden's pre-BART model overestimated willingness to walk to BART, so access time weighed
+  more than the model allowed. [verified] Source:
+  [McFadden 2001](../../catalog/mcfadden-2001-economic-choices.md).
+  Out-of-vehicle time is usually valued at a multiple of in-vehicle time; the size of that
+  multiple has not been read here. [open]
+properties:
+  component_kind: out-of-vehicle-time
+  natural_unit: minutes walking or waiting
+links:
+  - target: ../choice/mode-choice.yml
+    relationship: weighs-on
+  - target: ../generalized-cost.ont.yml
+    relationship: instance-of

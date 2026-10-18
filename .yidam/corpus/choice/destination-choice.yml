@@ -1,0 +1,19 @@
+class: choice
+label: Destination Choice
+description: |
+  Where to go for an activity that can be done in more than one place: which shop, which
+  leisure site, and over a longer run which workplace. When a road is taken out of service,
+  people visit alternative destinations, and in the longer run change job and home
+  locations. [verified] Source:
+  [Cairns, Atkins & Goodwin 2002](../../catalog/cairns-atkins-goodwin-2002-disappearing-traffic.md).
+  For commuters, destination is close to fixed within a year, so it adjusts slowly. [inference]
+properties:
+  dimension: destination
+  decision_attributes: |
+    Generalized cost of reaching each candidate destination against its attraction (size,
+    quality, opportunities). The logsum over modes is the usual cost term. [inference]
+links:
+  - target: ../segment/commuters.yml
+    relationship: made-by
+  - target: ../choice.ont.yml
+    relationship: instance-of
