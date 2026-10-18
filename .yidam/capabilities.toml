@@ -1,0 +1,53 @@
+# What may run in this repository. Every entry is declared and not built: none has a `run`,
+# so `yidam run` refuses each by name until one is written. Approved at bootstrap in
+# .yidam/decisions/proposals.yml. The `scholarly` and `archive` source packs need no entry.
+
+# ── connectors (stubs in crates/) ─────────────────────────────────────────────
+
+# Household travel survey microdata → weighted tabulations as candidate findings of measures.
+[capability.travel-survey]
+kind   = "connector"
+reads  = ["crates/travel-survey/**"]
+writes = [".yidam/corpus/finding/**"]
+verb   = "extract"
+
+# ── calculators ───────────────────────────────────────────────────────────────
+
+# A valuation restated at a target price-year and income level (price index × income
+# elasticity) → a transferred value, tagged [inference].
+[capability.valuation-transfer]
+kind   = "calculator"
+reads  = [".yidam/corpus/valuation/**", ".yidam/corpus/jurisdiction/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# The valuations of one kind for one segment → their mean and variance (statistics domain).
+[capability.valuation-pool]
+kind   = "calculator"
+reads  = [".yidam/corpus/valuation/**", ".yidam/corpus/segment/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# A before/after finding's quantity change over the instrument's price change → a candidate
+# elasticity valuation (economics domain, price_elasticity).
+[capability.arc-elasticity]
+kind   = "calculator"
+reads  = [".yidam/corpus/finding/**", ".yidam/corpus/policy-instrument/**", ".yidam/corpus/travel-measure/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# An alternative's cost components, each converted by its valuation → generalized cost per
+# alternative and segment.
+[capability.generalized-cost-sum]
+kind   = "calculator"
+reads  = [".yidam/corpus/alternative/**", ".yidam/corpus/generalized-cost/**", ".yidam/corpus/valuation/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# A model's parameters over a choice set → logsum accessibility, the measure exported to
+# land-use-activity and urban-land-markets.
+[capability.logsum-accessibility]
+kind   = "calculator"
+reads  = [".yidam/corpus/model/**", ".yidam/corpus/choice/**", ".yidam/corpus/alternative/**"]
+writes = [".yidam/computed/**"]
+verb   = "compute"

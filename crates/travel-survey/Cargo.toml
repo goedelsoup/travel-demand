@@ -1,0 +1,8 @@
+[package]
+name = "travel-survey"
+version = "0.0.0"
+edition = "2021"
+publish = false
+description = "Connector stub: national household travel survey microdata (US NHTS, UK NTS)"
+
+[dependencies]
