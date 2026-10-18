@@ -20,7 +20,38 @@ Fields per node: filename, title, kind (concept/relation/artifact/question/hypot
                  outgoing link count, incoming link count, line count, last commit date.
 Sorted by: kind, then alphabetically.
 -->
-_Run `yidam corpus-index` to populate._
+| Instance | Class | Label | Links out | Claims | Edges | Lines |
+|---|---|---|---|---|---|---|
+| [car-driver.yml](alternative/car-driver.yml) | alternative | Car Driver | 4 | 0v / 1i / 0o | — | 18 |
+| [rapid-transit.yml](alternative/rapid-transit.yml) | alternative | Rapid Transit | 3 | 0v / 1i / 0o | — | 16 |
+| [stochastic-user-equilibrium.yml](assignment/stochastic-user-equilibrium.yml) | assignment | Stochastic User Equilibrium | 4 | 0v / 2i / 1o | — | 23 |
+| [mode-choice.yml](choice/mode-choice.yml) | choice | Mode Choice | 4 | 0v / 1i / 0o | — | 18 |
+| [parking-choice.yml](choice/parking-choice.yml) | choice | ? Whether cruising for parking belongs here or in traffic-design | 2 | 0v / 2i / 1o | — | 17 |
+| [route-choice.yml](choice/route-choice.yml) | choice | ? Where route-choice evidence is held — here or in traffic-design | 2 | 0v / 2i / 1o | — | 19 |
+| [rain.yml](context/rain.yml) | context | Rain | 2 | 0v / 1i / 1o | — | 13 |
+| [duranton-turner-2011-fundamental-law.yml](finding/duranton-turner-2011-fundamental-law.yml) | finding | Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km | 5 | 0v / 4i / 0o | 0v / 2i / 0o | 30 |
+| [eliasson-2009-stockholm-trial.yml](finding/eliasson-2009-stockholm-trial.yml) | finding | Eliasson et al. 2009 — Stockholm trial cut cordon traffic by about a fifth | 3 | 0v / 3i / 0o | 0v / 1i / 0o | 23 |
+| [mcfadden-bart-forecast.yml](finding/mcfadden-bart-forecast.yml) | finding | McFadden — pre-BART logit forecast matched observed BART share | 4 | 0v / 4i / 0o | 0v / 1i / 0o | 27 |
+| [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 5 | 0v / 3i / 0o | 0v / 3i / 0o | 32 |
+| [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 3 | 0v / 2i / 0o | — | 16 |
+| [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
+| [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 2 | 0v / 2i / 2o | — | 17 |
+| [stockholm.yml](jurisdiction/stockholm.yml) | jurisdiction | Stockholm | 2 | 0v / 2i / 0o | — | 14 |
+| [sweden.yml](jurisdiction/sweden.yml) | jurisdiction | Sweden | 1 | 0v / 1i / 0o | — | 11 |
+| [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 1 | 0v / 2i / 0o | — | 13 |
+| [activity-based.yml](model/activity-based.yml) | model | ? Where activity scheduling ends and the tour that serves it begins | 2 | 0v / 2i / 1o | — | 19 |
+| [mixed-logit.yml](model/mixed-logit.yml) | model | Mixed Logit | 2 | 0v / 1i / 0o | — | 16 |
+| [multinomial-logit.yml](model/multinomial-logit.yml) | model | Multinomial Logit | 2 | 0v / 2i / 0o | — | 18 |
+| [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 4 | 0v / 3i / 0o | — | 24 |
+| [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 3 | 0v / 2i / 0o | — | 21 |
+| [stockholm-congestion-tax.yml](policy-instrument/stockholm-congestion-tax.yml) | policy-instrument | Stockholm Congestion Tax | 4 | 0v / 3i / 0o | — | 21 |
+| [commuters.yml](segment/commuters.yml) | segment | Commuters | 3 | 0v / 4i / 0o | — | 20 |
+| [logsum-accessibility.yml](travel-measure/logsum-accessibility.yml) | travel-measure | Logsum Accessibility | 3 | 0v / 2i / 0o | — | 19 |
+| [mode-share.yml](travel-measure/mode-share.yml) | travel-measure | Mode Share | 3 | 0v / 1i / 0o | — | 19 |
+| [vehicle-kilometres-travelled.yml](travel-measure/vehicle-kilometres-travelled.yml) | travel-measure | Vehicle-Kilometres Travelled | 1 | 0v / 1i / 0o | — | 14 |
+| [small-winston-yan-value-of-reliability.yml](valuation/small-winston-yan-value-of-reliability.yml) | valuation | SR-91 Commuter Value of Reliability | 6 | 0v / 2i / 0o | — | 25 |
+| [small-winston-yan-value-of-time.yml](valuation/small-winston-yan-value-of-time.yml) | valuation | SR-91 Commuter Value of Time | 6 | 0v / 2i / 1o | — | 26 |
+| [vkt-lane-km-elasticity.yml](valuation/vkt-lane-km-elasticity.yml) | valuation | Elasticity of VKT with Respect to Lane-Kilometres | 3 | 0v / 2i / 0o | — | 20 |
 <!-- /REGEN -->
 
 ## Semantic index status
@@ -32,5 +63,5 @@ Holds: a pointer, and deliberately. The index is a build artifact in no commit, 
        and gated by `yidam regen --check`. Run `yidam index-status` or `yidam doctor` for
        this machine's answer (#895).
 -->
-_Run `yidam regen` to populate._
+_The vector index is a build artifact and is in no commit — whether one exists, and how stale it is, is a fact about a working tree rather than about this revision. Run `yidam index-status` for this machine's answer, or `yidam doctor` for it alongside the rest._
 <!-- /REGEN -->

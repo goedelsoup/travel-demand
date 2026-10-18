@@ -9,7 +9,18 @@ Reads: the git history (authored commits only — merges and `regen:` commits ar
        the population), and each sampled commit's `.yidam/decisions/kuten.yml`, vendored
        kuten profile and vendored `GRAPH.md`, via `git show`.
 -->
-_Run `yidam practice` to populate._
+**This corpus's practice is `inquiry`, at revision 2.** What follows is its conduct, measured over its authored history and read, at each point, against the declaration that point's own tree held — so an adoption or a re-vendor appears as the reading changing, not as an error.
+
+| commit | date | commits | phase share | off-vocabulary | reading |
+|---|---|---|---|---|---|
+| `dc8273e` | 2026-10-18 | 1 | 0.0% | 0.0% | kuten `inquiry` declared, no profile vendored |
+| `500417b` | 2026-10-18 | 2 | 0.0% | 0.0% | kuten `inquiry` declared, no profile vendored |
+| `96c69a8` | 2026-10-18 | 3 | 0.0% | 0.0% | kuten `inquiry` declared, no profile vendored |
+| `2887c39` | 2026-10-18 | 4 | 0.0% | 0.0% | kuten `inquiry` declared, no profile vendored |
+| `d6bef33` | 2026-10-18 | 5 | 0.0% | 0.0% | kuten `inquiry` declared, no profile vendored |
+| `17a1bbc` | 2026-10-18 | 6 | 0.0% | 0.0% | phases diverges · vocabulary ok |
+
+The population is authored commits: merges and `regen:` commits are outside it, so the commit that carries this document is never counted by it. A `diverges` reading is a question for a person, not a defect — a kuten binds nobody. `yidam kuten check` reads today's corpus in full, including the corpus-state metrics no historical point can reconstruct.
 <!-- /REGEN -->
 
 A corpus's practice is in its history and is never derived from it by hand: this document

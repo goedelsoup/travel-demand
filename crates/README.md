@@ -35,7 +35,9 @@ The capability column is read from `.yidam/capabilities.toml` and is an em dash 
 nothing declares the crate — a directory holding a Cargo manifest is a scaffold until
 something can invoke it, and this column is what tells the two apart.
 -->
-_Run `yidam crates-index` to populate._
+| Crate | Capability | Description |
+|---|---|---|
+| [travel-survey](travel-survey/) | — | Connector stub: national household travel survey microdata (US NHTS, UK NTS) |
 <!-- /REGEN -->
 
 ## Index status
@@ -47,5 +49,5 @@ Holds: a pointer, and deliberately. The index is a build artifact in no commit, 
        and gated by `yidam regen --check`. Run `yidam index-status` or `yidam doctor` for
        this machine's answer (#895).
 -->
-_Run `yidam regen` to populate._
+_The vector index is a build artifact and is in no commit — whether one exists, and how stale it is, is a fact about a working tree rather than about this revision. Run `yidam index-status` for this machine's answer, or `yidam doctor` for it alongside the rest._
 <!-- /REGEN -->
