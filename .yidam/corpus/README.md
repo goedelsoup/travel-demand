@@ -36,36 +36,42 @@ Sorted by: kind, then alphabetically.
 | [duranton-turner-2011-fundamental-law.yml](finding/duranton-turner-2011-fundamental-law.yml) | finding | Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km | 6 | 7v / 0i / 0o | 2v / 0i / 0o | 38 |
 | [eliasson-stockholm-trial.yml](finding/eliasson-stockholm-trial.yml) | finding | Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held | 7 | 6v / 1i / 0o | 1v / 0i / 0o | 41 |
 | [hymel-small-van-dender-2010-state-vmt.yml](finding/hymel-small-van-dender-2010-state-vmt.yml) | finding | Hymel, Small & Van Dender 2010 — statewide induced demand about 0.16 in the long run | 6 | 3v / 1i / 0o | 1v / 1i / 0o | 39 |
-| [mcfadden-bart-forecast.yml](finding/mcfadden-bart-forecast.yml) | finding | McFadden — pre-BART logit forecast matched observed BART share | 5 | 6v / 1i / 0o | 1v / 0i / 0o | 37 |
+| [mcfadden-bart-forecast.yml](finding/mcfadden-bart-forecast.yml) | finding | McFadden — pre-BART logit forecast matched observed BART share | 6 | 7v / 2i / 0o | 1v / 0i / 0o | 43 |
 | [paulley-2006-fare-elasticities.yml](finding/paulley-2006-fare-elasticities.yml) | finding | Paulley et al. 2006 — UK bus fare elasticity about −0.4 short run, −1.0 long run | 6 | 3v / 0i / 0o | 2v / 0i / 0o | 34 |
 | [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 6 | 6v / 1i / 0o | 2v / 1i / 0o | 43 |
 | [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 3 | 0v / 2i / 0o | — | 16 |
 | [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
-| [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 2 | 2v / 0i / 1o | — | 19 |
-| [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 2 | 0v / 2i / 1o | — | 15 |
+| [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 3 | 3v / 1i / 1o | — | 25 |
+| [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 4 | 4v / 1i / 0o | — | 26 |
 | [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 2 | 0v / 2i / 2o | — | 17 |
 | [stockholm.yml](jurisdiction/stockholm.yml) | jurisdiction | Stockholm | 2 | 0v / 2i / 0o | — | 14 |
 | [sweden.yml](jurisdiction/sweden.yml) | jurisdiction | Sweden | 1 | 0v / 1i / 0o | — | 11 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 1 | 1v / 0i / 0o | — | 14 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 1 | 0v / 2i / 0o | — | 13 |
 | [activity-based.yml](model/activity-based.yml) | model | ? Where activity scheduling ends and the tour that serves it begins | 2 | 0v / 2i / 1o | — | 19 |
+| [mcfadden-1974-car-bus-logit.yml](model/mcfadden-1974-car-bus-logit.yml) | model | McFadden 1974 Bay Area Car–Bus Logit | 3 | 5v / 1i / 0o | — | 61 |
 | [mixed-logit.yml](model/mixed-logit.yml) | model | Mixed Logit | 2 | 0v / 1i / 0o | — | 16 |
 | [multinomial-logit.yml](model/multinomial-logit.yml) | model | Multinomial Logit | 2 | 0v / 2i / 0o | — | 18 |
 | [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 8 | 2v / 2i / 1o | — | 59 |
 | [fare-mode-shift.yml](pathway/fare-mode-shift.yml) | pathway | Fare Change and Transit Patronage | 6 | 2v / 1i / 0o | — | 44 |
 | [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 6 | 1v / 3i / 0o | — | 39 |
-| [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 2 | 0v / 3i / 1o | — | 19 |
+| [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 6 | 3v / 4i / 1o | — | 33 |
 | [suppressed-demand.yml](pathway/suppressed-demand.yml) | pathway | Suppressed Demand from Reduced Road Capacity | 8 | 3v / 0i / 0o | — | 42 |
 | [stockholm-congestion-tax.yml](policy-instrument/stockholm-congestion-tax.yml) | policy-instrument | Stockholm Congestion Tax | 6 | 4v / 0i / 0o | — | 31 |
-| [business-travellers.yml](segment/business-travellers.yml) | segment | Business Travellers | 2 | 0v / 2i / 1o | — | 15 |
+| [business-travellers.yml](segment/business-travellers.yml) | segment | Business Travellers | 2 | 0v / 2i / 1o | — | 16 |
 | [commuters.yml](segment/commuters.yml) | segment | Commuters | 4 | 0v / 4i / 0o | — | 23 |
 | [logsum-accessibility.yml](travel-measure/logsum-accessibility.yml) | travel-measure | Logsum Accessibility | 5 | 0v / 2i / 0o | — | 23 |
 | [mode-share.yml](travel-measure/mode-share.yml) | travel-measure | Mode Share | 4 | 0v / 1i / 0o | — | 21 |
+| [peak-share.yml](travel-measure/peak-share.yml) | travel-measure | Peak Share | 3 | 1v / 3i / 0o | — | 25 |
 | [screenline-traffic.yml](travel-measure/screenline-traffic.yml) | travel-measure | Screenline Traffic | 4 | 2v / 2i / 0o | — | 27 |
 | [transit-patronage.yml](travel-measure/transit-patronage.yml) | travel-measure | Transit Patronage | 4 | 1v / 1i / 0o | — | 21 |
 | [vehicle-kilometres-travelled.yml](travel-measure/vehicle-kilometres-travelled.yml) | travel-measure | Vehicle-Kilometres Travelled | 5 | 0v / 2i / 0o | — | 24 |
 | [fuel-price-traffic-elasticity.yml](valuation/fuel-price-traffic-elasticity.yml) | valuation | Fuel-Price Elasticity of Road Traffic | 3 | 4v / 0i / 0o | — | 25 |
+| [mcfadden-1974-value-of-time.yml](valuation/mcfadden-1974-value-of-time.yml) | valuation | McFadden 1974 Commuter Value of Time | 6 | 3v / 0i / 1o | — | 28 |
+| [mcfadden-1974-wait-time-multiplier.yml](valuation/mcfadden-1974-wait-time-multiplier.yml) | valuation | McFadden 1974 Wait-Time Multiplier | 6 | 3v / 2i / 0o | — | 30 |
 | [paulley-bus-fare-elasticity.yml](valuation/paulley-bus-fare-elasticity.yml) | valuation | UK Bus Fare Elasticity | 5 | 3v / 0i / 0o | — | 29 |
+| [small-1982-schedule-delay-early.yml](valuation/small-1982-schedule-delay-early.yml) | valuation | Small 1982 Early-Arrival Penalty | 6 | 4v / 0i / 1o | — | 33 |
+| [small-1982-schedule-delay-late.yml](valuation/small-1982-schedule-delay-late.yml) | valuation | Small 1982 Late-Arrival Penalty | 6 | 4v / 0i / 1o | — | 32 |
 | [small-winston-yan-value-of-reliability.yml](valuation/small-winston-yan-value-of-reliability.yml) | valuation | SR-91 Commuter Value of Reliability | 7 | 3v / 2i / 0o | — | 32 |
 | [small-winston-yan-value-of-time.yml](valuation/small-winston-yan-value-of-time.yml) | valuation | SR-91 Commuter Value of Time | 7 | 3v / 1i / 1o | — | 33 |
 | [vkt-lane-km-elasticity.yml](valuation/vkt-lane-km-elasticity.yml) | valuation | Elasticity of VKT with Respect to Lane-Kilometres | 4 | 2v / 2i / 1o | — | 26 |
