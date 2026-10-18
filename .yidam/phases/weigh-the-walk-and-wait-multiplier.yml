@@ -1,0 +1,9 @@
+format_version: 1
+phase: weigh-the-walk-and-wait-multiplier
+type: Investigation
+input:
+  commit: 009ead7553f232a218eac801238c70938d9c03f6
+  manifest_sha256: 23493811524348827f5e890ff3f7389a0d86e6687e16ab20e5e4164876304977
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  kuten: inquiry
+  kuten_revision: 2
