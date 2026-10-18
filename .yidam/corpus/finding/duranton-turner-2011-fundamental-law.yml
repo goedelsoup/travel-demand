@@ -1,0 +1,27 @@
+class: finding
+label: Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km
+description: |
+  Across US metropolitan areas from 1983 to 2003, the elasticity of interstate VKT with respect
+  to interstate lane-kilometres was close to 1. The estimate used historical highway plans and
+  routes as instruments. [inference] New traffic came mainly from more driving by residents and
+  from commercial traffic. Diversion from other roads and from transit was small. [inference]
+  Recalled, not yet read.
+properties:
+  method: panel
+  effect_value: 1.0
+  effect_unit: elasticity of interstate VKT with respect to interstate lane-km
+  conditions: |
+    US metropolitan statistical areas, 1983, 1993 and 2003, interstate highways. Instrumented
+    with the 1947 plan, 1898 railroads and 1528–1850 exploration routes. [inference]
+  standing: inference
+links:
+  - target: ../pathway/induced-demand.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../valuation/vkt-lane-km-elasticity.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

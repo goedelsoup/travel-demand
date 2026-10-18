@@ -1,0 +1,11 @@
+class: jurisdiction
+label: Sweden
+description: |
+  Sweden, whose national appraisal guidance set the values used when the Stockholm congestion
+  tax was evaluated. [inference]
+properties:
+  level: national
+  currency: SEK
+links:
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

@@ -1,0 +1,23 @@
+class: jurisdiction
+label: Jurisdiction
+foundational_type:
+  ontology: bfo
+  type: site
+  iri: http://purl.obolibrary.org/obo/BFO_0000029
+description: |
+  A place at the level studies report — city, region, country — where a valuation was estimated
+  or a finding observed, nested by part-of so place can be compared without privileging one.
+properties:
+  - name: level
+    type: string
+    values: [supranational, national, subnational, municipal]
+    description: The tier of government.
+  - name: currency
+    type: string
+    description: The currency its monetary valuations are stated in.
+edge_policy: characteristic
+edges:
+  - relationship: part-of
+    target: jurisdiction
+    direction: out
+    description: A larger jurisdiction this one lies within.

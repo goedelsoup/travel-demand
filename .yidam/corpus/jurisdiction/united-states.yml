@@ -1,0 +1,13 @@
+class: jurisdiction
+label: United States
+description: |
+  The United States, where most of the revealed-preference evidence on value of time and
+  reliability, and the metropolitan panel behind the fundamental law of road congestion, were
+  gathered. [inference] Federal appraisal guidance states value of time as a share of wage,
+  segmented by trip purpose. [inference]
+properties:
+  level: national
+  currency: USD
+links:
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

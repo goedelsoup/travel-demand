@@ -1,0 +1,66 @@
+class: finding
+label: Finding
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One empirical result about travel behaviour, with its value, uncertainty and conditions —
+  including observed network states such as counts, flows and travel times. Never the output of
+  a simulation, which is evidence about the model that produced it and not about a city.
+properties:
+  - name: method
+    type: string
+    required: true
+    values: [revealed-preference, stated-preference, before-after, natural-experiment, cross-sectional, panel, meta-analysis, network-observation]
+    description: How the result was obtained. Simulation is deliberately absent.
+  - name: effect_value
+    type: number
+    description: The headline estimate.
+  - name: effect_unit
+    type: string
+    description: What `effect_value` is expressed in.
+  - name: study_period
+    type: date
+    description: When the data were collected, at the precision known.
+  - name: conditions
+    type: text
+    prose: true
+    description: The setting, sample and limits under which the result holds.
+  - name: standing
+    type: claim
+    description: The evidence standing of the finding.
+edge_policy: characteristic
+edges:
+  - relationship: supports
+    target: pathway
+    direction: out
+    description: A pathway the result is evidence for.
+  - relationship: contests
+    target: pathway
+    direction: out
+    description: A pathway the result is evidence against.
+  - relationship: supports
+    target: model
+    direction: out
+    description: A model the result validates.
+  - relationship: contests
+    target: model
+    direction: out
+    description: A model the result is evidence against.
+  - relationship: supports
+    target: valuation
+    direction: out
+    description: A valuation the result corroborates.
+  - relationship: contests
+    target: valuation
+    direction: out
+    description: A valuation the result is evidence against.
+  - relationship: observed-in
+    target: jurisdiction
+    direction: out
+    description: Where the result was obtained.
+  - relationship: observed-under
+    target: context
+    direction: out
+    description: A condition under which the result was obtained.

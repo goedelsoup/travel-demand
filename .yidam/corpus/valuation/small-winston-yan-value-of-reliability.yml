@@ -1,0 +1,25 @@
+class: valuation
+label: SR-91 Commuter Value of Reliability
+description: |
+  The median value of a one-hour reduction in the 80th-minus-50th-percentile spread of travel
+  time for SR-91 peak commuters. It is close to the value of time, so reliability is as valuable
+  as speed for this segment. [inference] It is stated in the percentile-spread measure and is not
+  comparable with standard-deviation valuations. [inference]
+properties:
+  valuation_kind: value-of-reliability
+  value: 19.56
+  value_unit: USD per hour of 80th–50th percentile spread
+  standing: inference
+links:
+  - target: ../generalized-cost/travel-time-reliability.yml
+    relationship: prices
+  - target: ../segment/commuters.yml
+    relationship: holds-for
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../model/mixed-logit.yml
+    relationship: estimated-with
+  - target: ../finding/small-winston-yan-2005-sr91.yml
+    relationship: estimated-in
+  - target: ../valuation.ont.yml
+    relationship: instance-of

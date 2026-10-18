@@ -1,0 +1,97 @@
+id: ontology
+summary: travel-demand — the decision layer between trips and facilities; 13 classes, BFO-aligned, single elector
+corpus_depth: 26              # target instance count; default is 2 per class, min 13; user-configurable
+governance: single-elector    # single-elector | collective
+electors: [goedelsoup]
+context: |
+  Samudaya seeded three axioms (choice, generalized-cost, assignment), three constraints (one
+  of six sibling corpora under goedelsoup/ driving city-engine; scope is the decision layer
+  between land-use-activity's trip generation and traffic-design's facility movement; engine
+  output is never evidence) and four hints (align shared classes by gather; delay comes in from
+  traffic-design and load goes back out; induced and suppressed demand are first-class; give
+  models structured parameters).
+
+  A ten-class draft was proposed (choice, alternative, generalized-cost, valuation, model,
+  assignment, response, finding, segment, context) and refined through five questions: whether
+  valuation and segment earn classes, what an assignment instance is, ownership of route choice
+  and volume-delay, whether jurisdiction is a class, and what was missing.
+
+  The alignment options were explained with sketch nodes: under BFO, jurisdiction and segment
+  as continuants and assignment and pathway as occurrents, valuation as a quality or
+  disposition; under UFO, jurisdiction as a Kind, segment as a Role (the same person is a
+  commuter Monday and a leisure traveller Saturday), valuation as a Relator mediating segment,
+  cost component and place-year, choice as an Event.
+decision: |
+  Classes (13): choice (hub), alternative, generalized-cost, valuation, model, assignment,
+  pathway, policy-instrument, travel-measure, finding, segment, context, jurisdiction.
+
+  Edges:
+    choice -chooses-among-> alternative
+    choice -made-by-> segment
+    alternative -incurs-> generalized-cost
+    valuation -prices-> generalized-cost
+    valuation -holds-for-> segment
+    valuation -applies-in-> jurisdiction
+    valuation -estimated-with-> model
+    valuation -estimated-in-> finding
+    model -represents-> choice
+    assignment -aggregates-> choice
+    assignment -loads-with-> model
+    assignment -produces-> travel-measure
+    policy-instrument -alters-> generalized-cost
+    policy-instrument -triggers-> pathway
+    pathway -changes-> travel-measure
+    pathway -quantified-by-> valuation
+    travel-measure -computed-from-> generalized-cost
+    context -shifts-> choice
+    finding -supports|contests-> pathway | model | valuation
+    finding -observed-in-> jurisdiction
+    finding -observed-under-> context
+    jurisdiction -part-of-> jurisdiction
+
+  Foundational ontology: bfo.
+
+  Governance: single-elector. goedelsoup is the sole maintainer, with agents acting on their
+  behalf; phases run on phase/<name> branches off main.
+
+  Opened as [open] question nodes at genesis, not scaffolded as classes: ownership of
+  route-choice evidence and volume-delay functions against traffic-design; the
+  cruising-for-parking boundary against traffic-design; ownership of activity scheduling
+  against land-use-activity.
+rationale: |
+  valuation is separate from model because values of time and reliability, schedule-delay
+  penalties and elasticities are empirical quantities many models estimate and that are reused
+  independently of any one; the engine consumes them directly and they make generalized-cost
+  computable. Each carries segment, place and price-year.
+
+  segment is a class at genesis because a valuation cannot be stated correctly without one
+  (commuting vs business time; income; car availability). Held as a typology, not individuals.
+  Parallels traffic-design's road-user-type and urban-land-markets' market-agent; household
+  segments align with the latter by gather.
+
+  assignment instances are methods (UE, SUE, DTA, day-to-day adjustment), not loaded network
+  states: a run's loaded state is model or engine output and never a finding, while observed
+  network states (counts, flows, travel times) are findings that methods are validated against.
+  assignment stays distinct from model because it carries an equilibrium concept and the loop
+  with traffic-design's performance measures, which a choice model does not.
+
+  Route is a choice dimension of the hub from genesis; only the ownership of existing
+  route-choice evidence (traffic-design holds micromobility-route-choice and
+  child-school-route-choice) and of volume-delay functions (BPR) is open.
+
+  jurisdiction is a class, as in traffic-design, urban-land-markets and civic-infrastructure, so
+  that "every valuation carries its place" is a checkable edge rather than a convention.
+
+  Considered and discarded as classes: departure-time scheduling (a choice dimension plus
+  schedule-delay valuations; peak spreading is a pathway), parking (a choice dimension; cruising
+  traffic is traffic-design's, supply cost is civic-infrastructure's), tours and trip chains (a
+  unit_of_analysis property on model instead), volume-delay (traffic-design's).
+
+  Added: policy-instrument (matches urban-land-markets; holds the player's levers; demand
+  response here, safety effect stays in traffic-design) and travel-measure (outputs models and
+  instruments point at; accessibility is what urban-land-markets and land-use-activity receive
+  from this corpus). The draft's response class became pathway so it does not duplicate
+  traffic-design's mechanism hub; elasticities live as valuations that quantify a pathway.
+
+  BFO chosen: the object/process distinction carries weight here — a standing instrument versus
+  the demand process it triggers, a jurisdiction versus an equilibration.

@@ -1,0 +1,19 @@
+class: travel-measure
+label: Logsum Accessibility
+description: |
+  The expected maximum utility over a choice set, which is the log of the denominator of a
+  logit model. It is the travel-demand side's measure of how much opportunity a place offers,
+  and the one this corpus exports to land-use-activity and urban-land-markets. [inference]
+  Divided by the cost coefficient, its change is the change in consumer surplus. [inference]
+properties:
+  measure_kind: accessibility
+  unit: utils, or currency once divided by the marginal utility of money
+  definition: |
+    ln Σ_j exp(V_j) over destinations, modes or both, for a segment and origin.
+links:
+  - target: ../generalized-cost/in-vehicle-time.yml
+    relationship: computed-from
+  - target: ../generalized-cost/monetary-cost.yml
+    relationship: computed-from
+  - target: ../travel-measure.ont.yml
+    relationship: instance-of

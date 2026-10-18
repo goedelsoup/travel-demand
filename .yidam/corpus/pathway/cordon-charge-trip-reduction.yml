@@ -1,0 +1,21 @@
+class: pathway
+label: Cordon Charge Trip Reduction
+description: |
+  A charge for crossing a cordon raises the money cost of driving across it. Some trips switch
+  to transit, some move to uncharged hours or destinations, and some are not made. Traffic
+  across the cordon falls as a result. [inference] The reduction persisted in Stockholm after
+  the charge became permanent, so it was not a novelty effect. [inference]
+properties:
+  chain: |
+    The charge raises the monetary cost of car trips that cross the cordon. Mode, timing,
+    destination and trip-making shift away from charged crossings. Cordon traffic and area VKT
+    fall.
+  direction_of_effect: decreases
+  standing: inference
+links:
+  - target: ../travel-measure/vehicle-kilometres-travelled.yml
+    relationship: changes
+  - target: ../travel-measure/mode-share.yml
+    relationship: changes
+  - target: ../pathway.ont.yml
+    relationship: instance-of

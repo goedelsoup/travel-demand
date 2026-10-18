@@ -1,0 +1,36 @@
+class: model
+label: Model
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A computational or analytical choice model — multinomial, nested or mixed logit, an
+  activity-based or tour-based system, an aggregate elasticity model — stating how the
+  probability of each alternative depends on its attributes.
+properties:
+  - name: model_family
+    type: string
+    required: true
+    values: [multinomial-logit, nested-logit, cross-nested-logit, mixed-logit, latent-class, probit, activity-based, tour-based, four-step, aggregate-elasticity]
+    description: The modelling tradition the model belongs to.
+  - name: unit_of_analysis
+    type: string
+    required: true
+    values: [trip, tour, activity-schedule, aggregate]
+    description: Whether the model reasons about single trips, tours, whole schedules or aggregate flows.
+  - name: formulation
+    type: text
+    prose: true
+    description: The model's utility specification and choice probability, in words or notation.
+  - name: parameters
+    type: parameter-table
+    description: |
+      Structured parameters an engine can read without a migration — a list of entries, each with
+      `name`, `value` or `distribution`, `unit`, `claim_tag` and `source`.
+edge_policy: characteristic
+edges:
+  - relationship: represents
+    target: choice
+    direction: out
+    description: A choice dimension the model predicts.

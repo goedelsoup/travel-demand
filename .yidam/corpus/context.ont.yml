@@ -1,0 +1,21 @@
+class: context
+label: Context
+foundational_type:
+  ontology: bfo
+  type: quality
+  iri: http://purl.obolibrary.org/obo/BFO_0000019
+description: |
+  A condition outside the alternatives themselves — weather, darkness, a special event, a
+  disruption — that shifts how the same choice is made.
+properties:
+  - name: context_kind
+    type: string
+    required: true
+    values: [lighting, weather, temporal, event, disruption]
+    description: The family of condition.
+edge_policy: characteristic
+edges:
+  - relationship: shifts
+    target: choice
+    direction: out
+    description: A choice dimension this condition shifts.

@@ -1,0 +1,31 @@
+class: choice
+label: Choice
+foundational_type:
+  ontology: bfo
+  type: process
+  iri: http://purl.obolibrary.org/obo/BFO_0000015
+description: |
+  One dimension of a travel decision — whether to travel, where to, by what mode, by which
+  route, when to leave, where to park — taken among alternatives that differ in attributes the
+  traveller is sensitive to. The hub: every other class is an input to a choice or an aggregate
+  of many.
+properties:
+  - name: dimension
+    type: string
+    required: true
+    values: [participation, destination, mode, route, departure-time, parking]
+    description: Which dimension of the travel decision this is.
+  - name: decision_attributes
+    type: text
+    prose: true
+    description: The attributes that differ between this choice's alternatives and that it is sensitive to.
+edge_policy: characteristic
+edges:
+  - relationship: chooses-among
+    target: alternative
+    direction: out
+    description: An option this choice is taken among.
+  - relationship: made-by
+    target: segment
+    direction: out
+    description: A traveller segment that makes this choice with characteristic sensitivities.

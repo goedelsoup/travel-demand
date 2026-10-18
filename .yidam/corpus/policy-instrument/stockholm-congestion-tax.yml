@@ -1,0 +1,18 @@
+class: policy-instrument
+label: Stockholm Congestion Tax
+description: |
+  A time-of-day charge for crossing the cordon around inner Stockholm in either direction,
+  levied on weekdays and highest in the peaks. [inference] It ran as a trial in the first half
+  of 2006, was confirmed by referendum, and became permanent in August 2007. [inference]
+properties:
+  instrument_kind: cordon-or-area-charge
+  design: |
+    Charged per crossing at automatic cameras, varying through the day with the peaks highest,
+    capped per vehicle per day. Weekdays only; some vehicle classes exempt.
+links:
+  - target: ../generalized-cost/monetary-cost.yml
+    relationship: alters
+  - target: ../pathway/cordon-charge-trip-reduction.yml
+    relationship: triggers
+  - target: ../policy-instrument.ont.yml
+    relationship: instance-of

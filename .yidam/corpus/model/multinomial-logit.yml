@@ -1,0 +1,18 @@
+class: model
+label: Multinomial Logit
+description: |
+  The multinomial logit: each alternative's utility is linear in its attributes plus an
+  independent Gumbel error, so choice probabilities are a softmax of systematic utility.
+  [inference] Its independence-of-irrelevant-alternatives property makes the ratio of any two
+  shares independent of the other alternatives in the set. [inference]
+properties:
+  model_family: multinomial-logit
+  unit_of_analysis: trip
+  formulation: |
+    P(i) = exp(V_i) / Σ_j exp(V_j), with V_i = Σ_k β_k x_ik and β estimated by maximum
+    likelihood. The ratio β_time / β_cost is the implied value of time.
+links:
+  - target: ../choice/mode-choice.yml
+    relationship: represents
+  - target: ../model.ont.yml
+    relationship: instance-of

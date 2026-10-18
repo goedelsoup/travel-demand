@@ -1,0 +1,16 @@
+class: alternative
+label: Rapid Transit
+description: |
+  Grade-separated rail transit, such as metro or regional rail, reached on foot or by feeder.
+  It trades longer access and waiting for in-vehicle times that do not depend on road
+  congestion. [inference]
+properties:
+  attributes: |
+    Access and egress walking, initial wait, in-vehicle time, transfers, and the fare.
+links:
+  - target: ../generalized-cost/in-vehicle-time.yml
+    relationship: incurs
+  - target: ../generalized-cost/monetary-cost.yml
+    relationship: incurs
+  - target: ../alternative.ont.yml
+    relationship: instance-of

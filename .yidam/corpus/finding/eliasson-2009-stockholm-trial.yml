@@ -1,0 +1,23 @@
+class: finding
+label: Eliasson et al. 2009 — Stockholm trial cut cordon traffic by about a fifth
+description: |
+  During the 2006 Stockholm trial, vehicle crossings of the charged cordon fell by about 20%
+  against the year before. Queue times on approach roads fell sharply, and transit ridership
+  rose by less than the car reduction. [inference] Traffic stayed about as far below the
+  pre-charge level once the charge became permanent. [inference] Recalled, not yet read.
+properties:
+  method: before-after
+  effect_value: -20
+  effect_unit: percent change in weekday cordon crossings, trial versus 2005
+  conditions: |
+    Stockholm inner-city cordon, January–July 2006, against the same months of 2005. Weekdays
+    during charged hours. [inference]
+  standing: inference
+links:
+  - target: ../pathway/cordon-charge-trip-reduction.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/stockholm.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

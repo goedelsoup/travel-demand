@@ -1,0 +1,14 @@
+class: generalized-cost
+label: Travel-Time Reliability
+description: |
+  How much a trip's duration varies from day to day. A traveller who must arrive on time pads
+  the departure against the bad days, so variability costs time even on a good day. [inference]
+  Whether it is measured as a standard deviation or as an upper-percentile minus the median is
+  [open], and valuations stated in the two measures are not comparable. [open]
+properties:
+  component_kind: reliability
+  natural_unit: |
+    minutes of dispersion (standard deviation, or 80th/90th percentile minus median)
+links:
+  - target: ../generalized-cost.ont.yml
+    relationship: instance-of

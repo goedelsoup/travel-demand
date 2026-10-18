@@ -1,0 +1,18 @@
+class: choice
+label: Mode Choice
+description: |
+  Which means of travel to take for a trip or tour already decided on: car, transit, walking or
+  cycling. It is the dimension where pricing and service changes show most directly. [inference]
+properties:
+  dimension: mode
+  decision_attributes: |
+    In-vehicle time, walk and wait time, transfers, money cost, and car availability.
+links:
+  - target: ../alternative/car-driver.yml
+    relationship: chooses-among
+  - target: ../alternative/rapid-transit.yml
+    relationship: chooses-among
+  - target: ../segment/commuters.yml
+    relationship: made-by
+  - target: ../choice.ont.yml
+    relationship: instance-of

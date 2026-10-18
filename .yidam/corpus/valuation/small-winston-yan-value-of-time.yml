@@ -1,0 +1,26 @@
+class: valuation
+label: SR-91 Commuter Value of Time
+description: |
+  The median value of in-vehicle time for SR-91 peak commuters, from the joint revealed- and
+  stated-preference mixed logit. [inference] It is a median over a wide distribution, so applying
+  it as a mean understates the high-value tail that express lanes serve. [inference]
+properties:
+  valuation_kind: value-of-time
+  value: 21.46
+  value_unit: USD per hour
+  range: |
+    Wide heterogeneity across commuters; the interquartile spread is not yet read. [open]
+  standing: inference
+links:
+  - target: ../generalized-cost/in-vehicle-time.yml
+    relationship: prices
+  - target: ../segment/commuters.yml
+    relationship: holds-for
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../model/mixed-logit.yml
+    relationship: estimated-with
+  - target: ../finding/small-winston-yan-2005-sr91.yml
+    relationship: estimated-in
+  - target: ../valuation.ont.yml
+    relationship: instance-of

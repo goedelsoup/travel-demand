@@ -1,0 +1,12 @@
+id: kuten
+summary: inquiry adopted at revision 2
+kuten: inquiry
+revision: 2
+decision: |
+  The inquiry profile is adopted: "the corpus grows through sustained inquiry — questions
+  opened, and settled". Work here is aimed at opening questions about travel decisions and
+  settling them against evidence.
+rationale: |
+  It was the only profile the template shipped; the user confirmed it when stated. The genesis
+  corpus already opens three ownership questions (route choice and volume-delay, cruising for
+  parking, activity scheduling), which is the shape of work the profile describes.

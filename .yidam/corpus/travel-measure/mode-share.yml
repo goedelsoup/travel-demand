@@ -1,0 +1,19 @@
+class: travel-measure
+label: Mode Share
+description: |
+  The fraction of trips, or of person-kilometres, made by each mode. It is the most commonly
+  reported output of a mode choice model, and the one most often checked against observation.
+  [inference]
+properties:
+  measure_kind: mode-share
+  unit: fraction of trips
+  definition: |
+    Trips by mode divided by all trips, for a stated segment, area and purpose. A modelled share
+    is the sum of individual choice probabilities.
+links:
+  - target: ../generalized-cost/in-vehicle-time.yml
+    relationship: computed-from
+  - target: ../generalized-cost/monetary-cost.yml
+    relationship: computed-from
+  - target: ../travel-measure.ont.yml
+    relationship: instance-of

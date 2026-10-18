@@ -1,0 +1,19 @@
+class: model
+label: "? Where activity scheduling ends and the tour that serves it begins"
+description: |
+  Activity-based models predict a full daily schedule: which activities, where, when, and the
+  tours and modes that serve them. [inference] land-use-activity holds activities and when they
+  happen. This corpus holds the travel decision, so the tour as a unit of analysis sits here.
+  [inference] Whether the scheduling step belongs to land-use-activity, with this corpus taking
+  the schedule as input, is [open].
+properties:
+  model_family: activity-based
+  unit_of_analysis: activity-schedule
+  formulation: |
+    A nested hierarchy: day pattern, then tours and their primary destinations, then tour mode,
+    then stops and trip modes. Upper levels read lower levels' logsums as accessibility.
+links:
+  - target: ../choice/mode-choice.yml
+    relationship: represents
+  - target: ../model.ont.yml
+    relationship: instance-of

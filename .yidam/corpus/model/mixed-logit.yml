@@ -1,0 +1,16 @@
+class: model
+label: Mixed Logit
+description: |
+  The mixed logit lets coefficients vary randomly across travellers, so it recovers the
+  distribution of value of time and value of reliability rather than a single mean. [inference]
+properties:
+  model_family: mixed-logit
+  unit_of_analysis: trip
+  formulation: |
+    P(i) = ∫ [exp(V_i(β)) / Σ_j exp(V_j(β))] f(β|θ) dβ, simulated. θ gives the mean and spread
+    of each random coefficient.
+links:
+  - target: ../choice/route-choice.yml
+    relationship: represents
+  - target: ../model.ont.yml
+    relationship: instance-of

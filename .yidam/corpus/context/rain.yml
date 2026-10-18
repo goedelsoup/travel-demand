@@ -1,0 +1,13 @@
+class: context
+label: Rain
+description: |
+  Rainfall during the trip. It raises the discomfort of walking, waiting and cycling more than
+  of riding in a vehicle, so it shifts mode choice away from the exposed modes. [inference] The
+  size of the shift by segment and climate is [open].
+properties:
+  context_kind: weather
+links:
+  - target: ../choice/mode-choice.yml
+    relationship: shifts
+  - target: ../context.ont.yml
+    relationship: instance-of

@@ -1,0 +1,20 @@
+class: valuation
+label: Elasticity of VKT with Respect to Lane-Kilometres
+description: |
+  The long-run elasticity of metropolitan interstate VKT with respect to interstate lane-km.
+  It is close to 1, which means added capacity is filled. [inference] It sizes the induced-demand
+  pathway and is a valuation in this corpus's sense: a rate that makes a response quantifiable.
+  [inference]
+properties:
+  valuation_kind: elasticity
+  value: 1.0
+  value_unit: dimensionless
+  horizon: long-run
+  standing: inference
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../finding/duranton-turner-2011-fundamental-law.yml
+    relationship: estimated-in
+  - target: ../valuation.ont.yml
+    relationship: instance-of

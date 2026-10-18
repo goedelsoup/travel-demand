@@ -1,0 +1,19 @@
+class: choice
+label: "? Where route-choice evidence is held — here or in traffic-design"
+description: |
+  Route is a dimension of the travel decision, and this corpus holds it as one. [inference]
+  traffic-design already holds route-choice findings for micromobility and for children on the
+  school journey. It also holds the facility performance, including volume-delay functions such
+  as the BPR curve, that route choice responds to. [inference] Whether route-choice evidence and
+  the volume-delay relation that closes the assignment loop are held here, there, or split by
+  facility versus network is [open].
+properties:
+  dimension: route
+  decision_attributes: |
+    Link travel times and their variability, tolls, and turn and signal delays read from
+    facilities.
+links:
+  - target: ../segment/commuters.yml
+    relationship: made-by
+  - target: ../choice.ont.yml
+    relationship: instance-of

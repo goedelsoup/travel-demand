@@ -1,0 +1,29 @@
+class: travel-measure
+label: Travel Measure
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  An aggregate output of many travel choices — mode share, vehicle-kilometres travelled, trip
+  length, a cordon crossing count, accessibility — that models, instruments and pathways point
+  at, and that sibling corpora receive.
+properties:
+  - name: measure_kind
+    type: string
+    required: true
+    values: [mode-share, travel-volume, traffic-volume, trip-length, accessibility, consumer-surplus]
+    description: The family of measure.
+  - name: unit
+    type: string
+    description: The unit the measure is stated in.
+  - name: definition
+    type: text
+    prose: true
+    description: How the measure is computed, and from what.
+edge_policy: characteristic
+edges:
+  - relationship: computed-from
+    target: generalized-cost
+    direction: out
+    description: A cost component the measure is computed from.

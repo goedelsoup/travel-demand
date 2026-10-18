@@ -1,0 +1,30 @@
+class: policy-instrument
+label: Policy Instrument
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A lever that changes the costs or options a traveller faces — a congestion charge, a transit
+  fare, a parking price, a distance-based road user charge, an access restriction — whose
+  demand response is held here.
+properties:
+  - name: instrument_kind
+    type: string
+    required: true
+    values: [cordon-or-area-charge, road-user-charge, transit-fare, parking-price, fuel-tax, access-restriction]
+    description: The family of lever.
+  - name: design
+    type: text
+    prose: true
+    description: How the instrument is set — level, boundary, hours, exemptions.
+edge_policy: characteristic
+edges:
+  - relationship: alters
+    target: generalized-cost
+    direction: out
+    description: A cost component the instrument changes.
+  - relationship: triggers
+    target: pathway
+    direction: out
+    description: A demand pathway the instrument sets in motion.

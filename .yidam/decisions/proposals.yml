@@ -1,0 +1,36 @@
+id: proposals
+summary: all seven implied edges, two packs and one crate connector, and five calculators approved as proposed
+context: |
+  Implied edges proposed:
+    E1 generalized-cost -weighs-on-> choice — a cost counts only through a choice it enters.
+    E2 segment -sensitive-to-> generalized-cost — a segment is defined by which costs it weighs heavily.
+    E3 pathway -operates-through-> choice — aggregate pathways work through a choice dimension.
+    E4 finding -observes-> travel-measure — observed counts, shares and VKT are findings of measures.
+    E5 policy-instrument -applies-in-> jurisdiction — instruments are located in a place.
+    E6 context -alters-> generalized-cost — a condition raises the perceived cost of a component.
+    E7 finding -supports/contests-> assignment — assignment methods are tested against observed flows.
+  Connectors proposed:
+    scholarly — papers by DOI, arXiv id, PMCID; feeds finding, valuation, model; pack `scholarly`.
+    archive — pinned snapshots of appraisal guidance and scheme pages; feeds finding,
+      policy-instrument, valuation; pack `archive`.
+    travel-survey — national household travel survey microdata (NHTS, NTS); feeds finding,
+      travel-measure; needs a crate.
+  Calculators proposed:
+    valuation-transfer — restates a valuation at a target price-year and income; no domain.
+    valuation-pool — mean and dispersion of one kind of valuation for one segment; `statistics`.
+    arc-elasticity — an elasticity from a before/after finding; `economics` (price_elasticity).
+    generalized-cost-sum — an alternative's cost components converted by valuations; no domain.
+    logsum-accessibility — expected maximum utility over a choice set; no domain.
+decision: |
+  Every item was approved as proposed, with no modification and nothing discarded.
+prelude_domains: [statistics, economics]
+prelude_sources: [scholarly@^0.1, archive@^0.2]
+rationale: |
+  E1 and E2 matter more than the rest: without them, generalized-cost and segment instances
+  have no outgoing edge to another instance.
+  Domains: `statistics` is named because valuation-pool calls mean and variance. `economics` is
+  named because arc-elasticity calls price_elasticity. No other calculator calls into a
+  domain.
+  Packs: `scholarly` replaces a crate for the journal literature where the evidence lives.
+  `archive` replaces a crate for appraisal guidance, such as data books and memos that change
+  in place. travel-survey has no pack scheme and is stubbed as a crate.

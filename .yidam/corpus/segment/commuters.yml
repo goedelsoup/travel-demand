@@ -1,0 +1,15 @@
+class: segment
+label: Commuters
+description: |
+  Travellers on the journey to and from work. Their timing is fixed by work hours, so they are
+  the most exposed to peak congestion and the most sensitive to schedule delay and unreliability.
+  [inference] Most of the value-of-time evidence was estimated on commuters. [inference]
+properties:
+  segmenting_dimension: trip-purpose
+  definition: |
+    Trips whose home-end purpose is home and whose other end is the usual workplace. Studies
+    differ on whether trips that chain an escort or shopping stop on the way still count.
+    [inference]
+links:
+  - target: ../segment.ont.yml
+    relationship: instance-of

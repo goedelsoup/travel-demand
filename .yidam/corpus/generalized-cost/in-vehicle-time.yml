@@ -1,0 +1,11 @@
+class: generalized-cost
+label: In-Vehicle Time
+description: |
+  Time spent moving in the vehicle, whether driving or riding. Every other time component is
+  valued relative to it, so it is the numeraire of generalized cost. [inference]
+properties:
+  component_kind: in-vehicle-time
+  natural_unit: minutes
+links:
+  - target: ../generalized-cost.ont.yml
+    relationship: instance-of

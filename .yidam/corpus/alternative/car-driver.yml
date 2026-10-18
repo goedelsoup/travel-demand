@@ -1,0 +1,18 @@
+class: alternative
+label: Car Driver
+description: |
+  Driving a private car for the trip. It has the shortest in-vehicle time on most uncongested
+  links, and its money cost is mostly perceived only at the pump or the toll point. [inference]
+properties:
+  attributes: |
+    In-vehicle time, fuel and parking cost, tolls or charges where they apply, and the travel-
+    time variability of the road network.
+links:
+  - target: ../generalized-cost/in-vehicle-time.yml
+    relationship: incurs
+  - target: ../generalized-cost/monetary-cost.yml
+    relationship: incurs
+  - target: ../generalized-cost/travel-time-reliability.yml
+    relationship: incurs
+  - target: ../alternative.ont.yml
+    relationship: instance-of

@@ -1,0 +1,23 @@
+class: assignment
+label: Stochastic User Equilibrium
+description: |
+  Assignment in which no traveller can lower their perceived cost by switching route, with
+  perceptions varying across travellers. Flows therefore spread over near-shortest routes instead
+  of collapsing onto the single shortest one. [inference] With logit perception errors, the route
+  split at each iteration is a multinomial logit over route costs. [inference]
+properties:
+  equilibrium_concept: stochastic-user-equilibrium
+  temporal_resolution: static
+  formulation: |
+    Flows are a fixed point: route flows equal demand times logit route probabilities evaluated
+    at the link costs those flows produce. Solved by the method of successive averages.
+  delay_input: A link volume-delay function, which traffic-design may hold. [open]
+links:
+  - target: ../choice/route-choice.yml
+    relationship: aggregates
+  - target: ../model/multinomial-logit.yml
+    relationship: loads-with
+  - target: ../travel-measure/vehicle-kilometres-travelled.yml
+    relationship: produces
+  - target: ../assignment.ont.yml
+    relationship: instance-of

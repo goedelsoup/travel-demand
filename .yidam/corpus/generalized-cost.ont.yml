@@ -1,0 +1,21 @@
+class: generalized-cost
+label: Generalized Cost Component
+foundational_type:
+  ontology: bfo
+  type: quality
+  iri: http://purl.obolibrary.org/obo/BFO_0000019
+description: |
+  One component of what a traveller trades off — in-vehicle time, waiting, walking, transfers,
+  money, unreliability, schedule delay, effort, discomfort — which valuations make
+  commensurable with the others.
+properties:
+  - name: component_kind
+    type: string
+    required: true
+    values: [in-vehicle-time, out-of-vehicle-time, transfer, monetary, reliability, schedule-delay, effort, comfort]
+    description: The family of cost this component belongs to.
+  - name: natural_unit
+    type: string
+    description: The unit the component is measured in before valuation (minutes, currency, a dispersion of minutes).
+edge_policy: characteristic
+edges: []

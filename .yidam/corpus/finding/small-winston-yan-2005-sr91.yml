@@ -1,0 +1,32 @@
+class: finding
+label: Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time
+description: |
+  Commuters on California's SR-91 chose between tolled express lanes and free lanes. Joint
+  revealed- and stated-preference choices, estimated with mixed logit, gave a median value of
+  time of about $21.46/h and a median value of reliability of about $19.56/h. Both were widely
+  dispersed across commuters. [inference] Stated-preference responses alone gave about half the
+  revealed-preference value of time. [inference] Recalled, not yet read from the paper; the
+  figures await a catalog source.
+properties:
+  method: revealed-preference
+  effect_value: 21.46
+  effect_unit: USD per hour, median value of time, revealed-preference
+  conditions: |
+    Peak commuters on SR-91 in Orange County, California, around 1999–2000. The route choice was
+    between tolled express lanes and free lanes. Reliability was measured as the 80th minus 50th
+    percentile of travel time from loop-detector data. [inference]
+  standing: inference
+links:
+  - target: ../valuation/small-winston-yan-value-of-time.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../valuation/small-winston-yan-value-of-reliability.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../model/mixed-logit.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

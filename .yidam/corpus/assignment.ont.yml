@@ -1,0 +1,42 @@
+class: assignment
+label: Assignment Method
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  A method for loading the choices of many travellers onto a network, together with the
+  equilibrium concept it seeks between demand and the delay that demand causes — user
+  equilibrium, its stochastic and dynamic variants, day-to-day adjustment. A method, not a
+  loaded network state.
+properties:
+  - name: equilibrium_concept
+    type: string
+    required: true
+    values: [deterministic-user-equilibrium, stochastic-user-equilibrium, system-optimum, dynamic-user-equilibrium, day-to-day-adjustment]
+    description: The condition the method converges toward, or the adjustment process it follows instead.
+  - name: temporal_resolution
+    type: string
+    values: [static, dynamic]
+    description: Whether demand and delay are held constant over a period or vary within it.
+  - name: formulation
+    type: text
+    prose: true
+    description: The equilibrium condition or adjustment rule, and how it is solved.
+  - name: delay_input
+    type: text
+    description: The performance measure the method reads back from facilities — a volume-delay function, a queue model — and which corpus holds it.
+edge_policy: characteristic
+edges:
+  - relationship: aggregates
+    target: choice
+    direction: out
+    description: A choice dimension the method loads onto the network.
+  - relationship: loads-with
+    target: model
+    direction: out
+    description: A choice model the method uses to distribute demand among alternatives.
+  - relationship: produces
+    target: travel-measure
+    direction: out
+    description: An aggregate measure the method yields.

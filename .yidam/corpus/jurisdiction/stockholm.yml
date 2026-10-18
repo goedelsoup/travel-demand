@@ -1,0 +1,14 @@
+class: jurisdiction
+label: Stockholm
+description: |
+  The Stockholm region, which ran a full-scale congestion-charging trial from January to July
+  2006 and made the charge permanent in August 2007. [inference] It is the most studied
+  before/during/after case of road pricing. [inference]
+properties:
+  level: municipal
+  currency: SEK
+links:
+  - target: ../jurisdiction/sweden.yml
+    relationship: part-of
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

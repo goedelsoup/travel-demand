@@ -1,0 +1,24 @@
+class: finding
+label: McFadden — pre-BART logit forecast matched observed BART share
+description: |
+  A multinomial logit mode choice model was estimated on San Francisco Bay Area commuters before
+  BART opened. It predicted a BART work-trip share of about 6.3%, against an observed share of
+  about 6.2% after opening. [inference] This is the standard demonstration that a disaggregate
+  logit can forecast demand for an alternative absent from its estimation data. [inference]
+  Recalled from McFadden's own retelling, not yet read.
+properties:
+  method: before-after
+  effect_value: 6.3
+  effect_unit: percent forecast BART share of work trips (observed about 6.2)
+  conditions: |
+    Commuters in the San Francisco Bay Area, surveyed 1972 before BART opened and again after.
+    [inference]
+  standing: inference
+links:
+  - target: ../model/multinomial-logit.yml
+    relationship: supports
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../finding.ont.yml
+    relationship: instance-of

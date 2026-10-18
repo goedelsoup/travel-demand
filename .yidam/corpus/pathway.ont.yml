@@ -1,0 +1,37 @@
+class: pathway
+label: Demand Pathway
+foundational_type:
+  ontology: bfo
+  type: process
+  iri: http://purl.obolibrary.org/obo/BFO_0000015
+description: |
+  A causal route by which a change in costs or options moves aggregate demand — induced demand,
+  suppressed demand, mode shift, peak spreading, destination shift — carrying a structured
+  effect so its sign and magnitude can be read by an engine.
+properties:
+  - name: chain
+    type: text
+    prose: true
+    description: The causal chain, step by step, from the change to the measure it moves.
+  - name: direction_of_effect
+    type: string
+    values: [increases, decreases, ambiguous]
+    description: The sign of the effect on the measure the pathway changes.
+  - name: effect
+    type: effect
+    description: |
+      Structured effect — a list of entries, each with `measure`, `sign`, `magnitude`, `unit`,
+      `horizon`, `claim_tag` and `source`.
+  - name: standing
+    type: claim
+    description: The evidence standing of the pathway as a whole.
+edge_policy: characteristic
+edges:
+  - relationship: changes
+    target: travel-measure
+    direction: out
+    description: A measure the pathway moves.
+  - relationship: quantified-by
+    target: valuation
+    direction: out
+    description: An elasticity or rate that sizes the pathway's effect.

@@ -1,0 +1,57 @@
+class: valuation
+label: Valuation
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  An empirical rate that makes cost components commensurable or a response quantifiable — a
+  value of time or reliability, a schedule-delay penalty, a wait-time multiplier, an elasticity
+  — stated for a segment, a place and a price-year.
+properties:
+  - name: valuation_kind
+    type: string
+    required: true
+    values: [value-of-time, value-of-reliability, schedule-delay-early, schedule-delay-late, out-of-vehicle-multiplier, elasticity, cross-elasticity]
+    description: Which kind of rate this is.
+  - name: value
+    type: number
+    description: The central estimate.
+  - name: value_unit
+    type: string
+    description: What `value` is expressed in (currency per hour at the price-year, a ratio to in-vehicle time, dimensionless).
+  - name: range
+    type: text
+    description: The reported uncertainty or spread around the central estimate.
+  - name: price_year
+    type: date
+    description: The year whose prices a monetary value is stated in; absent for dimensionless rates.
+  - name: horizon
+    type: string
+    values: [short-run, long-run, unstated]
+    description: For an elasticity, the adjustment period it describes.
+  - name: standing
+    type: claim
+    description: The evidence standing of the estimate.
+edge_policy: characteristic
+edges:
+  - relationship: prices
+    target: generalized-cost
+    direction: out
+    description: The cost component this rate converts.
+  - relationship: holds-for
+    target: segment
+    direction: out
+    description: The traveller segment the rate was estimated for.
+  - relationship: applies-in
+    target: jurisdiction
+    direction: out
+    description: The place the rate was estimated in.
+  - relationship: estimated-with
+    target: model
+    direction: out
+    description: The model whose coefficients produced the rate.
+  - relationship: estimated-in
+    target: finding
+    direction: out
+    description: The empirical result the rate is reported in.

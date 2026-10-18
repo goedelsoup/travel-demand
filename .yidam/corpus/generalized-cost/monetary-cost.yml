@@ -1,0 +1,12 @@
+class: generalized-cost
+label: Monetary Cost
+description: |
+  Out-of-pocket money for a trip: fare, toll, congestion charge, parking fee and the marginal
+  fuel cost a driver perceives. Drivers perceive less than their full marginal cost of driving.
+  [inference]
+properties:
+  component_kind: monetary
+  natural_unit: currency at the price-year of the study
+links:
+  - target: ../generalized-cost.ont.yml
+    relationship: instance-of

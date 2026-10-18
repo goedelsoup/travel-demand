@@ -1,0 +1,21 @@
+class: alternative
+label: Alternative
+foundational_type:
+  ontology: bfo
+  type: role
+  iri: http://purl.obolibrary.org/obo/BFO_0000023
+description: |
+  An option within a choice — bus, car, cycling, a shoulder-of-peak departure, an off-street
+  garage — as it is offered to the traveller, with the attributes on which it differs from the
+  options beside it.
+properties:
+  - name: attributes
+    type: text
+    prose: true
+    description: The level-of-service attributes this option is characterized by in the choice.
+edge_policy: characteristic
+edges:
+  - relationship: incurs
+    target: generalized-cost
+    direction: out
+    description: A cost component a traveller bears in taking this option.

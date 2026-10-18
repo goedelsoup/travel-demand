@@ -1,0 +1,21 @@
+class: segment
+label: Traveller Segment
+foundational_type:
+  ontology: bfo
+  type: object aggregate
+  iri: http://purl.obolibrary.org/obo/BFO_0000027
+description: |
+  A typology of travellers defined by what shifts their sensitivities — trip purpose, income,
+  car availability — held as a type of traveller and never as individuals.
+properties:
+  - name: segmenting_dimension
+    type: string
+    required: true
+    values: [trip-purpose, income, car-availability, life-stage, compound]
+    description: The characteristic the segment is defined by.
+  - name: definition
+    type: text
+    prose: true
+    description: Who falls in the segment, as studies define it.
+edge_policy: characteristic
+edges: []
