@@ -1,0 +1,35 @@
+class: valuation
+label: TAG Employers' Business Value of Time (UK, 2023)
+description: |
+  UK appraisal values employers' business travel time at £25.23 an hour, the working-person
+  average across car, bus, other public transport and rail, in perceived cost at 2023 prices and
+  values (£30.03 at market prices). [verified] It is a willingness-to-pay value from the 2015
+  national stated preference study, and it replaced a wage-cost value that TAG says came out
+  "reasonably close". [verified] Sources:
+  [TAG Data Book v2.03](../../catalog/dft-2026-tag-data-book-v2-03.md) Table A1.3.1;
+  [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) paras 4.2.4–4.2.6.
+  It is an official recommendation, not a single study's estimate. [inference] TAG prefers
+  distance-varying values for car and rail over this average. [verified]
+properties:
+  valuation_kind: value-of-time
+  value: 25.23
+  value_unit: GBP per hour, perceived cost, 2023 values
+  price_year: "2023"
+  range: |
+    Sensitivity test ±25%, the average 95% confidence interval across distances (A1.3 para
+    4.2.22). By mode: car £23.17, rail £38.22, bus £13.13. By distance band, car and rail:
+    £13.13 under 50 km up to £37.05 (car) and £53.33 (rail) over 200 km. [verified]
+  standing: verified
+links:
+  - target: ../generalized-cost/in-vehicle-time.yml
+    relationship: prices
+  - target: ../segment/business-travellers.yml
+    relationship: holds-for
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: applies-in
+  - target: ../../catalog/dft-2026-tag-data-book-v2-03.md
+    relationship: cites
+  - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of

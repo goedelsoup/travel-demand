@@ -1,0 +1,27 @@
+class: valuation
+label: TAG Walk and Wait Time Multiplier (UK)
+description: |
+  UK appraisal values time spent waiting for public transport, and walking or cycling to reach
+  or change between modes, at 2 times in-vehicle time, for all journey purposes. [verified]
+  TAG's stated basis is a meta-analysis of over 130 European wait-time multipliers, Wardman et
+  al. (2013), which has not been read here. [verified] Source:
+  [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) para 4.4.1, p. 16.
+  The abstract of Abrantes & Wardman's 2011 UK meta-analysis, which has not been obtained, calls UK walk and wait ratios "substantially lower than the commonly used value of two".
+  [verified] So the official value and a UK meta-analysis appear to disagree; whether the 2013
+  European evidence centres on 2 is unread. [open]
+properties:
+  valuation_kind: out-of-vehicle-multiplier
+  value: 2
+  value_unit: ratio to the in-vehicle value of time
+  range: |
+    None stated; TAG gives no sensitivity range for the multiplier. [verified]
+  standing: verified
+links:
+  - target: ../generalized-cost/out-of-vehicle-time.yml
+    relationship: prices
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: applies-in
+  - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of

@@ -1,0 +1,18 @@
+class: segment
+label: Other Non-Work Travellers
+description: |
+  Travellers on trips that are neither commuting nor on employer's business: leisure,
+  shopping, visiting and personal business. UK appraisal treats them as one purpose, "other",
+  and values their time lowest of the three purposes. [verified] Source:
+  [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) para 4.3.1.
+  A low value of time makes money cost weigh relatively more in their choices. [inference]
+properties:
+  segmenting_dimension: trip-purpose
+  definition: |
+    In TAG, "all other non-work trips, e.g. for leisure": every trip not to or from the usual
+    workplace and not in the course of work. [verified]
+links:
+  - target: ../generalized-cost/monetary-cost.yml
+    relationship: sensitive-to
+  - target: ../segment.ont.yml
+    relationship: instance-of
