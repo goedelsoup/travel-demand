@@ -1,16 +1,21 @@
 class: valuation
 label: SR-91 Commuter Value of Time
 description: |
-  The median value of in-vehicle time for SR-91 peak commuters, from the joint revealed- and
-  stated-preference mixed logit. [inference] It is a median over a wide distribution, so applying
-  it as a mean understates the high-value tail that express lanes serve. [inference]
+  The median value of in-vehicle time for SR-91 peak commuters, on revealed preference, from the
+  joint RP/SP mixed logit: $21.46/h, about 93% of the average wage. [verified] The
+  inter-quartile range across commuters is $10.47. [verified]
+  Source: [Small, Winston & Yan 2005](../../catalog/small-winston-yan-2005-sr91-value-of-time-reliability.md).
+  It is a median over a wide distribution, so using it as a single value understates the
+  high-value commuters that express lanes serve. [inference] The paper states no price year;
+  nominal 1999–2000 dollars is a reading, not a statement. [open]
 properties:
   valuation_kind: value-of-time
   value: 21.46
   value_unit: USD per hour
   range: |
-    Wide heterogeneity across commuters; the interquartile spread is not yet read. [open]
-  standing: inference
+    90% CI 11.47–29.32. Robustness variants give 27.44 with a time-of-day dummy and 23.64 with
+    occupancy and transponder choice modelled. [verified]
+  standing: verified
 links:
   - target: ../generalized-cost/in-vehicle-time.yml
     relationship: prices
@@ -22,5 +27,7 @@ links:
     relationship: estimated-with
   - target: ../finding/small-winston-yan-2005-sr91.yml
     relationship: estimated-in
+  - target: ../../catalog/small-winston-yan-2005-sr91-value-of-time-reliability.md
+    relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of
