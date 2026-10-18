@@ -12,6 +12,10 @@ description: |
   alternative absent from its estimation data, though one forecast inside a wide error band
   is weak proof. [inference]
   The outcome it observes is BART's share of work trips. [verified]
+  The 6.3% forecast is not the one in McFadden's 1974 paper, whose binary car–bus model,
+  extended to BART, forecast 14.1% for its own sample and was called preliminary. [verified]
+  Source: [McFadden 1974](../../catalog/mcfadden-1974-measurement-urban-travel-demand.md).
+  The 2001 account is of a later four-alternative model. [inference]
 properties:
   method: before-after
   effect_value: 6.3
@@ -32,6 +36,8 @@ links:
   - target: ../travel-measure/mode-share.yml
     relationship: observes
   - target: ../../catalog/mcfadden-2001-economic-choices.md
+    relationship: cites
+  - target: ../../catalog/mcfadden-1974-measurement-urban-travel-demand.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
