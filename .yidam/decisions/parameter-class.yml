@@ -1,0 +1,61 @@
+id: parameter-class
+summary: Model parameters become nodes of a `parameter` class, one per published value, in the shape shared across the city-engine family; the `parameters` list property on `model` is removed
+context: |
+  Genesis took the samudaya hint "give models structured parameters" and declared `parameters`
+  on `model` with a coined type, `parameter-table`: a list of maps, each with `name`, `value`,
+  `unit`, `claim_tag` and `source`. One model filled it — McFadden 1974's car–bus logit, seven
+  Model 1 coefficients from Table 2.
+
+  The gate reads nothing inside that list. Probed on a throwaway worktree of f9e0b7f, with one
+  entry's `source` pointed at a catalog stem that does not exist, one `claim_tag` set to a word
+  that is no standing, and one `value` made text: `graph-check` stayed clean, and `lint` raised
+  nothing for any of the three. The six remaining well-formed tags drew only the non-gating
+  `claim-property-undeclared` finding, which counts them as no claim. `property-type` raised
+  nothing for the type `parameter-table`, which the tooling does not define. Every parameter
+  value in the corpus therefore sat outside the gate.
+
+  traffic-design, a sibling under the same engine, reached the same verdict and moved its
+  parameters into a `parameter` class whose nodes its engine pack is generated from. The family
+  is converging on that class so one pack generator reads every corpus.
+decision: |
+  Add class `parameter` (BFO generically dependent continuant, BFO_0000031), with the family's
+  shared core unchanged: `symbol` (required, retrievable), `parameter_set` (retrievable),
+  `value`, `lower`, `upper`, `spread`, `unit` (required, retrievable), `distribution`
+  (required; point | normal | uniform | swept | observed-range), `basis` (required; fitted |
+  chosen | standard | derived), `standing` (claim). edge_policy characteristic; edges, all out:
+  `parameter-of` → model, `estimated-by` → finding, `expresses` → segment. No property is
+  added beyond the core, and neither closed set is widened.
+
+  Remove `parameters` from `model.ont.yml` and from the one model carrying it, in the same
+  phase. A model's `formulation` stays the prose of record.
+
+  Extracted: the seven Model 1 coefficients of McFadden 1974 Table 2, as seven nodes. Each takes
+  `distribution: point` and `basis: fitted` (maximum likelihood), `parameter_set: Table 2 Model
+  1` as the source names it, `standing` from its old `claim_tag`, a `cites` link from its old
+  `source`, and `expresses` → commuters, the sample being work commuters.
+
+  Not extracted:
+    - Models 2–4 of Table 2. No node in this corpus represents them; the model node's
+      formulation names Model 1.
+    - The three other model nodes. Their formulations state no numeric value.
+    - Values of time and the wait multiplier derived from these coefficients. They are
+      `valuation` nodes already, linked to the model by `estimated-with`.
+    - Standard errors. The source prints t-statistics, not standard errors, so `spread` is
+      left empty; each t-statistic is given in the node's prose. An s.e. computed from it would
+      be a number the source does not state.
+rationale: |
+  A class puts every value where the gate reads: `value` is checked as a number, `standing` is
+  counted, `distribution` and `basis` are closed sets, the source is an edge whose target must
+  resolve, and the model is an edge whose target must be a `model`. The list property offered
+  none of these, and no lint setting could make it, because the checks read declared top-level
+  properties and links.
+
+  Units. The source states each variable's unit (cents per round trip; one-way minutes × after-
+  tax $/h; $ per year); a coefficient's unit is per unit of its variable. `unit` holds that
+  reciprocal written in the source's own terms, never converted, so "per cent", not "1/USD".
+  The `× after-tax $/h` factor stays inside `unit` because it is part of the variable — each
+  time is multiplied by the wage — not a qualifier; dropping it would state the wrong unit.
+  The alternative, `unstated`, would hide units the source does give.
+
+  The same blind spot remains in `pathway`'s `effect` property (a coined type with nested
+  `claim_tag` and `source`). It is out of this migration's scope and stays recorded as a misfit.

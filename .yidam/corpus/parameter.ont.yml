@@ -1,0 +1,64 @@
+class: parameter
+label: Parameter
+foundational_type:
+  ontology: bfo
+  type: generically dependent continuant
+  iri: http://purl.obolibrary.org/obo/BFO_0000031
+description: |
+  One published value of one model parameter — a coefficient, a constant, a scale — with its
+  unit as the source states it, its distribution and how it was arrived at. Its shape is shared
+  across the city-engine family of corpora so one pack generator reads them all.
+properties:
+  - name: symbol
+    type: string
+    required: true
+    retrievable: true
+    description: The parameter as the model's formulation writes it, or a short snake_case name when the source gives no symbol.
+  - name: parameter_set
+    type: string
+    retrievable: true
+    description: The published set of values this belongs to, as the source names it (a table, a model column). Values in one set are used together.
+  - name: value
+    type: number
+    description: The point value, or the mean when the distribution is normal or uniform.
+  - name: lower
+    type: number
+    description: The low end of a uniform draw, a swept range, or a range observed across sites.
+  - name: upper
+    type: number
+    description: The high end of the same range.
+  - name: spread
+    type: number
+    description: The standard deviation, when the distribution is normal.
+  - name: unit
+    type: string
+    required: true
+    retrievable: true
+    description: The unit as the source states it — never converted. `dimensionless`, or `unstated` when the source gives none.
+  - name: distribution
+    type: string
+    required: true
+    values: [point, normal, uniform, swept, observed-range]
+    description: How the value is given.
+  - name: basis
+    type: string
+    required: true
+    values: [fitted, chosen, standard, derived]
+    description: How the value was arrived at — estimated from data, chosen by the authors, taken as a convention, or computed from other values.
+  - name: standing
+    type: claim
+    description: The value's standing, as its source sentence is tagged.
+edge_policy: characteristic
+edges:
+  - relationship: parameter-of
+    target: model
+    direction: out
+    description: The model whose formulation the parameter belongs to. Every parameter has one.
+  - relationship: estimated-by
+    target: finding
+    direction: out
+    description: A result in this corpus that fitted or tested the value.
+  - relationship: expresses
+    target: segment
+    direction: out
+    description: The traveller segment whose preferences or behaviour the value describes.
