@@ -14,7 +14,18 @@ Fields per entry: slug, source type (paper/dataset/API/database/other), descript
                   corpus citation count (used-by).
 Sorted by: type, then slug.
 -->
-_No catalog entries yet._
+| Entry | Type | Description | Obtained | Artifacts | Nodes | Elsewhere |
+|---|---|---|---|---|---|---|
+| [doi-10-1016-j-tranpol-2005-12-004.md](doi-10-1016-j-tranpol-2005-12-004.md) | paper | — | not yet | — | 0 | 0 |
+| [doi-10-1016-j-tranpol-2008-12-004.md](doi-10-1016-j-tranpol-2008-12-004.md) | paper | — | not yet | — | 0 | 0 |
+| [doi-10-1016-j-trb-2010-02-007.md](doi-10-1016-j-trb-2010-02-007.md) | paper | — | not yet | — | 0 | 0 |
+| [doi-10-1080-0144164042000181725.md](doi-10-1080-0144164042000181725.md) | paper | — | not yet | — | 0 | 0 |
+| [doi-10-1257-aer-91-3-351.md](doi-10-1257-aer-91-3-351.md) | paper | — | not yet | — | 0 | 0 |
+| [doi-10-1680-muen-2002-151-1-13.md](doi-10-1680-muen-2002-151-1-13.md) | paper | — | not yet | — | 0 | 0 |
+| [duranton-turner-2011-fundamental-law.md](duranton-turner-2011-fundamental-law.md) | paper | Instrumented panel of 228 US MSAs (1983, 1993, 2003): elasticity of interstate VKT with respect to interstate lane-km of 1.03 (IV), with extra VKT from residents' driving, commercial traffic and migration, little diversion between road types, and no evidence that bus provision affects VKT. Read in full from the accepted manuscript hosted by Brown University. | yes | — | 3 | 0 |
+| [small-winston-yan-2005-sr91-value-of-time-reliability.md](small-winston-yan-2005-sr91-value-of-time-reliability.md) | paper | Mixed logit on joint revealed- and stated-preference choices of SR-91 commuters between tolled express and free lanes: median RP value of time $21.46/h, value of reliability $19.56/h, SP value of time about half the RP value. Read in full from the authors' January 2005 pre-publication draft. | yes | — | 3 | 0 |
+
+**Nodes** counts corpus instances that cite this entry, by a link, an edge `source:` or a quotation's `of:` — the number every gate reads, and what `catalog-uncited` means by *no corpus node draws on this source*. **Elsewhere** counts other files under `.yidam/corpus/` that link here: class definitions and README prose. They are kept apart rather than summed, because a claim resting on a source and a page linking to one are different things. **Artifacts** counts what an entry records having obtained, by content address, and how many of those records name bytes — `1 of 2` is an entry that recorded two and gave a digest for one. It says nothing about whether the bytes are present or correct: that is a fact about the machine asking, and `yidam vault verify` is where it is answered.
 <!-- /REGEN -->
 
 ## Adding a source
