@@ -1,0 +1,12 @@
+{
+  "name": "@yidam/domain-economics",
+  "version": "0.1.0",
+  "description": "Yidam economics domain — introductory economic identities",
+  "type": "module",
+  "exports": { ".": "./src/index.ts" },
+  "scripts": { "test": "vitest run" },
+  "devDependencies": {
+    "vitest": "^5.0.2",
+    "smol-toml": "^1.9.0"
+  }
+}
