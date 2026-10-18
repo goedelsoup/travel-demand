@@ -31,7 +31,7 @@ Sorted by: kind, then alphabetically.
 | [parking-choice.yml](choice/parking-choice.yml) | choice | ? Whether cruising for parking belongs here or in traffic-design | 2 | 0v / 2i / 1o | — | 17 |
 | [route-choice.yml](choice/route-choice.yml) | choice | ? Where route-choice evidence is held — here or in traffic-design | 2 | 0v / 2i / 1o | — | 19 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
-| [rain.yml](context/rain.yml) | context | Rain | 2 | 0v / 1i / 1o | — | 13 |
+| [rain.yml](context/rain.yml) | context | Rain | 3 | 0v / 2i / 1o | — | 17 |
 | [cairns-2002-disappearing-traffic.yml](finding/cairns-2002-disappearing-traffic.yml) | finding | Cairns, Atkins & Goodwin 2002 — a median 11% of traffic disappears when roadspace is cut | 5 | 4v / 0i / 0o | 1v / 0i / 0o | 31 |
 | [duranton-turner-2011-fundamental-law.yml](finding/duranton-turner-2011-fundamental-law.yml) | finding | Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km | 6 | 7v / 0i / 0o | 2v / 0i / 0o | 38 |
 | [eliasson-stockholm-trial.yml](finding/eliasson-stockholm-trial.yml) | finding | Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held | 7 | 6v / 1i / 0o | 1v / 0i / 0o | 41 |
@@ -53,17 +53,17 @@ Sorted by: kind, then alphabetically.
 | [multinomial-logit.yml](model/multinomial-logit.yml) | model | Multinomial Logit | 2 | 0v / 2i / 0o | — | 18 |
 | [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 8 | 2v / 2i / 1o | — | 59 |
 | [fare-mode-shift.yml](pathway/fare-mode-shift.yml) | pathway | Fare Change and Transit Patronage | 6 | 2v / 1i / 0o | — | 44 |
-| [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 4 | 1v / 2i / 0o | — | 33 |
+| [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 6 | 1v / 3i / 0o | — | 39 |
 | [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 2 | 0v / 3i / 1o | — | 19 |
 | [suppressed-demand.yml](pathway/suppressed-demand.yml) | pathway | Suppressed Demand from Reduced Road Capacity | 8 | 3v / 0i / 0o | — | 42 |
 | [stockholm-congestion-tax.yml](policy-instrument/stockholm-congestion-tax.yml) | policy-instrument | Stockholm Congestion Tax | 6 | 4v / 0i / 0o | — | 31 |
 | [business-travellers.yml](segment/business-travellers.yml) | segment | Business Travellers | 2 | 0v / 2i / 1o | — | 15 |
-| [commuters.yml](segment/commuters.yml) | segment | Commuters | 3 | 0v / 4i / 0o | — | 20 |
-| [logsum-accessibility.yml](travel-measure/logsum-accessibility.yml) | travel-measure | Logsum Accessibility | 3 | 0v / 2i / 0o | — | 19 |
-| [mode-share.yml](travel-measure/mode-share.yml) | travel-measure | Mode Share | 3 | 0v / 1i / 0o | — | 19 |
-| [screenline-traffic.yml](travel-measure/screenline-traffic.yml) | travel-measure | Screenline Traffic | 1 | 2v / 1i / 0o | — | 19 |
-| [transit-patronage.yml](travel-measure/transit-patronage.yml) | travel-measure | Transit Patronage | 2 | 1v / 1i / 0o | — | 17 |
-| [vehicle-kilometres-travelled.yml](travel-measure/vehicle-kilometres-travelled.yml) | travel-measure | Vehicle-Kilometres Travelled | 1 | 0v / 1i / 0o | — | 14 |
+| [commuters.yml](segment/commuters.yml) | segment | Commuters | 4 | 0v / 4i / 0o | — | 23 |
+| [logsum-accessibility.yml](travel-measure/logsum-accessibility.yml) | travel-measure | Logsum Accessibility | 5 | 0v / 2i / 0o | — | 23 |
+| [mode-share.yml](travel-measure/mode-share.yml) | travel-measure | Mode Share | 4 | 0v / 1i / 0o | — | 21 |
+| [screenline-traffic.yml](travel-measure/screenline-traffic.yml) | travel-measure | Screenline Traffic | 4 | 2v / 2i / 0o | — | 27 |
+| [transit-patronage.yml](travel-measure/transit-patronage.yml) | travel-measure | Transit Patronage | 4 | 1v / 1i / 0o | — | 21 |
+| [vehicle-kilometres-travelled.yml](travel-measure/vehicle-kilometres-travelled.yml) | travel-measure | Vehicle-Kilometres Travelled | 5 | 0v / 2i / 0o | — | 24 |
 | [fuel-price-traffic-elasticity.yml](valuation/fuel-price-traffic-elasticity.yml) | valuation | Fuel-Price Elasticity of Road Traffic | 3 | 4v / 0i / 0o | — | 25 |
 | [paulley-bus-fare-elasticity.yml](valuation/paulley-bus-fare-elasticity.yml) | valuation | UK Bus Fare Elasticity | 5 | 3v / 0i / 0o | — | 29 |
 | [small-winston-yan-value-of-reliability.yml](valuation/small-winston-yan-value-of-reliability.yml) | valuation | SR-91 Commuter Value of Reliability | 7 | 3v / 2i / 0o | — | 32 |
