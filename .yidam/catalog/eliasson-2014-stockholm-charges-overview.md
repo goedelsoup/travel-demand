@@ -33,6 +33,17 @@ The whole paper.
 - **Persistence** (p.9; Table 1). "With the reintroduction in August 2007, traffic levels were
   again reduced to the same level as during the trial period in 2006." Against 2005: 2007b
   −18.7%, 2008 −18.1%, 2009 −18.2%, 2010 −18.7%, 2011 −20.5%, 2012 −21.4%, 2013 −22.1%.
+- **Time of day** (pp.9–10). The fall was largest in the afternoon peak (−23%, 16:00–18:00),
+  lower in the morning peak (−18%, 07:00–09:00), and −22% at mid-day despite the lower charge.
+  Evening traffic also fell: fewer inbound morning trips outweighed "within-mode substitution
+  from travel during day-time to free-of-charge evening".
+- **Responses** (Figure 7, p.14; panel survey by Franklin, Karlström & Eliasson 2010). In
+  thousands of charged-hour cordon car trips: work trips changing departure time 2; work trips
+  to transit 36; discretionary trips gone 22; professional trips gone 20; to the Essinge bypass
+  3. "These results should be treated with caution, since it is difficult to separate seasonal
+  and trend effects from the effects of the charges."
+- **Models** (pp.29, 39). "departure time choices and scheduling considerations are often
+  sketchily implemented, if at all".
 - **Elasticity**. Rose from −0.70 (2006) to −0.85 (2009 on), citing Börjesson et al. 2012.
 - **Queues** (p.11). Delay on arterials fell as in the WCTR summary.
 - **Transit** (p.15). Passengers rose "around 4-5%".
