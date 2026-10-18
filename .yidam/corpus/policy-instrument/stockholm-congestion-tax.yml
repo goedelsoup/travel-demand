@@ -4,6 +4,7 @@ description: |
   A time-of-day charge for crossing the cordon around inner Stockholm in either direction,
   levied on weekdays and highest in the peaks. [inference] It ran as a trial in the first half
   of 2006, was confirmed by referendum, and became permanent in August 2007. [inference]
+  It applies in Stockholm, at the inner-city cordon. [inference]
 properties:
   instrument_kind: cordon-or-area-charge
   design: |
@@ -14,5 +15,7 @@ links:
     relationship: alters
   - target: ../pathway/cordon-charge-trip-reduction.yml
     relationship: triggers
+  - target: ../jurisdiction/stockholm.yml
+    relationship: applies-in
   - target: ../policy-instrument.ont.yml
     relationship: instance-of

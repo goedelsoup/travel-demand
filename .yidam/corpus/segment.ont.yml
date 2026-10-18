@@ -18,4 +18,8 @@ properties:
     prose: true
     description: Who falls in the segment, as studies define it.
 edge_policy: characteristic
-edges: []
+edges:
+  - relationship: sensitive-to
+    target: generalized-cost
+    direction: out
+    description: A cost component this segment weighs heavily; the sensitivity is what defines the segment.

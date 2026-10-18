@@ -4,6 +4,7 @@ description: |
   Travellers on the journey to and from work. Their timing is fixed by work hours, so they are
   the most exposed to peak congestion and the most sensitive to schedule delay and unreliability.
   [inference] Most of the value-of-time evidence was estimated on commuters. [inference]
+  Commuters are sensitive to in-vehicle time and, because work start times are fixed, to its unreliability. [inference]
 properties:
   segmenting_dimension: trip-purpose
   definition: |
@@ -11,5 +12,9 @@ properties:
     differ on whether trips that chain an escort or shopping stop on the way still count.
     [inference]
 links:
+  - target: ../generalized-cost/travel-time-reliability.yml
+    relationship: sensitive-to
+  - target: ../generalized-cost/in-vehicle-time.yml
+    relationship: sensitive-to
   - target: ../segment.ont.yml
     relationship: instance-of

@@ -64,3 +64,15 @@ edges:
     target: context
     direction: out
     description: A condition under which the result was obtained.
+  - relationship: observes
+    target: travel-measure
+    direction: out
+    description: An aggregate measure the result is an observation of.
+  - relationship: supports
+    target: assignment
+    direction: out
+    description: An assignment method the result validates.
+  - relationship: contests
+    target: assignment
+    direction: out
+    description: An assignment method the result is evidence against.

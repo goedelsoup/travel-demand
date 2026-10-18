@@ -6,6 +6,7 @@ description: |
   routes as instruments. [inference] New traffic came mainly from more driving by residents and
   from commercial traffic. Diversion from other roads and from transit was small. [inference]
   Recalled, not yet read.
+  The outcome it observes is metropolitan interstate VKT. [inference]
 properties:
   method: panel
   effect_value: 1.0
@@ -23,5 +24,7 @@ links:
     claim_tag: inference
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
+  - target: ../travel-measure/vehicle-kilometres-travelled.yml
+    relationship: observes
   - target: ../finding.ont.yml
     relationship: instance-of

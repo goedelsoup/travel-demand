@@ -5,6 +5,7 @@ description: |
   to transit, some move to uncharged hours or destinations, and some are not made. Traffic
   across the cordon falls as a result. [inference] The reduction persisted in Stockholm after
   the charge became permanent, so it was not a novelty effect. [inference]
+  Part of the reduction operates through mode choice, as some charged car trips move to transit. [inference]
 properties:
   chain: |
     The charge raises the monetary cost of car trips that cross the cordon. Mode, timing,
@@ -17,5 +18,7 @@ links:
     relationship: changes
   - target: ../travel-measure/mode-share.yml
     relationship: changes
+  - target: ../choice/mode-choice.yml
+    relationship: operates-through
   - target: ../pathway.ont.yml
     relationship: instance-of

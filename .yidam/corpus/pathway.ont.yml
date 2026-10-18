@@ -35,3 +35,7 @@ edges:
     target: valuation
     direction: out
     description: An elasticity or rate that sizes the pathway's effect.
+  - relationship: operates-through
+    target: choice
+    direction: out
+    description: A choice dimension through which the pathway moves aggregate demand.

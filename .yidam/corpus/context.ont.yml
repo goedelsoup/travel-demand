@@ -19,3 +19,7 @@ edges:
     target: choice
     direction: out
     description: A choice dimension this condition shifts.
+  - relationship: alters
+    target: generalized-cost
+    direction: out
+    description: A cost component whose perceived weight the condition changes.

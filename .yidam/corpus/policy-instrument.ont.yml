@@ -28,3 +28,7 @@ edges:
     target: pathway
     direction: out
     description: A demand pathway the instrument sets in motion.
+  - relationship: applies-in
+    target: jurisdiction
+    direction: out
+    description: The place the instrument is in force.

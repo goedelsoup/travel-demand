@@ -6,6 +6,7 @@ description: |
   about 6.2% after opening. [inference] This is the standard demonstration that a disaggregate
   logit can forecast demand for an alternative absent from its estimation data. [inference]
   Recalled from McFadden's own retelling, not yet read.
+  The outcome it observes is BART's share of work trips. [inference]
 properties:
   method: before-after
   effect_value: 6.3
@@ -20,5 +21,7 @@ links:
     claim_tag: inference
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
+  - target: ../travel-measure/mode-share.yml
+    relationship: observes
   - target: ../finding.ont.yml
     relationship: instance-of
