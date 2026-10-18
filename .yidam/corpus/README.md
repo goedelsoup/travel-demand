@@ -54,9 +54,16 @@ Sorted by: kind, then alphabetically.
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 1 | 1v / 0i / 0o | — | 14 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 1 | 0v / 2i / 0o | — | 13 |
 | [activity-based.yml](model/activity-based.yml) | model | ? Where activity scheduling ends and the tour that serves it begins | 2 | 0v / 2i / 1o | — | 19 |
-| [mcfadden-1974-car-bus-logit.yml](model/mcfadden-1974-car-bus-logit.yml) | model | McFadden 1974 Bay Area Car–Bus Logit | 3 | 5v / 1i / 0o | — | 61 |
+| [mcfadden-1974-car-bus-logit.yml](model/mcfadden-1974-car-bus-logit.yml) | model | McFadden 1974 Bay Area Car–Bus Logit | 3 | 5v / 1i / 0o | — | 25 |
 | [mixed-logit.yml](model/mixed-logit.yml) | model | Mixed Logit | 2 | 0v / 1i / 0o | — | 16 |
 | [multinomial-logit.yml](model/multinomial-logit.yml) | model | Multinomial Logit | 2 | 0v / 2i / 0o | — | 18 |
+| [mcfadden-1974-car-bus-logit-auto-constant.yml](parameter/mcfadden-1974-car-bus-logit-auto-constant.yml) | parameter | McFadden 1974 car–bus logit auto constant (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
+| [mcfadden-1974-car-bus-logit-bus-first-wait-x-wage.yml](parameter/mcfadden-1974-car-bus-logit-bus-first-wait-x-wage.yml) | parameter | McFadden 1974 car–bus logit bus first wait coefficient (Model 1) | 4 | 2v / 0i / 0o | — | 24 |
+| [mcfadden-1974-car-bus-logit-bus-transfer-wait-x-wage.yml](parameter/mcfadden-1974-car-bus-logit-bus-transfer-wait-x-wage.yml) | parameter | McFadden 1974 car–bus logit bus transfer wait coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
+| [mcfadden-1974-car-bus-logit-bus-walk-time-x-wage.yml](parameter/mcfadden-1974-car-bus-logit-bus-walk-time-x-wage.yml) | parameter | McFadden 1974 car–bus logit bus walk time coefficient (Model 1) | 4 | 2v / 0i / 0o | — | 25 |
+| [mcfadden-1974-car-bus-logit-car-bus-cost.yml](parameter/mcfadden-1974-car-bus-logit-car-bus-cost.yml) | parameter | McFadden 1974 car–bus logit cost coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
+| [mcfadden-1974-car-bus-logit-car-bus-on-vehicle-time-x-wage.yml](parameter/mcfadden-1974-car-bus-logit-car-bus-on-vehicle-time-x-wage.yml) | parameter | McFadden 1974 car–bus logit on-vehicle time coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
+| [mcfadden-1974-car-bus-logit-family-income.yml](parameter/mcfadden-1974-car-bus-logit-family-income.yml) | parameter | McFadden 1974 car–bus logit family income coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
 | [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 8 | 2v / 2i / 1o | — | 59 |
 | [fare-mode-shift.yml](pathway/fare-mode-shift.yml) | pathway | Fare Change and Transit Patronage | 6 | 2v / 1i / 0o | — | 44 |
 | [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 6 | 1v / 3i / 0o | — | 39 |
