@@ -1,27 +1,37 @@
 class: finding
 label: McFadden — pre-BART logit forecast matched observed BART share
 description: |
-  A multinomial logit mode choice model was estimated on San Francisco Bay Area commuters before
-  BART opened. It predicted a BART work-trip share of about 6.3%, against an observed share of
-  about 6.2% after opening. [inference] This is the standard demonstration that a disaggregate
-  logit can forecast demand for an alternative absent from its estimation data. [inference]
-  Recalled from McFadden's own retelling, not yet read.
-  The outcome it observes is BART's share of work trips. [inference]
+  A multinomial logit mode-choice model estimated on 1972 Bay Area commuters, before BART
+  opened, predicted a BART work-trip share of 6.3% (s.e. 2.5%). Among 631 commuters surveyed
+  after opening, the share was 6.2%. [verified] The official aggregate gravity-model forecast
+  was 15%. [verified] McFadden says they "were lucky to be so accurate, given the standard
+  errors", and names systematic errors: walking to BART was overestimated and driving alone
+  underestimated. [verified]
+  Source: [McFadden 2001](../../catalog/mcfadden-2001-economic-choices.md).
+  It is the standard demonstration that a disaggregate logit can forecast demand for an
+  alternative absent from its estimation data, though one forecast inside a wide error band
+  is weak proof. [inference]
+  The outcome it observes is BART's share of work trips. [verified]
 properties:
   method: before-after
   effect_value: 6.3
-  effect_unit: percent forecast BART share of work trips (observed about 6.2)
+  effect_unit: percent forecast BART share of work trips (s.e. 2.5; observed 6.2)
   conditions: |
-    Commuters in the San Francisco Bay Area, surveyed 1972 before BART opened and again after.
-    [inference]
-  standing: inference
+    San Francisco Bay Area journey-to-work; model estimated on 1972 pre-BART data, tested on
+    631 subjects surveyed after BART began. [verified] Four alternatives: auto alone, carpool,
+    bus, BART. [verified]
+  study_period: "1972"
+  standing: verified
 links:
   - target: ../model/multinomial-logit.yml
     relationship: supports
-    claim_tag: inference
+    claim_tag: verified
+    source: mcfadden-2001-economic-choices
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
   - target: ../travel-measure/mode-share.yml
     relationship: observes
+  - target: ../../catalog/mcfadden-2001-economic-choices.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

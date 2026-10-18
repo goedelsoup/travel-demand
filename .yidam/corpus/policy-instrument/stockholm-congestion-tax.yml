@@ -2,14 +2,20 @@ class: policy-instrument
 label: Stockholm Congestion Tax
 description: |
   A time-of-day charge for crossing the cordon around inner Stockholm in either direction,
-  levied on weekdays and highest in the peaks. [inference] It ran as a trial in the first half
-  of 2006, was confirmed by referendum, and became permanent in August 2007. [inference]
-  It applies in Stockholm, at the inner-city cordon. [inference]
+  levied on weekdays 06:30–18:30 and highest in the peaks. [verified] It ran as a trial from 3
+  January to 31 July 2006. In the September 2006 referendum, 53% of valid votes in the city
+  were for keeping it, though a majority across the county voted against. It became permanent
+  in August 2007. [verified]
+  Sources: [Eliasson 2007](../../catalog/eliasson-2007-stockholm-effects-summary.md) and
+  [Eliasson 2014](../../catalog/eliasson-2014-stockholm-charges-overview.md).
+  It applies in Stockholm, at the inner-city cordon. [verified]
 properties:
   instrument_kind: cordon-or-area-charge
   design: |
-    Charged per crossing at automatic cameras, varying through the day with the peaks highest,
-    capped per vehicle per day. Weekdays only; some vehicle classes exempt.
+    Charged per crossing at automatic cameras: SEK 10, 15 or 20 by time of day, with SEK 20 at
+    07:30–08:30 and 16:00–17:30, capped at SEK 60 per vehicle per day. Weekdays only; about 30%
+    of passages exempt in the trial and about 15% after reintroduction. Schedule as of 2006–2013;
+    later revisions are not covered. [verified]
 links:
   - target: ../generalized-cost/monetary-cost.yml
     relationship: alters
@@ -17,5 +23,9 @@ links:
     relationship: triggers
   - target: ../jurisdiction/stockholm.yml
     relationship: applies-in
+  - target: ../../catalog/eliasson-2014-stockholm-charges-overview.md
+    relationship: cites
+  - target: ../../catalog/eliasson-2007-stockholm-effects-summary.md
+    relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of

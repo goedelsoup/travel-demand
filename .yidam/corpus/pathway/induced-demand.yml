@@ -1,21 +1,33 @@
 class: pathway
 label: Induced Demand from Road Capacity
 description: |
-  Added road capacity lowers travel time, and lower time draws new trips, longer trips and trips
-  from other modes and times until congestion returns close to its old level. [inference] In
-  US metropolitan areas, vehicle-kilometres rise roughly in proportion to lane-kilometres.
-  [inference]
+  Added road capacity lowers travel time, and lower time draws more driving until congestion
+  returns close to its old level. [inference] In US metropolitan areas, interstate VKT rises in
+  proportion to interstate lane-km. The extra traffic is residents' driving, commercial traffic
+  and migration, and little of it is diverted from other roads. [verified]
+  Source: [Duranton & Turner 2011](../../catalog/duranton-turner-2011-fundamental-law.md).
 properties:
   chain: |
-    Added lane-km lowers congested travel time. Lower generalized cost draws diverted, re-timed,
-    re-moded, lengthened and new trips. VKT rises until congestion on the expanded network
-    returns close to its earlier level.
+    Added lane-km lowers congested travel time. Lower generalized cost draws more and longer
+    trips by residents, more commercial traffic and in-migration, with little diversion between
+    road types. VKT rises until congestion on the expanded network returns close to its earlier
+    level. [inference]
   direction_of_effect: increases
-  standing: inference
+  effect:
+    - measure: vehicle-kilometres-travelled
+      sign: increases
+      magnitude: 1.03
+      unit: elasticity of interstate VKT with respect to interstate lane-km
+      horizon: long-run
+      claim_tag: verified
+      source: duranton-turner-2011-fundamental-law
+  standing: verified
 links:
   - target: ../travel-measure/vehicle-kilometres-travelled.yml
     relationship: changes
   - target: ../valuation/vkt-lane-km-elasticity.yml
     relationship: quantified-by
+  - target: ../../catalog/duranton-turner-2011-fundamental-law.md
+    relationship: cites
   - target: ../pathway.ont.yml
     relationship: instance-of

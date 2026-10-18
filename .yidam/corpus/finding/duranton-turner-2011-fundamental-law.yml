@@ -1,30 +1,38 @@
 class: finding
 label: Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km
 description: |
-  Across US metropolitan areas from 1983 to 2003, the elasticity of interstate VKT with respect
-  to interstate lane-kilometres was close to 1. The estimate used historical highway plans and
-  routes as instruments. [inference] New traffic came mainly from more driving by residents and
-  from commercial traffic. Diversion from other roads and from transit was small. [inference]
-  Recalled, not yet read.
-  The outcome it observes is metropolitan interstate VKT. [inference]
+  Across 228 US metropolitan areas in 1983, 1993 and 2003, the elasticity of interstate VKT
+  with respect to interstate lane-km was 0.86 by OLS, 1.00 in first differences and 1.03 by IV.
+  The authors take 1.03 as most defensible. [verified] The instruments are the 1947 interstate
+  plan, 1898 railroads and exploration routes of 1835–1850. [verified] Extra VKT comes from
+  residents' driving, commercial traffic and migration, with 0–10% diverted from other roads.
+  [verified] They find no evidence that bus provision affects VKT. [verified]
+  Source: [Duranton & Turner 2011](../../catalog/duranton-turner-2011-fundamental-law.md).
+  The outcome it observes is metropolitan interstate VKT. [verified]
 properties:
   method: panel
-  effect_value: 1.0
-  effect_unit: elasticity of interstate VKT with respect to interstate lane-km
+  effect_value: 1.03
+  effect_unit: elasticity of interstate VKT with respect to interstate lane-km (IV)
   conditions: |
-    US metropolitan statistical areas, 1983, 1993 and 2003, interstate highways. Instrumented
-    with the 1947 plan, 1898 railroads and 1528–1850 exploration routes. [inference]
-  standing: inference
+    US MSAs with interstates, HPMS data for 1983, 1993 and 2003. [verified] The estimates are
+    for interstates. For other major urban roads, OLS gives 0.67–0.89 and is called suggestive
+    only. [verified]
+  study_period: "1983"
+  standing: verified
 links:
   - target: ../pathway/induced-demand.yml
     relationship: supports
-    claim_tag: inference
+    claim_tag: verified
+    source: duranton-turner-2011-fundamental-law
   - target: ../valuation/vkt-lane-km-elasticity.yml
     relationship: supports
-    claim_tag: inference
+    claim_tag: verified
+    source: duranton-turner-2011-fundamental-law
   - target: ../jurisdiction/united-states.yml
     relationship: observed-in
   - target: ../travel-measure/vehicle-kilometres-travelled.yml
     relationship: observes
+  - target: ../../catalog/duranton-turner-2011-fundamental-law.md
+    relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

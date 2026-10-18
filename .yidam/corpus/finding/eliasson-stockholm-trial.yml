@@ -1,0 +1,37 @@
+class: finding
+label: Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held
+description: |
+  During the 2006 Stockholm trial, weekday traffic across the charged cordon fell 21.0%
+  against 2005, steadying around 22% month by month. [verified] Queue times on approach roads
+  fell by a third in the morning peak and a half in the evening peak. [verified] Public
+  transport passengers rose 4–5% (travel surveys: about 6%), less than the car reduction,
+  because about half the removed car trips were discretionary and almost none moved to
+  transit. [verified] After permanent reintroduction in August 2007, the reduction against
+  2005 was 18.1–22.1% every year to 2013. [verified]
+  Sources: [Eliasson 2007](../../catalog/eliasson-2007-stockholm-effects-summary.md) and
+  [Eliasson 2014](../../catalog/eliasson-2014-stockholm-charges-overview.md). The journal
+  versions (Eliasson 2008, Transport Policy 15(6); Eliasson et al. 2009, TR-A 43(3)) were not
+  obtained.
+  That the reduction persisted seven years rules out a novelty effect. [inference]
+properties:
+  method: before-after
+  effect_value: -21.0
+  effect_unit: percent change in weekday 06:00–19:00 cordon crossings, trial versus 2005
+  conditions: |
+    Stockholm inner-city cordon, 3 January – 31 July 2006, against 2005, adjusted for seasonal
+    variation. [verified] Persistence measured annually 2007–2013 against 2005. [verified]
+  study_period: "2006"
+  standing: verified
+links:
+  - target: ../pathway/cordon-charge-trip-reduction.yml
+    relationship: supports
+    claim_tag: verified
+    source: eliasson-2014-stockholm-charges-overview
+  - target: ../jurisdiction/stockholm.yml
+    relationship: observed-in
+  - target: ../../catalog/eliasson-2014-stockholm-charges-overview.md
+    relationship: cites
+  - target: ../../catalog/eliasson-2007-stockholm-effects-summary.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
