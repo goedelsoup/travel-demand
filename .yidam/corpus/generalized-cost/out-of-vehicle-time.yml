@@ -10,9 +10,14 @@ description: |
   In McFadden's pre-BART model, wait time was worth about 1.9 times on-vehicle time, a
   difference not significant at 10%. [inference] Source:
   [McFadden 1974](../../catalog/mcfadden-1974-measurement-urban-travel-demand.md).
+  UK appraisal weights waiting, and walking or cycling to reach or change modes, at 2 times
+  in-vehicle time for all purposes, on a meta-analysis of over 130 European wait-time
+  multipliers. [verified] Source:
+  [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) para 4.4.1.
   The abstract of Abrantes & Wardman's 2011 meta-analysis of UK values finds the walk and wait
-  multiplier "substantially lower than the commonly used value of two". [verified] Their
-  multiplier values are unread; the paper has not been obtained. [open]
+  multiplier "substantially lower than the commonly used value of two". [verified] The
+  official value and that meta-analysis therefore appear to disagree. Abrantes & Wardman's own
+  multipliers, and the 2013 evidence behind TAG's 2, are both unread. [open]
 properties:
   component_kind: out-of-vehicle-time
   natural_unit: minutes walking or waiting
@@ -20,6 +25,8 @@ links:
   - target: ../choice/mode-choice.yml
     relationship: weighs-on
   - target: ../../catalog/mcfadden-1974-measurement-urban-travel-demand.md
+    relationship: cites
+  - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
     relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of
