@@ -1,0 +1,60 @@
+---
+name: Eliasson 2014 — The Stockholm congestion charges, an overview
+description: "CTS working paper reviewing the Stockholm charges from the 2006 trial to 2013: cordon traffic −21.0% in the trial against 2005, then −18.1% to −22.1% each year 2007–2013 after permanent reintroduction; transit passengers up 4–5%. Read in full."
+type: report
+obtained: true
+retrieved: 2026-10-18
+ttl_days: 365
+location:
+  - kind: url
+    value: https://transportportal.se/swopec/cts2014-7.pdf
+    description: CTS (KTH) Working Paper 2014:7 (read)
+---
+
+# Eliasson 2014
+
+## What it is
+
+Jonas Eliasson, "The Stockholm congestion charges: an overview", Centre for Transport
+Studies, KTH, Working Paper 2014:7. Not peer-reviewed; parts were published before in the
+author's journal papers.
+
+## What was read
+
+The whole paper.
+
+## What it establishes
+
+- **Design** (Figure 1, p.7). SEK 10 at 06:30–07:00, 09:00–15:30 and 18:00–18:30; SEK 20 at
+  07:30–08:30 and 16:00–17:30; SEK 15 at the shoulders. About 15% of passages exempt after
+  reintroduction.
+- **Trial traffic** (p.8; Table 1, p.9). Cordon traffic, weekdays 06:00–19:00, "stabilized
+  around 22%"; Table 1 gives −21.0% for the trial against 2005.
+- **Persistence** (p.9; Table 1). "With the reintroduction in August 2007, traffic levels were
+  again reduced to the same level as during the trial period in 2006." Against 2005: 2007b
+  −18.7%, 2008 −18.1%, 2009 −18.2%, 2010 −18.7%, 2011 −20.5%, 2012 −21.4%, 2013 −22.1%.
+- **Elasticity**. Rose from −0.70 (2006) to −0.85 (2009 on), citing Börjesson et al. 2012.
+- **Queues** (p.11). Delay on arterials fell as in the WCTR summary.
+- **Transit** (p.15). Passengers rose "around 4-5%".
+- **Referendum** (p.3, p.17). September 2006, 53% of valid votes in the city for keeping the
+  charges; reintroduced permanently in August 2007.
+
+## What it does not establish
+
+The figure for August 2006 – August 2007 (5–10% below 2005) is called uncertain.
+
+## What else it holds, unread
+
+Nothing; read in full.
+
+## Defects
+
+None known.
+
+## Access constraints
+
+Free working paper; no licence stated.
+
+## Currency
+
+Data end in 2013. Later charge revisions (2016) are not covered.
