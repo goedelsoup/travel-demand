@@ -1,0 +1,9 @@
+format_version: 1
+phase: read-the-uk-appraisal-values
+type: Investigation
+input:
+  commit: 8f809fbe215c109aad8f7e8d0c6c069bca445d61
+  manifest_sha256: 23493811524348827f5e890ff3f7389a0d86e6687e16ab20e5e4164876304977
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  kuten: inquiry
+  kuten_revision: 2

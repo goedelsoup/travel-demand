@@ -1,0 +1,32 @@
+class: valuation
+label: TAG Commuting Value of Time (UK, 2023)
+description: |
+  UK appraisal values commuting time at £15.51 an hour, in perceived cost (equal to market
+  price) at 2023 prices and values. [verified] It is a national average willingness-to-pay
+  value from the 2015 national value of time study; TAG uses one average for all incomes on
+  equity grounds. [verified] Sources:
+  [TAG Data Book v2.03](../../catalog/dft-2026-tag-data-book-v2-03.md) Table A1.3.1;
+  [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) paras 4.3.1–4.3.4.
+  It is about two-thirds of the business average and more than twice the other non-work value.
+  [verified]
+properties:
+  valuation_kind: value-of-time
+  value: 15.51
+  value_unit: GBP per hour, perceived cost, 2023 values
+  price_year: "2023"
+  range: |
+    Sensitivity test ±25% (A1.3 Table 1). [verified]
+  standing: verified
+links:
+  - target: ../generalized-cost/in-vehicle-time.yml
+    relationship: prices
+  - target: ../segment/commuters.yml
+    relationship: holds-for
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: applies-in
+  - target: ../../catalog/dft-2026-tag-data-book-v2-03.md
+    relationship: cites
+  - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of

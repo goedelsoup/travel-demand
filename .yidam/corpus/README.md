@@ -44,7 +44,7 @@ Sorted by: kind, then alphabetically.
 | [spitsmijden-peak-avoidance-reward.yml](finding/spitsmijden-peak-avoidance-reward.yml) | finding | Spitsmijden — paying volunteers to avoid the peak halved their peak passages, mostly by retiming | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 31 |
 | [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 3 | 0v / 2i / 0o | — | 16 |
 | [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
-| [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 3 | 3v / 1i / 1o | — | 25 |
+| [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 4 | 4v / 1i / 1o | — | 32 |
 | [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 4 | 4v / 1i / 0o | — | 26 |
 | [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 2 | 0v / 2i / 2o | — | 17 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 1v / 0i / 0o | — | 14 |
@@ -71,8 +71,9 @@ Sorted by: kind, then alphabetically.
 | [suppressed-demand.yml](pathway/suppressed-demand.yml) | pathway | Suppressed Demand from Reduced Road Capacity | 8 | 3v / 0i / 0o | — | 42 |
 | [singapore-area-licence-scheme.yml](policy-instrument/singapore-area-licence-scheme.yml) | policy-instrument | Singapore Area Licence Scheme | 6 | 1v / 1i / 1o | — | 27 |
 | [stockholm-congestion-tax.yml](policy-instrument/stockholm-congestion-tax.yml) | policy-instrument | Stockholm Congestion Tax | 6 | 4v / 0i / 0o | — | 31 |
-| [business-travellers.yml](segment/business-travellers.yml) | segment | Business Travellers | 2 | 0v / 2i / 1o | — | 16 |
+| [business-travellers.yml](segment/business-travellers.yml) | segment | Business Travellers | 3 | 4v / 1i / 0o | — | 24 |
 | [commuters.yml](segment/commuters.yml) | segment | Commuters | 4 | 0v / 4i / 0o | — | 23 |
+| [other-non-work-travellers.yml](segment/other-non-work-travellers.yml) | segment | Other Non-Work Travellers | 2 | 2v / 1i / 0o | — | 18 |
 | [logsum-accessibility.yml](travel-measure/logsum-accessibility.yml) | travel-measure | Logsum Accessibility | 5 | 0v / 2i / 0o | — | 23 |
 | [mode-share.yml](travel-measure/mode-share.yml) | travel-measure | Mode Share | 4 | 0v / 1i / 0o | — | 21 |
 | [peak-share.yml](travel-measure/peak-share.yml) | travel-measure | Peak Share | 3 | 1v / 3i / 0o | — | 25 |
@@ -87,6 +88,10 @@ Sorted by: kind, then alphabetically.
 | [small-1982-schedule-delay-late.yml](valuation/small-1982-schedule-delay-late.yml) | valuation | Small 1982 Late-Arrival Penalty | 6 | 4v / 0i / 1o | — | 32 |
 | [small-winston-yan-value-of-reliability.yml](valuation/small-winston-yan-value-of-reliability.yml) | valuation | SR-91 Commuter Value of Reliability | 7 | 3v / 2i / 0o | — | 32 |
 | [small-winston-yan-value-of-time.yml](valuation/small-winston-yan-value-of-time.yml) | valuation | SR-91 Commuter Value of Time | 7 | 3v / 1i / 1o | — | 33 |
+| [tag-business-value-of-time.yml](valuation/tag-business-value-of-time.yml) | valuation | TAG Employers' Business Value of Time (UK, 2023) | 6 | 4v / 0i / 0o | — | 35 |
+| [tag-commuting-value-of-time.yml](valuation/tag-commuting-value-of-time.yml) | valuation | TAG Commuting Value of Time (UK, 2023) | 6 | 4v / 0i / 0o | — | 32 |
+| [tag-other-non-work-value-of-time.yml](valuation/tag-other-non-work-value-of-time.yml) | valuation | TAG Other Non-Work Value of Time (UK, 2023) | 6 | 2v / 1i / 0o | — | 30 |
+| [tag-walk-wait-multiplier.yml](valuation/tag-walk-wait-multiplier.yml) | valuation | TAG Walk and Wait Time Multiplier (UK) | 4 | 3v / 0i / 1o | — | 27 |
 | [vkt-lane-km-elasticity.yml](valuation/vkt-lane-km-elasticity.yml) | valuation | Elasticity of VKT with Respect to Lane-Kilometres | 4 | 2v / 2i / 1o | — | 26 |
 <!-- /REGEN -->
 

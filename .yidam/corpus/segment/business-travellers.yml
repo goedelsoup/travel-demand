@@ -1,10 +1,16 @@
 class: segment
 label: Business Travellers
 description: |
-  Travellers on employer's business, whose time is paid working time. Appraisal practice
-  values their time at or near the wage cost to the employer, well above commuting and leisure
-  values. [inference] Abrantes & Wardman's 2011 UK meta-analysis covers variation by purpose,
-  but only its abstract has been read, and that gives no business value. [open]
+  Travellers on employer's business, whose time is paid working time. UK appraisal values
+  their time at £25.23 an hour on average (2023 perceived cost), against £15.51 for commuting
+  and £7.08 for other non-work trips. [verified] The value is willingness to pay from stated
+  preference; TAG replaced a wage-cost value with it and says the two came out "reasonably
+  close". [verified] It rises with trip distance, from £13.13 under 50 km to £37.05 by car and
+  £53.33 by rail over 200 km. [verified] Sources:
+  [TAG Data Book v2.03](../../catalog/dft-2026-tag-data-book-v2-03.md) Table A1.3.1;
+  [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) section 4.2.
+  TAG varies the value by distance because distance "tends to be correlated with income, time
+  and cost" (para 4.2.10). [verified]
 properties:
   segmenting_dimension: trip-purpose
   definition: |
@@ -12,5 +18,7 @@ properties:
 links:
   - target: ../generalized-cost/in-vehicle-time.yml
     relationship: sensitive-to
+  - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
+    relationship: cites
   - target: ../segment.ont.yml
     relationship: instance-of
