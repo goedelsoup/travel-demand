@@ -1,0 +1,39 @@
+class: finding
+label: Wardman et al. 2026 — worldwide walk and wait multipliers average 1.67 and 1.72, and are falling
+description: |
+  A meta-analysis of 2872 time multipliers from 606 studies in 52 countries, 1963–2023. Mean
+  walk time is 1.67 times in-vehicle time (95% CI 1.61–1.73) and mean wait time 1.72
+  (1.64–1.80). [verified] Revealed preference multipliers are larger than stated preference ones
+  (walk 18%, wait 34%), and walk and wait multipliers have fallen by about 15% since 1990–2000.
+  [verified] The authors conclude that the convention of 2 holds only for older revealed
+  preference evidence: about 1.75 for walk if RP is kept, with wait staying near 2, and about
+  1.5 for both if SP is preferred. [verified] Source:
+  [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5,
+  p. 10; sections 4.4–4.5; Table 8, p. 19; conclusions, p. 20.
+  So the case against 2 is strongest for walk time; for wait it depends on which data type is
+  trusted, which the authors leave open. [inference]
+properties:
+  method: meta-analysis
+  effect_value: 1.72
+  effect_unit: mean wait time multiplier, ratio to in-vehicle time
+  conditions: |
+    Worldwide, 90% of RP evidence from developed countries; the UK supplies 1041 of the 2872
+    values. 12% of values are RP. No post-Covid data. [verified]
+  standing: verified
+links:
+  - target: ../valuation/tag-walk-wait-multiplier.yml
+    relationship: contests
+    claim_tag: verified
+    source: wardman-et-al-2026-time-multipliers-worldwide
+  - target: ../valuation/wardman-et-al-2026-walk-time-multiplier.yml
+    relationship: supports
+    claim_tag: verified
+    source: wardman-et-al-2026-time-multipliers-worldwide
+  - target: ../valuation/wardman-et-al-2026-wait-time-multiplier.yml
+    relationship: supports
+    claim_tag: verified
+    source: wardman-et-al-2026-time-multipliers-worldwide
+  - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
