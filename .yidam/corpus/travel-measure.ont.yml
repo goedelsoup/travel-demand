@@ -27,3 +27,7 @@ edges:
     target: generalized-cost
     direction: out
     description: A cost component the measure is computed from.
+  - relationship: aggregates
+    target: choice
+    direction: out
+    description: A choice dimension whose individual outcomes the measure sums; it moves only through the choices it aggregates.

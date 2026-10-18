@@ -15,5 +15,9 @@ links:
     relationship: computed-from
   - target: ../generalized-cost/monetary-cost.yml
     relationship: computed-from
+  - target: ../choice/mode-choice.yml
+    relationship: aggregates
+  - target: ../choice/destination-choice.yml
+    relationship: aggregates
   - target: ../travel-measure.ont.yml
     relationship: instance-of

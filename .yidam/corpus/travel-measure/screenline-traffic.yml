@@ -7,6 +7,8 @@ description: |
   [Eliasson 2014](../../catalog/eliasson-2014-stockholm-charges-overview.md),
   [Cairns, Atkins & Goodwin 2002](../../catalog/cairns-atkins-goodwin-2002-disappearing-traffic.md).
   It is not VKT: a fall in crossings can be offset by longer trips elsewhere. [inference]
+  A count at fixed points in fixed hours, so it moves with route and departure time as well as
+  mode, even when total travel does not. [inference]
 properties:
   measure_kind: traffic-volume
   unit: vehicle crossings per weekday, or vehicles per day on treated and alternative routes
@@ -15,5 +17,11 @@ properties:
     al. take traffic on the treated road plus alternative routes, as a percentage of the
     treated road's prior traffic. [verified]
 links:
+  - target: ../choice/route-choice.yml
+    relationship: aggregates
+  - target: ../choice/departure-time-choice.yml
+    relationship: aggregates
+  - target: ../choice/mode-choice.yml
+    relationship: aggregates
   - target: ../travel-measure.ont.yml
     relationship: instance-of

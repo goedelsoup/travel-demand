@@ -3,6 +3,8 @@ label: Vehicle-Kilometres Travelled
 description: |
   Total distance driven by vehicles in an area over a period. It is the measure induced demand
   is stated in and the one road pricing aims to move. [inference]
+  It sums whether trips are made, how far they go, whether they go by car and by which route.
+  [inference]
 properties:
   measure_kind: traffic-volume
   unit: vehicle-km per year
@@ -10,5 +12,13 @@ properties:
     The sum over links of vehicle count times link length. It is observed from counts or
     odometers, or produced by an assignment.
 links:
+  - target: ../choice/trip-participation.yml
+    relationship: aggregates
+  - target: ../choice/destination-choice.yml
+    relationship: aggregates
+  - target: ../choice/mode-choice.yml
+    relationship: aggregates
+  - target: ../choice/route-choice.yml
+    relationship: aggregates
   - target: ../travel-measure.ont.yml
     relationship: instance-of
