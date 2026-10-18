@@ -2,22 +2,53 @@ class: pathway
 label: Peak Spreading
 description: |
   When the peak is congested or charged, some travellers depart earlier or later, and the
-  peak grows wider and flatter. [inference] It is the departure-time response, traded against
-  schedule delay. [inference]
+  peak grows wider and flatter. It is the departure-time response, traded against schedule
+  delay. [inference]
   The bottleneck model formalises it: with no toll, commuters spread their departures until the
   queuing a departure saves equals the schedule delay it costs, and queuing and schedule delay
   each make up half the total. [verified] An optimal time-varying toll removes the queue and
   halves total cost, leaving scheduling costs unchanged. [verified] Source:
   [Small 2015](../../catalog/small-2015-bottleneck-model-assessment.md).
-  Those equilibria are benchmarks, assuming a common desired arrival time that Small calls
-  "curious". [verified] No source measuring observed peak spreading has been read here. [open]
+  It is observed where a price has a hard edge in time. Under Singapore's 1975 area licence,
+  cars entering in the half hour before the window rose 23%, and the window had to be extended
+  past new congestion at its close. [verified] Source:
+  [Holland & Watson 1978](../../catalog/holland-watson-1978-singapore-area-licence-scheme.md).
+  On the Lee County bridges, eligible shoulder traffic rose 17.8%, but the bridges' total profile
+  did not visibly change. [verified] Source:
+  [TCRP Report 95 chapter 14](../../catalog/tcrp-95-ch14-road-value-pricing.md).
+  Where the charge steps gently through the day, it is a minor response. In Stockholm, about 2
+  thousand of some 83 thousand changed cordon trips were retimed work trips. [inference] That
+  rests on Figure 7 of [Eliasson 2014](../../catalog/eliasson-2014-stockholm-charges-overview.md),
+  which its author says to treat with caution. [verified]
+  Retiming dominates among volunteers paid to avoid the peak, about four-fifths of their
+  adjusted trips. [verified] Source:
+  [Rouwendal, Verhoef & Knockaert 2010](../../catalog/rouwendal-verhoef-knockaert-2010-rewards-vs-charges.md).
+  So the pathway is real, but its size depends on the step in price at the window's edge and on
+  how flexible travellers' hours are. A response within a subgroup should not be read as a
+  change in a facility's peak share. [inference]
 properties:
   chain: |
     Peak travel time or a peak charge rises. Travellers whose schedules allow it shift
     departure toward the shoulders until the extra schedule delay matches the saving.
-    [inference] The share of the day's travel in the peak falls. [inference]
-  direction_of_effect: ambiguous
-  standing: inference
+    [inference] The share of the day's travel in the peak falls, and the shoulders fill.
+    [verified]
+  direction_of_effect: decreases
+  effect:
+    - measure: peak-share
+      sign: increases
+      magnitude: 23
+      unit: percent change in cars entering the charged zone in the half hour before the window (the shoulder, not the peak)
+      horizon: short-run
+      claim_tag: verified
+      source: holland-watson-1978-singapore-area-licence-scheme
+    - measure: peak-share
+      sign: increases
+      magnitude: 17.8
+      unit: percent change in eligible traffic in the pre-AM discount period, for a 50% shoulder discount; total traffic not visibly changed
+      horizon: short-run
+      claim_tag: verified
+      source: tcrp-95-ch14-road-value-pricing
+  standing: verified
 links:
   - target: ../choice/departure-time-choice.yml
     relationship: operates-through
@@ -28,6 +59,14 @@ links:
   - target: ../valuation/small-1982-schedule-delay-late.yml
     relationship: quantified-by
   - target: ../../catalog/small-2015-bottleneck-model-assessment.md
+    relationship: cites
+  - target: ../../catalog/holland-watson-1978-singapore-area-licence-scheme.md
+    relationship: cites
+  - target: ../../catalog/tcrp-95-ch14-road-value-pricing.md
+    relationship: cites
+  - target: ../../catalog/eliasson-2014-stockholm-charges-overview.md
+    relationship: cites
+  - target: ../../catalog/rouwendal-verhoef-knockaert-2010-rewards-vs-charges.md
     relationship: cites
   - target: ../pathway.ont.yml
     relationship: instance-of

@@ -13,6 +13,12 @@ description: |
   versions (Eliasson 2008, Transport Policy 15(6); Eliasson et al. 2009, TR-A 43(3)) were not
   obtained.
   That the reduction persisted seven years rules out a novelty effect. [inference]
+  The fall was −18% in the morning peak, −23% in the afternoon peak and −22% at mid-day despite
+  the lower charge; evening traffic fell too. [verified] A panel survey puts retimed work trips at
+  about 2 thousand of the charged-hour cordon trips, against 36 thousand moved to transit and 42
+  thousand gone. Its author says to treat it with caution. [verified] Source:
+  [Eliasson 2014](../../catalog/eliasson-2014-stockholm-charges-overview.md).
+  Stockholm's response was suppression and mode shift, not peak spreading. [inference]
 properties:
   method: before-after
   effect_value: -21.0
