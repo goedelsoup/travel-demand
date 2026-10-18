@@ -1,0 +1,36 @@
+class: finding
+label: Lee County — a 50% shoulder discount moved eligible drivers, not the bridge's profile
+description: |
+  On two Lee County, Florida toll bridges, a 50% discount in the shoulders of the peaks raised
+  eligible traffic 17.8% in the pre-AM discount period at the Midpoint Bridge (10.0% at Cape
+  Coral), with a 7% fall in the 07:00–09:00 peak. [verified] Total traffic showed "little
+  evidence of any active peak spreading", because eligible drivers were about a quarter of
+  traffic and mostly saved $0.25. [verified] Of eligible travellers who changed behaviour, 84%
+  changed their time of travel. [verified] Source:
+  [TCRP Report 95 chapter 14](../../catalog/tcrp-95-ch14-road-value-pricing.md), restating
+  Cain, Burris & Pendyala 2001, which was not obtained.
+  The bridges were uncongested, so the response is to price alone. [verified] A response
+  confined to the eligible subgroup is not a change in the facility's peak share. [inference]
+properties:
+  method: before-after
+  effect_value: 17.8
+  effect_unit: percent change in eligible traffic, Midpoint Bridge, 06:30–07:00 discount period
+  conditions: |
+    Midpoint and Cape Coral bridges, about 75,000 vehicles a day; discount for electronic-toll
+    users only, from 1998; six-month before/after comparison. Secondary account; the FHWA case
+    page gives conflicting survey shares. [verified]
+  study_period: "1998"
+  standing: verified
+links:
+  - target: ../pathway/peak-spreading.yml
+    relationship: supports
+    claim_tag: verified
+    source: tcrp-95-ch14-road-value-pricing
+  - target: ../travel-measure/peak-share.yml
+    relationship: observes
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/tcrp-95-ch14-road-value-pricing.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

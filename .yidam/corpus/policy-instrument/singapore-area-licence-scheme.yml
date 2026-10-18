@@ -1,0 +1,27 @@
+class: policy-instrument
+label: Singapore Area Licence Scheme
+description: |
+  A daily licence to drive a car into central Singapore during the morning peak, from 1975. It
+  was planned for 07:30–09:30 and extended to 10:15 after congestion formed just after the
+  window closed. [verified] Source:
+  [Holland & Watson 1978](../../catalog/holland-watson-1978-singapore-area-licence-scheme.md).
+  A charge with a hard edge in time invites travel just outside it. [inference]
+properties:
+  instrument_kind: cordon-or-area-charge
+  design: |
+    A paper licence displayed on the vehicle, required to enter the Restricted Zone during the
+    morning charged window, 07:30–10:15 after the extension. Licence prices and exemptions are
+    not read here. [open]
+links:
+  - target: ../generalized-cost/monetary-cost.yml
+    relationship: alters
+  - target: ../pathway/peak-spreading.yml
+    relationship: triggers
+  - target: ../pathway/cordon-charge-trip-reduction.yml
+    relationship: triggers
+  - target: ../jurisdiction/singapore.yml
+    relationship: applies-in
+  - target: ../../catalog/holland-watson-1978-singapore-area-licence-scheme.md
+    relationship: cites
+  - target: ../policy-instrument.ont.yml
+    relationship: instance-of
