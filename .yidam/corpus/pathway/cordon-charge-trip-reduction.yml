@@ -3,16 +3,41 @@ label: Cordon Charge Trip Reduction
 description: |
   A charge for crossing a cordon raises the money cost of driving across it. Some trips switch
   to transit, some move to uncharged hours or destinations, and some are not made. Traffic
-  across the cordon falls as a result. [inference] The reduction persisted in Stockholm after
-  the charge became permanent, so it was not a novelty effect. [inference]
-  Part of the reduction operates through mode choice, as some charged car trips move to transit. [inference]
+  across the cordon falls as a result. [inference] In Stockholm the reduction was about a
+  fifth and held for seven years after the charge became permanent. [verified]
+  Source: [Eliasson 2014](../../catalog/eliasson-2014-stockholm-charges-overview.md).
+  Part of the reduction operates through mode choice: commute trips leaving the car mostly
+  moved to transit, while discretionary trips almost never did. [verified]
+  Source: [Eliasson 2007](../../catalog/eliasson-2007-stockholm-effects-summary.md).
 properties:
   chain: |
     The charge raises the monetary cost of car trips that cross the cordon. Mode, timing,
     destination and trip-making shift away from charged crossings. Cordon traffic and area VKT
-    fall.
+    fall. [inference]
   direction_of_effect: decreases
-  standing: inference
+  effect:
+    - measure: vehicle-kilometres-travelled
+      sign: decreases
+      magnitude: -21.0
+      unit: percent change in weekday cordon crossings, Stockholm 2006 trial versus 2005
+      horizon: short-run
+      claim_tag: verified
+      source: eliasson-2014-stockholm-charges-overview
+    - measure: vehicle-kilometres-travelled
+      sign: decreases
+      magnitude: -22.1
+      unit: percent change in weekday cordon crossings, Stockholm 2013 versus 2005
+      horizon: long-run
+      claim_tag: verified
+      source: eliasson-2014-stockholm-charges-overview
+    - measure: mode-share
+      sign: increases
+      magnitude: 4.5
+      unit: percent change in public transport passengers, Stockholm 2006 (range 4–5)
+      horizon: short-run
+      claim_tag: verified
+      source: eliasson-2014-stockholm-charges-overview
+  standing: verified
 links:
   - target: ../travel-measure/vehicle-kilometres-travelled.yml
     relationship: changes
@@ -20,5 +45,9 @@ links:
     relationship: changes
   - target: ../choice/mode-choice.yml
     relationship: operates-through
+  - target: ../../catalog/eliasson-2014-stockholm-charges-overview.md
+    relationship: cites
+  - target: ../../catalog/eliasson-2007-stockholm-effects-summary.md
+    relationship: cites
   - target: ../pathway.ont.yml
     relationship: instance-of

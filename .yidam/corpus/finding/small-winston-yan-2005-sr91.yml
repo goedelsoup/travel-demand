@@ -21,6 +21,7 @@ properties:
     of free-lane travel time, from students' repeated test drives on eleven days. Express-lane
     time was assumed constant. [verified] Cost coefficients are fixed and the others normal,
     because other forms did not converge. [verified]
+  study_period: "1999"
   standing: verified
 links:
   - target: ../valuation/small-winston-yan-value-of-time.yml

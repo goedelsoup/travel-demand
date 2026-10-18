@@ -17,6 +17,7 @@ properties:
     US MSAs with interstates, HPMS data for 1983, 1993 and 2003. [verified] The estimates are
     for interstates. For other major urban roads, OLS gives 0.67–0.89 and is called suggestive
     only. [verified]
+  study_period: "1983"
   standing: verified
 links:
   - target: ../pathway/induced-demand.yml
