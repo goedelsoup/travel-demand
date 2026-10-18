@@ -7,8 +7,8 @@ description: |
   [McFadden 1974](../../catalog/mcfadden-1974-measurement-urban-travel-demand.md).
   Its time coefficients are imprecise: equal weighting of all time components cannot be
   rejected at 10%, and the walk coefficient is effectively zero. [verified] McFadden calls the
-  results those of a pilot study, "tentative". [verified] Its parameters are a historical
-  anchor, not values to transfer. [inference]
+  results those of a pilot study, "tentative". [verified] Its Model 1 coefficients are held as
+  parameter nodes; they are a historical anchor, not values to transfer. [inference]
 properties:
   model_family: multinomial-logit
   unit_of_analysis: trip
@@ -16,42 +16,6 @@ properties:
     P(car) = 1 / (1 + exp(−V)), V = V_car − V_bus, linear in the car–bus cost difference, the
     car–bus on-vehicle time difference and bus walk and wait times — each time multiplied by the
     after-tax wage — plus family income and a constant. Model 1 of Table 2. [verified]
-  parameters:
-    - name: car_bus_cost
-      value: -0.00920
-      unit: per cent of round-trip cost difference (t = 3.085)
-      claim_tag: verified
-      source: mcfadden-1974-measurement-urban-travel-demand
-    - name: car_bus_on_vehicle_time_x_wage
-      value: -0.00858
-      unit: per one-way minute × after-tax $/h (t = 1.263)
-      claim_tag: verified
-      source: mcfadden-1974-measurement-urban-travel-demand
-    - name: bus_walk_time_x_wage
-      value: -0.000092
-      unit: per one-way minute × after-tax $/h (t = 0.021)
-      claim_tag: verified
-      source: mcfadden-1974-measurement-urban-travel-demand
-    - name: bus_first_wait_x_wage
-      value: -0.01713
-      unit: per one-way minute × after-tax $/h (t = 0.771)
-      claim_tag: verified
-      source: mcfadden-1974-measurement-urban-travel-demand
-    - name: bus_transfer_wait_x_wage
-      value: -0.01902
-      unit: per one-way minute × after-tax $/h (t = 1.365)
-      claim_tag: verified
-      source: mcfadden-1974-measurement-urban-travel-demand
-    - name: family_income
-      value: 0.000065
-      unit: per $ per year, ceiling $10,000 (t = 0.518)
-      claim_tag: verified
-      source: mcfadden-1974-measurement-urban-travel-demand
-    - name: auto_constant
-      value: 0.1499
-      unit: utility (t = 0.165)
-      claim_tag: verified
-      source: mcfadden-1974-measurement-urban-travel-demand
 links:
   - target: ../choice/mode-choice.yml
     relationship: represents
