@@ -4,10 +4,14 @@ description: |
   Rainfall during the trip. It raises the discomfort of walking, waiting and cycling more than
   of riding in a vehicle, so it shifts mode choice away from the exposed modes. [inference] The
   size of the shift by segment and climate is [open].
+  It works by raising the perceived cost of out-of-vehicle time, walking and waiting
+  exposed, rather than in-vehicle time. [inference]
 properties:
   context_kind: weather
 links:
   - target: ../choice/mode-choice.yml
     relationship: shifts
+  - target: ../generalized-cost/out-of-vehicle-time.yml
+    relationship: alters
   - target: ../context.ont.yml
     relationship: instance-of

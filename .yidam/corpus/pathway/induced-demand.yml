@@ -6,6 +6,8 @@ description: |
   proportion to interstate lane-km. The extra traffic is residents' driving, commercial traffic
   and migration, and little of it is diverted from other roads. [verified]
   Source: [Duranton & Turner 2011](../../catalog/duranton-turner-2011-fundamental-law.md).
+  Residents driving more and further works through trip participation and destination choice;
+  migration and commercial traffic lie partly outside this corpus's choices. [inference]
 properties:
   chain: |
     Added lane-km lowers congested travel time. Lower generalized cost draws more and longer
@@ -27,6 +29,10 @@ links:
     relationship: changes
   - target: ../valuation/vkt-lane-km-elasticity.yml
     relationship: quantified-by
+  - target: ../choice/trip-participation.yml
+    relationship: operates-through
+  - target: ../choice/destination-choice.yml
+    relationship: operates-through
   - target: ../../catalog/duranton-turner-2011-fundamental-law.md
     relationship: cites
   - target: ../pathway.ont.yml
