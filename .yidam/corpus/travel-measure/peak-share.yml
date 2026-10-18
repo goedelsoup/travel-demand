@@ -1,0 +1,25 @@
+class: travel-measure
+label: Peak Share
+description: |
+  The share of a day's trips or traffic that falls in the peak period. It is the measure that
+  peak spreading moves, and the one a time-varying charge is meant to flatten. [inference]
+  In the basic bottleneck model, the optimal time-varying toll removes the queue without
+  changing scheduling costs. [verified] Source:
+  [Small 2015](../../catalog/small-2015-bottleneck-model-assessment.md).
+  With demand fixed, the peak then lasts as long as capacity needs to serve it, toll or no toll,
+  so pricing reorders departures rather than spreading them. [inference]
+  The peak share's definition varies by study — peak hour, peak period, a fixed clock window —
+  which limits comparison. [inference]
+properties:
+  measure_kind: traffic-volume
+  unit: fraction of daily trips or vehicles
+  definition: |
+    Trips or vehicle counts in a stated peak window divided by the day's total, for a stated
+    facility, screenline or area.
+links:
+  - target: ../choice/departure-time-choice.yml
+    relationship: aggregates
+  - target: ../../catalog/small-2015-bottleneck-model-assessment.md
+    relationship: cites
+  - target: ../travel-measure.ont.yml
+    relationship: instance-of

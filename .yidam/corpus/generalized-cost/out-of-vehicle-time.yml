@@ -7,13 +7,19 @@ description: |
   McFadden's pre-BART model overestimated willingness to walk to BART, so access time weighed
   more than the model allowed. [verified] Source:
   [McFadden 2001](../../catalog/mcfadden-2001-economic-choices.md).
-  Out-of-vehicle time is usually valued at a multiple of in-vehicle time; the size of that
-  multiple has not been read here. [open]
+  In McFadden's pre-BART model, wait time was worth about 1.9 times on-vehicle time, a
+  difference not significant at 10%. [inference] Source:
+  [McFadden 1974](../../catalog/mcfadden-1974-measurement-urban-travel-demand.md).
+  The abstract of Abrantes & Wardman's 2011 meta-analysis of UK values finds the walk and wait
+  multiplier "substantially lower than the commonly used value of two". [verified] Their
+  multiplier values are unread; the paper has not been obtained. [open]
 properties:
   component_kind: out-of-vehicle-time
   natural_unit: minutes walking or waiting
 links:
   - target: ../choice/mode-choice.yml
     relationship: weighs-on
+  - target: ../../catalog/mcfadden-1974-measurement-urban-travel-demand.md
+    relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of

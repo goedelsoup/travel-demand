@@ -1,0 +1,33 @@
+class: valuation
+label: Small 1982 Early-Arrival Penalty
+description: |
+  Each minute of arriving early at work costs commuters about 0.61 times as much as a minute of
+  travel time: β = $3.90/h against α = $6.40/h. [verified] The ratios are Small's 1982
+  estimates, as restated by Small in
+  [Noland & Small 1995](../../catalog/noland-small-1995-travel-time-uncertainty-departure-time.md);
+  the $6.40/h is a value of time those authors adopt, not an estimate. [verified] Small 1982
+  itself has not been read. [open]
+  The ratio is often rounded to β/α = 0.5, and β < α is needed for the bottleneck model's
+  equilibria to exist. [verified] Source:
+  [Small 2015](../../catalog/small-2015-bottleneck-model-assessment.md).
+properties:
+  valuation_kind: schedule-delay-early
+  value: 0.61
+  value_unit: ratio to the value of travel time
+  range: |
+    $3.90/h at α = $6.40/h (Small 1982, Table 2 Model 1, as restated). Commonly approximated as
+    0.5. [verified]
+  standing: verified
+links:
+  - target: ../generalized-cost/schedule-delay.yml
+    relationship: prices
+  - target: ../segment/commuters.yml
+    relationship: holds-for
+  - target: ../jurisdiction/united-states.yml
+    relationship: applies-in
+  - target: ../../catalog/noland-small-1995-travel-time-uncertainty-departure-time.md
+    relationship: cites
+  - target: ../../catalog/small-2015-bottleneck-model-assessment.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of

@@ -3,17 +3,31 @@ label: Peak Spreading
 description: |
   When the peak is congested or charged, some travellers depart earlier or later, and the
   peak grows wider and flatter. [inference] It is the departure-time response, traded against
-  schedule delay. [inference] No source measuring it has been read here, and this corpus has no
-  measure of the peak's share of daily traffic yet. [open]
+  schedule delay. [inference]
+  The bottleneck model formalises it: with no toll, commuters spread their departures until the
+  queuing a departure saves equals the schedule delay it costs, and queuing and schedule delay
+  each make up half the total. [verified] An optimal time-varying toll removes the queue and
+  halves total cost, leaving scheduling costs unchanged. [verified] Source:
+  [Small 2015](../../catalog/small-2015-bottleneck-model-assessment.md).
+  Those equilibria are benchmarks, assuming a common desired arrival time that Small calls
+  "curious". [verified] No source measuring observed peak spreading has been read here. [open]
 properties:
   chain: |
     Peak travel time or a peak charge rises. Travellers whose schedules allow it shift
     departure toward the shoulders until the extra schedule delay matches the saving.
-    [inference]
+    [inference] The share of the day's travel in the peak falls. [inference]
   direction_of_effect: ambiguous
   standing: inference
 links:
   - target: ../choice/departure-time-choice.yml
     relationship: operates-through
+  - target: ../travel-measure/peak-share.yml
+    relationship: changes
+  - target: ../valuation/small-1982-schedule-delay-early.yml
+    relationship: quantified-by
+  - target: ../valuation/small-1982-schedule-delay-late.yml
+    relationship: quantified-by
+  - target: ../../catalog/small-2015-bottleneck-model-assessment.md
+    relationship: cites
   - target: ../pathway.ont.yml
     relationship: instance-of
