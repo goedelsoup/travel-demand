@@ -6,13 +6,13 @@ foundational_type:
   iri: http://purl.obolibrary.org/obo/BFO_0000031
 description: |
   A lever that changes the costs or options a traveller faces — a congestion charge, a transit
-  fare, a parking price, a distance-based road user charge, an access restriction — whose
-  demand response is held here.
+  fare, a parking price, a distance-based road user charge, an access restriction, a change in
+  road capacity — whose demand response is held here.
 properties:
   - name: instrument_kind
     type: string
     required: true
-    values: [cordon-or-area-charge, road-user-charge, transit-fare, parking-price, fuel-tax, access-restriction]
+    values: [cordon-or-area-charge, road-user-charge, transit-fare, parking-price, fuel-tax, access-restriction, road-capacity-change]
     description: The family of lever.
   - name: design
     type: text

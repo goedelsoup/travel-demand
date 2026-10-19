@@ -1,0 +1,37 @@
+class: policy-instrument
+label: Road Capacity Change
+description: |
+  A change in the lane-km a road network supplies: lanes or roads added, or roadspace taken
+  away. It moves demand through the time it saves or costs. [inference]
+  Added capacity is filled. In US metropolitan areas, interstate VKT rises about in proportion
+  to interstate lane-km, an elasticity of 1.03 over ten-year differences. [verified] Source:
+  [Duranton & Turner 2011](../../catalog/duranton-turner-2011-fundamental-law.md).
+  Removed capacity is partly shed. Across 62 results from roadspace reallocation, closures and
+  disasters, traffic on the treated road and its alternative routes fell by a median 10.6% of
+  the treated road's prior traffic, and rose in 11 cases. [verified] Source:
+  [Cairns, Atkins & Goodwin 2002](../../catalog/cairns-atkins-goodwin-2002-disappearing-traffic.md).
+  This is the network-scale change; the capacity of one facility, and how its delay grows with
+  volume, are traffic-design's. [inference] Whether a cut sheds traffic at the rate an addition
+  draws it is not established by either source. [open]
+properties:
+  instrument_kind: road-capacity-change
+  design: |
+    Set by how much lane-km is added or removed, on which roads, and over what period. The
+    evidence held covers interstate lane-km across 228 US metropolitan areas from 1983 to 2003,
+    and more than 70 cases of roadspace reallocation or loss in eleven countries, among them
+    pedestrianisation, bus lanes, town-centre schemes, bridge closures and earthquakes.
+    [verified] Disasters and closures are not levers; they are held as evidence of what removing
+    capacity does. [inference]
+links:
+  - target: ../generalized-cost/in-vehicle-time.yml
+    relationship: alters
+  - target: ../pathway/induced-demand.yml
+    relationship: triggers
+  - target: ../pathway/suppressed-demand.yml
+    relationship: triggers
+  - target: ../../catalog/duranton-turner-2011-fundamental-law.md
+    relationship: cites
+  - target: ../../catalog/cairns-atkins-goodwin-2002-disappearing-traffic.md
+    relationship: cites
+  - target: ../policy-instrument.ont.yml
+    relationship: instance-of
