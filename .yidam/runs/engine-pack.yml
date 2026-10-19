@@ -1,0 +1,84 @@
+format_version: 2
+step: engine-pack
+kind: calculator
+verb: compute
+run:
+- python3
+- .yidam/capabilities/engine-pack.py
+input_state: 8f18a93985006681c37bcdcca94ccca5660e005e6c5addc148ae2e450c4e46db
+input:
+  commit: cc0a4a6d88b9b13ee0c20a6f8def6563d604266d
+  manifest_sha256: 63a826f5536e7fb8708939a5c92aeee8daf9904732524adbbd2980aafb43fd97
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  reads:
+  - .yidam/capabilities/engine-pack.py
+  - .yidam/corpus/parameter/**
+  - .yidam/corpus/model/**
+  - .yidam/corpus/pathway/cordon-charge-trip-reduction.yml
+  - .yidam/corpus/pathway/fare-mode-shift.yml
+  - .yidam/corpus/policy-instrument/stockholm-congestion-tax.yml
+  - .yidam/corpus/generalized-cost/monetary-cost.yml
+  - .yidam/corpus/travel-measure/screenline-traffic.yml
+  - .yidam/corpus/travel-measure/transit-patronage.yml
+  files:
+  - path: .yidam/capabilities/engine-pack.py
+    sha256: ccf11a42030df0360bbc6c7a13046deda36859f345e74442d03886012ceead30
+  - path: .yidam/corpus/generalized-cost/monetary-cost.yml
+    sha256: faf3f297fa0bf5b656556703e5630f61e67ca595da41a06b60c4dce8ca68a76b
+  - path: .yidam/corpus/model/ACTIONS.md
+    sha256: ccd2f1d30ad0ed3a3e4ef5ea51c6b51c8548d7ad0f832eb9ffe9a1815a62a3b6
+  - path: .yidam/corpus/model/README.md
+    sha256: c7940c864ece0b945011367d896a2807fee390e98f3dd41d62e92831e5443917
+  - path: .yidam/corpus/model/activity-based.yml
+    sha256: 6c7e9530e0675585a64396c1297ff67cf70b43d30343942bba5201bf63e7f3ca
+  - path: .yidam/corpus/model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
+    sha256: a527556d9d5cd43eed3475ed9682596eb38d25a01f8733064246078a628c8b7b
+  - path: .yidam/corpus/model/mcfadden-1974-car-bus-logit.yml
+    sha256: a7d43b2fc2971e60c1de8efbbb6b7c9012fc10304456b28bc69c3708a7cc1353
+  - path: .yidam/corpus/model/mixed-logit.yml
+    sha256: b0ca940393621e5a89cce2b71c67361b03a3dc316ce6a85d3d3184b254d00db5
+  - path: .yidam/corpus/model/multinomial-logit.yml
+    sha256: 98d58dce30ebe965dc263655ce8ffb7f026ae14afea59b8a0c63fd34c1af06dc
+  - path: .yidam/corpus/model/nested-logit.yml
+    sha256: 9fd48f91ed2d59a8cc1ac1b197469f807d35eb329271a5f3a1f514b998b28cc2
+  - path: .yidam/corpus/parameter/ACTIONS.md
+    sha256: 02caa3e1654b54f61630785289e52cca8f63051529e8db475e5299459a952b8c
+  - path: .yidam/corpus/parameter/README.md
+    sha256: 84fc57496993c6e4ee82fb355a045f249722d2b702401dbb854370467d938a28
+  - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-motorized-nest-logsum.yml
+    sha256: 3ff0ebf3d64462f249d190e53dda61606cb4910b75f879556f9dc1d1ec71977d
+  - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-shared-ride-nest-logsum.yml
+    sha256: b065dc5d50e4f076a4a86ed0b149b1ca8fddbb420e5f5f9fba375b19ea841bd9
+  - path: .yidam/corpus/parameter/mcfadden-1974-car-bus-logit-auto-constant.yml
+    sha256: 7eeae276192002b45cba8ce556a357cac3593d72a52db320e66146ddeab24bda
+  - path: .yidam/corpus/parameter/mcfadden-1974-car-bus-logit-bus-first-wait-x-wage.yml
+    sha256: 121e1b212aacce0024d035b2f60646772fb9a22e5d3e71fec758141c6e127956
+  - path: .yidam/corpus/parameter/mcfadden-1974-car-bus-logit-bus-transfer-wait-x-wage.yml
+    sha256: e9aaaac3bbe7804f98a6382135d8fbb1dafb26a6c96599e19dc54eefc0e81ade
+  - path: .yidam/corpus/parameter/mcfadden-1974-car-bus-logit-bus-walk-time-x-wage.yml
+    sha256: eda99f7274a1399ebfb6c152eff491b5d55d7f430b422a84eb75e771697f09f8
+  - path: .yidam/corpus/parameter/mcfadden-1974-car-bus-logit-car-bus-cost.yml
+    sha256: a2c44e72f7a100c14363124b34ffe0afa79bc3c79146eb6fe52b28ca2f6d7e9c
+  - path: .yidam/corpus/parameter/mcfadden-1974-car-bus-logit-car-bus-on-vehicle-time-x-wage.yml
+    sha256: 7acc336a55a4f79ff7ffef07b9c19b1306bb79b09c7575a0137afd46430ba59b
+  - path: .yidam/corpus/parameter/mcfadden-1974-car-bus-logit-family-income.yml
+    sha256: 4b1e5aa44aabc530061cb1de1f188d7ffa8af4674f1c6dc69c86b77de7ff5c56
+  - path: .yidam/corpus/pathway/cordon-charge-trip-reduction.yml
+    sha256: 502a2f70600df222c31a12e5909a19161b12a0359ac215e387d912b2472aecfa
+  - path: .yidam/corpus/pathway/fare-mode-shift.yml
+    sha256: 95e67dee9a58569abe9d1016f51578a45c4c4dfb95b96303239974e1d753acd2
+  - path: .yidam/corpus/policy-instrument/stockholm-congestion-tax.yml
+    sha256: 47c56550707e46060cb3fd1635b772245c74a464ba81a0601655bc8c49cf7ac3
+  - path: .yidam/corpus/travel-measure/screenline-traffic.yml
+    sha256: 639722715209b2b5c096b6487972404a3b41d06a6683a1efb60ed0ec8096b78f
+  - path: .yidam/corpus/travel-measure/transit-patronage.yml
+    sha256: 784712b0662bb606e42ec3afcf6a62c2d3b01f3a069a3771cede38abf6b59248
+  resolved_graph_sha256: 087221037095b422d690d77096fa0df0d747ca1b3de34268b87086d2c3f0af16
+writes:
+- .yidam/computed/engine-pack.json
+- .yidam/computed/engine-pack-omissions.yml
+outputs:
+- path: .yidam/computed/engine-pack-omissions.yml
+  sha256: 2f76d27bff0212cc187893947236296e60abcdd8b810322b24117cf4c26a4f85
+- path: .yidam/computed/engine-pack.json
+  sha256: dbdb69878f720d35b8155fd43c4472cbaa404607d83834e32d7346090c32cc5b

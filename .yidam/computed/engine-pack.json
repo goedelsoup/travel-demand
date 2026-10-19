@@ -1,0 +1,122 @@
+{
+  "pack_format": 1,
+  "corpus": "travel-demand",
+  "corpus_commit": "cc0a4a6d88b9b13ee0c20a6f8def6563d604266d",
+  "produced_by": {
+    "kind": "capability",
+    "name": "travel-demand/.yidam/capabilities/engine-pack.py",
+    "note": "Models and parameter sets are generated from the parameter class; effects are curated in the capability, and there are no scenarios or fixtures yet. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
+  },
+  "models": [
+    {
+      "node": "model/koppelman-bhat-2006-bay-area-work-nested-logit.yml",
+      "label": "Koppelman and Bhat 2006 Bay Area Work-Trip Nested Logit (Model 26W)",
+      "fidelity": [
+        "macro",
+        "micro"
+      ],
+      "formulation": {
+        "node": "model/koppelman-bhat-2006-bay-area-work-nested-logit.yml",
+        "span": "The specification of MNL Model 17W, with travel cost divided by income, motorized and",
+        "tier_span": "significance 0.028. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "table-9-3-model-26w",
+          "label": "Table 9-3 Model 26W (koppelman-bhat-2006-self-instructing-course-mode-choice)",
+          "parameters": [
+            {
+              "name": "nl_motorized_nest_logsum",
+              "symbol": "theta_M",
+              "value": 0.725,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-motorized-nest-logsum.yml",
+                "span": "value: 0.725",
+                "tier_span": "0.725, with t = −2.0 against one, the null for a nest directly under the root. [verified]"
+              }
+            },
+            {
+              "name": "nl_shared_ride_nest_logsum",
+              "symbol": "theta_SR",
+              "value": 0.242,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-shared-ride-nest-logsum.yml",
+                "span": "value: 0.242",
+                "tier_span": "0.242, with t = −6.6 against the motorized nest's 0.725, the null for a nest inside another. [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/mcfadden-1974-car-bus-logit.yml",
+      "label": "McFadden 1974 Bay Area Car–Bus Logit",
+      "fidelity": [
+        "macro",
+        "micro"
+      ],
+      "formulation": {
+        "node": "model/mcfadden-1974-car-bus-logit.yml",
+        "span": "P(car) = 1 / (1 + exp(−V)), V = V_car − V_bus, linear in the car–bus cost difference, the",
+        "tier_span": "after-tax wage — plus family income and a constant. Model 1 of Table 2. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "table-2-model-1",
+          "label": "Table 2 Model 1 (mcfadden-1974-measurement-urban-travel-demand)",
+          "parameters": [
+            {
+              "name": "auto_constant",
+              "symbol": "auto_constant",
+              "value": 0.1499,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/mcfadden-1974-car-bus-logit-auto-constant.yml",
+                "span": "value: 0.1499",
+                "tier_span": "1974 car–bus logit](../model/mcfadden-1974-car-bus-logit.yml), Model 1: 0.1499, t = 0.165.\n  [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "effects": [
+    {
+      "id": "stockholm-charge-cuts-cordon-traffic",
+      "cause": "policy-instrument/stockholm-congestion-tax.yml",
+      "mechanism": "pathway/cordon-charge-trip-reduction.yml",
+      "measure": "travel-measure/screenline-traffic.yml",
+      "sign": "decrease",
+      "tier": "verified",
+      "source": {
+        "node": "pathway/cordon-charge-trip-reduction.yml",
+        "span": "In Stockholm the reduction was about a",
+        "tier_span": "fifth and held for seven years after the charge became permanent. [verified]",
+        "note": "About a fifth of weekday cordon crossings; the pathway's effect list gives -21.0% (2006 trial) and -22.1% (2013), both against 2005."
+      }
+    },
+    {
+      "id": "fare-rise-cuts-transit-patronage",
+      "cause": "generalized-cost/monetary-cost.yml",
+      "mechanism": "pathway/fare-mode-shift.yml",
+      "measure": "travel-measure/transit-patronage.yml",
+      "sign": "decrease",
+      "tier": "verified",
+      "source": {
+        "node": "pathway/fare-mode-shift.yml",
+        "span": "A fare change moves transit patronage in the opposite direction. UK bus patronage falls",
+        "tier_span": "fifteen years. Off-peak riders respond about twice as much as peak riders. [verified]",
+        "note": "The cause is a rise in the fare, the monetary cost of a transit trip. UK bus evidence; the pathway's effect list gives elasticities of -0.42 short-run and -1.01 long-run."
+      }
+    }
+  ],
+  "scenarios": [],
+  "fixtures": []
+}
