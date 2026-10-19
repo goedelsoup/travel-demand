@@ -1,0 +1,14 @@
+class: jurisdiction
+label: Spain
+description: |
+  Spain, where Novales et al. 2021 timed boarding under rain at a bus stop in A Coruña.
+  [verified] Source:
+  [Novales et al. 2021](../../catalog/novales-et-al-2021-rain-boarding-lost-time.md).
+properties:
+  level: national
+  currency: EUR
+links:
+  - target: ../../catalog/novales-et-al-2021-rain-boarding-lost-time.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

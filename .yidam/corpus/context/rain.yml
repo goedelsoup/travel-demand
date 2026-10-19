@@ -44,6 +44,19 @@ description: |
   while partial cover removes little of it. [inference] Neither study measures waiting, and both identify only how the rain effect
   differs between stop types. That difference also carries whatever else separates subway
   from elevated stations, or sheltered from unsheltered stops. [inference]
+  Rain also lengthens boarding where passengers wait under a shelter. At one two-berth stop in
+  A Coruña in June 2019, the time from the doors opening to the first passenger boarding rose
+  from 2.32 s without rain to 3.96 s in heavy rain at the berth nearer the shelter, about 0.5 s
+  for each level of rain judged on site. The authors attribute it to passengers staying under
+  the shelter until the bus halts, rather than walking to meet it. [verified] Source:
+  [Novales et al. 2021](../../catalog/novales-et-al-2021-rain-boarding-lost-time.md).
+  A study of eight Shenyang stops reports longer dwell in rain at the same boarding count. Its
+  own correlations, though, put rain level at −0.07 with boarding loss time and 0.13 with dwell
+  time, and rain there moves with the peak period. [verified] Source:
+  [Sun et al. 2025](../../catalog/sun-et-al-2025-rain-bus-dwell-time-shenyang.md).
+  So passengers who have shelter use it and accept a later boarding rather than wait in the
+  open. That is revealed avoidance of exposed waiting. It rests on one stop with a subjective
+  rain scale, and it does not say what the exposure costs them. [inference]
   The shift by age, sex, income or car availability, how rain changes the cost of waiting for
   transit, and the total effect including changes to trip distance and chaining are [open].
   It works by raising the perceived cost of out-of-vehicle time, walking and waiting
@@ -65,6 +78,10 @@ links:
   - target: ../../catalog/tao-corcoran-rowe-hickman-2018-weather-bus-ridership.md
     relationship: cites
   - target: ../../catalog/miao-welch-sriraj-2016-extreme-weather-ridership-canopy.md
+    relationship: cites
+  - target: ../../catalog/novales-et-al-2021-rain-boarding-lost-time.md
+    relationship: cites
+  - target: ../../catalog/sun-et-al-2025-rain-bus-dwell-time-shenyang.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
