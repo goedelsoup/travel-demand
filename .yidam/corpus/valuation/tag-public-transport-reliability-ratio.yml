@@ -1,0 +1,29 @@
+class: valuation
+label: UK Appraisal Reliability Ratio for Public Transport (TAG)
+description: |
+  For public transport, UK appraisal measures reliability as lateness against the timetable,
+  ignoring early arrivals. Average lateness is valued at 2.5 times in-vehicle time, and the
+  standard deviation of lateness at 1.4 times average lateness, for all purposes and modes.
+  [verified] Source:
+  [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) paras
+  6.5.1–6.5.3, pp. 24–25.
+  The 1.4 is against average lateness, not travel time, so a minute of standard deviation of
+  lateness costs about 3.5 in-vehicle minutes. It cannot be compared with a car ratio stated
+  against travel time. [inference]
+properties:
+  valuation_kind: value-of-reliability
+  value: 1.4
+  value_unit: ratio of the value of standard deviation of lateness to the value of average lateness
+  range: |
+    Average lateness 2.5 times in-vehicle time, from PDFH; outside rail, 2.4 may be used (the
+    wait multiplier of 2 plus 20%). [verified]
+  standing: verified
+links:
+  - target: ../generalized-cost/travel-time-reliability.yml
+    relationship: prices
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: applies-in
+  - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of

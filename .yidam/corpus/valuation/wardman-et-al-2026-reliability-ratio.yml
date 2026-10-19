@@ -1,0 +1,32 @@
+class: valuation
+label: Reliability Ratio, Worldwide Meta-Analysis Mean (Wardman et al. 2026)
+description: |
+  Across 149 estimates from 39 studies, a minute of standard deviation of travel time is valued
+  at 0.93 times a minute of mean travel time (95% CI 0.80–1.06; median 0.61), where the model
+  has no schedule-delay terms. [verified] The ratio is 33.8% lower on data collected after 2010,
+  which the authors prefer, and they recommend a range of 0.6 to 0.9, lower for inter-urban
+  trips. [verified] Source:
+  [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5,
+  p. 10; section 4.5, p. 17; p. 19.
+  So the mean overstates the ratio the authors would use today. [inference]
+properties:
+  valuation_kind: value-of-reliability
+  value: 0.93
+  value_unit: ratio of the value of standard deviation of travel time to the value of travel time
+  range: |
+    95% CI of the mean 0.80–1.06. 0.71 when estimated with schedule-delay terms. Implied on 2011+
+    data (Table 8): 0.54 (non-commuting, SP, inter-urban) to 0.85 (commuting, RP, urban); 1.28
+    for commuting, RP, urban up to 2010. Recommended 0.6–0.9. The 2013 European mean was 0.91,
+    and 0.80 for car users. [verified]
+  standing: verified
+links:
+  - target: ../generalized-cost/travel-time-reliability.yml
+    relationship: prices
+  - target: ../finding/wardman-et-al-2026-worldwide-time-multipliers.yml
+    relationship: estimated-in
+  - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
+    relationship: cites
+  - target: ../../catalog/wardman-2013-value-of-time-multipliers-europe.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of
