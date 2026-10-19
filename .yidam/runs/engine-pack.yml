@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: e1b7ff113b2db1baa8b2d7ee488c43066f6a4d82b25613edeb859bfe94148e16
+input_state: 244a6932c28177face4bb37c180fc4bd7af23fddda30c301a7d0917201c530d3
 input:
-  commit: b21e6d3a6ec1acd785204f81ef268d2cf2ebaa3c
+  commit: 434a740a7a8c02adfaac929a6b7df088bfb210ea
   manifest_sha256: 1f04bf5b545f2b66d48fd2ee72268306d1c32ec142f890afa59266fbc3edb4ff
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -69,7 +69,7 @@ input:
   - path: .yidam/corpus/parameter/mcfadden-1974-car-bus-logit-family-income.yml
     sha256: 4b1e5aa44aabc530061cb1de1f188d7ffa8af4674f1c6dc69c86b77de7ff5c56
   - path: .yidam/corpus/pathway/cordon-charge-trip-reduction.yml
-    sha256: a8ebe78bf9bb10e0605dd029979d03b2b8fa85a662e5ab0292cf91f52794acf0
+    sha256: ef01cf39b4c53e070ef4ed94892f677d1297a9bf7e1cbaaf95a4dd3b38e42e3e
   - path: .yidam/corpus/pathway/fare-mode-shift.yml
     sha256: 95e67dee9a58569abe9d1016f51578a45c4c4dfb95b96303239974e1d753acd2
   - path: .yidam/corpus/pathway/induced-demand.yml
@@ -88,12 +88,12 @@ input:
     sha256: 784712b0662bb606e42ec3afcf6a62c2d3b01f3a069a3771cede38abf6b59248
   - path: .yidam/corpus/travel-measure/vehicle-kilometres-travelled.yml
     sha256: bcfd95e94c120cb84ff8fecc685c7749f57b439d8f0463b3c8da4fa10cc4d512
-  resolved_graph_sha256: c0a9cffadebd9c4590c288ca87430b4f3d6d1d3f67bb778b3d7c459686bc2c40
+  resolved_graph_sha256: 743c0037d57ad1da29470a0b4674aff8339d9a72055a5ace439f5686b58bc695
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 9cb4362b2ea9728682a7a5a948ed3a639484a68b4ab186c1f95da8929f0269cf
+  sha256: 3df70e180fccc81dc6ef7889db141e51d4a9b750541466b476e02bf8ccbd3c7e
 - path: .yidam/computed/engine-pack.json
-  sha256: 3386e1b6e25baee5b059feb81624993817676e0ae543d2c6db1547fc90a30fb4
+  sha256: e84f861c81656a226c9d3914733e3df1781b757fce457c207b932ed406d407c3
