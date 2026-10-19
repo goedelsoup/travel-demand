@@ -1,0 +1,40 @@
+class: finding
+label: Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices)
+description: |
+  The 2015 UK national value of time study recommends, at 2014 perceived prices: commuting
+  £11.21/h, other non-work £5.12/h, employees' business £18.23/h. Against the previous UK values
+  on the same base, commuting rose 47%, other non-work fell 24% and business fell 28%. [verified]
+  Commuting values are 2.4 times other non-work on the time-cost experiment, against about 9% in
+  the 2003 study and 12% in a meta-analysis; the authors say the gap "requires additional
+  research to be fully defensible". [verified] Employee willingness-to-pay business values are
+  around 60% of cost-saving values. [verified] Source:
+  [Arup, ITS Leeds and Accent 2015](../../catalog/arup-its-accent-2015-vtts-phase-2-report.md)
+  Table 7.28, p. 245; p. 223; R13, p. 266.
+properties:
+  method: stated-preference
+  effect_value: 11.21
+  effect_unit: GBP per hour, commuting, all modes, 2014 perceived prices
+  conditions: |
+    UK, stated preference, time against cost with a 10-minute difference (SP1). Distance-weighted
+    over all distances, income option 1. Confidence intervals just under ±30%, except car other
+    non-work at about ±70%. [verified]
+  standing: verified
+links:
+  - target: ../valuation/tag-commuting-value-of-time.yml
+    relationship: supports
+    claim_tag: verified
+    source: arup-its-accent-2015-vtts-phase-2-report
+  - target: ../valuation/tag-other-non-work-value-of-time.yml
+    relationship: supports
+    claim_tag: verified
+    source: arup-its-accent-2015-vtts-phase-2-report
+  - target: ../valuation/tag-business-value-of-time.yml
+    relationship: supports
+    claim_tag: inference
+    source: arup-its-accent-2015-vtts-phase-2-report
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: observed-in
+  - target: ../../catalog/arup-its-accent-2015-vtts-phase-2-report.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
