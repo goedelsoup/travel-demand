@@ -1,0 +1,40 @@
+class: finding
+label: Nordbakke & Olsen 2019 — sex does not predict saying one always drives in rain, among Oslo and Stavanger adults who are not habitual drivers
+description: |
+  In a 2015 survey of working or studying adults in Oslo and Stavanger/Sandnes, 42% of those
+  with a car and a licence agreed that "I always use the car when it rains". [verified] Among
+  642 with a car in the household who did not call themselves typical drivers, men were no
+  more or less likely to agree (odds ratio 0.630, not significant), nor were older people.
+  Living in Stavanger (2.347), doubting that car pollution is serious (1.445) and not seeing
+  oneself as a walker went with agreeing (all p<0.01). [verified] Sex also had no association
+  with willingness to walk 2–3 km in warm steady rain (1.154, n.s.), while older people were
+  less willing (0.990, p<0.05). [verified] Income was not modelled. Source:
+  [Nordbakke & Olsen 2019](../../catalog/nordbakke-olsen-2019-weather-tolerance-norway.md),
+  Tables 4.1–4.2 and Figure 3.1.
+  So in stated answers rain reliance on the car tracks attitudes, habits and city, not sex.
+  A point estimate of 0.63 on 642 people leaves a sizeable sex difference undetected, and
+  stated answers may not match behaviour. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 0.630
+  effect_unit: odds ratio, men against women, for agreeing "I always use the car when it rains" (not significant)
+  study_period: "2015"
+  conditions: |
+    Online survey 26 November to 11 December 2015, adults who work or study: 855 in Oslo and
+    808 in Stavanger/Sandnes, panel and SMS recruits, weighted by sex, age and education. The
+    rain-driving model keeps 642 with a car in the household and excludes self-described typical
+    car drivers. Controls: age, education, licence, city, an environmental attitude item and
+    cycling, public transport and walking habits. No weather record; all outcomes are stated.
+    [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../jurisdiction/oslo.yml
+    relationship: observed-in
+  - target: ../jurisdiction/stavanger.yml
+    relationship: observed-in
+  - target: ../../catalog/nordbakke-olsen-2019-weather-tolerance-norway.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

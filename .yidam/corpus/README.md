@@ -31,7 +31,7 @@ Sorted by: kind, then alphabetically.
 | [parking-choice.yml](choice/parking-choice.yml) | choice | Parking Choice | 2 | 0v / 1i / 0o | — | 19 |
 | [route-choice.yml](choice/route-choice.yml) | choice | Route Choice | 2 | 0v / 1i / 0o | — | 21 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
-| [rain.yml](context/rain.yml) | context | Rain | 12 | 11v / 11i / 1o | — | 104 |
+| [rain.yml](context/rain.yml) | context | Rain | 13 | 12v / 12i / 1o | — | 114 |
 | [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [arup-its-accent-2015-uk-values-of-time.yml](finding/arup-its-accent-2015-uk-values-of-time.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices) | 6 | 4v / 0i / 0o | 2v / 1i / 0o | 40 |
 | [bocker-2017-rain-elderly-trip-frequency.yml](finding/bocker-2017-rain-elderly-trip-frequency.yml) | finding | Böcker, van Amen & Helbich 2017 — daily rain cuts trip-making by people over 65 in Greater Rotterdam, but not their mode choice | 4 | 5v / 2i / 0o | — | 39 |
@@ -54,6 +54,7 @@ Sorted by: kind, then alphabetically.
 | [mcfadden-bart-forecast.yml](finding/mcfadden-bart-forecast.yml) | finding | McFadden — pre-BART logit forecast matched observed BART share | 6 | 7v / 2i / 0o | 1v / 0i / 0o | 43 |
 | [miao-2016-shelter-heavy-rain-bus-ridership.yml](finding/miao-2016-shelter-heavy-rain-bus-ridership.yml) | finding | Miao, Welch & Sriraj 2016 — bus stop shelters offset little of the heavy-rain ridership loss in Utah | 5 | 2v / 2i / 0o | — | 37 |
 | [miao-2016-subway-heavy-rain-rail-ridership.yml](finding/miao-2016-subway-heavy-rain-rail-ridership.yml) | finding | Miao, Welch & Sriraj 2016 — Chicago subway stations lose less ridership on heavy-rain days than above-ground stations, and canopies do not help | 5 | 2v / 2i / 0o | — | 36 |
+| [nordbakke-olsen-2019-rain-car-reliance-by-sex.yml](finding/nordbakke-olsen-2019-rain-car-reliance-by-sex.yml) | finding | Nordbakke & Olsen 2019 — sex does not predict saying one always drives in rain, among Oslo and Stavanger adults who are not habitual drivers | 5 | 4v / 1i / 0o | — | 40 |
 | [novales-2021-rain-boarding-lost-time.yml](finding/novales-2021-rain-boarding-lost-time.yml) | finding | Novales et al. 2021 — heavy rain adds 1.6 seconds to boarding at a sheltered A Coruña bus stop | 4 | 4v / 1i / 0o | — | 37 |
 | [paulley-2006-fare-elasticities.yml](finding/paulley-2006-fare-elasticities.yml) | finding | Paulley et al. 2006 — UK bus fare elasticity about −0.4 short run, −1.0 long run | 6 | 3v / 0i / 0o | 2v / 0i / 0o | 34 |
 | [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 6 | 6v / 1i / 0o | 2v / 1i / 0o | 43 |
