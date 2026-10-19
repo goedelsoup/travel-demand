@@ -1,0 +1,47 @@
+class: finding
+label: Stockholm trial — traffic away from the cordon fell far less than across it
+description: |
+  During the 2006 Stockholm trial, traffic across the cordon fell about 22%, but traffic
+  elsewhere fell less. Inner-city streets were down 8–9% and inner main roads about 11%. Outer
+  approach roads and outer streets fell about 5–6%, and ring roads stayed level on average.
+  [verified] Sources: [the expert group's slides](../../catalog/stockholm-trial-expert-group-2006-summary.md),
+  whose road-type values are read from an unlabelled chart, and
+  [Börjesson et al. 2012](../../catalog/borjesson-eliasson-hugosson-brundell-freij-2012-stockholm-five-years.md)
+  for the 8–9%. Parts of the western and southern ring roads rose 4–10% or more. [verified]
+  Road-traffic CO2, estimated from traffic volumes, fell 10–14% in the inner city and 2–3% in
+  Stockholm County. [verified] Sources: the expert group's slides, and
+  [Börjesson 2018](../../catalog/borjesson-2018-swedish-charges-long-term.md), which states the
+  method and restates the county figure. Only 7% of trips in the county were affected by the
+  charge. [verified]
+  CO2 tracks vehicle-km only roughly, since speeds changed too. So county VKT fell by a few
+  percent, an order of magnitude less than cordon crossings. [inference]
+properties:
+  method: before-after
+  effect_value: -2.5
+  effect_unit: percent change in road-traffic CO2 emissions, Stockholm County, estimated from traffic volumes (range 2–3)
+  conditions: |
+    Stockholm, the 2006 congestion-charge trial, against 2005. The values are preliminary,
+    from June 2006, before the trial ended on 31 July. [verified] The final August 2006
+    facts-and-results report and Eliasson et al. 2009 were not read. [verified] How the
+    emissions were estimated from traffic is not given beyond that statement. [verified]
+  study_period: "2006"
+  standing: verified
+links:
+  - target: ../pathway/cordon-charge-trip-reduction.yml
+    relationship: supports
+    claim_tag: verified
+    source: stockholm-trial-expert-group-2006-summary
+  - target: ../travel-measure/screenline-traffic.yml
+    relationship: observes
+  - target: ../travel-measure/vehicle-kilometres-travelled.yml
+    relationship: observes
+  - target: ../jurisdiction/stockholm.yml
+    relationship: observed-in
+  - target: ../../catalog/stockholm-trial-expert-group-2006-summary.md
+    relationship: cites
+  - target: ../../catalog/borjesson-eliasson-hugosson-brundell-freij-2012-stockholm-five-years.md
+    relationship: cites
+  - target: ../../catalog/borjesson-2018-swedish-charges-long-term.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
