@@ -70,8 +70,16 @@ description: |
   So older people answer rain more by staying home than by switching mode, though the age
   contrast is not formally tested. Car availability goes with less sensitivity only through
   the travel style people sort into, and the scenario moves wind with the rain. [inference]
-  Whether the shift differs by sex or income, how rain changes the cost of waiting for transit,
-  and the total effect including changes to trip distance and chaining are [open].
+  Asked in a 2015 Oslo and Stavanger survey, 42% of adults with a car said they always drive
+  when it rains. Among those who are not habitual drivers, sex did not predict saying so (odds
+  ratio 0.63, n.s.), nor willingness to walk in warm steady rain, while living in Stavanger,
+  doubting car pollution and not being a habitual walker did. [verified] Source:
+  [Nordbakke & Olsen 2019](../../catalog/nordbakke-olsen-2019-weather-tolerance-norway.md).
+  So no study read here finds a sex difference in the response to rain, but the only direct
+  test is a stated one on 642 people. [inference]
+  Whether the shift differs by income, any sex difference in observed rain behaviour, how rain
+  changes the cost of waiting for transit, and the total effect including changes to trip
+  distance and chaining are [open].
   It works by raising the perceived cost of out-of-vehicle time, walking and waiting
   exposed, rather than in-vehicle time. [inference] Shelter at the stop does not cover the
   walk to it, which fits the small shelter effect. [inference]
@@ -99,6 +107,8 @@ links:
   - target: ../../catalog/bocker-van-amen-helbich-2017-elderly-travel-weather-rotterdam.md
     relationship: cites
   - target: ../../catalog/faber-et-al-2022-weather-modality-styles.md
+    relationship: cites
+  - target: ../../catalog/nordbakke-olsen-2019-weather-tolerance-norway.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
