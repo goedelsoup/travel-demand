@@ -77,7 +77,7 @@ Sorted by: kind, then alphabetically.
 | [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 8 | 2v / 2i / 1o | — | 59 |
 | [fare-mode-shift.yml](pathway/fare-mode-shift.yml) | pathway | Fare Change and Transit Patronage | 6 | 2v / 1i / 0o | — | 44 |
 | [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 6 | 1v / 3i / 0o | — | 39 |
-| [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 10 | 7v / 4i / 0o | — | 72 |
+| [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 11 | 10v / 6i / 0o | — | 83 |
 | [suppressed-demand.yml](pathway/suppressed-demand.yml) | pathway | Suppressed Demand from Reduced Road Capacity | 8 | 3v / 0i / 0o | — | 42 |
 | [road-capacity-change.yml](policy-instrument/road-capacity-change.yml) | policy-instrument | Road Capacity Change | 6 | 3v / 3i / 1o | — | 37 |
 | [singapore-area-licence-scheme.yml](policy-instrument/singapore-area-licence-scheme.yml) | policy-instrument | Singapore Area Licence Scheme | 6 | 1v / 1i / 1o | — | 27 |
@@ -87,7 +87,7 @@ Sorted by: kind, then alphabetically.
 | [other-non-work-travellers.yml](segment/other-non-work-travellers.yml) | segment | Other Non-Work Travellers | 2 | 2v / 1i / 0o | — | 18 |
 | [logsum-accessibility.yml](travel-measure/logsum-accessibility.yml) | travel-measure | Logsum Accessibility | 6 | 2v / 2i / 0o | — | 31 |
 | [mode-share.yml](travel-measure/mode-share.yml) | travel-measure | Mode Share | 4 | 0v / 1i / 0o | — | 21 |
-| [peak-share.yml](travel-measure/peak-share.yml) | travel-measure | Peak Share | 3 | 1v / 3i / 0o | — | 25 |
+| [peak-share.yml](travel-measure/peak-share.yml) | travel-measure | Peak Share | 4 | 2v / 3i / 1o | — | 32 |
 | [screenline-traffic.yml](travel-measure/screenline-traffic.yml) | travel-measure | Screenline Traffic | 4 | 2v / 2i / 0o | — | 27 |
 | [transit-patronage.yml](travel-measure/transit-patronage.yml) | travel-measure | Transit Patronage | 4 | 1v / 1i / 0o | — | 21 |
 | [vehicle-kilometres-travelled.yml](travel-measure/vehicle-kilometres-travelled.yml) | travel-measure | Vehicle-Kilometres Travelled | 5 | 0v / 2i / 0o | — | 24 |

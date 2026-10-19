@@ -10,6 +10,11 @@ description: |
   so pricing reorders departures rather than spreading them. [inference]
   The peak share's definition varies by study — peak hour, peak period, a fixed clock window —
   which limits comparison. [inference]
+  No change in a peak share is held. The peak-spreading evidence is counts in the shoulder
+  periods and shares within groups of travellers, and the one facility-wide profile, on the
+  Lee County bridges, did not visibly change. [verified] Source:
+  [TCRP Report 95 chapter 14](../../catalog/tcrp-95-ch14-road-value-pricing.md).
+  How far a priced peak's share of daily traffic falls is [open].
 properties:
   measure_kind: traffic-volume
   unit: fraction of daily trips or vehicles
@@ -20,6 +25,8 @@ links:
   - target: ../choice/departure-time-choice.yml
     relationship: aggregates
   - target: ../../catalog/small-2015-bottleneck-model-assessment.md
+    relationship: cites
+  - target: ../../catalog/tcrp-95-ch14-road-value-pricing.md
     relationship: cites
   - target: ../travel-measure.ont.yml
     relationship: instance-of

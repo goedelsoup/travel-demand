@@ -26,22 +26,31 @@ description: |
   So the pathway is real, but its size depends on the step in price at the window's edge and on
   how flexible travellers' hours are. A response within a subgroup should not be read as a
   change in a facility's peak share. [inference]
+  The evidence held is counts by time period and shares within groups, not a peak share of a
+  day's traffic. Singapore's monitoring counted morning entries to the zone and the evening
+  peak, never the whole day. [verified] Source:
+  [Holland & Watson 1978](../../catalog/holland-watson-1978-singapore-area-licence-scheme.md).
+  Among car drivers commuting into the zone, the share of work trips started before 07:30 rose
+  from 27% to 40%. [verified] At Lee County's Midpoint bridge, eligible traffic in the 07:00–09:00
+  non-discount period fell 7%. [verified] Source:
+  [TCRP Report 95 chapter 14](../../catalog/tcrp-95-ch14-road-value-pricing.md).
+  That peak share falls follows from these shifts, but no study held here measures it. [inference]
 properties:
   chain: |
     Peak travel time or a peak charge rises. Travellers whose schedules allow it shift
     departure toward the shoulders until the extra schedule delay matches the saving.
-    [inference] The share of the day's travel in the peak falls, and the shoulders fill.
-    [verified]
+    [inference] The shoulders fill. [verified] The share of the day's travel in the peak falls.
+    [inference]
   direction_of_effect: decreases
   effect:
-    - measure: peak-share
+    - measure: screenline-traffic
       sign: increases
       magnitude: 23
       unit: percent change in cars entering the charged zone in the half hour before the window (the shoulder, not the peak)
       horizon: short-run
       claim_tag: verified
       source: holland-watson-1978-singapore-area-licence-scheme
-    - measure: peak-share
+    - measure: screenline-traffic
       sign: increases
       magnitude: 17.8
       unit: percent change in eligible traffic in the pre-AM discount period, for a 50% shoulder discount; total traffic not visibly changed
@@ -53,6 +62,8 @@ links:
   - target: ../choice/departure-time-choice.yml
     relationship: operates-through
   - target: ../travel-measure/peak-share.yml
+    relationship: changes
+  - target: ../travel-measure/screenline-traffic.yml
     relationship: changes
   - target: ../valuation/small-1982-schedule-delay-early.yml
     relationship: quantified-by
