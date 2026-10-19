@@ -67,6 +67,10 @@ reads  = [
   ".yidam/corpus/generalized-cost/monetary-cost.yml",
   ".yidam/corpus/travel-measure/screenline-traffic.yml",
   ".yidam/corpus/travel-measure/transit-patronage.yml",
+  ".yidam/corpus/pathway/induced-demand.yml",
+  ".yidam/corpus/pathway/suppressed-demand.yml",
+  ".yidam/corpus/policy-instrument/road-capacity-change.yml",
+  ".yidam/corpus/travel-measure/vehicle-kilometres-travelled.yml",
 ]
 writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
 verb   = "compute"
