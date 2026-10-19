@@ -1,0 +1,39 @@
+class: model
+label: Nested Logit
+description: |
+  The nested logit partitions alternatives into nests, such as auto and transit. IIA holds
+  between alternatives in the same nest but not between nests: improving bus draws
+  disproportionately from rail, its nest-mate, and proportionately from auto alone and carpool.
+  [verified] Each nest k has a log-sum coefficient λ_k measuring the independence of unobserved
+  utility within it; 1 − λ_k indicates correlation. [verified] With λ_k = 1 for every nest it
+  reduces to the multinomial logit, so testing that constraint tests whether logit's
+  substitution pattern is adequate. [verified] λ_k in (0, 1] is consistent with utility
+  maximization for all data; above 1 only for some data; below 0 never. [verified] Source:
+  [Train 2009](../../catalog/train-2009-discrete-choice-methods-with-simulation.md), sections
+  4.1–4.3.
+  Each alternative sits in exactly one nest, which is sometimes too strict: carpool shares unobserved
+  traits with auto alone and a fixed schedule with bus and rail. Cross-nested models
+  relax this. [verified] The tree is the analyst's hypothesis about which alternatives share
+  unobserved traits, not something the model discovers. [inference] No estimated λ for any
+  population is held here yet. [open]
+properties:
+  model_family: nested-logit
+  unit_of_analysis: trip
+  formulation: |
+    For i in nest B_k: P(i) = e^(V_i/λ_k) · (Σ_{j∈B_k} e^(V_j/λ_k))^(λ_k − 1) /
+    Σ_ℓ (Σ_{j∈B_ℓ} e^(V_j/λ_ℓ))^λ_ℓ. [verified] Equivalently, P(i) = P(i | B_k) · P(B_k). The
+    lower model is a logit within the nest with coefficients divided by λ_k. The upper model is a
+    logit over nests in W_k + λ_k I_k, where W_k is the utility common to the nest and the
+    inclusive value I_k = ln Σ_{j∈B_k} e^(Y_j/λ_k) carries the expected utility of choosing
+    within it. [verified] Omitting the division by λ_k in the lower model, as some software
+    does, is inconsistent with utility maximization when any coefficient, such as cost, is
+    shared across nests. [verified] Estimated by simultaneous maximum likelihood; sequential
+    bottom-up estimation is consistent but inefficient and understates the upper model's
+    standard errors. [verified]
+links:
+  - target: ../choice/mode-choice.yml
+    relationship: represents
+  - target: ../../catalog/train-2009-discrete-choice-methods-with-simulation.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
