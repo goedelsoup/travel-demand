@@ -31,13 +31,16 @@ Sorted by: kind, then alphabetically.
 | [parking-choice.yml](choice/parking-choice.yml) | choice | Parking Choice | 2 | 0v / 1i / 0o | — | 19 |
 | [route-choice.yml](choice/route-choice.yml) | choice | Route Choice | 2 | 0v / 1i / 0o | — | 21 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
-| [rain.yml](context/rain.yml) | context | Rain | 10 | 9v / 10i / 1o | — | 87 |
+| [rain.yml](context/rain.yml) | context | Rain | 12 | 11v / 11i / 1o | — | 104 |
 | [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [arup-its-accent-2015-uk-values-of-time.yml](finding/arup-its-accent-2015-uk-values-of-time.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices) | 6 | 4v / 0i / 0o | 2v / 1i / 0o | 40 |
+| [bocker-2017-rain-elderly-trip-frequency.yml](finding/bocker-2017-rain-elderly-trip-frequency.yml) | finding | Böcker, van Amen & Helbich 2017 — daily rain cuts trip-making by people over 65 in Greater Rotterdam, but not their mode choice | 4 | 5v / 2i / 0o | — | 39 |
+| [bocker-2017-rain-non-elderly-cycling.yml](finding/bocker-2017-rain-non-elderly-cycling.yml) | finding | Böcker, van Amen & Helbich 2017 — daily rain lowers cycling against car for people under 65 in Greater Rotterdam | 5 | 2v / 2i / 0o | — | 35 |
 | [bocker-2019-rain-mode-choice.yml](finding/bocker-2019-rain-mode-choice.yml) | finding | Böcker et al. 2019 — rain cuts cycling against car only where cycling is common | 8 | 6v / 3i / 0o | — | 50 |
 | [cairns-2002-disappearing-traffic.yml](finding/cairns-2002-disappearing-traffic.yml) | finding | Cairns, Atkins & Goodwin 2002 — a median 11% of traffic disappears when roadspace is cut | 5 | 4v / 0i / 0o | 1v / 0i / 0o | 31 |
 | [duranton-turner-2011-fundamental-law.yml](finding/duranton-turner-2011-fundamental-law.yml) | finding | Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km | 6 | 7v / 0i / 0o | 2v / 0i / 0o | 38 |
 | [eliasson-stockholm-trial.yml](finding/eliasson-stockholm-trial.yml) | finding | Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held | 7 | 8v / 2i / 0o | 1v / 0i / 0o | 47 |
+| [faber-2022-rain-sensitivity-by-modality-style.yml](finding/faber-2022-rain-sensitivity-by-modality-style.yml) | finding | Faber et al. 2022 — multimodal Dutch travellers abandon the bicycle in bad weather far more than car-and-bike or car-mostly travellers | 5 | 4v / 1i / 0o | — | 42 |
 | [galich-nieland-2023-rain-mode-choice-by-area.yml](finding/galich-nieland-2023-rain-mode-choice-by-area.yml) | finding | Galich & Nieland 2023 — rain's effect on cycling in Germany varies by spatial area, with no clear order | 5 | 6v / 2i / 0o | — | 45 |
 | [garcia-lopez-pasidis-viladecans-marsal-2020-european-fundamental-law.yml](finding/garcia-lopez-pasidis-viladecans-marsal-2020-european-fundamental-law.yml) | finding | Garcia-López, Pasidis & Viladecans-Marsal 2020 — European highway VKT rises with lane-km at about the US rate | 6 | 9v / 2i / 0o | 1v / 1i / 0o | 48 |
 | [heinen-2011-rain-day-to-day-cycle-commuting.yml](finding/heinen-2011-rain-day-to-day-cycle-commuting.yml) | finding | Heinen, Maat & van Wee 2011 — daily rain lowers part-time commuters' cycling, with no detectable difference between segments | 5 | 6v / 2i / 0o | — | 43 |
@@ -70,6 +73,7 @@ Sorted by: kind, then alphabetically.
 | [chicago.yml](jurisdiction/chicago.yml) | jurisdiction | Chicago | 3 | 1v / 0i / 0o | — | 17 |
 | [europe.yml](jurisdiction/europe.yml) | jurisdiction | Europe | 2 | 1v / 1i / 0o | — | 15 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 2 | 1v / 0i / 0o | — | 15 |
+| [greater-rotterdam.yml](jurisdiction/greater-rotterdam.yml) | jurisdiction | Greater Rotterdam | 3 | 1v / 0i / 0o | — | 17 |
 | [london.yml](jurisdiction/london.yml) | jurisdiction | London | 3 | 2v / 0i / 0o | — | 17 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 1v / 0i / 0o | — | 14 |
 | [norway.yml](jurisdiction/norway.yml) | jurisdiction | Norway | 2 | 1v / 0i / 0o | — | 14 |

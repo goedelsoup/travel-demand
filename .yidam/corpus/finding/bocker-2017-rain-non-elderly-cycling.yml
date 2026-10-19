@@ -1,0 +1,35 @@
+class: finding
+label: Böcker, van Amen & Helbich 2017 — daily rain lowers cycling against car for people under 65 in Greater Rotterdam
+description: |
+  Among 798 Greater Rotterdam residents under 65 in 2012–13, each millimetre of daily
+  precipitation lowered the choice of bicycle against car (multinomial logit −0.042, z −2.47,
+  p<0.05). It had no significant effect on their walking (−0.017) or public transport (+0.013),
+  and none on any mode for people 65 or over (bicycle −0.033). [verified] Source:
+  [Böcker, van Amen & Helbich 2017](../../catalog/bocker-van-amen-helbich-2017-elderly-travel-weather-rotterdam.md),
+  Table 3.
+  A 10 mm day lowers the odds of cycling against driving by about a third for the
+  under-65s. [inference] So in rain the younger switch mode while the older stay home.
+  [inference]
+properties:
+  method: panel
+  effect_value: -0.042
+  effect_unit: multinomial logit coefficient on bicycle against car per mm of daily precipitation, people under 65
+  study_period: "2012"
+  conditions: |
+    798 residents of Greater Rotterdam under 65, 11,000 trips over six diary days each across
+    summer, autumn and winter, August 2012 to February 2013. Non-elderly mode shares: car 49%,
+    bicycle 21%, walking 20%, public transport 10%. Daily weather from one KNMI station.
+    Controls include car ownership, income, sex and the built environment; weather is not
+    interacted with them. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../travel-measure/mode-share.yml
+    relationship: observes
+  - target: ../jurisdiction/greater-rotterdam.yml
+    relationship: observed-in
+  - target: ../../catalog/bocker-van-amen-helbich-2017-elderly-travel-weather-rotterdam.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
