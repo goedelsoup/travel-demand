@@ -32,6 +32,7 @@ Sorted by: kind, then alphabetically.
 | [route-choice.yml](choice/route-choice.yml) | choice | ? Where route-choice evidence is held — here or in traffic-design | 2 | 0v / 2i / 1o | — | 19 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
 | [rain.yml](context/rain.yml) | context | Rain | 3 | 0v / 2i / 1o | — | 17 |
+| [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [cairns-2002-disappearing-traffic.yml](finding/cairns-2002-disappearing-traffic.yml) | finding | Cairns, Atkins & Goodwin 2002 — a median 11% of traffic disappears when roadspace is cut | 5 | 4v / 0i / 0o | 1v / 0i / 0o | 31 |
 | [duranton-turner-2011-fundamental-law.yml](finding/duranton-turner-2011-fundamental-law.yml) | finding | Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km | 6 | 7v / 0i / 0o | 2v / 0i / 0o | 38 |
 | [eliasson-stockholm-trial.yml](finding/eliasson-stockholm-trial.yml) | finding | Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held | 7 | 8v / 2i / 0o | 1v / 0i / 0o | 47 |
@@ -48,7 +49,7 @@ Sorted by: kind, then alphabetically.
 | [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
 | [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 5 | 5v / 1i / 1o | — | 39 |
 | [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 6 | 7v / 2i / 1o | — | 40 |
-| [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 4 | 5v / 4i / 1o | — | 37 |
+| [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 5 | 6v / 5i / 1o | — | 43 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 1v / 0i / 0o | — | 14 |
 | [singapore.yml](jurisdiction/singapore.yml) | jurisdiction | Singapore | 2 | 1v / 1i / 0o | — | 16 |
 | [stockholm.yml](jurisdiction/stockholm.yml) | jurisdiction | Stockholm | 2 | 0v / 2i / 0o | — | 14 |
@@ -91,7 +92,7 @@ Sorted by: kind, then alphabetically.
 | [small-winston-yan-value-of-reliability.yml](valuation/small-winston-yan-value-of-reliability.yml) | valuation | SR-91 Commuter Value of Reliability | 9 | 3v / 3i / 1o | — | 41 |
 | [small-winston-yan-value-of-time.yml](valuation/small-winston-yan-value-of-time.yml) | valuation | SR-91 Commuter Value of Time | 7 | 3v / 1i / 1o | — | 33 |
 | [tag-business-value-of-time.yml](valuation/tag-business-value-of-time.yml) | valuation | TAG Employers' Business Value of Time (UK, 2023) | 6 | 4v / 0i / 0o | — | 35 |
-| [tag-car-reliability-ratio.yml](valuation/tag-car-reliability-ratio.yml) | valuation | UK Appraisal Reliability Ratio for Car (TAG) | 5 | 4v / 1i / 0o | — | 32 |
+| [tag-car-reliability-ratio.yml](valuation/tag-car-reliability-ratio.yml) | valuation | UK Appraisal Reliability Ratio for Car (TAG) | 6 | 6v / 2i / 0o | — | 42 |
 | [tag-commuting-value-of-time.yml](valuation/tag-commuting-value-of-time.yml) | valuation | TAG Commuting Value of Time (UK, 2023) | 6 | 4v / 0i / 0o | — | 32 |
 | [tag-other-non-work-value-of-time.yml](valuation/tag-other-non-work-value-of-time.yml) | valuation | TAG Other Non-Work Value of Time (UK, 2023) | 6 | 2v / 1i / 0o | — | 30 |
 | [tag-public-transport-reliability-ratio.yml](valuation/tag-public-transport-reliability-ratio.yml) | valuation | UK Appraisal Reliability Ratio for Public Transport (TAG) | 4 | 2v / 1i / 0o | — | 29 |

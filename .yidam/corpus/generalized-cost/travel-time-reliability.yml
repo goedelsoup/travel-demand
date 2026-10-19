@@ -10,6 +10,10 @@ description: |
   recommends 0.6–0.9; UK appraisal uses 0.4 for car. [verified] Sources:
   [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5,
   p. 10, and p. 19; TAG Unit A1.3 para 6.3.4.
+  The UK's 0.4 depends on which value of time it is set against: its source study finds 0.33–0.42
+  against the value of time from its reliability experiment and 0.43–0.77 against the headline
+  value, and calls the choice "not a strongly-based recommendation". [verified] Source:
+  [Arup, ITS Leeds and Accent 2015](../../catalog/arup-its-accent-2015-vtts-phase-2-report.md) pp. 222–223. A ratio is only as comparable as its denominator. [inference]
   If departure times can vary continuously, the ratio follows from the schedule-delay
   penalties: RR = (β/α)·ln(1 + γ/β). [verified] Source: Wardman et al. 2026, p. 10, after Bates
   et al. 2001. The worldwide schedule-delay means give 1.15; Small's 1982 ratios give about
@@ -32,6 +36,8 @@ links:
   - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
     relationship: cites
   - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
+    relationship: cites
+  - target: ../../catalog/arup-its-accent-2015-vtts-phase-2-report.md
     relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of

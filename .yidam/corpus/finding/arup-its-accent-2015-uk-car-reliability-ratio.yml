@@ -1,0 +1,32 @@
+class: finding
+label: Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time
+description: |
+  The 2015 UK national value of time study estimates car reliability ratios of 0.33
+  (commuting), 0.42 (business) and 0.35 (other non-work), each against the value of time from
+  the same reliability experiment. [verified] That experiment's values of time are 1.31 to 2.17
+  times the headline ones; against the headline values the ratios would be 0.43, 0.64 and 0.77.
+  [verified] The authors call the lower set "low by 'received wisdom'", choose it for internal
+  consistency, and say it "is not a strongly-based recommendation". [verified] Source:
+  [Arup, ITS Leeds and Accent 2015](../../catalog/arup-its-accent-2015-vtts-phase-2-report.md)
+  pp. 222–223, 245; Table 7.29, p. 246.
+  TAG's 0.4 is a rounding of the lower set. [inference]
+properties:
+  method: stated-preference
+  effect_value: 0.33
+  effect_unit: car reliability ratio, commuting, against the reliability experiment's own value of time
+  conditions: |
+    UK, stated preference, car users. Reliability shown as mean and standard deviation of five
+    trips; unpredictable variation only. Multiplicative model: value of time £7.45/h, value of
+    standard deviation £2.49/h (Table 4.7, p. 108). The previous UK value was 0.8. [verified]
+  standing: verified
+links:
+  - target: ../valuation/tag-car-reliability-ratio.yml
+    relationship: supports
+    claim_tag: verified
+    source: arup-its-accent-2015-vtts-phase-2-report
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: observed-in
+  - target: ../../catalog/arup-its-accent-2015-vtts-phase-2-report.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
