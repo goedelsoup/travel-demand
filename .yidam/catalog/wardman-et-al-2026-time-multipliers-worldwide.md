@@ -72,7 +72,8 @@ The whole paper (PDF 895,645 bytes, sha256 d053b94a…a8f).
 ## What it does not establish
 
 Which data type to prefer: the authors leave the RP-or-SP choice open. No post-Covid effect, for
-lack of data. No interchange penalties or crowding.
+lack of data. No interchange penalties or crowding. No weather, shelter or stop-amenity
+variable is collected (section 3, Table 6), so the multipliers say nothing about waiting in rain.
 
 ## What else it holds, unread
 

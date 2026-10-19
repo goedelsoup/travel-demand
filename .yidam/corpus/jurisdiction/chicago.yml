@@ -1,0 +1,17 @@
+class: jurisdiction
+label: Chicago
+description: |
+  Chicago, whose Chicago Transit Authority, the second-largest US public transport system,
+  runs bus and rail in the city and 40 surrounding suburbs. Its rail stations include
+  underground subway stations and above-ground stations with varying canopy cover. [verified]
+  Source: [Miao, Welch & Sriraj 2016](../../catalog/miao-welch-sriraj-2016-extreme-weather-ridership-canopy.md).
+properties:
+  level: municipal
+  currency: USD
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: part-of
+  - target: ../../catalog/miao-welch-sriraj-2016-extreme-weather-ridership-canopy.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

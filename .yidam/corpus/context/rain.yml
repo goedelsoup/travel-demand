@@ -34,10 +34,21 @@ description: |
   So rain deters discretionary transit trips, not routine ones. The study measures ridership,
   not waiting. Its contrast between a sheltered busway stop and on-road stops rests on two
   shopping centres and is not tested. [inference]
+  The shelter contrast has been tested directly in a draft report. At Chicago rail stations in
+  2012, a heavy-rain day lowered ridership at above-ground stations by 1.4% on weekdays and 4%
+  on weekends. Underground stations lost about 2 points less, and platform canopy coverage
+  moderated nothing. At about 7,300 Utah bus stops from 2010 to 2015, a shelter offset 0.0012
+  of a weekday heavy-rain loss of 0.0057 (p<0.1), and none of the weekend loss. [verified]
+  Source: [Miao, Welch & Sriraj 2016](../../catalog/miao-welch-sriraj-2016-extreme-weather-ridership-canopy.md).
+  So enclosing the whole wait removes the weekday rain loss and about 60% of the weekend one,
+  while partial cover removes little of it. [inference] Neither study measures waiting, and both identify only how the rain effect
+  differs between stop types. That difference also carries whatever else separates subway
+  from elevated stations, or sheltered from unsheltered stops. [inference]
   The shift by age, sex, income or car availability, how rain changes the cost of waiting for
   transit, and the total effect including changes to trip distance and chaining are [open].
   It works by raising the perceived cost of out-of-vehicle time, walking and waiting
-  exposed, rather than in-vehicle time. [inference]
+  exposed, rather than in-vehicle time. [inference] Shelter at the stop does not cover the
+  walk to it, which fits the small shelter effect. [inference]
 properties:
   context_kind: weather
 links:
@@ -52,6 +63,8 @@ links:
   - target: ../../catalog/heinen-maat-van-wee-2011-day-to-day-bicycle-commuting.md
     relationship: cites
   - target: ../../catalog/tao-corcoran-rowe-hickman-2018-weather-bus-ridership.md
+    relationship: cites
+  - target: ../../catalog/miao-welch-sriraj-2016-extreme-weather-ridership-canopy.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
