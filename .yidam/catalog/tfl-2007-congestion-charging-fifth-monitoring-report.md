@@ -24,7 +24,8 @@ peer-reviewed.
 ## What was read
 
 The PDF retrieved 2026-10-19 from content.tfl.gov.uk (2,364,213 bytes, sha256
-c2d34fa9…888e). Read: the summary (pp. 1–5 of the text), section 2 on central-zone traffic
+c2d34fa9…888e). Read: the summary (pp. 1–5 of the text), the description of the scheme in
+section 1 (pp. 9–10), section 2 on central-zone traffic
 (pp. 17–34), section 4.11 on air quality (p. 67), the start of section 7.6 (pp. 127–128), and
 the vehicle-km part of section 9.9 (pp. 159–160). The rest was not read: congestion (section
 3), public transport and accidents (most of 4), business (5), operation and revenues (6), most
@@ -32,6 +33,10 @@ of the retrospective (7), and most of the western-extension chapters.
 
 ## What it establishes
 
+- **The scheme** (section 1, pp. 9–10). A daily charge, £5 until July 2005 and £8 after, for
+  driving on public roads in the zone 07.00–18.30 on weekdays. The zone covers 22 km², and the
+  Inner Ring Road around it is uncharged. Taxis, licensed private hire vehicles, motorcycles,
+  pedal cycles and buses are exempt. Residents get a 90% discount.
 - **Vehicle-km inside the zone** (section 2.7, Tables 2.3 and 2.4, pp. 25–26). The figure is
   vehicle-km driven within the zone in charging hours, on an annualised weekday, estimated from
   counts at sites across the zone. Vehicles with four or more wheels drove 1.44 million km a
