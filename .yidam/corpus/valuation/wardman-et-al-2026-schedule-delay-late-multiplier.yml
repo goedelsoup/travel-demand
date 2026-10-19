@@ -1,0 +1,29 @@
+class: valuation
+label: Late-Arrival Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026)
+description: |
+  Across 42 estimates from 22 studies, a minute of arriving later than preferred is valued at
+  2.23 times a minute in the vehicle on average (95% CI 1.94–2.52; median 2.20), where the model
+  has no separate reliability term. [verified] Where a reliability ratio is estimated alongside,
+  the mean is 2.00, on 21 values from 5 studies. [verified] Source:
+  [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5,
+  p. 10. It is 31.2% above the 2013 European mean of 1.70, the only reliability multiplier to
+  differ significantly between the two (t = 2.9). [verified]
+properties:
+  valuation_kind: schedule-delay-late
+  value: 2.23
+  value_unit: ratio to the in-vehicle value of time
+  range: |
+    95% CI of the mean 1.94–2.52. 2.00 (1.50–2.50) when estimated with a reliability ratio. The
+    2013 European mean was 1.70 (s.e. 0.11), and 1.69 for commuting. [verified]
+  standing: verified
+links:
+  - target: ../generalized-cost/schedule-delay.yml
+    relationship: prices
+  - target: ../finding/wardman-et-al-2026-worldwide-time-multipliers.yml
+    relationship: estimated-in
+  - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
+    relationship: cites
+  - target: ../../catalog/wardman-2013-value-of-time-multipliers-europe.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of
