@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 82a39da9ed07b1e60c60cba9ce3351615b0a2faf7d0f0bb554e1e7c32b7eb147
+input_state: f1e8ed3af121c7fb28cba05f65d80225683b2a4ccced244742a066a6905463e7
 input:
-  commit: 75a0de2573915c6cb9b2f110f62e546e3142a22b
+  commit: e7787d54da72c91c6fc5140c758819adddb380eb
   manifest_sha256: 00104cffb2a102fa4cff5c37ffc55f376c889163bab1d0ca1d8ba06af45b61c6
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -68,7 +68,7 @@ input:
   - path: .yidam/corpus/parameter/mcfadden-1974-car-bus-logit-family-income.yml
     sha256: 4b1e5aa44aabc530061cb1de1f188d7ffa8af4674f1c6dc69c86b77de7ff5c56
   - path: .yidam/corpus/pathway/cordon-charge-trip-reduction.yml
-    sha256: efe73851fbb8383bcb55237bc162974b011fc555a65d40a224b835c983ea7715
+    sha256: a8ebe78bf9bb10e0605dd029979d03b2b8fa85a662e5ab0292cf91f52794acf0
   - path: .yidam/corpus/pathway/fare-mode-shift.yml
     sha256: 95e67dee9a58569abe9d1016f51578a45c4c4dfb95b96303239974e1d753acd2
   - path: .yidam/corpus/pathway/induced-demand.yml
@@ -85,12 +85,12 @@ input:
     sha256: 784712b0662bb606e42ec3afcf6a62c2d3b01f3a069a3771cede38abf6b59248
   - path: .yidam/corpus/travel-measure/vehicle-kilometres-travelled.yml
     sha256: bcfd95e94c120cb84ff8fecc685c7749f57b439d8f0463b3c8da4fa10cc4d512
-  resolved_graph_sha256: 8658725cf556751e8fc0afbc5674c3a1371a6aa514aa934d8379fd93a5fb04e1
+  resolved_graph_sha256: 2632008b468b6084febe1891a2c780e9f04531490c55dbec82a076fde49b4f48
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 8c8724db8079fd483629f5ae0e79cbff3e0f51340fd7ba91e41a56ce2248ba2e
+  sha256: 0b1d6e3ee20cbde2295a0ef81cc6b5594ea36cdbd69d4124bb6cf76630661295
 - path: .yidam/computed/engine-pack.json
-  sha256: b87535b176e785dc3598c5aaa1a00e765a9cbabc8548a97c5a4a013b9497baee
+  sha256: 748138318c27c33438fd693b85cd275a22336064c547cb72b865754c75f5fd3b

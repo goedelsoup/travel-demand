@@ -1,0 +1,17 @@
+class: jurisdiction
+label: London
+description: |
+  Greater London, where a congestion charge has applied to a central zone in weekday daytime
+  hours since February 2003. [verified] The zone carries under 2% of London's vehicle-km.
+  [verified] Source:
+  [TfL 2007](../../catalog/tfl-2007-congestion-charging-fifth-monitoring-report.md).
+properties:
+  level: municipal
+  currency: GBP
+links:
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: part-of
+  - target: ../../catalog/tfl-2007-congestion-charging-fifth-monitoring-report.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

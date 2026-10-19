@@ -1,0 +1,44 @@
+class: finding
+label: London congestion charge — vehicle-km inside the zone fell about as much as entries, with little spill onto the boundary road
+description: |
+  In the first year of the central London congestion charge, vehicle-km driven inside the zone
+  in charging hours fell 15% for vehicles with four or more wheels. Vehicles entering the zone
+  fell 18%. By 2006 the falls were 19% and 21% against 2002. [verified] Cars and minicabs
+  fell about a third, while taxis and buses rose about a fifth. [verified] On the Inner Ring
+  Road, which bounds the zone, vehicle-km of vehicles with four or more wheels rose 1% in 2003
+  and were back at the 2002 level by 2006. [verified] Just outside, inbound traffic at a cordon
+  fell 5%, and 29 local roads around the zone were 3–5% lower. TfL attributes these to a
+  background decline in traffic and not specifically to the charge. [verified] Source:
+  [TfL 2007](../../catalog/tfl-2007-congestion-charging-fifth-monitoring-report.md).
+  Adding the zone and its boundary road together, vehicle-km fell about 10% in 2003, from
+  2.05 to 1.85 million a day. [inference] The zone carries under 2% of London's vehicle-km.
+  [verified] So a 15% fall inside it is well under half a percent of London's traffic, before
+  any change outside the zone. [inference]
+properties:
+  method: before-after
+  effect_value: -15.0
+  effect_unit: percent change in weekday vehicle-km driven inside the charging zone in charging hours, vehicles with four or more wheels, 2003 against 2002
+  conditions: |
+    Central London, the original charging zone of 22 km², bounded by the uncharged Inner Ring Road, charged at £5 a day from
+    February 2003 and £8 from July 2005, on weekdays 07.00–18.30. [verified] The zone's
+    vehicle-km are estimated from counts at sites across it, annualised from Spring and Autumn
+    surveys. TfL calls them central estimates subject to significant sampling error. [verified]
+    The headline is 2003 against 2002; the series runs to 2006, and changes after 2003 are not
+    adjusted for the background decline in traffic. [verified]
+  study_period: "2003"
+  standing: verified
+links:
+  - target: ../pathway/cordon-charge-trip-reduction.yml
+    relationship: supports
+    claim_tag: verified
+    source: tfl-2007-congestion-charging-fifth-monitoring-report
+  - target: ../travel-measure/vehicle-kilometres-travelled.yml
+    relationship: observes
+  - target: ../travel-measure/screenline-traffic.yml
+    relationship: observes
+  - target: ../jurisdiction/london.yml
+    relationship: observed-in
+  - target: ../../catalog/tfl-2007-congestion-charging-fifth-monitoring-report.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
