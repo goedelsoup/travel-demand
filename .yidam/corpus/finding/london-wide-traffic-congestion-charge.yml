@@ -1,0 +1,45 @@
+class: finding
+label: Greater London's vehicle-km were level in the congestion charge's first year, while central London's fell 9%
+description: |
+  TfL's London road-traffic series, reworked from DfT counts, covers all hours and every day.
+  On it, Greater London's traffic was 32.5 billion vehicle-km in both 2002 and 2003, index
+  100.0 in both years. [verified] Over the same year, central London fell from 98.2 to 89.2
+  (2000 = 100), Inner London from 99.0 to 98.3 and Outer London rose from 100.5 to 101.3. Great
+  Britain rose from 104.2 to 105.0. [verified] From 2000 to 2007, London's traffic fell 2% and
+  Great Britain's rose 10%. TfL says the falls in central and Inner London were in part due to
+  congestion charging, but gives no London-wide estimate of the charge's effect. [verified]
+  Source: [TfL 2009](../../catalog/tfl-2009-travel-in-london-report-1.md).
+  Central London is about 4% of London's vehicle-km, so its 9% fall is about 0.4% of the
+  total. That is smaller than the year-to-year movement of the other areas, and the London
+  total did not move. [inference] So the charge's effect on London-wide traffic is too small to
+  see in measured vehicle-km. This agrees with the bound from the zone's under-2% share of
+  London's traffic. [inference] Source for the bound:
+  [TfL 2007](../../catalog/tfl-2007-congestion-charging-fifth-monitoring-report.md).
+properties:
+  method: before-after
+  effect_value: 0.0
+  effect_unit: percent change in Greater London's annual motor-vehicle-km, all hours and days, 2003 against 2002 (TfL index 100.0 both years)
+  conditions: |
+    Greater London, 2002 against 2003, the year the central London congestion charge began on
+    17 February. [verified] The series is TfL's estimate from DfT's counts: minor roads follow
+    the trend in raw 12-hour counts, and major roads follow London's automatic counters.
+    Vehicle-km are printed to 0.1 billion. [verified] It is a before-after comparison with no
+    control, during a background decline in central and Inner London traffic. [verified] The
+    boundary of "central London" in the series was not found in the sections read. [verified]
+  study_period: "2003"
+  standing: verified
+links:
+  - target: ../pathway/cordon-charge-trip-reduction.yml
+    relationship: supports
+    claim_tag: verified
+    source: tfl-2009-travel-in-london-report-1
+  - target: ../travel-measure/vehicle-kilometres-travelled.yml
+    relationship: observes
+  - target: ../jurisdiction/london.yml
+    relationship: observed-in
+  - target: ../../catalog/tfl-2009-travel-in-london-report-1.md
+    relationship: cites
+  - target: ../../catalog/tfl-2007-congestion-charging-fifth-monitoring-report.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

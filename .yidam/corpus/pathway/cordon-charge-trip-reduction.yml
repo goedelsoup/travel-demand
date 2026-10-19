@@ -20,8 +20,13 @@ description: |
   [TfL 2007](../../catalog/tfl-2007-congestion-charging-fifth-monitoring-report.md).
   So inside a charged area, VKT falls by nearly as much as the crossings, and the bypass road
   absorbs little of it. [inference] The zone carries under 2% of London's vehicle-km [verified],
-  so the effect on London's total is a fraction of a percent. [inference] A measured
-  region-wide VKT change, for Stockholm County or Greater London, is [open]
+  so the effect on London's total is a fraction of a percent. [inference]
+  London's measured total bears that out. Greater London's vehicle-km were the same in 2003 as
+  in 2002, while central London's fell 9% over the whole week. [verified] Source:
+  [TfL 2009](../../catalog/tfl-2009-travel-in-london-report-1.md).
+  So a central cordon charge leaves region-wide VKT too little changed to see in measured
+  totals. [inference] A region-wide effect net of the background trend, and a measured county
+  vehicle-km series for Stockholm, are [open]
   Part of the reduction operates through mode choice: commute trips leaving the car mostly
   moved to transit, while discretionary trips almost never did. [verified]
   Source: [Eliasson 2007](../../catalog/eliasson-2007-stockholm-effects-summary.md).
@@ -90,6 +95,8 @@ links:
   - target: ../../catalog/borjesson-2018-swedish-charges-long-term.md
     relationship: cites
   - target: ../../catalog/tfl-2007-congestion-charging-fifth-monitoring-report.md
+    relationship: cites
+  - target: ../../catalog/tfl-2009-travel-in-london-report-1.md
     relationship: cites
   - target: ../pathway.ont.yml
     relationship: instance-of
