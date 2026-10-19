@@ -1,6 +1,6 @@
 ---
 name: Koppelman and Bhat 2006 — A Self Instructing Course in Mode Choice Modeling, Multinomial and Nested Logit Models
-description: "A course written for the US Federal Transit Administration that estimates multinomial and nested logit mode choice models on 5,029 San Francisco Bay Area home-to-work trips from MTC's 1990 household travel survey. Of fifteen nesting structures for work trips, Model 26W is the simplest acceptable one: a motorized nest (logsum parameter 0.725) containing a shared-ride nest (0.242), rejecting the MNL at the 0.028 level. A private-automobile nest repeatedly estimates above one (1.46–1.48) and is rejected as inconsistent with utility maximization. Sections 8.2.1, 8.4 and 9.1–9.2, 9.4 read."
+description: "A course written for the US Federal Transit Administration that estimates multinomial and nested logit mode choice models on 5,029 San Francisco Bay Area home-to-work trips from MTC's 1990 household travel survey. Of fifteen nesting structures for work trips, Model 26W is the simplest acceptable one: a motorized nest (logsum parameter 0.725) containing a shared-ride nest (0.242), rejecting the MNL at the 0.028 level. A private-automobile nest repeatedly estimates above one (1.46–1.48) and is rejected as inconsistent with utility maximization. For 3,157 shop/other trips, all four single nests are feasible, private automobile among them at 0.231, and the authors name no single preferred structure. Sections 7.1, 8.2.1, 8.4 and 9.1–9.4 read."
 type: report
 obtained: true
 retrieved: 2026-10-19
@@ -24,9 +24,10 @@ Transportation, Federal Transit Administration. Dated January 31, 2006 and modif
 ## What was read
 
 From the PDF retrieved 2026-10-19 (1,299,713 bytes, sha256 e735d59e…cd5e): the work-trip data
-description (section 5.6, p. 72), the interpretation of the logsum parameter (section 8.2.1, p.
+description (section 5.6, p. 72), the shop/other data description (section 7.1, pp. 139–140), the interpretation of the logsum parameter (section 8.2.1, p.
 163), statistical testing of nesting structures (section 8.4, pp. 172–173), the nested models for
-work trips (sections 9.1–9.2 and Tables 9-1 to 9-5, pp. 175–192), practical issues (section 9.4,
+work trips (sections 9.1–9.2 and Tables 9-1 to 9-5, pp. 175–192), the nested models for
+shop/other trips (section 9.3 and Tables 9-6 to 9-9, pp. 192–199), practical issues (section 9.4,
 pp. 199–200) and the opening of chapter 10 on multiple optima (p. 201). Page numbers are the
 course's own.
 
@@ -67,6 +68,30 @@ course's own.
 - **Elasticities** (Figure 9.6, pp. 190–192). Against the MNL, 26W gives smaller direct and
   cross elasticities for alternatives outside the nests and larger ones inside, largest in the
   lowest nest. The MNL gives "some type of averaged elasticities".
+- **The shop/other data** (section 7.1, pp. 139–140). 3,157 home-based shop/other trips from the
+  same survey, with eight alternatives defined over the round trip: drive alone, shared ride 2,
+  shared ride 3+, shared ride 2+ out or back with drive alone the other way, shared ride 2 one
+  way and 3+ the other, transit, bike and walk. Drive alone takes 38.6% and transit 1.2%. The
+  shared-ride nest holds all four shared-ride alternatives (footnote 46, p. 175).
+- **The shop/other search** (section 9.3, Tables 9-6 to 9-9, pp. 192–199). Base MNL Model 14
+  S/O, log-likelihood −4457.235.
+  - Single nests (Table 9-6): motorized 0.501 (t = −3.4 against one), private automobile 0.231
+    (−7.1), shared ride 0.308 (−6.3) and non-motorized 0.720 (−1.8). All four are feasible;
+    the first three reject the MNL (significance 0.005, 0.000, 0.000) and non-motorized does not
+    (0.189).
+  - Parallel pairs with non-motorized (Table 9-7, Models 19–21 S/O) are feasible but do not
+    reject the single nests they extend (significance 0.158–0.224). Model 20 S/O needed "a
+    variety of different initial parameters" to converge.
+  - Hierarchical pairs (Table 9-8): motorized over private automobile (22 S/O) gives a motorized
+    θ of 0.791 not significantly different from one. Motorized over shared ride (23 S/O: 0.563
+    and 0.197) and private automobile over shared ride (24 S/O: 0.331 and 0.169) are called
+    "excellent".
+  - Complex (Table 9-9): Model 25 S/O nests shared ride (0.152) in private automobile (0.304) in
+    motorized (0.755, t = −0.9); Model 26 S/O adds non-motorized (0.715) with the others nearly
+    unchanged. Neither rejects the best two-nest models at a high level of confidence, and 26 S/O
+    does not reject 25 S/O (significance 0.175). They "may still be preferred for their
+    potentially more realistic representation", and the motorized θ "can be retained given the
+    reasonableness of its value". No single shop/other model is named as preferred.
 - **Judgment and multiple optima** (section 9.4, p. 199; p. 201). Infeasible nest parameters are
   common. Whether to drop a structure or constrain its parameter "requires careful judgment
   ... and open reporting". Unlike the MNL, a nested logit's likelihood can have several optima,
@@ -74,16 +99,17 @@ course's own.
 
 ## What it does not establish
 
-Nest parameters for any population but 1990 Bay Area commuters, or for any purpose but the
-work trip read here. Which of the four candidate work models is right: the authors leave that to
-judgment. A standard error for any θ. The course prints t-statistics against one or against the
+Nest parameters for any population but 1990 Bay Area residents, or for any purpose but the work
+and shop/other trips read here. Which of the four candidate work models is right, or which
+shop/other model is: the authors leave both to judgment. Whether the shop/other private-automobile
+nest reflects behaviour or the way its alternatives are defined, since four of its five members
+share a car for at least one leg. A standard error for any θ. The course prints t-statistics against one or against the
 parent θ; a standard error derived from them would be a number the source does not state.
 
 ## What else it holds, unread
 
 The MNL theory and specification chapters (1–7), including the work model refinement to Model
-17W and the shop/other models; section 9.3, the shop/other nested models, where all four single
-nests are valid; the rest of chapter 10, on multiple optima; and the appendices.
+17W and the shop/other MNL refinement to Model 14 S/O beyond section 7.1; the rest of chapter 10, on multiple optima; and the appendices.
 
 ## Defects
 
@@ -92,6 +118,14 @@ nests are valid; the rest of chapter 10, on multiple optima; and the appendices.
   and 26W is M-S.
 - p. 187: "Model 28W is slightly better than Model 26W but enough to statistically reject it"
   drops a "not". Table 9-4 shows χ² = 1.32, significance 0.251: 28W does not reject 26W.
+- Section 9.3 (p. 192) says the four single shop/other nests are "depicted in Figure 9.4"; Figure
+  9.4 (p. 185) is the complex work-trip structures.
+- Several shop/other nest t-statistics are positive although the estimate lies below the null
+  that section 8.4 says is tested: 0.226 (8.1) and 0.703 (1.9) in Model 20 S/O, 0.207 (9.3) in
+  Model 22 S/O. What those three test is not stated.
+- pp. 195–196 say Models 23 S/O and 24 S/O "strongly reject" the single-nest models. Table 9-8
+  gives 24 S/O against its upper nest alone (Model 16 S/O) χ² = 3.60, significance 0.058.
+- Table 9-9 labels income in "1000 1989 dollars"; every other table says 1990.
 - Each page's header carries the January 31, 2006 date, although the title page says the course
   was modified on June 30, 2006.
 
