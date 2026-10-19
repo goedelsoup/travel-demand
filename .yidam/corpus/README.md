@@ -31,7 +31,7 @@ Sorted by: kind, then alphabetically.
 | [parking-choice.yml](choice/parking-choice.yml) | choice | Parking Choice | 2 | 0v / 1i / 0o | — | 19 |
 | [route-choice.yml](choice/route-choice.yml) | choice | Route Choice | 2 | 0v / 1i / 0o | — | 21 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
-| [rain.yml](context/rain.yml) | context | Rain | 13 | 12v / 12i / 1o | — | 114 |
+| [rain.yml](context/rain.yml) | context | Rain | 14 | 13v / 13i / 1o | — | 121 |
 | [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [arup-its-accent-2015-uk-values-of-time.yml](finding/arup-its-accent-2015-uk-values-of-time.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices) | 6 | 4v / 0i / 0o | 2v / 1i / 0o | 40 |
 | [bocker-2017-rain-elderly-trip-frequency.yml](finding/bocker-2017-rain-elderly-trip-frequency.yml) | finding | Böcker, van Amen & Helbich 2017 — daily rain cuts trip-making by people over 65 in Greater Rotterdam, but not their mode choice | 4 | 5v / 2i / 0o | — | 39 |
@@ -41,6 +41,7 @@ Sorted by: kind, then alphabetically.
 | [duranton-turner-2011-fundamental-law.yml](finding/duranton-turner-2011-fundamental-law.yml) | finding | Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km | 6 | 7v / 0i / 0o | 2v / 0i / 0o | 38 |
 | [eliasson-stockholm-trial.yml](finding/eliasson-stockholm-trial.yml) | finding | Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held | 7 | 8v / 2i / 0o | 1v / 0i / 0o | 47 |
 | [faber-2022-rain-sensitivity-by-modality-style.yml](finding/faber-2022-rain-sensitivity-by-modality-style.yml) | finding | Faber et al. 2022 — multimodal Dutch travellers abandon the bicycle in bad weather far more than car-and-bike or car-mostly travellers | 5 | 4v / 1i / 0o | — | 42 |
+| [fan-2016-perceived-wait-by-stop-amenity.yml](finding/fan-2016-perceived-wait-by-stop-amenity.yml) | finding | Fan, Guthrie & Levinson 2016 — at a Twin Cities stop with no amenities a 10-minute wait is perceived as 21 minutes, and shelter, bench and real-time sign nearly close the gap | 3 | 4v / 1i / 0o | — | 37 |
 | [galich-nieland-2023-rain-mode-choice-by-area.yml](finding/galich-nieland-2023-rain-mode-choice-by-area.yml) | finding | Galich & Nieland 2023 — rain's effect on cycling in Germany varies by spatial area, with no clear order | 5 | 6v / 2i / 0o | — | 45 |
 | [garcia-lopez-pasidis-viladecans-marsal-2020-european-fundamental-law.yml](finding/garcia-lopez-pasidis-viladecans-marsal-2020-european-fundamental-law.yml) | finding | Garcia-López, Pasidis & Viladecans-Marsal 2020 — European highway VKT rises with lane-km at about the US rate | 6 | 9v / 2i / 0o | 1v / 1i / 0o | 48 |
 | [heinen-2011-rain-day-to-day-cycle-commuting.yml](finding/heinen-2011-rain-day-to-day-cycle-commuting.yml) | finding | Heinen, Maat & van Wee 2011 — daily rain lowers part-time commuters' cycling, with no detectable difference between segments | 5 | 6v / 2i / 0o | — | 43 |
@@ -65,7 +66,7 @@ Sorted by: kind, then alphabetically.
 | [wardman-et-al-2026-worldwide-time-multipliers.yml](finding/wardman-et-al-2026-worldwide-time-multipliers.yml) | finding | Wardman et al. 2026 — worldwide walk and wait multipliers average 1.67 and 1.72 and are falling; early and late arrival 0.96 and 2.23 | 11 | 5v / 3i / 0o | 6v / 3i / 0o | 70 |
 | [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 3 | 0v / 2i / 0o | — | 16 |
 | [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
-| [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 5 | 5v / 1i / 1o | — | 40 |
+| [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 6 | 6v / 2i / 1o | — | 48 |
 | [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 6 | 7v / 2i / 1o | — | 40 |
 | [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 5 | 6v / 5i / 1o | — | 43 |
 | [a-coruna.yml](jurisdiction/a-coruna.yml) | jurisdiction | A Coruña | 3 | 1v / 0i / 0o | — | 17 |
@@ -84,6 +85,7 @@ Sorted by: kind, then alphabetically.
 | [stavanger.yml](jurisdiction/stavanger.yml) | jurisdiction | Stavanger | 3 | 1v / 0i / 0o | — | 16 |
 | [stockholm.yml](jurisdiction/stockholm.yml) | jurisdiction | Stockholm | 2 | 0v / 2i / 0o | — | 14 |
 | [sweden.yml](jurisdiction/sweden.yml) | jurisdiction | Sweden | 1 | 0v / 1i / 0o | — | 11 |
+| [twin-cities.yml](jurisdiction/twin-cities.yml) | jurisdiction | Twin Cities | 3 | 1v / 0i / 0o | — | 17 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 1 | 1v / 0i / 0o | — | 14 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 1 | 0v / 2i / 0o | — | 13 |
 | [utah.yml](jurisdiction/utah.yml) | jurisdiction | Utah | 3 | 1v / 0i / 0o | — | 18 |
