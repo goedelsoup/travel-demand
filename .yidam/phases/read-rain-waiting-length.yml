@@ -1,0 +1,9 @@
+format_version: 1
+phase: read-rain-waiting-length
+type: Investigation
+input:
+  commit: ee12e7947f880b18d67d3e119e5f5de46e60ee5b
+  manifest_sha256: 1f04bf5b545f2b66d48fd2ee72268306d1c32ec142f890afa59266fbc3edb4ff
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  kuten: inquiry
+  kuten_revision: 2
