@@ -23,8 +23,9 @@ properties:
     February 2003 and £8 from July 2005, on weekdays 07.00–18.30. [verified] The zone's
     vehicle-km are estimated from counts at sites across it, annualised from Spring and Autumn
     surveys. TfL calls them central estimates subject to significant sampling error. [verified]
-    Changes after 2003 are not adjusted for the background decline in traffic. [verified]
-  study_period: "2002–2006"
+    The headline is 2003 against 2002; the series runs to 2006, and changes after 2003 are not
+    adjusted for the background decline in traffic. [verified]
+  study_period: "2003"
   standing: verified
 links:
   - target: ../pathway/cordon-charge-trip-reduction.yml
