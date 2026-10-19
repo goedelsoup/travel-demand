@@ -11,8 +11,13 @@ description: |
   [Small 2015](../../catalog/small-2015-bottleneck-model-assessment.md).
   It is observed where a price has a hard edge in time. Under Singapore's 1975 area licence,
   cars entering in the half hour before the window rose 23%, and the window had to be extended
-  past new congestion at its close. [verified] Source:
+  past new congestion at its close. [verified] The start was set late on purpose, so drivers
+  could avoid the charge by leaving half an hour earlier. The single peak was replaced by "two
+  new peaks", lower and shorter than the original, one before the window and one at its end.
+  [verified] Source:
   [Holland & Watson 1978](../../catalog/holland-watson-1978-singapore-area-licence-scheme.md).
+  So a charge with hard edges moves the peak to its edges rather than flattening it.
+  [inference]
   On the Lee County bridges, eligible shoulder traffic rose 17.8%, but the bridges' total profile
   did not visibly change. [verified] Source:
   [TCRP Report 95 chapter 14](../../catalog/tcrp-95-ch14-road-value-pricing.md).

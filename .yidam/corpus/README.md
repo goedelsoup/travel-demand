@@ -77,10 +77,10 @@ Sorted by: kind, then alphabetically.
 | [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 8 | 2v / 2i / 1o | — | 59 |
 | [fare-mode-shift.yml](pathway/fare-mode-shift.yml) | pathway | Fare Change and Transit Patronage | 6 | 2v / 1i / 0o | — | 44 |
 | [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 6 | 1v / 3i / 0o | — | 39 |
-| [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 11 | 10v / 6i / 0o | — | 83 |
+| [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 11 | 11v / 7i / 0o | — | 88 |
 | [suppressed-demand.yml](pathway/suppressed-demand.yml) | pathway | Suppressed Demand from Reduced Road Capacity | 8 | 3v / 0i / 0o | — | 42 |
 | [road-capacity-change.yml](policy-instrument/road-capacity-change.yml) | policy-instrument | Road Capacity Change | 6 | 3v / 3i / 1o | — | 37 |
-| [singapore-area-licence-scheme.yml](policy-instrument/singapore-area-licence-scheme.yml) | policy-instrument | Singapore Area Licence Scheme | 6 | 1v / 1i / 1o | — | 27 |
+| [singapore-area-licence-scheme.yml](policy-instrument/singapore-area-licence-scheme.yml) | policy-instrument | Singapore Area Licence Scheme | 6 | 7v / 1i / 0o | — | 33 |
 | [stockholm-congestion-tax.yml](policy-instrument/stockholm-congestion-tax.yml) | policy-instrument | Stockholm Congestion Tax | 6 | 4v / 0i / 0o | — | 31 |
 | [business-travellers.yml](segment/business-travellers.yml) | segment | Business Travellers | 3 | 4v / 1i / 0o | — | 24 |
 | [commuters.yml](segment/commuters.yml) | segment | Commuters | 4 | 0v / 4i / 0o | — | 23 |
