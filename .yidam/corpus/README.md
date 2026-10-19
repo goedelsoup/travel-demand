@@ -33,6 +33,7 @@ Sorted by: kind, then alphabetically.
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
 | [rain.yml](context/rain.yml) | context | Rain | 3 | 0v / 2i / 1o | — | 17 |
 | [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
+| [arup-its-accent-2015-uk-values-of-time.yml](finding/arup-its-accent-2015-uk-values-of-time.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices) | 6 | 4v / 0i / 0o | 2v / 1i / 0o | 40 |
 | [cairns-2002-disappearing-traffic.yml](finding/cairns-2002-disappearing-traffic.yml) | finding | Cairns, Atkins & Goodwin 2002 — a median 11% of traffic disappears when roadspace is cut | 5 | 4v / 0i / 0o | 1v / 0i / 0o | 31 |
 | [duranton-turner-2011-fundamental-law.yml](finding/duranton-turner-2011-fundamental-law.yml) | finding | Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km | 6 | 7v / 0i / 0o | 2v / 0i / 0o | 38 |
 | [eliasson-stockholm-trial.yml](finding/eliasson-stockholm-trial.yml) | finding | Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held | 7 | 8v / 2i / 0o | 1v / 0i / 0o | 47 |
@@ -91,10 +92,10 @@ Sorted by: kind, then alphabetically.
 | [small-1982-schedule-delay-late.yml](valuation/small-1982-schedule-delay-late.yml) | valuation | Small 1982 Late-Arrival Penalty | 8 | 5v / 1i / 1o | — | 43 |
 | [small-winston-yan-value-of-reliability.yml](valuation/small-winston-yan-value-of-reliability.yml) | valuation | SR-91 Commuter Value of Reliability | 9 | 3v / 3i / 1o | — | 41 |
 | [small-winston-yan-value-of-time.yml](valuation/small-winston-yan-value-of-time.yml) | valuation | SR-91 Commuter Value of Time | 7 | 3v / 1i / 1o | — | 33 |
-| [tag-business-value-of-time.yml](valuation/tag-business-value-of-time.yml) | valuation | TAG Employers' Business Value of Time (UK, 2023) | 6 | 4v / 0i / 0o | — | 35 |
+| [tag-business-value-of-time.yml](valuation/tag-business-value-of-time.yml) | valuation | TAG Employers' Business Value of Time (UK, 2023) | 7 | 5v / 1i / 1o | — | 42 |
 | [tag-car-reliability-ratio.yml](valuation/tag-car-reliability-ratio.yml) | valuation | UK Appraisal Reliability Ratio for Car (TAG) | 6 | 6v / 2i / 0o | — | 42 |
-| [tag-commuting-value-of-time.yml](valuation/tag-commuting-value-of-time.yml) | valuation | TAG Commuting Value of Time (UK, 2023) | 6 | 4v / 0i / 0o | — | 32 |
-| [tag-other-non-work-value-of-time.yml](valuation/tag-other-non-work-value-of-time.yml) | valuation | TAG Other Non-Work Value of Time (UK, 2023) | 6 | 2v / 1i / 0o | — | 30 |
+| [tag-commuting-value-of-time.yml](valuation/tag-commuting-value-of-time.yml) | valuation | TAG Commuting Value of Time (UK, 2023) | 7 | 6v / 1i / 1o | — | 40 |
+| [tag-other-non-work-value-of-time.yml](valuation/tag-other-non-work-value-of-time.yml) | valuation | TAG Other Non-Work Value of Time (UK, 2023) | 7 | 3v / 1i / 0o | — | 35 |
 | [tag-public-transport-reliability-ratio.yml](valuation/tag-public-transport-reliability-ratio.yml) | valuation | UK Appraisal Reliability Ratio for Public Transport (TAG) | 4 | 2v / 1i / 0o | — | 29 |
 | [tag-walk-wait-multiplier.yml](valuation/tag-walk-wait-multiplier.yml) | valuation | TAG Walk and Wait Time Multiplier (UK) | 6 | 4v / 2i / 0o | — | 37 |
 | [vkt-lane-km-elasticity.yml](valuation/vkt-lane-km-elasticity.yml) | valuation | Elasticity of VKT with Respect to Lane-Kilometres | 4 | 2v / 2i / 1o | — | 26 |

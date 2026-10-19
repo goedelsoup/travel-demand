@@ -9,6 +9,12 @@ description: |
   [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) paras 4.3.1–4.3.4.
   It is about two-thirds of the business average and more than twice the other non-work value.
   [verified]
+  The source study's own values, £11.21 commuting and £5.12 other non-work at 2014 prices, stand
+  in the same ratio of 2.19. [verified] Its authors note the gap was about 9% in the 2003 study
+  and 12% in a meta-analysis, and that it "requires additional research to be fully defensible".
+  [verified] Source: [Arup, ITS Leeds and Accent 2015](../../catalog/arup-its-accent-2015-vtts-phase-2-report.md) Table 7.28, p. 245; p. 223.
+  So TAG carries forward a commuting premium its own evidence base flags as unexplained. [inference] Whether
+  it reflects a real difference or the 2015 survey design is [open].
 properties:
   valuation_kind: value-of-time
   value: 15.51
@@ -27,6 +33,8 @@ links:
   - target: ../../catalog/dft-2026-tag-data-book-v2-03.md
     relationship: cites
   - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
+    relationship: cites
+  - target: ../../catalog/arup-its-accent-2015-vtts-phase-2-report.md
     relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of

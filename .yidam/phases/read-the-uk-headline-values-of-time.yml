@@ -1,0 +1,9 @@
+format_version: 1
+phase: read-the-uk-headline-values-of-time
+type: Investigation
+input:
+  commit: 2ba77fc14f4e9fb1a37d6f65b74ce6512ce9230a
+  manifest_sha256: 23493811524348827f5e890ff3f7389a0d86e6687e16ab20e5e4164876304977
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  kuten: inquiry
+  kuten_revision: 2

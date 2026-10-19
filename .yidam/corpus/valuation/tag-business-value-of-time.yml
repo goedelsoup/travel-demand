@@ -8,6 +8,11 @@ description: |
   "reasonably close". [verified] Sources:
   [TAG Data Book v2.03](../../catalog/dft-2026-tag-data-book-v2-03.md) Table A1.3.1;
   [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) paras 4.2.4–4.2.6.
+  The source study itself found employee willingness-to-pay values "on average around 60%" of the
+  cost-saving values, 72% for reimbursed travellers, and recommended £18.23/h at 2014 prices,
+  28% below the previous UK value. [verified] Source: [Arup, ITS Leeds and Accent 2015](../../catalog/arup-its-accent-2015-vtts-phase-2-report.md) R13, p. 266; Table 7.28, p. 245.
+  So "reasonably close" understates the gap the study reports. [inference] How TAG gets from £18.23 in 2014
+  to £25.23 in 2023, beyond rebasing and income growth, is [open].
   It is an official recommendation, not a single study's estimate. [inference] TAG prefers
   distance-varying values for car and rail over this average. [verified]
 properties:
@@ -30,6 +35,8 @@ links:
   - target: ../../catalog/dft-2026-tag-data-book-v2-03.md
     relationship: cites
   - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
+    relationship: cites
+  - target: ../../catalog/arup-its-accent-2015-vtts-phase-2-report.md
     relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of
