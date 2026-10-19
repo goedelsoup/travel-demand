@@ -1,12 +1,14 @@
 class: choice
-label: "? Where route-choice evidence is held — here or in traffic-design"
+label: Route Choice
 description: |
-  Route is a dimension of the travel decision, and this corpus holds it as one. [inference]
-  traffic-design already holds route-choice findings for micromobility and for children on the
-  school journey. It also holds the facility performance, including volume-delay functions such
-  as the BPR curve, that route choice responds to. [inference] Whether route-choice evidence and
-  the volume-delay relation that closes the assignment loop are held here, there, or split by
-  facility versus network is [open].
+  Which route to take between an origin and a destination, trading off travel time, its
+  variability and tolls across the network. [inference] This corpus holds route choice as a
+  network decision, together with the assignment methods that load it onto the network.
+  traffic-design holds route behaviour on a single facility, such as its micromobility and
+  school-journey route findings, and the volume-delay functions such as the BPR curve. This
+  corpus reads those functions across the boundary as the delay that closes the assignment loop
+  and holds no copies. Decided in
+  [sibling-boundaries](../../decisions/sibling-boundaries.yml).
 properties:
   dimension: route
   decision_attributes: |

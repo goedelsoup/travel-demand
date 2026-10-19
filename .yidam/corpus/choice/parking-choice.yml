@@ -1,10 +1,12 @@
 class: choice
-label: "? Whether cruising for parking belongs here or in traffic-design"
+label: Parking Choice
 description: |
-  Where to park is a dimension of the travel decision, and the price and walk of each option
-  are generalized costs. [inference] The search itself, circling a block for a kerbside space,
-  is driver behaviour on a facility, and traffic-design may hold it. [inference] Parking supply
-  cost belongs to civic-infrastructure. Where the boundary for cruising falls is [open].
+  Where to park: which facility or kerbside zone, given its price, the walk from the space to
+  the destination, the expected search time and the time limits. These are generalized costs of
+  the trip. [inference] The search itself, circling a block for a kerbside space, is driver
+  behaviour on a facility and belongs to traffic-design. This corpus takes the expected search
+  time from there and does not model it. Parking supply cost belongs to civic-infrastructure.
+  Decided in [sibling-boundaries](../../decisions/sibling-boundaries.yml).
 properties:
   dimension: parking
   decision_attributes: |
