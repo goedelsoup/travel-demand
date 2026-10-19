@@ -80,6 +80,7 @@ FARE = "pathway/fare-mode-shift.yml"
 INDUCED = "pathway/induced-demand.yml"
 SUPPRESSED = "pathway/suppressed-demand.yml"
 CAPACITY = "policy-instrument/road-capacity-change.yml"
+LONDON = "policy-instrument/london-congestion-charge.yml"
 
 
 def src(node, span, tier_span=None, note=None):
@@ -107,6 +108,20 @@ EFFECTS = [
                    "fifth and held for seven years after the charge became permanent. [verified]",
                    "About a fifth of weekday cordon crossings; the pathway's effect list gives -21.0% "
                    "(2006 trial) and -22.1% (2013), both against 2005.")},
+    {"id": "london-charge-cuts-zone-vkt", "cause": LONDON,
+     "mechanism": CORDON, "measure": "travel-measure/vehicle-kilometres-travelled.yml",
+     "sign": "decrease", "tier": "verified",
+     "source": src(CORDON, "In London, vehicle-km were measured directly. Inside the charged zone they fell 15% in the",
+                   "and were back at the 2002 level by 2006. [verified]",
+                   "Vehicle-km inside the charged zone only; on the uncharged boundary road they rose 1%. "
+                   "The pathway's effect list gives -15.0% (2003 against 2002).")},
+    {"id": "london-charge-cuts-zone-entries", "cause": LONDON,
+     "mechanism": CORDON, "measure": "travel-measure/screenline-traffic.yml",
+     "sign": "decrease", "tier": "verified",
+     "source": src(CORDON, "first year, close to the 18% fall in vehicles entering.",
+                   "and were back at the 2002 level by 2006. [verified]",
+                   "Vehicles with four or more wheels entering the zone in charging hours; the "
+                   "pathway's effect list gives -18.0% (2003 against 2002).")},
     {"id": "fare-rise-cuts-transit-patronage", "cause": "generalized-cost/monetary-cost.yml",
      "mechanism": FARE, "measure": "travel-measure/transit-patronage.yml",
      "sign": "decrease", "tier": "verified",
