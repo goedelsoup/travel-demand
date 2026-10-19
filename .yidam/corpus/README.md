@@ -31,7 +31,7 @@ Sorted by: kind, then alphabetically.
 | [parking-choice.yml](choice/parking-choice.yml) | choice | Parking Choice | 2 | 0v / 1i / 0o | — | 19 |
 | [route-choice.yml](choice/route-choice.yml) | choice | Route Choice | 2 | 0v / 1i / 0o | — | 21 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
-| [rain.yml](context/rain.yml) | context | Rain | 6 | 5v / 5i / 1o | — | 48 |
+| [rain.yml](context/rain.yml) | context | Rain | 7 | 6v / 6i / 1o | — | 57 |
 | [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [arup-its-accent-2015-uk-values-of-time.yml](finding/arup-its-accent-2015-uk-values-of-time.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices) | 6 | 4v / 0i / 0o | 2v / 1i / 0o | 40 |
 | [bocker-2019-rain-mode-choice.yml](finding/bocker-2019-rain-mode-choice.yml) | finding | Böcker et al. 2019 — rain cuts cycling against car only where cycling is common | 8 | 6v / 3i / 0o | — | 50 |
@@ -53,6 +53,7 @@ Sorted by: kind, then alphabetically.
 | [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 6 | 6v / 1i / 0o | 2v / 1i / 0o | 43 |
 | [spitsmijden-peak-avoidance-reward.yml](finding/spitsmijden-peak-avoidance-reward.yml) | finding | Spitsmijden — paying volunteers to avoid the peak halved their peak passages, mostly by retiming | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 31 |
 | [stockholm-trial-area-traffic.yml](finding/stockholm-trial-area-traffic.yml) | finding | Stockholm trial — traffic away from the cordon fell far less than across it | 8 | 7v / 1i / 0o | 1v / 0i / 0o | 47 |
+| [tao-2018-rain-hourly-bus-ridership.yml](finding/tao-2018-rain-hourly-bus-ridership.yml) | finding | Tao et al. 2018 — hourly rain lowers Brisbane's weekend bus ridership but not its weekday ridership | 5 | 4v / 3i / 0o | — | 41 |
 | [wardman-2013-european-time-multipliers.yml](finding/wardman-2013-european-time-multipliers.yml) | finding | Wardman 2013 — European walk and wait multipliers average 1.68 and 1.80, below 2 | 6 | 4v / 3i / 0o | 0v / 4i / 0o | 47 |
 | [wardman-et-al-2026-worldwide-time-multipliers.yml](finding/wardman-et-al-2026-worldwide-time-multipliers.yml) | finding | Wardman et al. 2026 — worldwide walk and wait multipliers average 1.67 and 1.72 and are falling; early and late arrival 0.96 and 2.23 | 11 | 5v / 3i / 0o | 6v / 3i / 0o | 70 |
 | [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 3 | 0v / 2i / 0o | — | 16 |
@@ -60,6 +61,8 @@ Sorted by: kind, then alphabetically.
 | [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 5 | 5v / 1i / 1o | — | 40 |
 | [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 6 | 7v / 2i / 1o | — | 40 |
 | [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 5 | 6v / 5i / 1o | — | 43 |
+| [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 2 | 1v / 0i / 0o | — | 14 |
+| [brisbane.yml](jurisdiction/brisbane.yml) | jurisdiction | Brisbane | 3 | 1v / 0i / 0o | — | 17 |
 | [europe.yml](jurisdiction/europe.yml) | jurisdiction | Europe | 2 | 1v / 1i / 0o | — | 15 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 2 | 1v / 0i / 0o | — | 15 |
 | [london.yml](jurisdiction/london.yml) | jurisdiction | London | 3 | 2v / 0i / 0o | — | 17 |
