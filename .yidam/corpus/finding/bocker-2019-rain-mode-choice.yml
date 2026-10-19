@@ -1,0 +1,50 @@
+class: finding
+label: Böcker et al. 2019 — rain cuts cycling against car only where cycling is common
+description: |
+  In trip-level travel survey data for four city regions, rain in the hour of travel lowered
+  the choice of cycling against car in Utrecht, with a multinomial-logit coefficient of −0.259
+  (p<0.01). Utrecht cycles 26.3% of its trips. [verified] Rain had no significant direct effect
+  on any mode in Oslo, Stavanger or Stockholm, where cycling is 2.7–6.3% of trips. It had no
+  significant effect on walking or public transport in any of the four. [verified] Unadjusted,
+  Utrecht's bicycle share is about 27% in dry hours and 22–23% in rain, read from a chart.
+  [verified] Rain also lowered outdoor-leisure trips relative to work trips in Oslo and
+  Stavanger. [verified] Source:
+  [Böcker et al. 2019](../../catalog/bocker-uteng-liu-dijst-2019-weather-daily-mobility.md),
+  Table 3, Fig. 3 and section 3.
+  A coefficient of −0.259 means the odds of cycling rather than driving are about 23% lower in
+  a rain hour, other things equal. [inference] Stavanger gets more rain a year than Utrecht
+  (1,180 against 833 mm) and has nearly as large a share of trips made in rain (17.6% against
+  20.4%), but it is car-dominated. [verified] So the mode shift from rain follows how many trips
+  use an exposed mode more than how wet the climate is. [inference] Stockholm's non-significant
+  −0.339 rests on roughly a dozen cycling trips made in rain, at the stated shares, so a real
+  effect there is not ruled out. [inference]
+properties:
+  method: revealed-preference
+  effect_value: -0.259
+  effect_unit: multinomial-logit coefficient on rain in the hour of departure (yes/no), cycling against car, Utrecht region; direct effect within a generalised SEM
+  study_period: "2010"
+  conditions: |
+    National travel survey trips by adults, one survey day each: Utrecht 2010–2012 (8,972
+    trips), Oslo and Stavanger 2013–2014 (14,601 and 5,454), Stockholm 2011 (4,650). Each trip
+    is linked to hourly weather from a station within 20 km of home. Rain is a dummy for any
+    precipitation in the hour above 0 °C. Controls cover age, gender, work, household, income,
+    cars, bicycle ownership, density, weekend, peak, night and darkness. Only direct effects are
+    reported; effects through trip distance and chaining are not. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../travel-measure/mode-share.yml
+    relationship: observes
+  - target: ../jurisdiction/utrecht.yml
+    relationship: observed-in
+  - target: ../jurisdiction/oslo.yml
+    relationship: observed-in
+  - target: ../jurisdiction/stavanger.yml
+    relationship: observed-in
+  - target: ../jurisdiction/stockholm.yml
+    relationship: observed-in
+  - target: ../../catalog/bocker-uteng-liu-dijst-2019-weather-daily-mobility.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

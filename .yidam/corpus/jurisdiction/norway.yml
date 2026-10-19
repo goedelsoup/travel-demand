@@ -1,0 +1,14 @@
+class: jurisdiction
+label: Norway
+description: |
+  Norway, whose 2013–2014 national travel survey supplies the Oslo and Stavanger samples in
+  the weather comparison of Böcker et al. 2019. [verified] Source:
+  [Böcker et al. 2019](../../catalog/bocker-uteng-liu-dijst-2019-weather-daily-mobility.md).
+properties:
+  level: national
+  currency: NOK
+links:
+  - target: ../../catalog/bocker-uteng-liu-dijst-2019-weather-daily-mobility.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

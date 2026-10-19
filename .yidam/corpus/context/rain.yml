@@ -2,8 +2,17 @@ class: context
 label: Rain
 description: |
   Rainfall during the trip. It raises the discomfort of walking, waiting and cycling more than
-  of riding in a vehicle, so it shifts mode choice away from the exposed modes. [inference] The
-  size of the shift by segment and climate is [open].
+  of riding in a vehicle, so it shifts mode choice away from the exposed modes. [inference]
+  In four Dutch and Nordic city regions, rain in the hour of travel lowered cycling against car
+  only in Utrecht, where a quarter of trips are cycled. The logit coefficient was −0.259, and
+  the unadjusted bicycle share was about 27% in dry hours and 22–23% in rain. [verified] Rain
+  had no significant direct effect on any mode in Oslo, Stavanger or Stockholm, where cycling is
+  3–6% of trips. It had none on walking or public transport in any of the four. [verified]
+  Source: [Böcker et al. 2019](../../catalog/bocker-uteng-liu-dijst-2019-weather-daily-mobility.md).
+  So the size of the shift depends on how many trips use the bicycle to begin with, more than on
+  how wet the climate is. Rain in a car-dominated region moves little. [inference]
+  The shift by traveller segment, the effect on waiting for transit, and the total effect
+  including changes to trip distance and chaining are [open].
   It works by raising the perceived cost of out-of-vehicle time, walking and waiting
   exposed, rather than in-vehicle time. [inference]
 properties:
@@ -13,5 +22,7 @@ links:
     relationship: shifts
   - target: ../generalized-cost/out-of-vehicle-time.yml
     relationship: alters
+  - target: ../../catalog/bocker-uteng-liu-dijst-2019-weather-daily-mobility.md
+    relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
