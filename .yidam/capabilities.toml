@@ -1,5 +1,5 @@
-# What may run in this repository. Every entry is declared and not built: none has a `run`,
-# so `yidam run` refuses each by name until one is written. Approved at bootstrap in
+# What may run in this repository. Every entry but engine-pack is declared and not built: none
+# of them has a `run`, so `yidam run` refuses each by name until one is written. Approved at bootstrap in
 # .yidam/decisions/proposals.yml. The `scholarly` and `archive` source packs need no entry.
 
 # ── connectors (stubs in crates/) ─────────────────────────────────────────────
@@ -50,4 +50,23 @@ verb   = "compute"
 kind   = "calculator"
 reads  = [".yidam/corpus/model/**", ".yidam/corpus/choice/**", ".yidam/corpus/alternative/**"]
 writes = [".yidam/computed/**"]
+verb   = "compute"
+
+# The corpus's models, parameter sets and effects in city-engine's pack format, every value
+# quoted from a node and checked before it is written. Decided in .yidam/decisions/engine-pack.yml.
+[capability.engine-pack]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/engine-pack.py"]
+reads  = [
+  ".yidam/capabilities/engine-pack.py",
+  ".yidam/corpus/parameter/**",
+  ".yidam/corpus/model/**",
+  ".yidam/corpus/pathway/cordon-charge-trip-reduction.yml",
+  ".yidam/corpus/pathway/fare-mode-shift.yml",
+  ".yidam/corpus/policy-instrument/stockholm-congestion-tax.yml",
+  ".yidam/corpus/generalized-cost/monetary-cost.yml",
+  ".yidam/corpus/travel-measure/screenline-traffic.yml",
+  ".yidam/corpus/travel-measure/transit-patronage.yml",
+]
+writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
 verb   = "compute"
