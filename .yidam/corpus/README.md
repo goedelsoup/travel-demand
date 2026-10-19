@@ -37,6 +37,7 @@ Sorted by: kind, then alphabetically.
 | [cairns-2002-disappearing-traffic.yml](finding/cairns-2002-disappearing-traffic.yml) | finding | Cairns, Atkins & Goodwin 2002 — a median 11% of traffic disappears when roadspace is cut | 5 | 4v / 0i / 0o | 1v / 0i / 0o | 31 |
 | [duranton-turner-2011-fundamental-law.yml](finding/duranton-turner-2011-fundamental-law.yml) | finding | Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km | 6 | 7v / 0i / 0o | 2v / 0i / 0o | 38 |
 | [eliasson-stockholm-trial.yml](finding/eliasson-stockholm-trial.yml) | finding | Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held | 7 | 8v / 2i / 0o | 1v / 0i / 0o | 47 |
+| [garcia-lopez-pasidis-viladecans-marsal-2020-european-fundamental-law.yml](finding/garcia-lopez-pasidis-viladecans-marsal-2020-european-fundamental-law.yml) | finding | Garcia-López, Pasidis & Viladecans-Marsal 2020 — European highway VKT rises with lane-km at about the US rate | 6 | 9v / 2i / 0o | 1v / 1i / 0o | 48 |
 | [holland-watson-1978-singapore-shoulder.yml](finding/holland-watson-1978-singapore-shoulder.yml) | finding | Holland & Watson — Singapore's area licence pushed cars into the shoulder before the window | 7 | 5v / 1i / 0o | 2v / 0i / 0o | 42 |
 | [hymel-small-van-dender-2010-state-vmt.yml](finding/hymel-small-van-dender-2010-state-vmt.yml) | finding | Hymel, Small & Van Dender 2010 — statewide induced demand about 0.16 in the long run | 6 | 3v / 1i / 0o | 1v / 1i / 0o | 39 |
 | [koppelman-bhat-2006-bay-area-shop-other-nesting.yml](finding/koppelman-bhat-2006-bay-area-shop-other-nesting.yml) | finding | Koppelman and Bhat 2006 — Bay Area shop/other trips nest the private car, which work trips reject | 5 | 4v / 1i / 1o | 1v / 1i / 0o | 43 |
@@ -53,6 +54,7 @@ Sorted by: kind, then alphabetically.
 | [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 5 | 5v / 1i / 1o | — | 40 |
 | [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 6 | 7v / 2i / 1o | — | 40 |
 | [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 5 | 6v / 5i / 1o | — | 43 |
+| [europe.yml](jurisdiction/europe.yml) | jurisdiction | Europe | 2 | 1v / 1i / 0o | — | 15 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 1v / 0i / 0o | — | 14 |
 | [singapore.yml](jurisdiction/singapore.yml) | jurisdiction | Singapore | 2 | 1v / 1i / 0o | — | 16 |
 | [stockholm.yml](jurisdiction/stockholm.yml) | jurisdiction | Stockholm | 2 | 0v / 2i / 0o | — | 14 |
@@ -76,7 +78,7 @@ Sorted by: kind, then alphabetically.
 | [mcfadden-1974-car-bus-logit-family-income.yml](parameter/mcfadden-1974-car-bus-logit-family-income.yml) | parameter | McFadden 1974 car–bus logit family income coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
 | [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 8 | 2v / 2i / 1o | — | 59 |
 | [fare-mode-shift.yml](pathway/fare-mode-shift.yml) | pathway | Fare Change and Transit Patronage | 6 | 2v / 1i / 0o | — | 44 |
-| [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 6 | 1v / 3i / 0o | — | 39 |
+| [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 7 | 2v / 5i / 0o | — | 55 |
 | [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 11 | 11v / 7i / 0o | — | 88 |
 | [suppressed-demand.yml](pathway/suppressed-demand.yml) | pathway | Suppressed Demand from Reduced Road Capacity | 8 | 3v / 0i / 0o | — | 42 |
 | [road-capacity-change.yml](policy-instrument/road-capacity-change.yml) | policy-instrument | Road Capacity Change | 6 | 3v / 3i / 1o | — | 37 |
@@ -105,7 +107,7 @@ Sorted by: kind, then alphabetically.
 | [tag-other-non-work-value-of-time.yml](valuation/tag-other-non-work-value-of-time.yml) | valuation | TAG Other Non-Work Value of Time (UK, 2023) | 7 | 3v / 1i / 0o | — | 35 |
 | [tag-public-transport-reliability-ratio.yml](valuation/tag-public-transport-reliability-ratio.yml) | valuation | UK Appraisal Reliability Ratio for Public Transport (TAG) | 4 | 2v / 1i / 0o | — | 29 |
 | [tag-walk-wait-multiplier.yml](valuation/tag-walk-wait-multiplier.yml) | valuation | TAG Walk and Wait Time Multiplier (UK) | 6 | 4v / 2i / 0o | — | 37 |
-| [vkt-lane-km-elasticity.yml](valuation/vkt-lane-km-elasticity.yml) | valuation | Elasticity of VKT with Respect to Lane-Kilometres | 4 | 2v / 2i / 1o | — | 26 |
+| [vkt-lane-km-elasticity.yml](valuation/vkt-lane-km-elasticity.yml) | valuation | Elasticity of VKT with Respect to Lane-Kilometres | 5 | 4v / 3i / 1o | — | 33 |
 | [wardman-et-al-2026-reliability-ratio.yml](valuation/wardman-et-al-2026-reliability-ratio.yml) | valuation | Reliability Ratio, Worldwide Meta-Analysis Mean (Wardman et al. 2026) | 5 | 3v / 1i / 0o | — | 32 |
 | [wardman-et-al-2026-schedule-delay-early-multiplier.yml](valuation/wardman-et-al-2026-schedule-delay-early-multiplier.yml) | valuation | Early-Arrival Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026) | 5 | 4v / 0i / 0o | — | 29 |
 | [wardman-et-al-2026-schedule-delay-late-multiplier.yml](valuation/wardman-et-al-2026-schedule-delay-late-multiplier.yml) | valuation | Late-Arrival Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026) | 5 | 4v / 0i / 0o | — | 29 |
