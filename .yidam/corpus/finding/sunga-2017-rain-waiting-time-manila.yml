@@ -1,0 +1,36 @@
+class: finding
+label: Sunga, Diaz & Napalang 2017 — Ortigas commuters say their wait for public transport grows from 16 to 51 minutes in intense rain
+description: |
+  Asked about their usual work-to-home trip from Ortigas CBD, Metro Manila, 300 commuters gave
+  a mean wait of 15.85 minutes without rain, 20.83 in light rain, 34.93 in heavy rain and 51.31
+  in intense rain. The rise was significant for bus, jeepney, FX/van and MRT users at every rain
+  level. In-vehicle time rose 83% and walking time 6.5 minutes in intense rain. [verified]
+  17.7%, 39.3% and 44.7% said they would switch mode, mostly to ride-hailing and taxis. The
+  stated rise in waiting did not predict switching; falling reliability and comfort did.
+  [verified] Source:
+  [Sunga, Diaz & Napalang 2017](../../catalog/sunga-diaz-napalang-2017-rain-mode-shifting-ortigas.md), Tables 3, 4, 9 and 10.
+  So in this setting rain adds cost to waiting through more minutes of it, roughly tripling the
+  wait in intense rain, before any change in the weight per minute. These are stated answers
+  about described rain levels, from mostly a convenience sample, where waits run to vehicle
+  departure and intense rain may bring flooding. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 35.46
+  effect_unit: added minutes of stated waiting time in intense rain against no rain (51.31 against 15.85)
+  study_period: "2016"
+  conditions: |
+    One-page questionnaire, December 2016, 300 Ortigas CBD workers who take public transport
+    home in the afternoon peak: 200 through acquaintances in offices, 59 at terminals and 41
+    online; 57% female, unweighted. Rain levels are described (drizzle; an umbrella keeps you
+    dry; you get wet even with an umbrella), not recorded. Waiting runs from arriving at the
+    stop to the vehicle's departure. Stops mostly lack cover and seating. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../jurisdiction/metro-manila.yml
+    relationship: observed-in
+  - target: ../../catalog/sunga-diaz-napalang-2017-rain-mode-shifting-ortigas.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -1,0 +1,14 @@
+class: jurisdiction
+label: Philippines
+description: |
+  The Philippines, a typhoon-prone country where heavy rain and flooding regularly disrupt
+  urban transport. [verified] Source:
+  [Sunga, Diaz & Napalang 2017](../../catalog/sunga-diaz-napalang-2017-rain-mode-shifting-ortigas.md).
+properties:
+  level: national
+  currency: PHP
+links:
+  - target: ../../catalog/sunga-diaz-napalang-2017-rain-mode-shifting-ortigas.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

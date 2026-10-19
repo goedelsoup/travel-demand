@@ -30,6 +30,10 @@ description: |
   [Fan, Guthrie & Levinson 2016](../../catalog/fan-guthrie-levinson-2016-perceived-waiting-time-twin-cities.md)
   section 4.2. That is perceived duration, not a valuation weight, but it suggests the wait
   multiplier varies with the stop as well as with method. [inference]
+  In rain the wait can also lengthen. Metro Manila commuters said theirs roughly triples in
+  intense rain, from 16 to 51 minutes. [verified] Source:
+  [Sunga, Diaz & Napalang 2017](../../catalog/sunga-diaz-napalang-2017-rain-mode-shifting-ortigas.md).
+  How much rain raises the weight on each minute of waiting is [open].
 properties:
   component_kind: out-of-vehicle-time
   natural_unit: minutes walking or waiting
@@ -43,6 +47,8 @@ links:
   - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
     relationship: cites
   - target: ../../catalog/fan-guthrie-levinson-2016-perceived-waiting-time-twin-cities.md
+    relationship: cites
+  - target: ../../catalog/sunga-diaz-napalang-2017-rain-mode-shifting-ortigas.md
     relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of
