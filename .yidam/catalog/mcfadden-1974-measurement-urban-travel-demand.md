@@ -3,7 +3,7 @@ name: McFadden 1974 — The measurement of urban travel demand
 description: "The pre-BART conditional logit study: binary car–bus models on 160 Bay Area commuters, with coefficients, values of time (wait time valued at about twice on-vehicle time), elasticities and a preliminary car–bus–BART forecast. Read in full from the author-hosted scan."
 type: paper
 obtained: true
-retrieved: 2026-10-18
+retrieved: 2026-10-19
 ttl_days: 365
 location:
   - kind: identifier
@@ -24,7 +24,9 @@ Daniel McFadden, "The measurement of urban travel demand", *Journal of Public Ec
 ## What was read
 
 The published version in full, a scan without a text layer, read by OCR. Tables 2 and 5 were
-checked against the page images.
+checked against the page images. Table 2 and p. 320 were re-read from the page images of the
+scan retrieved 2026-10-19 (1,785,961 bytes, sha256 66ff0f83…12e4), to reconcile the values of
+time with the coefficients.
 
 ## What it establishes
 
@@ -62,7 +64,8 @@ checked against the page images.
 
 The four-alternative forecast of a 6.3% BART share recounted in McFadden's 2001 lecture is from
 later work; this paper's forecast is the three-alternative one above. No explicit
-out-of-vehicle to in-vehicle ratio is printed.
+out-of-vehicle to in-vehicle ratio is printed, nor the method by which Table 2's values of time
+were computed.
 
 ## What else it holds, unread
 
@@ -70,7 +73,17 @@ Nothing; read in full. The companion "Measurement of urban travel demand, II" is
 
 ## Defects
 
-p. 324 refers to "table 1" where Table 2 is meant.
+- p. 324 refers to "table 1" where Table 2 is meant.
+- Table 2's values of time do not all follow from its coefficients. Time is in minutes one way
+  and cost in cents per round trip, so a value as a percent of the after-tax wage is the
+  time-to-cost coefficient ratio times 30. That rule gives seven of the nine printed figures to
+  the integer: Model 1 wait 55.9 and 62.0 (printed 56–62), Model 2 on-vehicle 27.9 and wait 60.3
+  (28 and 60), Model 3 on-vehicle 43.4 and access 9.2 (43 and 9). It does not give Model 1's
+  on-vehicle 32, where −0.00858 / −0.00920 gives 28.0, or Model 4's 45, where −0.00728 / −0.01165
+  gives 18.7. The coefficients were checked against the page image; they are not misread.
+- The p. 320 pair, $1.23 and $2.32 per hour at a $3.87 wage, is 32% and 60% of the wage: Model
+  1's printed on-vehicle figure and a wait figure that is Model 2's, and inside Model 1's 56–62.
+  Which model the pair belongs to is not stated.
 
 ## Access constraints
 

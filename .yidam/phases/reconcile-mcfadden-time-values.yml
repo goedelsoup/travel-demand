@@ -1,0 +1,9 @@
+format_version: 1
+phase: reconcile-mcfadden-time-values
+type: Investigation
+input:
+  commit: 50db7fbda7c1c9d4f6dbdc6f70fb98a8dfd4d2d1
+  manifest_sha256: 63a826f5536e7fb8708939a5c92aeee8daf9904732524adbbd2980aafb43fd97
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  kuten: inquiry
+  kuten_revision: 2

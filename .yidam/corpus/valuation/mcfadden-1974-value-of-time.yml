@@ -4,15 +4,21 @@ description: |
   Pre-BART Bay Area commuters valued on-vehicle time at 32% of the after-tax wage, $1.23/h at
   the sample mean wage of $3.87/h. [verified] Source:
   [McFadden 1974](../../catalog/mcfadden-1974-measurement-urban-travel-demand.md).
-  The time coefficient has t = 1.26, so the value is imprecise. [verified] The paper states no
-  price year; dollars of about 1972 is a reading. [open]
+  The time coefficient has t = 1.26, so the value is imprecise. [verified] The 32% does not
+  follow from Model 1's coefficients. The on-vehicle time coefficient over the cost coefficient,
+  −0.00858 / −0.00920, gives 28% of the wage, $1.08/h, by the rule that reproduces the paper's
+  other printed values. [inference] Whether 32% is a misprint or rests on a computation the
+  paper does not state is not known. [open] The paper states no price year; dollars of about
+  1972 is a reading. [open]
 properties:
   valuation_kind: value-of-time
   value: 1.23
   value_unit: USD per hour
   range: |
-    28–45% of the after-tax wage across the four specifications of Table 2. [verified]
-  standing: verified
+    28–45% of the after-tax wage across the four specifications of Table 2, as printed.
+    [verified] From the coefficients, 19–43%: Model 4's printed 45% does not follow from its
+    coefficients either, which give 18.7%. [inference]
+  standing: inference
 links:
   - target: ../generalized-cost/in-vehicle-time.yml
     relationship: prices

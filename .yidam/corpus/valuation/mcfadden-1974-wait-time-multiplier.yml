@@ -1,19 +1,27 @@
 class: valuation
 label: McFadden 1974 Wait-Time Multiplier
 description: |
-  At the sample mean after-tax wage of $3.87/h, McFadden's Model 1 values on-vehicle time at
-  $1.23/h and wait time at $2.32/h. [verified] Source:
-  [McFadden 1974](../../catalog/mcfadden-1974-measurement-urban-travel-demand.md).
-  Wait time is therefore worth about 1.9 times on-vehicle time; the paper prints the two values,
-  not the ratio. [inference] The difference is not significant: equal weighting cannot be
-  rejected at 10%. [verified] Walk time has no usable value in this model. [verified]
+  McFadden's Model 1 weights bus first wait at −0.01713 and transfer wait at −0.01902, against
+  −0.00858 for on-vehicle time, all in minutes one way times the after-tax wage. [verified]
+  Source: [McFadden 1974](../../catalog/mcfadden-1974-measurement-urban-travel-demand.md)
+  Table 2. Wait time is therefore worth about 2.0 times on-vehicle time for the first wait and
+  2.2 times for a transfer; the paper prints neither ratio. [inference]
+  The paper's own figures give less. At the sample mean after-tax wage of $3.87/h it values
+  on-vehicle time at $1.23/h and wait time at $2.32/h, a ratio of 1.9. [verified] That pair
+  rests on a printed on-vehicle value of 32% of the wage, which Model 1's coefficients do not
+  give: they give 28%, by the rule that reproduces the paper's other printed values. [inference]
+  Whether the 32% is a misprint or comes from a computation the paper does not state is not
+  known. [open]
+  Either way the difference is not significant: equal weighting of all time components cannot
+  be rejected at 10%. [verified] Walk time has no usable value in this model. [verified]
 properties:
   valuation_kind: out-of-vehicle-multiplier
-  value: 1.9
+  value: 2.0
   value_unit: ratio of wait-time value to on-vehicle-time value
   range: |
-    1.75–2.1 from the Table 2 percentages of the after-tax wage (wait 56–62%, on-vehicle 32%).
-    [inference]
+    1.75–2.2. From Model 1's coefficients, 2.0 for first wait and 2.2 for transfer wait; from
+    Model 2's single wait coefficient, 2.16; from Model 1's printed percentages of the wage
+    (wait 56–62, on-vehicle 32), 1.75–1.94; from the printed dollars, 1.9. [inference]
   standing: inference
 links:
   - target: ../generalized-cost/out-of-vehicle-time.yml
