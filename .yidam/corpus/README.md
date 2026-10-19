@@ -31,7 +31,7 @@ Sorted by: kind, then alphabetically.
 | [parking-choice.yml](choice/parking-choice.yml) | choice | Parking Choice | 2 | 0v / 1i / 0o | — | 19 |
 | [route-choice.yml](choice/route-choice.yml) | choice | Route Choice | 2 | 0v / 1i / 0o | — | 21 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
-| [rain.yml](context/rain.yml) | context | Rain | 7 | 6v / 6i / 1o | — | 57 |
+| [rain.yml](context/rain.yml) | context | Rain | 8 | 7v / 9i / 1o | — | 70 |
 | [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [arup-its-accent-2015-uk-values-of-time.yml](finding/arup-its-accent-2015-uk-values-of-time.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices) | 6 | 4v / 0i / 0o | 2v / 1i / 0o | 40 |
 | [bocker-2019-rain-mode-choice.yml](finding/bocker-2019-rain-mode-choice.yml) | finding | Böcker et al. 2019 — rain cuts cycling against car only where cycling is common | 8 | 6v / 3i / 0o | — | 50 |
@@ -49,6 +49,8 @@ Sorted by: kind, then alphabetically.
 | [london-congestion-charge-zone-vkt.yml](finding/london-congestion-charge-zone-vkt.yml) | finding | London congestion charge — vehicle-km inside the zone fell about as much as entries, with little spill onto the boundary road | 6 | 8v / 2i / 0o | 1v / 0i / 0o | 44 |
 | [london-wide-traffic-congestion-charge.yml](finding/london-wide-traffic-congestion-charge.yml) | finding | Greater London's vehicle-km were level in the congestion charge's first year, while central London's fell 9% | 6 | 7v / 2i / 0o | 1v / 0i / 0o | 45 |
 | [mcfadden-bart-forecast.yml](finding/mcfadden-bart-forecast.yml) | finding | McFadden — pre-BART logit forecast matched observed BART share | 6 | 7v / 2i / 0o | 1v / 0i / 0o | 43 |
+| [miao-2016-shelter-heavy-rain-bus-ridership.yml](finding/miao-2016-shelter-heavy-rain-bus-ridership.yml) | finding | Miao, Welch & Sriraj 2016 — bus stop shelters offset little of the heavy-rain ridership loss in Utah | 5 | 2v / 2i / 0o | — | 37 |
+| [miao-2016-subway-heavy-rain-rail-ridership.yml](finding/miao-2016-subway-heavy-rain-rail-ridership.yml) | finding | Miao, Welch & Sriraj 2016 — Chicago subway stations lose less ridership on heavy-rain days than above-ground stations, and canopies do not help | 5 | 2v / 2i / 0o | — | 36 |
 | [paulley-2006-fare-elasticities.yml](finding/paulley-2006-fare-elasticities.yml) | finding | Paulley et al. 2006 — UK bus fare elasticity about −0.4 short run, −1.0 long run | 6 | 3v / 0i / 0o | 2v / 0i / 0o | 34 |
 | [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 6 | 6v / 1i / 0o | 2v / 1i / 0o | 43 |
 | [spitsmijden-peak-avoidance-reward.yml](finding/spitsmijden-peak-avoidance-reward.yml) | finding | Spitsmijden — paying volunteers to avoid the peak halved their peak passages, mostly by retiming | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 31 |
@@ -63,6 +65,7 @@ Sorted by: kind, then alphabetically.
 | [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 5 | 6v / 5i / 1o | — | 43 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 2 | 1v / 0i / 0o | — | 14 |
 | [brisbane.yml](jurisdiction/brisbane.yml) | jurisdiction | Brisbane | 3 | 1v / 0i / 0o | — | 17 |
+| [chicago.yml](jurisdiction/chicago.yml) | jurisdiction | Chicago | 3 | 1v / 0i / 0o | — | 17 |
 | [europe.yml](jurisdiction/europe.yml) | jurisdiction | Europe | 2 | 1v / 1i / 0o | — | 15 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 2 | 1v / 0i / 0o | — | 15 |
 | [london.yml](jurisdiction/london.yml) | jurisdiction | London | 3 | 2v / 0i / 0o | — | 17 |
@@ -75,6 +78,7 @@ Sorted by: kind, then alphabetically.
 | [sweden.yml](jurisdiction/sweden.yml) | jurisdiction | Sweden | 1 | 0v / 1i / 0o | — | 11 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 1 | 1v / 0i / 0o | — | 14 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 1 | 0v / 2i / 0o | — | 13 |
+| [utah.yml](jurisdiction/utah.yml) | jurisdiction | Utah | 3 | 1v / 0i / 0o | — | 18 |
 | [utrecht.yml](jurisdiction/utrecht.yml) | jurisdiction | Utrecht | 3 | 1v / 0i / 0o | — | 16 |
 | [activity-based.yml](model/activity-based.yml) | model | Activity-Based Model | 2 | 0v / 1i / 0o | — | 20 |
 | [koppelman-bhat-2006-bay-area-work-nested-logit.yml](model/koppelman-bhat-2006-bay-area-work-nested-logit.yml) | model | Koppelman and Bhat 2006 Bay Area Work-Trip Nested Logit (Model 26W) | 3 | 4v / 1i / 0o | — | 30 |
