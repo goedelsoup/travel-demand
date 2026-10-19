@@ -47,6 +47,7 @@ Sorted by: kind, then alphabetically.
 | [paulley-2006-fare-elasticities.yml](finding/paulley-2006-fare-elasticities.yml) | finding | Paulley et al. 2006 — UK bus fare elasticity about −0.4 short run, −1.0 long run | 6 | 3v / 0i / 0o | 2v / 0i / 0o | 34 |
 | [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 6 | 6v / 1i / 0o | 2v / 1i / 0o | 43 |
 | [spitsmijden-peak-avoidance-reward.yml](finding/spitsmijden-peak-avoidance-reward.yml) | finding | Spitsmijden — paying volunteers to avoid the peak halved their peak passages, mostly by retiming | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 31 |
+| [stockholm-trial-area-traffic.yml](finding/stockholm-trial-area-traffic.yml) | finding | Stockholm trial — traffic away from the cordon fell far less than across it | 8 | 7v / 1i / 0o | 1v / 0i / 0o | 47 |
 | [wardman-2013-european-time-multipliers.yml](finding/wardman-2013-european-time-multipliers.yml) | finding | Wardman 2013 — European walk and wait multipliers average 1.68 and 1.80, below 2 | 6 | 4v / 3i / 0o | 0v / 4i / 0o | 47 |
 | [wardman-et-al-2026-worldwide-time-multipliers.yml](finding/wardman-et-al-2026-worldwide-time-multipliers.yml) | finding | Wardman et al. 2026 — worldwide walk and wait multipliers average 1.67 and 1.72 and are falling; early and late arrival 0.96 and 2.23 | 11 | 5v / 3i / 0o | 6v / 3i / 0o | 70 |
 | [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 3 | 0v / 2i / 0o | — | 16 |
@@ -76,7 +77,7 @@ Sorted by: kind, then alphabetically.
 | [mcfadden-1974-car-bus-logit-car-bus-cost.yml](parameter/mcfadden-1974-car-bus-logit-car-bus-cost.yml) | parameter | McFadden 1974 car–bus logit cost coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
 | [mcfadden-1974-car-bus-logit-car-bus-on-vehicle-time-x-wage.yml](parameter/mcfadden-1974-car-bus-logit-car-bus-on-vehicle-time-x-wage.yml) | parameter | McFadden 1974 car–bus logit on-vehicle time coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
 | [mcfadden-1974-car-bus-logit-family-income.yml](parameter/mcfadden-1974-car-bus-logit-family-income.yml) | parameter | McFadden 1974 car–bus logit family income coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
-| [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 8 | 2v / 2i / 1o | — | 59 |
+| [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 11 | 3v / 3i / 1o | — | 71 |
 | [fare-mode-shift.yml](pathway/fare-mode-shift.yml) | pathway | Fare Change and Transit Patronage | 6 | 2v / 1i / 0o | — | 44 |
 | [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 7 | 2v / 5i / 0o | — | 55 |
 | [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 11 | 11v / 7i / 0o | — | 88 |
