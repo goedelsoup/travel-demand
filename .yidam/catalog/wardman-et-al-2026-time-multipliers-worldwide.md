@@ -48,6 +48,14 @@ The whole paper (PDF 895,645 bytes, sha256 d053b94a…a8f).
   against a mean RR of 0.93. SDL is the only reliability term significantly different from 2013
   (t = 2.9), 31.2% higher. Only 2 SDE values are RP (p. 16). Studies with both terms have
   multipliers 36% lower (TwoTerms, p. 13).
+- **Reliability ratio** (Table 1, pp. 4–6; Table 5, p. 10; section 4.5, p. 17; Table 8 and
+  p. 19). Official ratios range "from around 0.1 through to 1.4"; Table 1 lists the UK as "RR:
+  1.4 Car". Mean 0.93 (s.e. 0.065, 95% CI 0.80–1.06, 149 values, 39 studies, median 0.61)
+  without schedule-delay terms; 0.71 with them (15, 4). The 2013 mean was 0.91. The ratio is
+  33.8% lower on post-2010 data and 8.3% higher for commuters (p. 15). Implied ratios on 2011+
+  data run from 0.54 (non-commuting, SP, inter-urban) to 0.85 (commuting, RP, urban); 1.28 for
+  commuting, RP, urban up to 2010. "A range between 0.6 and 0.9 would seem more appropriate",
+  lower for inter-urban trips.
 - **RP against SP** (section 4.4, pp. 16–17). Walk, access/egress and connection multipliers are
   17.9% larger from revealed than from stated preference data, and wait multipliers 33.5% larger.
   RP makes up 12% of the observations.

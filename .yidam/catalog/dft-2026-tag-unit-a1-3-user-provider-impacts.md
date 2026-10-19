@@ -25,8 +25,8 @@ themselves are in the [TAG Data Book](dft-2026-tag-data-book-v2-03.md), Table A1
 
 ## What was read
 
-Section 4, "Values of travel time savings" (pp. 8–17), from the PDF retrieved 2026-10-18
-(1,036,349 bytes, sha256 888840a5…0f07).
+Section 4, "Values of travel time savings" (pp. 8–17), and section 6, "Reliability" (pp. 22–25),
+from the PDF retrieved 2026-10-18 (1,036,349 bytes, sha256 888840a5…0f07).
 
 ## What it establishes
 
@@ -49,18 +49,30 @@ Section 4, "Values of travel time savings" (pp. 8–17), from the PDF retrieved 
   interchange, for all purposes. The basis cited is a meta-analysis of "over 130 estimates of
   wait time multipliers across Europe": Wardman et al. (2013), *Value of Time Multipliers: A
   Review and Meta-Analysis of European-Wide Evidence*.
+- **Reliability, car** (paras 6.3.3–6.3.4, pp. 23–24). The reliability ratio is "Value of SD
+  of travel time / Value of travel time". For car and non-freight LGVs, all purposes, it is
+  0.4, from the 2015 national value of time study (ITS and Accent for DfT). Freight: 0.58 for
+  OGVs, 0.7 for freight LGVs. Urban changes in standard deviation come from a fitted function of
+  journey time and distance (para 6.3.2). On motorways, reliability benefits go in the
+  Appraisal Summary Table but not the NPV or BCR (para 6.2.4).
+- **Reliability, public transport** (paras 6.5.1–6.5.7, pp. 24–25). Reliability is measured
+  as lateness against the timetable, early arrivals ignored. Average lateness is valued at 2.5
+  times in-vehicle time (from PDFH, a subscription document), and the reliability ratio is
+  "Value of SD of lateness / Value of average lateness", 1.4 for all purposes and modes.
+  Outside rail, the lateness factor may be 2.4: the wait multiplier of 2 uplifted 20%.
 - **Growth over time** (para 4.5.1, p. 16). Values grow with GDP per head at an income
   elasticity of 1.0, attributed to Abrantes & Wardman (2010).
 
 ## What it does not establish
 
 No values in £ (those are in the data book). No walk multiplier separate from the wait
-multiplier. No evidence for the factor of 2 beyond the citation.
+multiplier. No evidence for the factor of 2 beyond the citation. No evidence for the
+reliability ratios beyond naming their sources.
 
 ## What else it holds, unread
 
-Vehicle operating costs, reliability, provider and tax impacts, annualisation, and Appendices
-A and B (pp. 17–61).
+Vehicle operating costs, provider and tax impacts, annualisation, and Appendices A to C
+(pp. 17–21, 25–61). Appendix C details the reliability methods.
 
 ## Defects
 
