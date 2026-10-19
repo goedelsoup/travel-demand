@@ -22,8 +22,12 @@ description: |
   held as [Model 26W](koppelman-bhat-2006-bay-area-work-nested-logit.yml). The authors call the
   choice among the feasible structures "largely a matter of judgment", and a nested logit's
   likelihood can have several optima. [verified] So an estimated tree is evidence about one
-  population's substitution, not a structure to carry elsewhere. [inference] λ for other
-  populations and purposes is not held. [open]
+  population's substitution, not a structure to carry elsewhere. [inference] The same survey
+  shows the tree varies by trip purpose: for shop/other trips the private-automobile nest is
+  feasible at 0.231 and the authors name no single preferred structure
+  ([shop/other finding](../finding/koppelman-bhat-2006-bay-area-shop-other-nesting.yml)).
+  [verified] Part of that contrast may come from shop/other's differently defined alternatives.
+  [open] λ for other populations, and for purposes beyond these two, is not held. [open]
 properties:
   model_family: nested-logit
   unit_of_analysis: trip
