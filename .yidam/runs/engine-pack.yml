@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 84f6503bab5b5ff4ec7695f8216b05bc30b40485e8c2f928ff8964881c9f6645
+input_state: 82a39da9ed07b1e60c60cba9ce3351615b0a2faf7d0f0bb554e1e7c32b7eb147
 input:
-  commit: 936032f0b6c674dc2f86357b54832f3c7520415c
+  commit: 75a0de2573915c6cb9b2f110f62e546e3142a22b
   manifest_sha256: 00104cffb2a102fa4cff5c37ffc55f376c889163bab1d0ca1d8ba06af45b61c6
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -68,7 +68,7 @@ input:
   - path: .yidam/corpus/parameter/mcfadden-1974-car-bus-logit-family-income.yml
     sha256: 4b1e5aa44aabc530061cb1de1f188d7ffa8af4674f1c6dc69c86b77de7ff5c56
   - path: .yidam/corpus/pathway/cordon-charge-trip-reduction.yml
-    sha256: 502a2f70600df222c31a12e5909a19161b12a0359ac215e387d912b2472aecfa
+    sha256: efe73851fbb8383bcb55237bc162974b011fc555a65d40a224b835c983ea7715
   - path: .yidam/corpus/pathway/fare-mode-shift.yml
     sha256: 95e67dee9a58569abe9d1016f51578a45c4c4dfb95b96303239974e1d753acd2
   - path: .yidam/corpus/pathway/induced-demand.yml
@@ -85,12 +85,12 @@ input:
     sha256: 784712b0662bb606e42ec3afcf6a62c2d3b01f3a069a3771cede38abf6b59248
   - path: .yidam/corpus/travel-measure/vehicle-kilometres-travelled.yml
     sha256: bcfd95e94c120cb84ff8fecc685c7749f57b439d8f0463b3c8da4fa10cc4d512
-  resolved_graph_sha256: 864591ee9925bbd3a9f6b8b6e59ca8a917394dd1e046f41da83d836e96e89105
+  resolved_graph_sha256: 8658725cf556751e8fc0afbc5674c3a1371a6aa514aa934d8379fd93a5fb04e1
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: d850e6aeab0538768606b9cde51650a6b16875122049b45cae495c565ca5171f
+  sha256: 8c8724db8079fd483629f5ae0e79cbff3e0f51340fd7ba91e41a56ce2248ba2e
 - path: .yidam/computed/engine-pack.json
-  sha256: 6b70ee0afc6a5bb2a74bb2c245b10ba7b8029741b56b5d655706677d08000813
+  sha256: b87535b176e785dc3598c5aaa1a00e765a9cbabc8548a97c5a4a013b9497baee

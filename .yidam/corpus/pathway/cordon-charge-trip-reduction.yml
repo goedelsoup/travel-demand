@@ -6,16 +6,22 @@ description: |
   across the cordon falls as a result. [inference] In Stockholm the reduction was about a
   fifth and held for seven years after the charge became permanent. [verified]
   Source: [Eliasson 2014](../../catalog/eliasson-2014-stockholm-charges-overview.md).
-  Whether area-wide VKT fell by as much as cordon crossings is not shown by these sources.
-  [open]
+  Away from the cordon, traffic fell much less. In the trial, inner-city streets were down 8–9%,
+  outer roads about 5–6%, and ring roads level on average. Road-traffic CO2, estimated from
+  traffic volumes, fell 2–3% across Stockholm County. [verified]
+  Sources: [Börjesson et al. 2012](../../catalog/borjesson-eliasson-hugosson-brundell-freij-2012-stockholm-five-years.md),
+  [the expert group's slides](../../catalog/stockholm-trial-expert-group-2006-summary.md) and
+  [Börjesson 2018](../../catalog/borjesson-2018-swedish-charges-long-term.md).
+  So area-wide VKT fell by a few percent, not by the fifth seen at the cordon: most trips in
+  the county never cross it. [inference] A measured county VKT figure is [open]
   Part of the reduction operates through mode choice: commute trips leaving the car mostly
   moved to transit, while discretionary trips almost never did. [verified]
   Source: [Eliasson 2007](../../catalog/eliasson-2007-stockholm-effects-summary.md).
 properties:
   chain: |
     The charge raises the monetary cost of car trips that cross the cordon. Mode, timing,
-    destination and trip-making shift away from charged crossings. Cordon traffic and area VKT
-    fall. [inference]
+    destination and trip-making shift away from charged crossings. Cordon traffic falls, and
+    area VKT falls by much less, since most trips never cross the cordon. [inference]
   direction_of_effect: decreases
   effect:
     - measure: screenline-traffic
@@ -54,6 +60,12 @@ links:
   - target: ../../catalog/eliasson-2014-stockholm-charges-overview.md
     relationship: cites
   - target: ../../catalog/eliasson-2007-stockholm-effects-summary.md
+    relationship: cites
+  - target: ../../catalog/borjesson-eliasson-hugosson-brundell-freij-2012-stockholm-five-years.md
+    relationship: cites
+  - target: ../../catalog/stockholm-trial-expert-group-2006-summary.md
+    relationship: cites
+  - target: ../../catalog/borjesson-2018-swedish-charges-long-term.md
     relationship: cites
   - target: ../pathway.ont.yml
     relationship: instance-of
