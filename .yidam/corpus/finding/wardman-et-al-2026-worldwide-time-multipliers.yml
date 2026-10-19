@@ -16,6 +16,9 @@ description: |
   without a reliability term (Table 5, p. 10). [verified] Small's 1982 late ratio of 2.38 lies
   inside the late mean's interval (1.94–2.52); his early ratio of 0.61, and the 0.5 it is often
   rounded to, lie below the early mean's (0.76–1.16). [inference]
+  The reliability ratio averages 0.93, is a third lower after 2010, and the authors recommend
+  0.6–0.9 (Table 5, p. 10; p. 19). [verified] TAG's car ratio of 0.4 lies below that range.
+  [inference]
 properties:
   method: meta-analysis
   effect_value: 1.72
@@ -51,6 +54,14 @@ links:
     source: wardman-et-al-2026-time-multipliers-worldwide
   - target: ../valuation/small-1982-schedule-delay-late.yml
     relationship: supports
+    claim_tag: inference
+    source: wardman-et-al-2026-time-multipliers-worldwide
+  - target: ../valuation/wardman-et-al-2026-reliability-ratio.yml
+    relationship: supports
+    claim_tag: verified
+    source: wardman-et-al-2026-time-multipliers-worldwide
+  - target: ../valuation/tag-car-reliability-ratio.yml
+    relationship: contests
     claim_tag: inference
     source: wardman-et-al-2026-time-multipliers-worldwide
   - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md

@@ -12,6 +12,9 @@ description: |
   For commuting, arriving early averages 0.77 times in-vehicle time (s.e. 0.08) and arriving
   late 1.69 (s.e. 0.15) (Table 3, p. 8). [verified] Small's 1982 commuter ratios, 0.61 and 2.38,
   lie about two and four and a half standard errors outside these. [inference]
+  For car users, the reliability ratio averages 0.80 (s.e. 0.09) where the model has no
+  schedule-delay terms (p. 9). [verified] TAG's 0.4 lies more than four standard errors below.
+  [inference]
 properties:
   method: meta-analysis
   effect_value: 1.80
@@ -31,6 +34,10 @@ links:
     claim_tag: inference
     source: wardman-2013-value-of-time-multipliers-europe
   - target: ../valuation/small-1982-schedule-delay-late.yml
+    relationship: contests
+    claim_tag: inference
+    source: wardman-2013-value-of-time-multipliers-europe
+  - target: ../valuation/tag-car-reliability-ratio.yml
     relationship: contests
     claim_tag: inference
     source: wardman-2013-value-of-time-multipliers-europe

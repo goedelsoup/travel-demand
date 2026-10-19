@@ -41,6 +41,10 @@ printed numbers; the PDF has a White Rose cover page in front, so its page count
   al. (2001)'s "typical relativities" of 1.0:0.8:3.0, the SDE mean is "highly consistent" but the
   SDL mean "certainly challenges it". Of late time against SDL, "our preference is for the SDL
   figures" (p. 15).
+- **Reliability ratio** (Table 3, p. 8; p. 9). The standard deviation multiplier averages 0.91
+  (s.e. 0.10, 45 values). For car users, without schedule-delay terms in the model, 0.80 (s.e.
+  0.09); rail 0.74 and bus 0.83. These are "at odds with" Bates et al. (2001)'s "values around
+  1.3 appear plausible for car travel".
 - **Against the convention** (p. 7). "Whilst all are less than the widely used multiplier of
   two, and indeed all the differences bar that for interchange wait are statistically
   significant, they are not large."

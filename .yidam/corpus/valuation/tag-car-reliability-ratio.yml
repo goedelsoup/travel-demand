@@ -1,0 +1,32 @@
+class: valuation
+label: UK Appraisal Reliability Ratio for Car (TAG)
+description: |
+  UK appraisal values a minute of standard deviation of car travel time at 0.4 times a minute of
+  travel time, for all journey purposes, from the 2015 national value of time study. [verified]
+  Freight vehicles carry 0.58 (OGVs) and 0.7 (freight LGVs). [verified] Source:
+  [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) paras
+  6.3.3–6.3.4, pp. 23–24.
+  It sits below every implied ratio in Wardman et al. 2026's post-2010 scenarios (0.54–0.85)
+  and below their recommended 0.6–0.9. [inference] Wardman et al. 2026's own table of official
+  guidance lists the UK car ratio as 1.4, which is TAG's public transport ratio. [verified]
+  Source: [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md)
+  Table 1, pp. 4–6.
+properties:
+  valuation_kind: value-of-reliability
+  value: 0.4
+  value_unit: ratio of the value of standard deviation of travel time to the value of travel time
+  range: |
+    Car and non-freight LGV, all purposes. OGV 0.58, freight LGV 0.7, weighted LGV 0.47.
+    [verified]
+  standing: verified
+links:
+  - target: ../generalized-cost/travel-time-reliability.yml
+    relationship: prices
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: applies-in
+  - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
+    relationship: cites
+  - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of

@@ -3,8 +3,24 @@ label: Travel-Time Reliability
 description: |
   How much a trip's duration varies from day to day. A traveller who must arrive on time pads
   the departure against the bad days, so variability costs time even on a good day. [inference]
-  Whether it is measured as a standard deviation or as an upper-percentile minus the median is
-  [open], and valuations stated in the two measures are not comparable. [open]
+  It is usually priced through the reliability ratio, the value of a minute of standard
+  deviation of travel time over the value of a minute of travel time. [verified] Source:
+  [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) para 6.3.3.
+  Worldwide the ratio averages 0.93, has fallen by a third since 2010, and the evidence
+  recommends 0.6–0.9; UK appraisal uses 0.4 for car. [verified] Sources:
+  [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5,
+  p. 10, and p. 19; TAG Unit A1.3 para 6.3.4.
+  If departure times can vary continuously, the ratio follows from the schedule-delay
+  penalties: RR = (β/α)·ln(1 + γ/β). [verified] Source: Wardman et al. 2026, p. 10, after Bates
+  et al. 2001. The worldwide schedule-delay means give 1.15; Small's 1982 ratios give about
+  0.97. Both sit above the post-2010 evidence. [inference]
+  Public transport is measured differently: as lateness against the timetable, with the standard
+  deviation of lateness priced against average lateness. [verified] Source: TAG Unit A1.3
+  paras 6.5.1–6.5.3.
+  Valuations per minute of standard deviation and per minute of percentile spread are not
+  directly comparable. [verified] Converting needs the shape of the travel-time distribution:
+  for a normal one, the 80th-minus-50th spread is 0.84 standard deviations. [inference] How the
+  spread relates to the standard deviation on real, right-skewed distributions is [open].
   It weighs on route choice: the SR-91 express lanes were bought largely for their reliability. [inference]
 properties:
   component_kind: reliability
@@ -13,5 +29,9 @@ properties:
 links:
   - target: ../choice/route-choice.yml
     relationship: weighs-on
+  - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
+    relationship: cites
+  - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
+    relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of
