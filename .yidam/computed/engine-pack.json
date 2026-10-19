@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "travel-demand",
-  "corpus_commit": "cc0a4a6d88b9b13ee0c20a6f8def6563d604266d",
+  "corpus_commit": "98cb9471b94f88436599915508fab85a8a89dbc2",
   "produced_by": {
     "kind": "capability",
     "name": "travel-demand/.yidam/capabilities/engine-pack.py",
@@ -114,6 +114,34 @@
         "span": "A fare change moves transit patronage in the opposite direction. UK bus patronage falls",
         "tier_span": "fifteen years. Off-peak riders respond about twice as much as peak riders. [verified]",
         "note": "The cause is a rise in the fare, the monetary cost of a transit trip. UK bus evidence; the pathway's effect list gives elasticities of -0.42 short-run and -1.01 long-run."
+      }
+    },
+    {
+      "id": "added-lane-km-raises-vkt",
+      "cause": "policy-instrument/road-capacity-change.yml",
+      "mechanism": "pathway/induced-demand.yml",
+      "measure": "travel-measure/vehicle-kilometres-travelled.yml",
+      "sign": "increase",
+      "tier": "verified",
+      "source": {
+        "node": "pathway/induced-demand.yml",
+        "span": "In US metropolitan areas, interstate VKT rises in",
+        "tier_span": "and migration, and little of it is diverted from other roads. [verified]",
+        "note": "The cause is added interstate lane-km in a US metropolitan area; the pathway's effect list gives a long-run elasticity of 1.03."
+      }
+    },
+    {
+      "id": "roadspace-removal-cuts-screenline-traffic",
+      "cause": "policy-instrument/road-capacity-change.yml",
+      "mechanism": "pathway/suppressed-demand.yml",
+      "measure": "travel-measure/screenline-traffic.yml",
+      "sign": "decrease",
+      "tier": "verified",
+      "source": {
+        "node": "pathway/suppressed-demand.yml",
+        "span": "When roadspace is taken away, by pedestrianisation, bus",
+        "tier_span": "traffic, counting alternative routes. 51 showed a decrease and 11 an increase. [verified]",
+        "note": "The cause is roadspace taken away; the measure counts the treated road and its alternative routes. The pathway's effect list gives a median of -10.6%."
       }
     }
   ],
