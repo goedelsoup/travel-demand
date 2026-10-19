@@ -1,0 +1,15 @@
+class: jurisdiction
+label: Germany
+description: |
+  Germany, whose Mobility in Germany 2017 survey supplies the 533,563 trips in the weather and
+  mode-choice comparison of Galich & Nieland 2023. Its spatial area types run from metropolises,
+  where 24% of trips are driven, to rural small towns and villages, where 48% are. [verified]
+  Source: [Galich & Nieland 2023](../../catalog/galich-nieland-2023-weather-mode-choice-spatial-areas.md).
+properties:
+  level: national
+  currency: EUR
+links:
+  - target: ../../catalog/galich-nieland-2023-weather-mode-choice-spatial-areas.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
