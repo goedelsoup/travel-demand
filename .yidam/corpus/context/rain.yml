@@ -93,8 +93,18 @@ description: |
   So rain can add to the cost of waiting through more minutes as well as through any higher
   weight per minute. The minutes are stated, and intense rain there may bring flooding.
   [inference]
+  Rain moves when people travel more than how. Asked about heavy rain or thunderstorm, 29.7%
+  of Flemish respondents said they ever postpone or advance a work or school trip, against
+  15.2% who change mode. For shopping, 58.2% retime and 51.6% cancel; for leisure, 45.7% and
+  43.9%. Mode change was 14–16% whatever the purpose. [verified] Source:
+  [Cools et al. 2010](../../catalog/cools-et-al-2010-weather-stated-adaptation-flanders.md).
+  So in stated answers the larger response to rain is in timing, and for discretionary trips
+  in whether to go that day, with mode change smaller and the same across purposes. These are
+  stated answers, with rain asked together with thunderstorm, and no study read here observes
+  retiming in rain. [inference]
   Whether the shift differs by income, any sex difference in observed rain behaviour, how rain
-  changes the cost of waiting for transit, and the total effect including changes to trip
+  changes the cost of waiting for transit, how far rain moves departures in observed travel,
+  and the total effect including changes to trip
   distance and chaining are [open].
   It works by raising the perceived cost of out-of-vehicle time, walking and waiting
   exposed, rather than in-vehicle time. [inference] Shelter at the stop does not cover the
@@ -103,6 +113,10 @@ properties:
   context_kind: weather
 links:
   - target: ../choice/mode-choice.yml
+    relationship: shifts
+  - target: ../choice/departure-time-choice.yml
+    relationship: shifts
+  - target: ../choice/trip-participation.yml
     relationship: shifts
   - target: ../generalized-cost/out-of-vehicle-time.yml
     relationship: alters
@@ -129,6 +143,8 @@ links:
   - target: ../../catalog/fan-guthrie-levinson-2016-perceived-waiting-time-twin-cities.md
     relationship: cites
   - target: ../../catalog/sunga-diaz-napalang-2017-rain-mode-shifting-ortigas.md
+    relationship: cites
+  - target: ../../catalog/cools-et-al-2010-weather-stated-adaptation-flanders.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

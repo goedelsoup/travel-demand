@@ -1,0 +1,13 @@
+class: jurisdiction
+label: Belgium
+description: |
+  Belgium, whose Dutch-speaking region is Flanders. [verified] Source:
+  [Cools et al. 2010](../../catalog/cools-et-al-2010-weather-stated-adaptation-flanders.md).
+properties:
+  level: national
+  currency: EUR
+links:
+  - target: ../../catalog/cools-et-al-2010-weather-stated-adaptation-flanders.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

@@ -1,0 +1,16 @@
+class: jurisdiction
+label: Flanders
+description: |
+  The Dutch-speaking region of Belgium, with a moderate maritime climate. Its travel behaviour
+  survey finds work or school, shopping and leisure the commonest trip purposes. [verified] Source:
+  [Cools et al. 2010](../../catalog/cools-et-al-2010-weather-stated-adaptation-flanders.md).
+properties:
+  level: subnational
+  currency: EUR
+links:
+  - target: ../jurisdiction/belgium.yml
+    relationship: part-of
+  - target: ../../catalog/cools-et-al-2010-weather-stated-adaptation-flanders.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
