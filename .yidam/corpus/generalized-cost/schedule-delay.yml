@@ -12,6 +12,16 @@ description: |
   delay, and the total does not depend on the value of travel time. [verified] Source:
   [Small 2015](../../catalog/small-2015-bottleneck-model-assessment.md).
   The exact half-and-half split holds only in the simplest version of the model. [verified]
+  Two meta-analyses measure schedule delay against a preferred arrival time rather than an
+  official start. Worldwide, an early minute averages 0.96 times an in-vehicle minute and a
+  late minute 2.23. [verified] Source: [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5, p. 10.
+  Earlier European evidence gave 0.81 and 1.70, against the 1.0:0.8:3.0 for travel time, early
+  and late that Bates et al. 2001 call typical. [verified] Source: [Wardman 2013](../../catalog/wardman-2013-value-of-time-multipliers-europe.md) Table 3, p. 8, and p. 9.
+  So the evidence agrees that late is dearer than travel and early cheaper, but puts late at
+  roughly 2–2.5 times early, not Small's 3.9. [inference] Whether a preferred arrival time and an
+  official start give comparable penalties is [open].
+  Models that also carry a reliability term give smaller schedule-delay penalties: early 0.31
+  and late 2.00 worldwide. [verified] Source: [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5, p. 10.
 properties:
   component_kind: schedule-delay
   natural_unit: minutes early or late against the preferred arrival time
@@ -21,6 +31,10 @@ links:
   - target: ../../catalog/noland-small-1995-travel-time-uncertainty-departure-time.md
     relationship: cites
   - target: ../../catalog/small-2015-bottleneck-model-assessment.md
+    relationship: cites
+  - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
+    relationship: cites
+  - target: ../../catalog/wardman-2013-value-of-time-multipliers-europe.md
     relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of
