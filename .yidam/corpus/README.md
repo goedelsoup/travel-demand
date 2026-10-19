@@ -43,6 +43,7 @@ Sorted by: kind, then alphabetically.
 | [koppelman-bhat-2006-bay-area-shop-other-nesting.yml](finding/koppelman-bhat-2006-bay-area-shop-other-nesting.yml) | finding | Koppelman and Bhat 2006 — Bay Area shop/other trips nest the private car, which work trips reject | 5 | 4v / 1i / 1o | 1v / 1i / 0o | 43 |
 | [koppelman-bhat-2006-bay-area-work-nesting.yml](finding/koppelman-bhat-2006-bay-area-work-nesting.yml) | finding | Koppelman and Bhat 2006 — Bay Area commuters' motorized modes share unobserved utility, shared rides most of all | 6 | 4v / 1i / 1o | 2v / 1i / 0o | 44 |
 | [lee-county-off-peak-discount.yml](finding/lee-county-off-peak-discount.yml) | finding | Lee County — a 50% shoulder discount moved eligible drivers, not the bridge's profile | 5 | 5v / 1i / 0o | 1v / 0i / 0o | 36 |
+| [london-congestion-charge-zone-vkt.yml](finding/london-congestion-charge-zone-vkt.yml) | finding | London congestion charge — vehicle-km inside the zone fell about as much as entries, with little spill onto the boundary road | 6 | 8v / 2i / 0o | 1v / 0i / 0o | 43 |
 | [mcfadden-bart-forecast.yml](finding/mcfadden-bart-forecast.yml) | finding | McFadden — pre-BART logit forecast matched observed BART share | 6 | 7v / 2i / 0o | 1v / 0i / 0o | 43 |
 | [paulley-2006-fare-elasticities.yml](finding/paulley-2006-fare-elasticities.yml) | finding | Paulley et al. 2006 — UK bus fare elasticity about −0.4 short run, −1.0 long run | 6 | 3v / 0i / 0o | 2v / 0i / 0o | 34 |
 | [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 6 | 6v / 1i / 0o | 2v / 1i / 0o | 43 |
@@ -56,6 +57,7 @@ Sorted by: kind, then alphabetically.
 | [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 6 | 7v / 2i / 1o | — | 40 |
 | [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 5 | 6v / 5i / 1o | — | 43 |
 | [europe.yml](jurisdiction/europe.yml) | jurisdiction | Europe | 2 | 1v / 1i / 0o | — | 15 |
+| [london.yml](jurisdiction/london.yml) | jurisdiction | London | 3 | 2v / 0i / 0o | — | 17 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 1v / 0i / 0o | — | 14 |
 | [singapore.yml](jurisdiction/singapore.yml) | jurisdiction | Singapore | 2 | 1v / 1i / 0o | — | 16 |
 | [stockholm.yml](jurisdiction/stockholm.yml) | jurisdiction | Stockholm | 2 | 0v / 2i / 0o | — | 14 |
@@ -77,7 +79,7 @@ Sorted by: kind, then alphabetically.
 | [mcfadden-1974-car-bus-logit-car-bus-cost.yml](parameter/mcfadden-1974-car-bus-logit-car-bus-cost.yml) | parameter | McFadden 1974 car–bus logit cost coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
 | [mcfadden-1974-car-bus-logit-car-bus-on-vehicle-time-x-wage.yml](parameter/mcfadden-1974-car-bus-logit-car-bus-on-vehicle-time-x-wage.yml) | parameter | McFadden 1974 car–bus logit on-vehicle time coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
 | [mcfadden-1974-car-bus-logit-family-income.yml](parameter/mcfadden-1974-car-bus-logit-family-income.yml) | parameter | McFadden 1974 car–bus logit family income coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
-| [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 11 | 3v / 3i / 1o | — | 71 |
+| [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 12 | 5v / 5i / 1o | — | 95 |
 | [fare-mode-shift.yml](pathway/fare-mode-shift.yml) | pathway | Fare Change and Transit Patronage | 6 | 2v / 1i / 0o | — | 44 |
 | [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 7 | 2v / 5i / 0o | — | 55 |
 | [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 11 | 11v / 7i / 0o | — | 88 |
