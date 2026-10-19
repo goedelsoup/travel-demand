@@ -14,8 +14,16 @@ description: |
   Each alternative sits in exactly one nest, which is sometimes too strict: carpool shares unobserved
   traits with auto alone and a fixed schedule with bus and rail. Cross-nested models
   relax this. [verified] The tree is the analyst's hypothesis about which alternatives share
-  unobserved traits, not something the model discovers. [inference] No estimated λ for any
-  population is held here yet. [open]
+  unobserved traits, not something the model discovers. [inference]
+  One estimate is held: for 1990 San Francisco Bay Area commuters, a motorized nest at 0.725
+  containing a shared-ride nest at 0.242 rejects the MNL at the 0.028 level, while every nest
+  of drive alone with the shared rides estimates above one, or above its parent, and is
+  infeasible. [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md),
+  held as [Model 26W](koppelman-bhat-2006-bay-area-work-nested-logit.yml). The authors call the
+  choice among the feasible structures "largely a matter of judgment", and a nested logit's
+  likelihood can have several optima. [verified] So an estimated tree is evidence about one
+  population's substitution, not a structure to carry elsewhere. [inference] λ for other
+  populations and purposes is not held. [open]
 properties:
   model_family: nested-logit
   unit_of_analysis: trip
@@ -34,6 +42,8 @@ links:
   - target: ../choice/mode-choice.yml
     relationship: represents
   - target: ../../catalog/train-2009-discrete-choice-methods-with-simulation.md
+    relationship: cites
+  - target: ../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
