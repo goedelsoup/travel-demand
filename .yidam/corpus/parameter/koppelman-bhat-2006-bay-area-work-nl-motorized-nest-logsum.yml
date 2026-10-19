@@ -1,0 +1,26 @@
+class: parameter
+label: Koppelman and Bhat 2006 Bay Area work-trip NL motorized nest logsum parameter (Model 26W)
+description: |
+  The logsum parameter of the motorized nest, which contains drive alone, shared ride 2, shared ride 3+ and transit, in the
+  [Bay Area work-trip nested logit](../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml):
+  0.725, with t = −2.0 against one, the null for a nest directly under the root. [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) Table 9-3, p. 184;
+  section 8.4, p. 173, for the null hypotheses.
+properties:
+  symbol: theta_M
+  parameter_set: Table 9-3 Model 26W
+  value: 0.725
+  unit: dimensionless
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
+    relationship: parameter-of
+  - target: ../finding/koppelman-bhat-2006-bay-area-work-nesting.yml
+    relationship: estimated-by
+  - target: ../segment/commuters.yml
+    relationship: expresses
+  - target: ../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

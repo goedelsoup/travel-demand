@@ -1,0 +1,30 @@
+class: model
+label: Koppelman and Bhat 2006 Bay Area Work-Trip Nested Logit (Model 26W)
+description: |
+  A two-level nested logit of work-trip mode choice, estimated on 5,029 San Francisco Bay Area
+  home-to-work trips from MTC's 1990 household travel survey. Six alternatives: drive alone,
+  shared ride 2, shared ride 3+, transit, bike and walk. [verified] A motorized nest holds drive
+  alone, transit and a shared-ride nest; bike and walk sit directly under the root. [verified]
+  It is the simplest of the fifteen structures the authors tried that is consistent with utility
+  maximization and is not rejected by any other. They call the final choice among four
+  candidates "largely a matter of judgment". [verified] Source:
+  [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md), Table 9-3 and pp. 181–187.
+  Its two nest parameters are held as parameter nodes. Like McFadden's 1974 model, it is a
+  teaching estimate on old data, not a value to transfer. [inference]
+properties:
+  model_family: nested-logit
+  unit_of_analysis: trip
+  formulation: |
+    The specification of MNL Model 17W, with travel cost divided by income, motorized and
+    non-motorized travel time, out-of-vehicle time divided by distance, income, vehicles per
+    worker, a CBD destination dummy, work-zone employment density and mode constants, nested as
+    root → {motorized → {drive alone, transit, shared ride → {SR2, SR3+}}, bike, walk}.
+    Log-likelihood −3440.601 against −3444.185 for the MNL; χ² = 7.17 on 2 degrees of freedom,
+    significance 0.028. [verified]
+links:
+  - target: ../choice/mode-choice.yml
+    relationship: represents
+  - target: ../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of

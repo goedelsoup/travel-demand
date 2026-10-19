@@ -1,0 +1,44 @@
+class: finding
+label: Koppelman and Bhat 2006 — Bay Area commuters' motorized modes share unobserved utility, shared rides most of all
+description: |
+  On 1990 San Francisco Bay Area work trips, a nested logit that groups the motorized modes,
+  and the two shared-ride modes within them, fits better than the MNL and rejects it at the
+  0.028 level. [verified] The motorized nest's logsum parameter is 0.725 and the shared-ride
+  nest's is 0.242. [verified] Every structure with a private-automobile nest of drive alone and
+  both shared rides gives that nest a parameter above one, or above the motorized nest's, and is
+  inconsistent with utility maximization. [verified] Source:
+  [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md), Tables 9-1 to 9-4, pp. 176–187.
+  So for these commuters an improvement to one shared-ride mode draws disproportionately from
+  the other, and transit and drive alone are closer substitutes for each other than either is
+  for walking or cycling. The MNL's proportional substitution misstates both. [inference] A
+  low θ for the shared ride nest may partly reflect how alike SR2 and SR3+ are as defined, not
+  only traveller behaviour. [open]
+properties:
+  method: revealed-preference
+  effect_value: 0.242
+  effect_unit: logsum parameter of the shared-ride nest, inside a motorized nest of 0.725
+  study_period: "1990"
+  conditions: |
+    5,029 home-to-work trips, MTC San Francisco Bay Area Household Travel Survey, spring and
+    fall 1990, with MTC zone-to-zone level of service. Six modes. A teaching estimate; the authors
+    leave the choice among four candidate structures to judgment. [verified]
+  standing: verified
+links:
+  - target: ../model/nested-logit.yml
+    relationship: supports
+    claim_tag: verified
+    source: koppelman-bhat-2006-self-instructing-course-mode-choice
+  - target: ../model/multinomial-logit.yml
+    relationship: contests
+    claim_tag: inference
+    source: koppelman-bhat-2006-self-instructing-course-mode-choice
+  - target: ../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
+    relationship: supports
+    claim_tag: verified
+    source: koppelman-bhat-2006-self-instructing-course-mode-choice
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
