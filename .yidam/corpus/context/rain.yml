@@ -75,13 +75,24 @@ description: |
   ratio 0.63, n.s.), nor willingness to walk in warm steady rain, while living in Stavanger,
   doubting car pollution and not being a habitual walker did. [verified] Source:
   [Nordbakke & Olsen 2019](../../catalog/nordbakke-olsen-2019-weather-tolerance-norway.md).
-  So no study read here finds a sex difference in the response to rain, but the only direct
-  test is a stated one on 642 people. [inference]
+  In a 2016 Metro Manila survey of 300 commuters, women were more inclined than men to say they
+  would switch public transport mode in rain (single-variable models, p 0.016–0.035), though
+  sex dropped out of the best-fitting models. Income did not predict saying so (p 0.16–0.43).
+  [verified] Source: [Sunga, Diaz & Napalang 2017](../../catalog/sunga-diaz-napalang-2017-rain-mode-shifting-ortigas.md).
+  So the stated evidence on sex is mixed and the one income test is null, both from small
+  samples and stated answers. [inference]
   The one study read here that measures perceived waiting against weather, at Twin Cities
   stops, tested hot days, sub-freezing days and winter but not rain. Winter had no significant
   effect, and shelter shortened perceived waits in mostly mild weather. [verified] Source:
   [Fan, Guthrie & Levinson 2016](../../catalog/fan-guthrie-levinson-2016-perceived-waiting-time-twin-cities.md).
   So no study read here weighs exposed waiting in rain. [inference]
+  Rain lengthens the wait itself. Ortigas commuters, at stops mostly without cover, said their
+  wait grows from 16 minutes without rain to 21, 35 and 51 minutes in light, heavy and intense
+  rain. The stated rise in waiting did not predict switching mode; falling reliability and
+  comfort did. [verified] Source: [Sunga, Diaz & Napalang 2017](../../catalog/sunga-diaz-napalang-2017-rain-mode-shifting-ortigas.md).
+  So rain can add to the cost of waiting through more minutes as well as through any higher
+  weight per minute. The minutes are stated, and intense rain there may bring flooding.
+  [inference]
   Whether the shift differs by income, any sex difference in observed rain behaviour, how rain
   changes the cost of waiting for transit, and the total effect including changes to trip
   distance and chaining are [open].
@@ -116,6 +127,8 @@ links:
   - target: ../../catalog/nordbakke-olsen-2019-weather-tolerance-norway.md
     relationship: cites
   - target: ../../catalog/fan-guthrie-levinson-2016-perceived-waiting-time-twin-cities.md
+    relationship: cites
+  - target: ../../catalog/sunga-diaz-napalang-2017-rain-mode-shifting-ortigas.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

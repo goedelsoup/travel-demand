@@ -1,0 +1,17 @@
+class: jurisdiction
+label: Metro Manila
+description: |
+  The National Capital Region of the Philippines. Its Ortigas central business district is
+  served by buses, jeepneys, FX/vans, the MRT-3, taxis and ride-hailing, from stops that mostly
+  lack cover and seating. [verified] Source:
+  [Sunga, Diaz & Napalang 2017](../../catalog/sunga-diaz-napalang-2017-rain-mode-shifting-ortigas.md).
+properties:
+  level: subnational
+  currency: PHP
+links:
+  - target: ../jurisdiction/philippines.yml
+    relationship: part-of
+  - target: ../../catalog/sunga-diaz-napalang-2017-rain-mode-shifting-ortigas.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
