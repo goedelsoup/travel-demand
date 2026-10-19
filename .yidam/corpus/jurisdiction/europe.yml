@@ -1,0 +1,15 @@
+class: jurisdiction
+label: Europe
+description: |
+  Europe as a set of countries studied together: 545 functional urban areas, each a central
+  city of at least 50,000 people plus its commuting zone. The authors describe the countries
+  as the EU28 in one place and as 29 countries in another, and do not list them. [verified]
+  Source: [Garcia-López, Pasidis & Viladecans-Marsal 2020](../../catalog/garcia-lopez-pasidis-viladecans-marsal-2020-european-highway-congestion.md).
+  Its countries do not share one currency, so no currency is given. [inference]
+properties:
+  level: supranational
+links:
+  - target: ../../catalog/garcia-lopez-pasidis-viladecans-marsal-2020-european-highway-congestion.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
