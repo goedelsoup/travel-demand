@@ -34,8 +34,13 @@ printed numbers; the PDF has a White Rose cover page in front, so its page count
 - **Evidence base** (abstract). 1389 multipliers from 244 studies in 18 European countries, on 12
   attributes, explained by a meta-model.
 - **Means** (Table 3, p. 8). Walk 1.68 (s.e. 0.04, 344 values); access 1.68 (0.07, 144); wait
-  1.80 (0.07, 138); interchange wait 1.84 (0.10, 26). Schedule delay early 0.81 and late 1.70
-  relative to in-vehicle time.
+  1.80 (0.07, 138); interchange wait 1.84 (0.10, 26).
+- **Schedule delay** (Table 3, p. 8; p. 9). Schedule delay early 0.81 (s.e. 0.07, 54 values) and
+  late 1.70 (0.11, 66) relative to in-vehicle time; for commuting, 0.77 (0.08, 30) and 1.69 (0.15,
+  31). Without cases that also specify a standard deviation term, 0.86 and 1.82. Against Bates et
+  al. (2001)'s "typical relativities" of 1.0:0.8:3.0, the SDE mean is "highly consistent" but the
+  SDL mean "certainly challenges it". Of late time against SDL, "our preference is for the SDL
+  figures" (p. 15).
 - **Against the convention** (p. 7). "Whilst all are less than the widely used multiplier of
   two, and indeed all the differences bar that for interchange wait are statistically
   significant, they are not large."

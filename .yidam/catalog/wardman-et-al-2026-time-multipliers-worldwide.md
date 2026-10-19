@@ -37,8 +37,17 @@ The whole paper (PDF 895,645 bytes, sha256 d053b94a…a8f).
   "the customary weight of 2 for Walk and Wait is not quite as dominant as might be envisaged."
 - **Means** (Table 5, p. 10). Walk 1.67 (s.e. 0.030, 95% CI 1.61–1.73, 549 values, 215 studies,
   median 1.55). Wait 1.72 (0.038, 1.64–1.80, 408, 185, median 1.53). Access/egress 1.70, OVT
-  1.87, connection 1.65, headway 0.60. Schedule delay early 0.96 and late 2.23 without a
-  reliability term. The same table reprints the 2013 means: walk 1.68, wait 1.80.
+  1.87, connection 1.65, headway 0.60. The same table reprints the 2013 means: walk 1.68, wait
+  1.80.
+- **Schedule delay** (section 1.2, p. 3; Table 5, p. 10; pp. 10–11). SDE and SDL are early and
+  late arrival relative to a preferred arrival time. Estimated without a reliability ratio term,
+  SDE averages 0.96 (s.e. 0.101, 95% CI 0.76–1.16, 34 values, 16 studies, median 0.86) and SDL
+  2.23 (0.147, 1.94–2.52, 42, 22, median 2.20). Estimated alongside one, SDE 0.31 (7 values, 3
+  studies) and SDL 2.00 (21, 5). SDE is "insignificantly different to 1". Through Bates et al.
+  (2001)'s relation, RR = (β/α)·ln(1 + γ/β), the two means imply a reliability ratio of 1.15,
+  against a mean RR of 0.93. SDL is the only reliability term significantly different from 2013
+  (t = 2.9), 31.2% higher. Only 2 SDE values are RP (p. 16). Studies with both terms have
+  multipliers 36% lower (TwoTerms, p. 13).
 - **RP against SP** (section 4.4, pp. 16–17). Walk, access/egress and connection multipliers are
   17.9% larger from revealed than from stated preference data, and wait multipliers 33.5% larger.
   RP makes up 12% of the observations.
@@ -59,7 +68,7 @@ lack of data. No interchange penalties or crowding.
 
 ## What else it holds, unread
 
-Read in full; the meta-model coefficients (Table 7) are not extracted here.
+Read in full; the meta-model coefficients (Table 7) are not extracted here, apart from TwoTerms.
 
 ## Defects
 
