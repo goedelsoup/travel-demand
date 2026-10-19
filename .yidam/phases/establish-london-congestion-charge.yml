@@ -1,0 +1,9 @@
+format_version: 1
+phase: establish-london-congestion-charge
+type: Investigation
+input:
+  commit: b12524838352a9e8feeb3a04acba86ccb553cf4e
+  manifest_sha256: 00104cffb2a102fa4cff5c37ffc55f376c889163bab1d0ca1d8ba06af45b61c6
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  kuten: inquiry
+  kuten_revision: 2

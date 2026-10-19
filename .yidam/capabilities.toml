@@ -64,6 +64,7 @@ reads  = [
   ".yidam/corpus/pathway/cordon-charge-trip-reduction.yml",
   ".yidam/corpus/pathway/fare-mode-shift.yml",
   ".yidam/corpus/policy-instrument/stockholm-congestion-tax.yml",
+  ".yidam/corpus/policy-instrument/london-congestion-charge.yml",
   ".yidam/corpus/generalized-cost/monetary-cost.yml",
   ".yidam/corpus/travel-measure/screenline-traffic.yml",
   ".yidam/corpus/travel-measure/transit-patronage.yml",

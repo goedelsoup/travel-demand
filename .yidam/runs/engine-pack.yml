@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: f1e8ed3af121c7fb28cba05f65d80225683b2a4ccced244742a066a6905463e7
+input_state: e1b7ff113b2db1baa8b2d7ee488c43066f6a4d82b25613edeb859bfe94148e16
 input:
-  commit: e7787d54da72c91c6fc5140c758819adddb380eb
-  manifest_sha256: 00104cffb2a102fa4cff5c37ffc55f376c889163bab1d0ca1d8ba06af45b61c6
+  commit: b21e6d3a6ec1acd785204f81ef268d2cf2ebaa3c
+  manifest_sha256: 1f04bf5b545f2b66d48fd2ee72268306d1c32ec142f890afa59266fbc3edb4ff
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
   - .yidam/capabilities/engine-pack.py
@@ -17,6 +17,7 @@ input:
   - .yidam/corpus/pathway/cordon-charge-trip-reduction.yml
   - .yidam/corpus/pathway/fare-mode-shift.yml
   - .yidam/corpus/policy-instrument/stockholm-congestion-tax.yml
+  - .yidam/corpus/policy-instrument/london-congestion-charge.yml
   - .yidam/corpus/generalized-cost/monetary-cost.yml
   - .yidam/corpus/travel-measure/screenline-traffic.yml
   - .yidam/corpus/travel-measure/transit-patronage.yml
@@ -26,7 +27,7 @@ input:
   - .yidam/corpus/travel-measure/vehicle-kilometres-travelled.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: f19bc554c237fc63fcdfd62ba468df87afd35a6af3b4bd870dfa560b416fbac9
+    sha256: 2c29ab4e4c4fc61f592bcf1a00ec63c8237ddc61f50d20da9de928202bda6dc7
   - path: .yidam/corpus/generalized-cost/monetary-cost.yml
     sha256: faf3f297fa0bf5b656556703e5630f61e67ca595da41a06b60c4dce8ca68a76b
   - path: .yidam/corpus/model/ACTIONS.md
@@ -75,6 +76,8 @@ input:
     sha256: 5ed31ef0bb454f903ce1f3f12cd7020886561f04bafaa2ee23f484b64a04df33
   - path: .yidam/corpus/pathway/suppressed-demand.yml
     sha256: ece8b144d59535b6bb8b4b48cac512d5db3e5c9b9c65d014a34fe5edbf332c96
+  - path: .yidam/corpus/policy-instrument/london-congestion-charge.yml
+    sha256: a190e636c9c29a6f50cec6c455c4d656f03e321ea08b8227392cefb254dda217
   - path: .yidam/corpus/policy-instrument/road-capacity-change.yml
     sha256: f173582a07558e8c16c3d56e2673c3ed3eea26dd79a9bf13e829127eca250a46
   - path: .yidam/corpus/policy-instrument/stockholm-congestion-tax.yml
@@ -85,12 +88,12 @@ input:
     sha256: 784712b0662bb606e42ec3afcf6a62c2d3b01f3a069a3771cede38abf6b59248
   - path: .yidam/corpus/travel-measure/vehicle-kilometres-travelled.yml
     sha256: bcfd95e94c120cb84ff8fecc685c7749f57b439d8f0463b3c8da4fa10cc4d512
-  resolved_graph_sha256: 2632008b468b6084febe1891a2c780e9f04531490c55dbec82a076fde49b4f48
+  resolved_graph_sha256: c0a9cffadebd9c4590c288ca87430b4f3d6d1d3f67bb778b3d7c459686bc2c40
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 0b1d6e3ee20cbde2295a0ef81cc6b5594ea36cdbd69d4124bb6cf76630661295
+  sha256: 9cb4362b2ea9728682a7a5a948ed3a639484a68b4ab186c1f95da8929f0269cf
 - path: .yidam/computed/engine-pack.json
-  sha256: 748138318c27c33438fd693b85cd275a22336064c547cb72b865754c75f5fd3b
+  sha256: 3386e1b6e25baee5b059feb81624993817676e0ae543d2c6db1547fc90a30fb4

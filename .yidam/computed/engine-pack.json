@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "travel-demand",
-  "corpus_commit": "e7787d54da72c91c6fc5140c758819adddb380eb",
+  "corpus_commit": "b21e6d3a6ec1acd785204f81ef268d2cf2ebaa3c",
   "produced_by": {
     "kind": "capability",
     "name": "travel-demand/.yidam/capabilities/engine-pack.py",
@@ -100,6 +100,34 @@
         "span": "In Stockholm the reduction was about a",
         "tier_span": "fifth and held for seven years after the charge became permanent. [verified]",
         "note": "About a fifth of weekday cordon crossings; the pathway's effect list gives -21.0% (2006 trial) and -22.1% (2013), both against 2005."
+      }
+    },
+    {
+      "id": "london-charge-cuts-zone-vkt",
+      "cause": "policy-instrument/london-congestion-charge.yml",
+      "mechanism": "pathway/cordon-charge-trip-reduction.yml",
+      "measure": "travel-measure/vehicle-kilometres-travelled.yml",
+      "sign": "decrease",
+      "tier": "verified",
+      "source": {
+        "node": "pathway/cordon-charge-trip-reduction.yml",
+        "span": "In London, vehicle-km were measured directly. Inside the charged zone they fell 15% in the",
+        "tier_span": "and were back at the 2002 level by 2006. [verified]",
+        "note": "Vehicle-km inside the charged zone only; on the uncharged boundary road they rose 1%. The pathway's effect list gives -15.0% (2003 against 2002)."
+      }
+    },
+    {
+      "id": "london-charge-cuts-zone-entries",
+      "cause": "policy-instrument/london-congestion-charge.yml",
+      "mechanism": "pathway/cordon-charge-trip-reduction.yml",
+      "measure": "travel-measure/screenline-traffic.yml",
+      "sign": "decrease",
+      "tier": "verified",
+      "source": {
+        "node": "pathway/cordon-charge-trip-reduction.yml",
+        "span": "first year, close to the 18% fall in vehicles entering.",
+        "tier_span": "and were back at the 2002 level by 2006. [verified]",
+        "note": "Vehicles with four or more wheels entering the zone in charging hours; the pathway's effect list gives -18.0% (2003 against 2002)."
       }
     },
     {

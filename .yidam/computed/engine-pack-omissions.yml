@@ -1,13 +1,13 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: e7787d54da72c91c6fc5140c758819adddb380eb
+input_commit: b21e6d3a6ec1acd785204f81ef268d2cf2ebaa3c
 exported:
   models: 2
   parameter_sets: 2
   parameters: 3
   scenarios: 0
   fixtures: 0
-  effects: 4
+  effects: 6
 models:
   - model: model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
     sets: [table-9-3-model-26w]

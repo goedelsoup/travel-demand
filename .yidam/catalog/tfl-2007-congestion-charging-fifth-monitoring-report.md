@@ -98,5 +98,5 @@ Free from TfL's content server, with no licence statement found in the sections 
 
 ## Currency
 
-Data to the end of 2006. TfL published a sixth report in 2008. The western extension was
-withdrawn in December 2010.
+Data to the end of 2006. Not from this report, and not checked here: TfL published a sixth
+report in 2008, and the western extension was withdrawn in December 2010.
