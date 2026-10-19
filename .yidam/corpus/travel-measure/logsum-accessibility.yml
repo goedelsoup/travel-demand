@@ -2,8 +2,14 @@ class: travel-measure
 label: Logsum Accessibility
 description: |
   The expected maximum utility over a choice set, which is the log of the denominator of a
-  logit model. It is the travel-demand side's measure of how much opportunity a place offers,
-  and the one this corpus exports to land-use-activity and urban-land-markets. [inference]
+  logit model. [verified] In a [nested logit](../model/nested-logit.yml) the same quantity
+  within nest k, the inclusive value I_k, times the log-sum coefficient λ_k, is the expected
+  utility from choosing within that nest, and it carries the lower model into the upper one.
+  [verified] Source:
+  [Train 2009](../../catalog/train-2009-discrete-choice-methods-with-simulation.md), p. 83,
+  citing Williams (1977) and Small and Rosen (1981).
+  It is the travel-demand side's measure of how much opportunity a place offers, and the one
+  this corpus exports to land-use-activity and urban-land-markets. [inference]
   Divided by the cost coefficient, its change is the change in consumer surplus. [inference]
 properties:
   measure_kind: accessibility
@@ -19,5 +25,7 @@ links:
     relationship: aggregates
   - target: ../choice/destination-choice.yml
     relationship: aggregates
+  - target: ../../catalog/train-2009-discrete-choice-methods-with-simulation.md
+    relationship: cites
   - target: ../travel-measure.ont.yml
     relationship: instance-of

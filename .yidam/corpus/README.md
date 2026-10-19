@@ -60,7 +60,8 @@ Sorted by: kind, then alphabetically.
 | [activity-based.yml](model/activity-based.yml) | model | ? Where activity scheduling ends and the tour that serves it begins | 2 | 0v / 2i / 1o | — | 19 |
 | [mcfadden-1974-car-bus-logit.yml](model/mcfadden-1974-car-bus-logit.yml) | model | McFadden 1974 Bay Area Car–Bus Logit | 3 | 5v / 1i / 0o | — | 25 |
 | [mixed-logit.yml](model/mixed-logit.yml) | model | Mixed Logit | 2 | 0v / 1i / 0o | — | 16 |
-| [multinomial-logit.yml](model/multinomial-logit.yml) | model | Multinomial Logit | 2 | 0v / 2i / 0o | — | 18 |
+| [multinomial-logit.yml](model/multinomial-logit.yml) | model | Multinomial Logit | 3 | 6v / 1i / 0o | — | 34 |
+| [nested-logit.yml](model/nested-logit.yml) | model | Nested Logit | 3 | 9v / 1i / 1o | — | 39 |
 | [mcfadden-1974-car-bus-logit-auto-constant.yml](parameter/mcfadden-1974-car-bus-logit-auto-constant.yml) | parameter | McFadden 1974 car–bus logit auto constant (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
 | [mcfadden-1974-car-bus-logit-bus-first-wait-x-wage.yml](parameter/mcfadden-1974-car-bus-logit-bus-first-wait-x-wage.yml) | parameter | McFadden 1974 car–bus logit bus first wait coefficient (Model 1) | 4 | 2v / 0i / 0o | — | 24 |
 | [mcfadden-1974-car-bus-logit-bus-transfer-wait-x-wage.yml](parameter/mcfadden-1974-car-bus-logit-bus-transfer-wait-x-wage.yml) | parameter | McFadden 1974 car–bus logit bus transfer wait coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
@@ -78,7 +79,7 @@ Sorted by: kind, then alphabetically.
 | [business-travellers.yml](segment/business-travellers.yml) | segment | Business Travellers | 3 | 4v / 1i / 0o | — | 24 |
 | [commuters.yml](segment/commuters.yml) | segment | Commuters | 4 | 0v / 4i / 0o | — | 23 |
 | [other-non-work-travellers.yml](segment/other-non-work-travellers.yml) | segment | Other Non-Work Travellers | 2 | 2v / 1i / 0o | — | 18 |
-| [logsum-accessibility.yml](travel-measure/logsum-accessibility.yml) | travel-measure | Logsum Accessibility | 5 | 0v / 2i / 0o | — | 23 |
+| [logsum-accessibility.yml](travel-measure/logsum-accessibility.yml) | travel-measure | Logsum Accessibility | 6 | 2v / 2i / 0o | — | 31 |
 | [mode-share.yml](travel-measure/mode-share.yml) | travel-measure | Mode Share | 4 | 0v / 1i / 0o | — | 21 |
 | [peak-share.yml](travel-measure/peak-share.yml) | travel-measure | Peak Share | 3 | 1v / 3i / 0o | — | 25 |
 | [screenline-traffic.yml](travel-measure/screenline-traffic.yml) | travel-measure | Screenline Traffic | 4 | 2v / 2i / 0o | — | 27 |

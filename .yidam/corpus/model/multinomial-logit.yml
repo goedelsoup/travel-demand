@@ -4,15 +4,31 @@ description: |
   The multinomial logit: each alternative's utility is linear in its attributes plus an
   independent Gumbel error, so choice probabilities are a softmax of systematic utility.
   [inference] Its independence-of-irrelevant-alternatives property makes the ratio of any two
-  shares independent of the other alternatives in the set. [inference]
+  shares, exp(V_i − V_k), independent of the other alternatives in the set. [verified]
+  Equivalently, substitution is proportional: improving one alternative lowers every other
+  alternative's probability by the same percentage. [verified] An express bus added beside a
+  regular bus therefore takes the same percentage from car as from the regular bus, where it
+  should take more from the bus, and logit overpredicts demand for the two bus services
+  together. [verified] Source:
+  [Train 2009](../../catalog/train-2009-discrete-choice-methods-with-simulation.md), section
+  3.3.2.
+  IIA is not necessarily a defect: it is what a model yields once representative utility has
+  captured every source of correlation between alternatives, and it lets a model be estimated
+  on a subset of alternatives. [verified] Whether it holds is testable, among other ways against
+  the [nested logit](nested-logit.yml), of which this model is the case λ_k = 1 for every nest.
+  [verified]
 properties:
   model_family: multinomial-logit
   unit_of_analysis: trip
   formulation: |
     P(i) = exp(V_i) / Σ_j exp(V_j), with V_i = Σ_k β_k x_ik and β estimated by maximum
-    likelihood. The ratio β_time / β_cost is the implied value of time.
+    likelihood. The ratio β_time / β_cost is the implied value of time. The cross-elasticity of
+    P_i with respect to attribute z of alternative j is −β_z z_j P_j, the same for every i ≠ j.
+    [verified]
 links:
   - target: ../choice/mode-choice.yml
     relationship: represents
+  - target: ../../catalog/train-2009-discrete-choice-methods-with-simulation.md
+    relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
