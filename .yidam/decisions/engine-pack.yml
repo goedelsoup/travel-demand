@@ -1,0 +1,127 @@
+id: engine-pack
+summary: An engine-pack calculator publishes the corpus's models, parameter sets and effects as city-engine's pack format, generating the parameters from the parameter class and holding every quoted span to the corpus before it writes; no fixture is written, because none the corpus supports fits the schema's units
+context: |
+  city-engine runs a corpus's models only from an engine pack the corpus generates itself,
+  with every value quoted from a node (`../city-engine/schema/engine-pack.schema.json`,
+  pack_format 1). traffic-design publishes one; its method is
+  `../traffic-design/.yidam/decisions/engine-pack.yml`. This corpus already holds values in the
+  shared `parameter` class, so no migration is needed first.
+
+  What the corpus offers a pack is small. It holds 9 parameter nodes, under two models.
+  Three are dimensionless: the two Koppelman–Bhat nest parameters and McFadden's auto constant.
+  The other six are coefficients in units such as per (min per 1-way × $/hr), which the schema's
+  closed unit enum does not carry.
+
+  The figures the findings report are almost all percent changes, shares or elasticities.
+  None comes from a model the pack holds. Fixtures considered, and why none is written:
+    - McFadden's BART forecast, 6.3% against an observed 6.2%
+      (finding/mcfadden-bart-forecast.yml). Percent is not a schema unit. The forecast also
+      comes from a later four-alternative model that this corpus does not hold.
+    - McFadden's 1974 car–bus model extended to BART: 14.1% for its own sample (same
+      finding). Percent is not a schema unit. Six of the model's seven parameters are
+      omitted for their units, so the engine could not run it.
+    - The Stockholm cordon reduction, −21.0% and −22.1% (pathway/cordon-charge-trip-reduction.yml),
+      and the Cairns median, −10.6%. Percent is not a schema unit, and no model in the pack
+      produces them.
+    - Paulley's bus fare elasticities, −0.42 and −1.01, and Duranton and Turner's 1.03. They
+      are dimensionless, but no aggregate-elasticity model is held for them to be a fixture
+      of.
+    - Koppelman and Bhat's log-likelihoods and χ² statistics. These are estimation
+      statistics on a survey sample, not outcomes a run of a city reproduces. Only the nest
+      parameters of Model 26W are parameter nodes.
+
+  Scenario concepts city-engine will have to build before any of those can become fixtures:
+    - a person-level trip sample with zone-to-zone level of service by mode (a trip table
+      and its skims);
+    - adding an alternative to an existing choice set (BART);
+    - a cordon charge on a zone boundary, with screenline counts across it;
+    - a transit fare as an attribute of a mode;
+    - a mode-share measure, and percent as a unit.
+
+  Candidate [open] questions found while writing the pack. No node was edited for it:
+    - McFadden's wait-time multiplier (valuation/mcfadden-1974-wait-time-multiplier.yml)
+      is 1.9, from the printed $2.32/h and $1.23/h. The ratio of Model 1's first-wait
+      coefficient to its on-vehicle one is −0.01713 / −0.00858 ≈ 2.0, and the transfer-wait
+      ratio ≈ 2.2. Which coefficients the printed $2.32 rests on is not stated in the node.
+    - A pathway's `effect` entries carry `claim_tag: verified` but no bracketed tag. So a
+      figure stated only there, such as Stockholm's +4.5% transit patronage, cannot be quoted
+      under the span rule. This is the same blind spot as goedelsoup/yidam#1391.
+    - Induced and suppressed demand have no node for road capacity (lane-km) to serve as an
+      effect's cause.
+    - Peak spreading's Singapore evidence measures shoulder traffic, not peak share.
+decision: |
+  Build `engine-pack`, a calculator.
+    - It writes `.yidam/computed/engine-pack.json`: pack_format 1, `corpus` travel-demand,
+      `corpus_commit` the run's input commit, `produced_by.kind` capability.
+    - It also writes `.yidam/computed/engine-pack-omissions.yml`.
+    - It uses the standard library only.
+    - Its output is deterministic for a given input tree.
+
+  **Generated: models and parameter sets.** Taken from traffic-design's capability with three
+  changes:
+    - Units. A parameter is exported only if its unit is spelled as one of the schema's units,
+      or is `dimensionless` (exported as 1). Nothing is converted.
+    - Names. A parameter is named from its file stem, after the hyphen-separated words it
+      shares with its model's stem. So `koppelman-bhat-2006-bay-area-work-nl-motorized-nest-logsum`
+      becomes `nl_motorized_nest_logsum`.
+    - A tag alone on its line. A governing tag that opens its line takes the line before it
+      as well, so a tier span is never a bare `[verified]`.
+  Otherwise the rule is traffic-design's:
+    - standing must be verified or inference;
+    - point gives a value, normal a mean and sd, and uniform a min and max;
+    - swept with a value gives that value, with the swept range as its valid range;
+    - the set is `parameter_set` slugged, or, with none, the cited catalog stem cut after its
+      year;
+    - the formulation's first line is the model's span.
+  Fidelity follows `model_family`:
+    - discrete choice models (multinomial, nested, cross-nested and mixed logit, latent
+      class, probit) serve macro and micro;
+    - tour- and activity-based models serve micro;
+    - four-step serves macro and meso;
+    - aggregate elasticity serves macro.
+
+  **Curated: two effects, no scenarios or fixtures.**
+    - The Stockholm congestion tax decreases screenline traffic through cordon-charge trip
+      reduction [verified].
+    - A rise in monetary cost (the fare) decreases transit patronage through the fare pathway
+      [verified].
+  Magnitudes are left out. The corpus states them as percent changes and elasticities, so
+  quoting them would mean converting.
+
+  **Checked as the engine checks it.** Every source is held to city-engine's span rule
+  before writing:
+    - the span is verbatim in the node file;
+    - the tier's tag lies within 600 bytes of it;
+    - no span carries [open];
+    - every named node is in the input tree, and every fixture's model, sets and scenario
+      exist in the pack.
+  A curated source that fails stops the run. A generated parameter that fails is omitted with
+  its reason.
+
+  **Result at the first run.**
+    - Exported: 3 parameters in 2 parameter sets, under 2 models. These are Koppelman and
+      Bhat's Model 26W (motorized 0.725, shared ride 0.242) and McFadden's Model 1 (auto
+      constant 0.1499).
+    - Omitted parameters, 6, all for unit:
+      - per (min per 1-way × $/hr): 4
+      - per (cents per round trip): 1
+      - per ($/yr): 1
+    - Omitted models, 4, because no parameter node is parameter-of them: activity-based,
+      mixed-logit, multinomial-logit and nested-logit.
+    - Fixtures: 0. Scenarios: 0. Effects: 2.
+    - The pack validates against the schema, and all 7 of its sources hold.
+rationale: |
+  - **The corpus publishes its own pack**, so a revision that breaks a quoted span fails here
+    rather than in the engine's check. That is traffic-design's reason, and it holds here.
+  - **Omit rather than convert.** The coefficient units and percent figures are what this
+    corpus mostly holds. Converting them would put figures no node states into a file that
+    claims every figure is quoted. The omissions file shows city-engine which units it would
+    need, which is how its enum is meant to grow.
+  - **No fixture rather than a forced one.** Every candidate needs a unit the schema lacks, a
+    model the pack does not hold, or a sample the engine cannot run. A fixture whose target is
+    reachable only by reinterpreting the figure would test the reinterpretation, not the
+    model. The scenario concepts listed above are what would unblock them.
+  - **Discrete choice serves two levels.** A logit's probabilities apply to one simulated
+    traveller (micro) as readily as to a zone's travellers enumerated in aggregate (macro).
+    Network loading (meso) belongs to assignment, which this corpus holds no runnable model
+    of. [inference]
