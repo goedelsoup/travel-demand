@@ -77,6 +77,11 @@ description: |
   [Nordbakke & Olsen 2019](../../catalog/nordbakke-olsen-2019-weather-tolerance-norway.md).
   So no study read here finds a sex difference in the response to rain, but the only direct
   test is a stated one on 642 people. [inference]
+  The one study read here that measures perceived waiting against weather, at Twin Cities
+  stops, tested hot days, sub-freezing days and winter but not rain. Winter had no significant
+  effect, and shelter shortened perceived waits in mostly mild weather. [verified] Source:
+  [Fan, Guthrie & Levinson 2016](../../catalog/fan-guthrie-levinson-2016-perceived-waiting-time-twin-cities.md).
+  So no study read here weighs exposed waiting in rain. [inference]
   Whether the shift differs by income, any sex difference in observed rain behaviour, how rain
   changes the cost of waiting for transit, and the total effect including changes to trip
   distance and chaining are [open].
@@ -109,6 +114,8 @@ links:
   - target: ../../catalog/faber-et-al-2022-weather-modality-styles.md
     relationship: cites
   - target: ../../catalog/nordbakke-olsen-2019-weather-tolerance-norway.md
+    relationship: cites
+  - target: ../../catalog/fan-guthrie-levinson-2016-perceived-waiting-time-twin-cities.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

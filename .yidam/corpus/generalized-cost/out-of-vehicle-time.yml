@@ -24,6 +24,12 @@ description: |
   Which multiplier to use turns on whether revealed or stated preference evidence is trusted:
   about 1.75 for walk and near 2 for wait on recent RP, about 1.5 for both on recent SP. The
   authors leave that choice open, and so does this corpus. [open]
+  How long a wait feels depends on the stop. At Twin Cities stops with no amenities, a
+  10-minute wait is predicted to feel like 21 minutes; with a bench, shelter and real-time sign
+  it feels close to its real length. [verified] Source:
+  [Fan, Guthrie & Levinson 2016](../../catalog/fan-guthrie-levinson-2016-perceived-waiting-time-twin-cities.md)
+  section 4.2. That is perceived duration, not a valuation weight, but it suggests the wait
+  multiplier varies with the stop as well as with method. [inference]
 properties:
   component_kind: out-of-vehicle-time
   natural_unit: minutes walking or waiting
@@ -35,6 +41,8 @@ links:
   - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
     relationship: cites
   - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
+    relationship: cites
+  - target: ../../catalog/fan-guthrie-levinson-2016-perceived-waiting-time-twin-cities.md
     relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of

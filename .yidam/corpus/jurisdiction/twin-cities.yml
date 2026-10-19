@@ -1,0 +1,17 @@
+class: jurisdiction
+label: Twin Cities
+description: |
+  The Minneapolis–Saint Paul metropolitan area in Minnesota, the seven-county region served by
+  Metro Transit, with light rail, commuter rail, bus rapid transit and local buses. [verified]
+  Source:
+  [Fan, Guthrie & Levinson 2016](../../catalog/fan-guthrie-levinson-2016-perceived-waiting-time-twin-cities.md).
+properties:
+  level: municipal
+  currency: USD
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: part-of
+  - target: ../../catalog/fan-guthrie-levinson-2016-perceived-waiting-time-twin-cities.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
