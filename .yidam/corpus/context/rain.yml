@@ -11,8 +11,16 @@ description: |
   Source: [Böcker et al. 2019](../../catalog/bocker-uteng-liu-dijst-2019-weather-daily-mobility.md).
   So the size of the shift depends on how many trips use the bicycle to begin with, more than on
   how wet the climate is. Rain in a car-dominated region moves little. [inference]
-  The shift by traveller segment, the effect on waiting for transit, and the total effect
-  including changes to trip distance and chaining are [open].
+  Across seven German spatial area types, daily precipitation lowered cycling against car in
+  five. It had no significant effect in metropolises, which the authors read as metropolitan
+  cyclists being deterred less. [verified] The share of hours with heavy rain, though, lowered
+  cycling only in metropolises and urban-region cities, and raised it in four other area types.
+  [verified] Source: [Galich & Nieland 2023](../../catalog/galich-nieland-2023-weather-mode-choice-spatial-areas.md).
+  So the German split by area gives no consistent order of rain sensitivity. It neither
+  confirms nor refutes the dependence on cycling share, since shares there span only 9–14%.
+  [inference]
+  The shift by traveller segment (age, sex, purpose, car availability), the effect on waiting
+  for transit, and the total effect including changes to trip distance and chaining are [open].
   It works by raising the perceived cost of out-of-vehicle time, walking and waiting
   exposed, rather than in-vehicle time. [inference]
 properties:
@@ -23,6 +31,8 @@ links:
   - target: ../generalized-cost/out-of-vehicle-time.yml
     relationship: alters
   - target: ../../catalog/bocker-uteng-liu-dijst-2019-weather-daily-mobility.md
+    relationship: cites
+  - target: ../../catalog/galich-nieland-2023-weather-mode-choice-spatial-areas.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

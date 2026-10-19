@@ -1,0 +1,45 @@
+class: finding
+label: Galich & Nieland 2023 — rain's effect on cycling in Germany varies by spatial area, with no clear order
+description: |
+  In German national survey trips, daily precipitation lowered cycling against car driving in
+  five of seven spatial area types, with coefficients printed as −0.01 or −0.00 and significant.
+  [verified] It had no significant effect in metropolises, and a significant but very small
+  positive one in cities of urban regions. [verified] The share of the day's hours with heavy
+  rain lowered cycling only in metropolises (−0.02) and in cities of urban regions (−0.08). It
+  raised cycling in urban-region central cities and small towns, and in rural cities and small
+  towns (0.03 to 0.08). [verified] Effects of precipitation on walking and public transport
+  print as 0.00 or ±0.01. [verified] The authors conclude that rain and wind deter cyclists less
+  in metropolises than in peripheral, rural areas. [verified] Source:
+  [Galich & Nieland 2023](../../catalog/galich-nieland-2023-weather-mode-choice-spatial-areas.md),
+  Tables 1, 2, 5 and A1–A4, and sections 3.2 and 4.
+  That conclusion holds for the precipitation sum. The heavy-rain variable points the other way.
+  The coefficients are rounded to two decimals with no standard errors, so the size of the
+  effect cannot be compared across areas. [inference] Cycling shares in the seven area types
+  differ by 9–14%, too narrow a range to test whether the shift tracks how many trips are
+  cycled. [inference]
+properties:
+  method: revealed-preference
+  study_period: "2016"
+  conditions: |
+    Mobility in Germany 2017 diary trips, May 2016 to September 2017. 533,563 trips by 214,558
+    people kept after geocoding. Car-passenger trips and trips over 50 km were dropped before
+    modelling. Weights were re-fitted by iterative proportional fitting. One multinomial logit
+    is fitted per RegioStaR7 area type of the departure point, with walking, bicycle and public
+    transport against car driver. Daily precipitation is the radar-grid sum for the departure
+    cell. It is labelled mm but is probably 0.1 mm, an inference from its range. Heavy rain is
+    the share of the day's hours at or above the 15-unit threshold. Controls are sex, age group,
+    economic status, education, occupation, car availability, weekend, purpose, trip length and
+    season, as main effects only. No weather interaction with any traveller segment is
+    estimated. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../travel-measure/mode-share.yml
+    relationship: observes
+  - target: ../jurisdiction/germany.yml
+    relationship: observed-in
+  - target: ../../catalog/galich-nieland-2023-weather-mode-choice-spatial-areas.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
