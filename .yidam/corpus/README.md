@@ -25,19 +25,20 @@ Sorted by: kind, then alphabetically.
 | [car-driver.yml](alternative/car-driver.yml) | alternative | Car Driver | 4 | 0v / 1i / 0o | — | 18 |
 | [rapid-transit.yml](alternative/rapid-transit.yml) | alternative | Rapid Transit | 3 | 0v / 1i / 0o | — | 16 |
 | [stochastic-user-equilibrium.yml](assignment/stochastic-user-equilibrium.yml) | assignment | Stochastic User Equilibrium | 4 | 0v / 2i / 1o | — | 23 |
-| [departure-time-choice.yml](choice/departure-time-choice.yml) | choice | Departure-Time Choice | 3 | 2v / 3i / 1o | — | 26 |
+| [departure-time-choice.yml](choice/departure-time-choice.yml) | choice | Departure-Time Choice | 4 | 3v / 3i / 2o | — | 33 |
 | [destination-choice.yml](choice/destination-choice.yml) | choice | Destination Choice | 2 | 1v / 2i / 0o | — | 19 |
 | [mode-choice.yml](choice/mode-choice.yml) | choice | Mode Choice | 4 | 0v / 1i / 0o | — | 18 |
 | [parking-choice.yml](choice/parking-choice.yml) | choice | Parking Choice | 2 | 0v / 1i / 0o | — | 19 |
 | [route-choice.yml](choice/route-choice.yml) | choice | Route Choice | 2 | 0v / 1i / 0o | — | 21 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
-| [rain.yml](context/rain.yml) | context | Rain | 15 | 15v / 14i / 1o | — | 134 |
+| [rain.yml](context/rain.yml) | context | Rain | 18 | 16v / 15i / 1o | — | 150 |
 | [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [arup-its-accent-2015-uk-values-of-time.yml](finding/arup-its-accent-2015-uk-values-of-time.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices) | 6 | 4v / 0i / 0o | 2v / 1i / 0o | 40 |
 | [bocker-2017-rain-elderly-trip-frequency.yml](finding/bocker-2017-rain-elderly-trip-frequency.yml) | finding | Böcker, van Amen & Helbich 2017 — daily rain cuts trip-making by people over 65 in Greater Rotterdam, but not their mode choice | 4 | 5v / 2i / 0o | — | 39 |
 | [bocker-2017-rain-non-elderly-cycling.yml](finding/bocker-2017-rain-non-elderly-cycling.yml) | finding | Böcker, van Amen & Helbich 2017 — daily rain lowers cycling against car for people under 65 in Greater Rotterdam | 5 | 2v / 2i / 0o | — | 35 |
 | [bocker-2019-rain-mode-choice.yml](finding/bocker-2019-rain-mode-choice.yml) | finding | Böcker et al. 2019 — rain cuts cycling against car only where cycling is common | 8 | 6v / 3i / 0o | — | 50 |
 | [cairns-2002-disappearing-traffic.yml](finding/cairns-2002-disappearing-traffic.yml) | finding | Cairns, Atkins & Goodwin 2002 — a median 11% of traffic disappears when roadspace is cut | 5 | 4v / 0i / 0o | 1v / 0i / 0o | 31 |
+| [cools-2010-rain-trip-retiming-flanders.yml](finding/cools-2010-rain-trip-retiming-flanders.yml) | finding | Cools et al. 2010 — Flemish respondents say heavy rain makes them retime trips about twice as often as change mode | 4 | 2v / 1i / 0o | — | 34 |
 | [duranton-turner-2011-fundamental-law.yml](finding/duranton-turner-2011-fundamental-law.yml) | finding | Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km | 6 | 7v / 0i / 0o | 2v / 0i / 0o | 38 |
 | [eliasson-stockholm-trial.yml](finding/eliasson-stockholm-trial.yml) | finding | Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held | 7 | 8v / 2i / 0o | 1v / 0i / 0o | 47 |
 | [faber-2022-rain-sensitivity-by-modality-style.yml](finding/faber-2022-rain-sensitivity-by-modality-style.yml) | finding | Faber et al. 2022 — multimodal Dutch travellers abandon the bicycle in bad weather far more than car-and-bike or car-mostly travellers | 5 | 4v / 1i / 0o | — | 42 |
@@ -72,9 +73,11 @@ Sorted by: kind, then alphabetically.
 | [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 5 | 6v / 5i / 1o | — | 43 |
 | [a-coruna.yml](jurisdiction/a-coruna.yml) | jurisdiction | A Coruña | 3 | 1v / 0i / 0o | — | 17 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 2 | 1v / 0i / 0o | — | 14 |
+| [belgium.yml](jurisdiction/belgium.yml) | jurisdiction | Belgium | 2 | 1v / 0i / 0o | — | 13 |
 | [brisbane.yml](jurisdiction/brisbane.yml) | jurisdiction | Brisbane | 3 | 1v / 0i / 0o | — | 17 |
 | [chicago.yml](jurisdiction/chicago.yml) | jurisdiction | Chicago | 3 | 1v / 0i / 0o | — | 17 |
 | [europe.yml](jurisdiction/europe.yml) | jurisdiction | Europe | 2 | 1v / 1i / 0o | — | 15 |
+| [flanders.yml](jurisdiction/flanders.yml) | jurisdiction | Flanders | 3 | 1v / 0i / 0o | — | 16 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 2 | 1v / 0i / 0o | — | 15 |
 | [greater-rotterdam.yml](jurisdiction/greater-rotterdam.yml) | jurisdiction | Greater Rotterdam | 3 | 1v / 0i / 0o | — | 17 |
 | [london.yml](jurisdiction/london.yml) | jurisdiction | London | 3 | 2v / 0i / 0o | — | 17 |
