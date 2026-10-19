@@ -31,9 +31,10 @@ Sorted by: kind, then alphabetically.
 | [parking-choice.yml](choice/parking-choice.yml) | choice | Parking Choice | 2 | 0v / 1i / 0o | — | 19 |
 | [route-choice.yml](choice/route-choice.yml) | choice | Route Choice | 2 | 0v / 1i / 0o | — | 21 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
-| [rain.yml](context/rain.yml) | context | Rain | 3 | 0v / 2i / 1o | — | 17 |
+| [rain.yml](context/rain.yml) | context | Rain | 4 | 2v / 3i / 1o | — | 28 |
 | [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [arup-its-accent-2015-uk-values-of-time.yml](finding/arup-its-accent-2015-uk-values-of-time.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices) | 6 | 4v / 0i / 0o | 2v / 1i / 0o | 40 |
+| [bocker-2019-rain-mode-choice.yml](finding/bocker-2019-rain-mode-choice.yml) | finding | Böcker et al. 2019 — rain cuts cycling against car only where cycling is common | 8 | 6v / 3i / 0o | — | 50 |
 | [cairns-2002-disappearing-traffic.yml](finding/cairns-2002-disappearing-traffic.yml) | finding | Cairns, Atkins & Goodwin 2002 — a median 11% of traffic disappears when roadspace is cut | 5 | 4v / 0i / 0o | 1v / 0i / 0o | 31 |
 | [duranton-turner-2011-fundamental-law.yml](finding/duranton-turner-2011-fundamental-law.yml) | finding | Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km | 6 | 7v / 0i / 0o | 2v / 0i / 0o | 38 |
 | [eliasson-stockholm-trial.yml](finding/eliasson-stockholm-trial.yml) | finding | Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held | 7 | 8v / 2i / 0o | 1v / 0i / 0o | 47 |
@@ -60,11 +61,15 @@ Sorted by: kind, then alphabetically.
 | [europe.yml](jurisdiction/europe.yml) | jurisdiction | Europe | 2 | 1v / 1i / 0o | — | 15 |
 | [london.yml](jurisdiction/london.yml) | jurisdiction | London | 3 | 2v / 0i / 0o | — | 17 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 1v / 0i / 0o | — | 14 |
+| [norway.yml](jurisdiction/norway.yml) | jurisdiction | Norway | 2 | 1v / 0i / 0o | — | 14 |
+| [oslo.yml](jurisdiction/oslo.yml) | jurisdiction | Oslo | 3 | 1v / 0i / 0o | — | 16 |
 | [singapore.yml](jurisdiction/singapore.yml) | jurisdiction | Singapore | 2 | 1v / 1i / 0o | — | 16 |
+| [stavanger.yml](jurisdiction/stavanger.yml) | jurisdiction | Stavanger | 3 | 1v / 0i / 0o | — | 16 |
 | [stockholm.yml](jurisdiction/stockholm.yml) | jurisdiction | Stockholm | 2 | 0v / 2i / 0o | — | 14 |
 | [sweden.yml](jurisdiction/sweden.yml) | jurisdiction | Sweden | 1 | 0v / 1i / 0o | — | 11 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 1 | 1v / 0i / 0o | — | 14 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 1 | 0v / 2i / 0o | — | 13 |
+| [utrecht.yml](jurisdiction/utrecht.yml) | jurisdiction | Utrecht | 3 | 1v / 0i / 0o | — | 16 |
 | [activity-based.yml](model/activity-based.yml) | model | Activity-Based Model | 2 | 0v / 1i / 0o | — | 20 |
 | [koppelman-bhat-2006-bay-area-work-nested-logit.yml](model/koppelman-bhat-2006-bay-area-work-nested-logit.yml) | model | Koppelman and Bhat 2006 Bay Area Work-Trip Nested Logit (Model 26W) | 3 | 4v / 1i / 0o | — | 30 |
 | [mcfadden-1974-car-bus-logit.yml](model/mcfadden-1974-car-bus-logit.yml) | model | McFadden 1974 Bay Area Car–Bus Logit | 3 | 5v / 1i / 0o | — | 25 |
