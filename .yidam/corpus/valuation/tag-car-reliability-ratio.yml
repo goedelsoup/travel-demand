@@ -7,7 +7,14 @@ description: |
   [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) paras
   6.3.3–6.3.4, pp. 23–24.
   It sits below every implied ratio in Wardman et al. 2026's post-2010 scenarios (0.54–0.85)
-  and below their recommended 0.6–0.9. [inference] Wardman et al. 2026's own table of official
+  and below their recommended 0.6–0.9. [inference]
+  The study behind it measured the ratio against the value of time from its reliability
+  experiment, which runs 1.31–2.17 times the headline value; against the headline value the
+  ratios are 0.43–0.77, and TAG applies the ratio to the headline value. [verified] Source:
+  [Arup, ITS Leeds and Accent 2015](../../catalog/arup-its-accent-2015-vtts-phase-2-report.md) pp. 222–223, 245. So 0.4 is low partly by construction: applied to the headline value, it
+  values a minute of standard deviation below what the study's own respondents did, against
+  0.43 for commuting, 0.64 for business and 0.77 for other non-work. Against the headline value, the study's ratios overlap Wardman et al.'s
+  range. [inference] The UK value before 2015 was 0.8. [verified] Source: [Arup, ITS Leeds and Accent 2015](../../catalog/arup-its-accent-2015-vtts-phase-2-report.md) p. 223. Wardman et al. 2026's own table of official
   guidance lists the UK car ratio as 1.4, which is TAG's public transport ratio. [verified]
   Source: [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md)
   Table 1, pp. 4–6.
@@ -16,7 +23,8 @@ properties:
   value: 0.4
   value_unit: ratio of the value of standard deviation of travel time to the value of travel time
   range: |
-    Car and non-freight LGV, all purposes. OGV 0.58, freight LGV 0.7, weighted LGV 0.47.
+    Car and non-freight LGV, all purposes. OGV 0.58, freight LGV 0.7, weighted LGV 0.47. The
+    2015 study's ratios: 0.33–0.42 as adopted, 0.43–0.77 against the headline value of time.
     [verified]
   standing: verified
 links:
@@ -27,6 +35,8 @@ links:
   - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
     relationship: cites
   - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
+    relationship: cites
+  - target: ../../catalog/arup-its-accent-2015-vtts-phase-2-report.md
     relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of
