@@ -110,6 +110,29 @@ decision: |
       mixed-logit, multinomial-logit and nested-logit.
     - Fixtures: 0. Scenarios: 0. Effects: 2.
     - The pack validates against the schema, and all 7 of its sources hold.
+
+  **The widened schema (city-engine 097b804).** The unit enum gained %, ft, mi, d, yr, degC,
+  ug/m^3, dB, dB/degC, g/(veh*km) and min/week. It also gained an optional `source_terms`
+  section for emission and forcing terms.
+    - Units. The capability maps each new enum spelling to itself. It also maps the spellings
+      that name one without doubt: percent, mile, days, years, °C, µg/m3 and µg/m³ (with the
+      micro sign or the Greek mu), dB/°C and minutes/week. Only the pack's `unit` field
+      changes; the value and its span stay as the node states them.
+    - Observed ranges. A parameter whose distribution is `observed-range` is omitted, with the
+      reason "observed range, no distribution stated". It is not exported as uniform.
+    - source_terms is left out. The corpus holds no emission or forcing term.
+  Nothing new comes in. No parameter here is in any of the new units: the six omitted
+  coefficients are still per (min per 1-way × $/hr), per (cents per round trip) and per ($/yr),
+  which the schema does not carry. The four models with no parameter node are family nodes:
+  activity-based, mixed logit, multinomial logit and nested logit. None of them quotes a value
+  from a source. The only estimates under nested logit are Koppelman and Bhat's, and they are
+  already held on the Model 26W instance node. So no parameter node was added. A family's
+  values come in through an estimated instance of it, as McFadden's and Koppelman and Bhat's
+  did. [inference] At input commit ca76028 the pack is unchanged from the run before it:
+    - 3 parameters in 2 sets under 2 models;
+    - 4 effects, 0 scenarios, 0 fixtures and 0 source terms;
+    - the same 6 parameters and 4 models omitted;
+    - it validates against the schema at 097b804, and all 9 of its sources hold.
 rationale: |
   - **The corpus publishes its own pack**, so a revision that breaks a quoted span fails here
     rather than in the engine's check. That is traffic-design's reason, and it holds here.
