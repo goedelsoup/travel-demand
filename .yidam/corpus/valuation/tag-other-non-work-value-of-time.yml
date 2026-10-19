@@ -6,7 +6,10 @@ description: |
   [TAG Data Book v2.03](../../catalog/dft-2026-tag-data-book-v2-03.md) Table A1.3.1;
   [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) para 4.3.1.
   Its sensitivity range, ±60%, is the widest TAG gives for any purpose, so it is the least
-  certain of the three values. [inference]
+  certain of the three values. [inference] The source study's car value for other non-work trips
+  has a 95% confidence interval of about ±70%, against just under ±30% for most others; the
+  study's all-mode value, £5.12 at 2014 prices, was 24% below the previous UK value. [verified]
+  Source: [Arup, ITS Leeds and Accent 2015](../../catalog/arup-its-accent-2015-vtts-phase-2-report.md) section 7.7, p. 249; Table 7.28, p. 245.
 properties:
   valuation_kind: value-of-time
   value: 7.08
@@ -25,6 +28,8 @@ links:
   - target: ../../catalog/dft-2026-tag-data-book-v2-03.md
     relationship: cites
   - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
+    relationship: cites
+  - target: ../../catalog/arup-its-accent-2015-vtts-phase-2-report.md
     relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of
