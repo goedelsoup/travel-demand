@@ -27,8 +27,15 @@ description: |
   A 10 mm day lowers the odds of cycling to work by about 18%. The split shows no difference in
   rain sensitivity between habitual and occasional cyclists, though neither group alone is
   large enough to show a significant rain effect. Sunshine and wind do separate them. [inference]
-  The shift by age, sex, income or car availability, the effect on waiting for transit, and
-  the total effect including changes to trip distance and chaining are [open].
+  In Brisbane bus smart-card data, hourly rain had no significant effect on weekday ridership.
+  It lowered weekend hourly ridership by 83 per mm (p<0.001). At single destinations it took
+  both signs, raising weekday ridership to the university. [verified] Source:
+  [Tao et al. 2018](../../catalog/tao-corcoran-rowe-hickman-2018-weather-bus-ridership.md).
+  So rain deters discretionary transit trips, not routine ones. The study measures ridership,
+  not waiting. Its contrast between a sheltered busway stop and on-road stops rests on two
+  shopping centres and is not tested. [inference]
+  The shift by age, sex, income or car availability, how rain changes the cost of waiting for
+  transit, and the total effect including changes to trip distance and chaining are [open].
   It works by raising the perceived cost of out-of-vehicle time, walking and waiting
   exposed, rather than in-vehicle time. [inference]
 properties:
@@ -43,6 +50,8 @@ links:
   - target: ../../catalog/galich-nieland-2023-weather-mode-choice-spatial-areas.md
     relationship: cites
   - target: ../../catalog/heinen-maat-van-wee-2011-day-to-day-bicycle-commuting.md
+    relationship: cites
+  - target: ../../catalog/tao-corcoran-rowe-hickman-2018-weather-bus-ridership.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

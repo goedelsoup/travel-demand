@@ -1,0 +1,14 @@
+class: jurisdiction
+label: Australia
+description: |
+  Australia, whose Bureau of Meteorology supplies the weather readings in the Brisbane bus
+  ridership study of Tao et al. 2018. [verified] Source:
+  [Tao et al. 2018](../../catalog/tao-corcoran-rowe-hickman-2018-weather-bus-ridership.md).
+properties:
+  level: national
+  currency: AUD
+links:
+  - target: ../../catalog/tao-corcoran-rowe-hickman-2018-weather-bus-ridership.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
