@@ -9,6 +9,8 @@ Two parts, held to one rule:
 - Models and parameter sets are generated from the `parameter` class: every parameter node at
   `verified` or `inference` whose unit and distribution the schema can carry, grouped by the
   model it is a parameter-of and by its `parameter_set`.
+- source_terms is left out: the corpus holds no emission or forcing term, what a unit of
+  activity puts into the environment.
 - Effects are curated below, because the corpus states them as prose. Scenarios and fixtures
   are empty: no figure a finding here reports is both in a unit the schema carries and
   something a model in the pack could reproduce.
@@ -28,11 +30,27 @@ import re
 CORPUS = ".yidam/corpus/"
 REACH = 600  # city-engine crates/pack/src/spans.rs TIER_SPAN_REACH, bytes
 
-# Corpus unit → schema unit. The schema's own spellings map to themselves, and `dimensionless`,
-# the parameter class's word for a pure number, to 1. A unit not here has no SI conversion in
-# the engine, and its parameter is omitted rather than converted.
-UNITS = {u: u for u in ("1", "m", "s", "m/s", "km/h", "m/s^2", "1/m^2", "1/(m*s)", "1/s", "veh", "persons")}
-UNITS["dimensionless"] = "1"
+# Corpus unit → schema unit. The schema's own spellings map to themselves; `dimensionless`, the
+# parameter class's word for a pure number, maps to 1; and each other spelling below names its
+# schema unit without doubt. Only the pack's `unit` field changes: the value and its span stay
+# as the node states them. A unit not here has no SI conversion in the engine, and its
+# parameter is omitted rather than converted. The choice coefficients this corpus mostly holds,
+# such as per (min per 1-way × $/hr), are not in the schema at city-engine 097b804.
+UNITS = {u: u for u in ("1", "m", "s", "m/s", "km/h", "m/s^2", "1/m^2", "1/(m*s)", "1/s", "veh",
+                        "persons", "%", "ft", "mi", "d", "yr", "degC", "ug/m^3", "dB", "dB/degC",
+                        "g/(veh*km)", "min/week")}
+UNITS.update({
+    "dimensionless": "1",
+    "percent": "%",
+    "mile": "mi",
+    "days": "d",
+    "years": "yr",
+    "\u00b0C": "degC",
+    "\u00b5g/m3": "ug/m^3", "\u00b5g/m\u00b3": "ug/m^3",  # micro sign
+    "\u03bcg/m3": "ug/m^3", "\u03bcg/m\u00b3": "ug/m^3",  # Greek mu, the same prefix
+    "dB/\u00b0C": "dB/degC",
+    "minutes/week": "min/week",
+})
 
 # model_family → the levels the model serves. A discrete choice model gives each traveller's
 # choice probabilities: run over agents it is micro, enumerated over a zone's travellers macro.
@@ -317,6 +335,10 @@ def parameter(path, node):
     elif dist == "swept" and "value" in props and "lower" in props and "upper" in props:
         entry["value"] = props["value"]
         span = value_span(text, ["value"])
+    elif dist == "observed-range":
+        # A spread across sites or studies is not a draw the source specifies. Exporting it as
+        # uniform would state a distribution no node states.
+        return None, "observed range, no distribution stated"
     else:
         return None, f"distribution {dist} without the values the schema needs for it"
     if span is None:
