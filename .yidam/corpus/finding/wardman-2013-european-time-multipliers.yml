@@ -9,6 +9,9 @@ description: |
   and conclusions, p. 17.
   This is the study TAG cites for a factor of 2 on both walk and wait, but it recommends 2 only
   for walk. [inference]
+  For commuting, arriving early averages 0.77 times in-vehicle time (s.e. 0.08) and arriving
+  late 1.69 (s.e. 0.15) (Table 3, p. 8). [verified] Small's 1982 commuter ratios, 0.61 and 2.38,
+  lie about two and four and a half standard errors outside these. [inference]
 properties:
   method: meta-analysis
   effect_value: 1.80
@@ -21,6 +24,14 @@ properties:
 links:
   - target: ../valuation/tag-walk-wait-multiplier.yml
     relationship: supports
+    claim_tag: inference
+    source: wardman-2013-value-of-time-multipliers-europe
+  - target: ../valuation/small-1982-schedule-delay-early.yml
+    relationship: contests
+    claim_tag: inference
+    source: wardman-2013-value-of-time-multipliers-europe
+  - target: ../valuation/small-1982-schedule-delay-late.yml
+    relationship: contests
     claim_tag: inference
     source: wardman-2013-value-of-time-multipliers-europe
   - target: ../../catalog/wardman-2013-value-of-time-multipliers-europe.md

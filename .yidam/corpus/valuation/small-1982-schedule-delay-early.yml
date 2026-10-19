@@ -10,13 +10,18 @@ description: |
   The ratio is often rounded to β/α = 0.5, and β < α is needed for the bottleneck model's
   equilibria to exist. [verified] Source:
   [Small 2015](../../catalog/small-2015-bottleneck-model-assessment.md).
+  Later evidence puts the early penalty higher. The worldwide meta-analytic mean is 0.96 (95%
+  CI 0.76–1.16), and European commuters average 0.77 (s.e. 0.08). [verified] Sources:
+  [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5, p. 10; [Wardman 2013](../../catalog/wardman-2013-value-of-time-multipliers-europe.md) Table 3, p. 8.
+  So 0.61 sits at the low end of the evidence and 0.5 below it. And with β near α, the
+  bottleneck model's β < α condition holds only narrowly. [inference]
 properties:
   valuation_kind: schedule-delay-early
   value: 0.61
   value_unit: ratio to the value of travel time
   range: |
     $3.90/h at α = $6.40/h (Small 1982, Table 2 Model 1, as restated). Commonly approximated as
-    0.5. [verified]
+    0.5. Meta-analytic means 0.77–0.96 (Wardman 2013 commuting; Wardman et al. 2026). [verified]
   standing: verified
 links:
   - target: ../generalized-cost/schedule-delay.yml
@@ -28,6 +33,10 @@ links:
   - target: ../../catalog/noland-small-1995-travel-time-uncertainty-departure-time.md
     relationship: cites
   - target: ../../catalog/small-2015-bottleneck-model-assessment.md
+    relationship: cites
+  - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
+    relationship: cites
+  - target: ../../catalog/wardman-2013-value-of-time-multipliers-europe.md
     relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of

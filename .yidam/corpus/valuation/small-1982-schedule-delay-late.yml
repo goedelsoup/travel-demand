@@ -9,13 +9,20 @@ description: |
   Small 1982 itself has not been read. [open]
   The ratio is often rounded to γ/α = 2. [verified] Source:
   [Small 2015](../../catalog/small-2015-bottleneck-model-assessment.md).
+  The worldwide meta-analytic mean is 2.23 (95% CI 1.94–2.52), which takes in 2.38; the 2013
+  European mean was 1.70, and 1.69 for commuters (s.e. 0.15). [verified] Sources:
+  [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5, p. 10; [Wardman 2013](../../catalog/wardman-2013-value-of-time-multipliers-europe.md) Table 3, p. 8.
+  So the late ratio agrees with the newer, wider evidence and not the older European one. But the
+  meta-analyses put a late minute at about 2.3 times an early one, not 3.9: the gap comes from
+  the early side. [inference]
 properties:
   valuation_kind: schedule-delay-late
   value: 2.38
   value_unit: ratio to the value of travel time
   range: |
     $15.21/h at α = $6.40/h, plus a lateness dummy θ = 0.58 (Small 1982, Table 2 Model 1, as
-    restated). Commonly approximated as 2. [verified]
+    restated). Commonly approximated as 2. Meta-analytic means 1.69–2.23 (Wardman 2013
+    commuting; Wardman et al. 2026). [verified]
   standing: verified
 links:
   - target: ../generalized-cost/schedule-delay.yml
@@ -27,6 +34,10 @@ links:
   - target: ../../catalog/noland-small-1995-travel-time-uncertainty-departure-time.md
     relationship: cites
   - target: ../../catalog/small-2015-bottleneck-model-assessment.md
+    relationship: cites
+  - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
+    relationship: cites
+  - target: ../../catalog/wardman-2013-value-of-time-multipliers-europe.md
     relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of

@@ -42,12 +42,12 @@ Sorted by: kind, then alphabetically.
 | [paulley-2006-fare-elasticities.yml](finding/paulley-2006-fare-elasticities.yml) | finding | Paulley et al. 2006 — UK bus fare elasticity about −0.4 short run, −1.0 long run | 6 | 3v / 0i / 0o | 2v / 0i / 0o | 34 |
 | [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 6 | 6v / 1i / 0o | 2v / 1i / 0o | 43 |
 | [spitsmijden-peak-avoidance-reward.yml](finding/spitsmijden-peak-avoidance-reward.yml) | finding | Spitsmijden — paying volunteers to avoid the peak halved their peak passages, mostly by retiming | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 31 |
-| [wardman-2013-european-time-multipliers.yml](finding/wardman-2013-european-time-multipliers.yml) | finding | Wardman 2013 — European walk and wait multipliers average 1.68 and 1.80, below 2 | 3 | 3v / 1i / 0o | 0v / 1i / 0o | 29 |
-| [wardman-et-al-2026-worldwide-time-multipliers.yml](finding/wardman-et-al-2026-worldwide-time-multipliers.yml) | finding | Wardman et al. 2026 — worldwide walk and wait multipliers average 1.67 and 1.72, and are falling | 5 | 4v / 1i / 0o | 3v / 0i / 0o | 39 |
+| [wardman-2013-european-time-multipliers.yml](finding/wardman-2013-european-time-multipliers.yml) | finding | Wardman 2013 — European walk and wait multipliers average 1.68 and 1.80, below 2 | 5 | 4v / 2i / 0o | 0v / 3i / 0o | 40 |
+| [wardman-et-al-2026-worldwide-time-multipliers.yml](finding/wardman-et-al-2026-worldwide-time-multipliers.yml) | finding | Wardman et al. 2026 — worldwide walk and wait multipliers average 1.67 and 1.72 and are falling; early and late arrival 0.96 and 2.23 | 9 | 5v / 2i / 0o | 5v / 2i / 0o | 59 |
 | [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 3 | 0v / 2i / 0o | — | 16 |
 | [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
 | [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 5 | 5v / 1i / 1o | — | 39 |
-| [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 4 | 4v / 1i / 0o | — | 26 |
+| [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 6 | 7v / 2i / 1o | — | 40 |
 | [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 2 | 0v / 2i / 2o | — | 17 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 1v / 0i / 0o | — | 14 |
 | [singapore.yml](jurisdiction/singapore.yml) | jurisdiction | Singapore | 2 | 1v / 1i / 0o | — | 16 |
@@ -86,8 +86,8 @@ Sorted by: kind, then alphabetically.
 | [mcfadden-1974-value-of-time.yml](valuation/mcfadden-1974-value-of-time.yml) | valuation | McFadden 1974 Commuter Value of Time | 6 | 3v / 0i / 1o | — | 28 |
 | [mcfadden-1974-wait-time-multiplier.yml](valuation/mcfadden-1974-wait-time-multiplier.yml) | valuation | McFadden 1974 Wait-Time Multiplier | 6 | 3v / 2i / 0o | — | 30 |
 | [paulley-bus-fare-elasticity.yml](valuation/paulley-bus-fare-elasticity.yml) | valuation | UK Bus Fare Elasticity | 5 | 3v / 0i / 0o | — | 29 |
-| [small-1982-schedule-delay-early.yml](valuation/small-1982-schedule-delay-early.yml) | valuation | Small 1982 Early-Arrival Penalty | 6 | 4v / 0i / 1o | — | 33 |
-| [small-1982-schedule-delay-late.yml](valuation/small-1982-schedule-delay-late.yml) | valuation | Small 1982 Late-Arrival Penalty | 6 | 4v / 0i / 1o | — | 32 |
+| [small-1982-schedule-delay-early.yml](valuation/small-1982-schedule-delay-early.yml) | valuation | Small 1982 Early-Arrival Penalty | 8 | 5v / 1i / 1o | — | 42 |
+| [small-1982-schedule-delay-late.yml](valuation/small-1982-schedule-delay-late.yml) | valuation | Small 1982 Late-Arrival Penalty | 8 | 5v / 1i / 1o | — | 43 |
 | [small-winston-yan-value-of-reliability.yml](valuation/small-winston-yan-value-of-reliability.yml) | valuation | SR-91 Commuter Value of Reliability | 7 | 3v / 2i / 0o | — | 32 |
 | [small-winston-yan-value-of-time.yml](valuation/small-winston-yan-value-of-time.yml) | valuation | SR-91 Commuter Value of Time | 7 | 3v / 1i / 1o | — | 33 |
 | [tag-business-value-of-time.yml](valuation/tag-business-value-of-time.yml) | valuation | TAG Employers' Business Value of Time (UK, 2023) | 6 | 4v / 0i / 0o | — | 35 |
@@ -95,6 +95,8 @@ Sorted by: kind, then alphabetically.
 | [tag-other-non-work-value-of-time.yml](valuation/tag-other-non-work-value-of-time.yml) | valuation | TAG Other Non-Work Value of Time (UK, 2023) | 6 | 2v / 1i / 0o | — | 30 |
 | [tag-walk-wait-multiplier.yml](valuation/tag-walk-wait-multiplier.yml) | valuation | TAG Walk and Wait Time Multiplier (UK) | 6 | 4v / 2i / 0o | — | 37 |
 | [vkt-lane-km-elasticity.yml](valuation/vkt-lane-km-elasticity.yml) | valuation | Elasticity of VKT with Respect to Lane-Kilometres | 4 | 2v / 2i / 1o | — | 26 |
+| [wardman-et-al-2026-schedule-delay-early-multiplier.yml](valuation/wardman-et-al-2026-schedule-delay-early-multiplier.yml) | valuation | Early-Arrival Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026) | 5 | 4v / 0i / 0o | — | 29 |
+| [wardman-et-al-2026-schedule-delay-late-multiplier.yml](valuation/wardman-et-al-2026-schedule-delay-late-multiplier.yml) | valuation | Late-Arrival Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026) | 5 | 4v / 0i / 0o | — | 29 |
 | [wardman-et-al-2026-wait-time-multiplier.yml](valuation/wardman-et-al-2026-wait-time-multiplier.yml) | valuation | Wait Time Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026) | 4 | 3v / 0i / 0o | — | 25 |
 | [wardman-et-al-2026-walk-time-multiplier.yml](valuation/wardman-et-al-2026-walk-time-multiplier.yml) | valuation | Walk Time Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026) | 4 | 3v / 0i / 0o | — | 25 |
 <!-- /REGEN -->
