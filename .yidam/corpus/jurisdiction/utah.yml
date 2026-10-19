@@ -1,0 +1,18 @@
+class: jurisdiction
+label: Utah
+description: |
+  Utah, whose Utah Transit Authority runs buses, light rail, streetcar and commuter rail along
+  the Wasatch Front, serving Ogden, Park City, Provo, Salt Lake City and Tooele. Its bus stops
+  in seven counties, about half in Salt Lake County, are the sample of Miao, Welch & Sriraj's
+  shelter study. [verified] Source:
+  [Miao, Welch & Sriraj 2016](../../catalog/miao-welch-sriraj-2016-extreme-weather-ridership-canopy.md).
+properties:
+  level: subnational
+  currency: USD
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: part-of
+  - target: ../../catalog/miao-welch-sriraj-2016-extreme-weather-ridership-canopy.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

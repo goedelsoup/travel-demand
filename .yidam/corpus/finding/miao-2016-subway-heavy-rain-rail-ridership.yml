@@ -1,0 +1,36 @@
+class: finding
+label: Miao, Welch & Sriraj 2016 — Chicago subway stations lose less ridership on heavy-rain days than above-ground stations, and canopies do not help
+description: |
+  At 105 Chicago Transit Authority rail stations in 2012, a heavy-rain day (0.25 inch or more)
+  lowered ridership at above-ground stations by 0.0137 log points on weekdays and 0.0413 on
+  weekends (both p<0.01). Underground stations lost 0.0201 and 0.0247 less (both p<0.01); the
+  authors report the weekday subway total as positive and not significant. Platform canopy
+  coverage did not moderate the rain loss on either day type. [verified] Source:
+  [Miao, Welch & Sriraj 2016](../../catalog/miao-welch-sriraj-2016-extreme-weather-ridership-canopy.md),
+  Tables 2 and 3.
+  So full enclosure removes the weekday rain loss and about 60% of the weekend one, while
+  partial cover does not help. The weekend subway total, −0.017, is not tested. [inference] Subway
+  stations also differ in location and trip mix, which the station fixed effects do not
+  separate from enclosure on rainy days. [inference]
+properties:
+  method: panel
+  effect_value: 0.0201
+  effect_unit: interaction of underground station with a heavy-rain day on log daily station entries, weekdays (station and month fixed effects); the heavy-rain effect at above-ground stations is −0.0137
+  study_period: "2012"
+  conditions: |
+    Chicago Transit Authority rail, 2012, 105 stations excluding the Loop and the Purple and
+    Brown lines. Weather from Midway Airport; heavy rain is a day at or above the 90th
+    percentile of daily precipitation. One year of data and little variation in canopy
+    coverage. Draft report, not peer-reviewed. Waiting is not measured. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../travel-measure/transit-patronage.yml
+    relationship: observes
+  - target: ../jurisdiction/chicago.yml
+    relationship: observed-in
+  - target: ../../catalog/miao-welch-sriraj-2016-extreme-weather-ridership-canopy.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

@@ -1,0 +1,37 @@
+class: finding
+label: Miao, Welch & Sriraj 2016 — bus stop shelters offset little of the heavy-rain ridership loss in Utah
+description: |
+  At about 7,300 Utah Transit Authority bus stops from 2010 to 2015, a heavy-rain day lowered
+  daily ridership at unsheltered stops by 0.00567 on weekdays and 0.00512 on weekends (both
+  p<0.01). A shelter offset 0.00120 of the weekday loss (p<0.1) and none of the weekend loss
+  (−0.000855, not significant). Benches did not moderate weekday rain. [verified] Source:
+  [Miao, Welch & Sriraj 2016](../../catalog/miao-welch-sriraj-2016-extreme-weather-ridership-canopy.md),
+  Table 5.
+  So a shelter removes about a fifth of the weekday rain loss, at the edge of significance, and
+  the rain loss at sheltered stops remains. [inference] The estimates are small in any reading:
+  about 0.6% if the outcome is logged as the report says, or about 2% of mean boardings per run
+  if it is not. The report's heavy-rain threshold as printed is inconsistent with its own
+  rainfall data. [inference]
+properties:
+  method: panel
+  effect_value: 0.0012
+  effect_unit: interaction of stop shelter with a heavy-rain day on daily boardings per sampled bus run, weekdays (station and month and year fixed effects; stated as log points, though the log scale is unclear); the heavy-rain effect at unsheltered stops is −0.00567
+  study_period: "2010"
+  conditions: |
+    Utah Transit Authority bus stops in seven Wasatch Front counties, 2010–2015, from automatic
+    passenger counters on half the fleet. Weather is the daily county mean of NOAA stations,
+    coded as binary extreme days; heavy rain is at or above the 75th percentile of daily
+    precipitation. Shelter and bench are fixed per stop, so only their interaction with
+    weather is identified. Draft report, not peer-reviewed. Waiting is not measured. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../travel-measure/transit-patronage.yml
+    relationship: observes
+  - target: ../jurisdiction/utah.yml
+    relationship: observed-in
+  - target: ../../catalog/miao-welch-sriraj-2016-extreme-weather-ridership-canopy.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
