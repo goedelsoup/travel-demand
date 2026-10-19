@@ -1,0 +1,17 @@
+class: jurisdiction
+label: A Coruña
+description: |
+  A Coruña, a city in Spain whose buses are run by Compañía de Tranvías de La Coruña.
+  Three regional weather stations record rainfall every 10 minutes, all more than 2 km from the
+  studied stop. A typical bus line is 15 km with 44 stops and runs 55 minutes. [verified]
+  Source: [Novales et al. 2021](../../catalog/novales-et-al-2021-rain-boarding-lost-time.md).
+properties:
+  level: municipal
+  currency: EUR
+links:
+  - target: ../jurisdiction/spain.yml
+    relationship: part-of
+  - target: ../../catalog/novales-et-al-2021-rain-boarding-lost-time.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
