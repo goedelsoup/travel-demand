@@ -1,0 +1,43 @@
+class: finding
+label: Koppelman and Bhat 2006 — Bay Area shop/other trips nest the private car, which work trips reject
+description: |
+  On 3,157 home-based shop/other trips from the 1990 San Francisco Bay Area survey, all four
+  single nests are feasible. A private-automobile nest of drive alone and the four shared-ride
+  alternatives estimates at 0.231 (t = −7.1 against one) and rejects the MNL; shared ride gives
+  0.308 and motorized 0.501, and non-motorized, at 0.720, does not reject the MNL. [verified]
+  Richer trees stay feasible: Model 25 S/O nests shared ride (0.152) in private automobile
+  (0.304) in motorized (0.755). The authors name no single preferred model. [verified] Source:
+  [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md), section 7.1 and Tables 9-6 to 9-9, pp. 139–140, 192–199.
+  On work trips from the same survey, the same private-automobile nest estimates at 1.47 and is
+  rejected ([work-trip finding](koppelman-bhat-2006-bay-area-work-nesting.yml)). [verified]
+  So the substitution structure differs by trip purpose within one population, and a tree
+  estimated for one purpose is not evidence for another. [inference] The two purposes do not
+  define the same alternatives: shop/other adds round trips that mix drive alone and shared
+  ride, so four of the five private-automobile members share a car for at least one leg. Some of
+  the contrast may come from how the alternatives are defined rather than from how people choose.
+  [open]
+properties:
+  method: revealed-preference
+  effect_value: 0.231
+  effect_unit: logsum parameter of a single private-automobile nest, shop/other trips
+  study_period: "1990"
+  conditions: |
+    3,157 home-based shop/other trips, MTC San Francisco Bay Area Household Travel Survey,
+    spring and fall 1990. Eight alternatives defined over the round trip. Base MNL Model 14 S/O,
+    log-likelihood −4457.235. A teaching estimate. [verified]
+  standing: verified
+links:
+  - target: ../model/nested-logit.yml
+    relationship: supports
+    claim_tag: verified
+    source: koppelman-bhat-2006-self-instructing-course-mode-choice
+  - target: ../model/multinomial-logit.yml
+    relationship: contests
+    claim_tag: inference
+    source: koppelman-bhat-2006-self-instructing-course-mode-choice
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
