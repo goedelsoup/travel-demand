@@ -1,0 +1,37 @@
+class: finding
+label: Fan, Guthrie & Levinson 2016 — at a Twin Cities stop with no amenities a 10-minute wait is perceived as 21 minutes, and shelter, bench and real-time sign nearly close the gap
+description: |
+  Riders at 36 Twin Cities stops and stations estimated how long they had waited, against waits
+  timed on video. At a stop with no amenities, the model predicts a 10-minute wait is perceived
+  as 21 minutes and a 2.5-minute wait as 8. A bench, shelter and real-time sign together bring
+  estimates within about a minute of the real wait. [verified] Shelter shortens perceived short
+  waits most (−0.623 on ln estimated wait, interaction with ln observed wait +0.339, both
+  p<0.01). For a woman at an unimproved stop she rates unsafe, a 10-minute wait seems close to
+  half an hour. [verified] Winter, against summer, has no significant effect (−0.176); a
+  sub-freezing-day term was tried and dropped as not significant. Rain is not measured.
+  [verified] Source:
+  [Fan, Guthrie & Levinson 2016](../../catalog/fan-guthrie-levinson-2016-perceived-waiting-time-twin-cities.md),
+  Tables 4-1 and 4-2 and section 4.2.
+  This is perceived duration, not a valuation weight, so it does not by itself give a wait-time
+  multiplier. The shelter effect was estimated mostly in mild weather and says little about
+  shelter in rain. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 21
+  effect_unit: predicted perceived minutes for a 10-minute observed wait at a stop with no amenities (baseline rider, summer, morning peak)
+  study_period: "2013"
+  conditions: |
+    On-board survey of riders who had just boarded at 36 Twin Cities stops and stations, July–
+    August 2013 and February–April 2014, matched to waits timed on video; 822 valid responses,
+    703 in the revised model. Log-log regression of estimated on observed wait with dummies for
+    amenities, mode, time of day, trip purpose, rider traits, perceived security and winter.
+    Collection was cancelled on days forecast above 90 °F. No precipitation variable.
+    [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/twin-cities.yml
+    relationship: observed-in
+  - target: ../../catalog/fan-guthrie-levinson-2016-perceived-waiting-time-twin-cities.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
