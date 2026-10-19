@@ -1,0 +1,17 @@
+class: jurisdiction
+label: Greater Rotterdam
+description: |
+  The Greater Rotterdam city region in the Netherlands, about 1.2 million people. In travel
+  diaries from 2012–13, 49% of trips by people under 65 were by car, 21% by bicycle, 20% on
+  foot and 10% by public transport. [verified] Source:
+  [Böcker, van Amen & Helbich 2017](../../catalog/bocker-van-amen-helbich-2017-elderly-travel-weather-rotterdam.md).
+properties:
+  level: municipal
+  currency: EUR
+links:
+  - target: ../jurisdiction/netherlands.yml
+    relationship: part-of
+  - target: ../../catalog/bocker-van-amen-helbich-2017-elderly-travel-weather-rotterdam.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

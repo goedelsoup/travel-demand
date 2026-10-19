@@ -1,0 +1,39 @@
+class: finding
+label: Böcker, van Amen & Helbich 2017 — daily rain cuts trip-making by people over 65 in Greater Rotterdam, but not their mode choice
+description: |
+  In six-day travel diaries from Greater Rotterdam in 2012–13, each millimetre of daily
+  precipitation lowered trips per day among people aged 65 or over (count coefficient −0.021,
+  p<0.10, 147 people). It had no significant effect on trips by people under 65 (−0.004).
+  [verified] Precipitation had no significant effect on the elderly's choice of bicycle, walking
+  or public transport against car. [verified] More elderly than non-elderly said extreme rain
+  regularly makes them cancel errands or leisure trips, about a third against a fifth.
+  [verified] The authors read this as possibly higher weather sensitivity, and note that the
+  non-elderly make more trips, such as for work, that are hard to reschedule. [verified]
+  Source: [Böcker, van Amen & Helbich 2017](../../catalog/bocker-van-amen-helbich-2017-elderly-travel-weather-rotterdam.md),
+  Tables 2–3, Figures 2–3 and conclusions.
+  −0.021 is about 2% fewer trips per millimetre, so about 19% fewer on a 10 mm day.
+  [inference] Older people answer rain by not travelling more than by switching mode. The
+  difference from the non-elderly rests on separate models and is not tested, with a small
+  elderly sample. [inference]
+properties:
+  method: panel
+  effect_value: -0.021
+  effect_unit: zero-inflated negative binomial coefficient on trips per day per mm of daily precipitation, people aged 65 or over
+  study_period: "2012"
+  conditions: |
+    945 residents of Greater Rotterdam, 147 aged 65 or over (mean 76), each given six diary
+    days across summer, autumn and winter, August 2012 to February 2013. Elderly and ethnic
+    minorities were oversampled. Daily weather from one KNMI station at Zestienhoven. Models
+    are separate for the elderly and non-elderly, with standard errors clustered by person, and
+    control for individual traits, car ownership, income and the built environment. Weather is
+    not interacted with sex, income or car ownership. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../jurisdiction/greater-rotterdam.yml
+    relationship: observed-in
+  - target: ../../catalog/bocker-van-amen-helbich-2017-elderly-travel-weather-rotterdam.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

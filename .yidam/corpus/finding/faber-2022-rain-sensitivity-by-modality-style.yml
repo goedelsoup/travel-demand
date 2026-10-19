@@ -1,0 +1,42 @@
+class: finding
+label: Faber et al. 2022 — multimodal Dutch travellers abandon the bicycle in bad weather far more than car-and-bike or car-mostly travellers
+description: |
+  A latent class mode choice model on 46,259 home-based trips by Netherlands Mobility Panel
+  members, autumn 2013–2017, found three modality styles. For a median commute, a "rainstorm"
+  scenario (1.5 mm/h rain, 15 m/s wind, little sun) cut predicted cycling from 0.41 to 0.04 in
+  the multimodal class (16% of people), from 0.87 to 0.63 in the bike-and-car class (45%) and
+  from 0.22 to 0.08 in the car-mostly class (39%). [verified] Owning a car or a driving licence
+  raised membership of the car-mostly class. Age raised membership of both the car-mostly and
+  the multimodal class. Sex predicted neither. [verified] The table of class-specific weather
+  coefficients labels the classes differently from the rest of the paper. [verified] Source:
+  [Faber et al. 2022](../../catalog/faber-et-al-2022-weather-modality-styles.md), Tables 8, 9
+  and 11 and section 4.
+  The scenario moves wind and sun with the rain, so these are not rain effects alone. The
+  car-mostly class, which car owners join, loses the least cycling in absolute terms, 14
+  points. Relative to what it cycles, though, it loses 64%, against 28% for the bike-and-car
+  class and 90% for the multimodal one. So car availability ties to low weather sensitivity
+  only through class membership, and only in absolute terms. [inference]
+properties:
+  method: revealed-preference
+  effect_value: -0.37
+  effect_unit: change in predicted bicycle probability for a median-distance commute, multimodal class, rainstorm scenario against mean weather
+  study_period: "2013"
+  conditions: |
+    Netherlands Mobility Panel waves 1–5, three-day diaries in September to November 2013–2017,
+    6,715 respondents aged 12 or over; trips leaving home only. Weather from the nearest of 50
+    KNMI stations, daily values weighted by hourly trip counts, mean rain 0.09 mm/h, no snow.
+    Mode constants and weather parameters vary by class; class membership depends on sex, age,
+    employment, education, density, car, licence and e-bike ownership and mode attitudes.
+    Income is not in the model. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../travel-measure/mode-share.yml
+    relationship: observes
+  - target: ../jurisdiction/netherlands.yml
+    relationship: observed-in
+  - target: ../../catalog/faber-et-al-2022-weather-modality-styles.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

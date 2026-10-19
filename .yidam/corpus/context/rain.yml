@@ -57,8 +57,21 @@ description: |
   So passengers who have shelter use it and accept a later boarding rather than wait in the
   open. That is revealed avoidance of exposed waiting. It rests on one stop with a subjective
   rain scale, and it does not say what the exposure costs them. [inference]
-  The shift by age, sex, income or car availability, how rain changes the cost of waiting for
-  transit, and the total effect including changes to trip distance and chaining are [open].
+  Who shifts differs by age. In Greater Rotterdam diaries from 2012–13, daily rain lowered
+  trips per day for people 65 or over (−0.021 per mm, p<0.10) and not for those under 65. It
+  lowered cycling against car for the under-65s (−0.042 per mm) but changed no elderly mode
+  choice. [verified] Source:
+  [Böcker, van Amen & Helbich 2017](../../catalog/bocker-van-amen-helbich-2017-elderly-travel-weather-rotterdam.md).
+  In the Netherlands Mobility Panel, a rainstorm scenario cut a median commute's cycling from
+  0.41 to 0.04 for multimodal travellers, 0.87 to 0.63 for bike-and-car travellers and 0.22 to
+  0.08 for car-mostly ones. Car and licence owners were more often car-mostly, and sex did not
+  predict the class. [verified] Source:
+  [Faber et al. 2022](../../catalog/faber-et-al-2022-weather-modality-styles.md).
+  So older people answer rain more by staying home than by switching mode, though the age
+  contrast is not formally tested. Car availability goes with less sensitivity only through
+  the travel style people sort into, and the scenario moves wind with the rain. [inference]
+  Whether the shift differs by sex or income, how rain changes the cost of waiting for transit,
+  and the total effect including changes to trip distance and chaining are [open].
   It works by raising the perceived cost of out-of-vehicle time, walking and waiting
   exposed, rather than in-vehicle time. [inference] Shelter at the stop does not cover the
   walk to it, which fits the small shelter effect. [inference]
@@ -82,6 +95,10 @@ links:
   - target: ../../catalog/novales-et-al-2021-rain-boarding-lost-time.md
     relationship: cites
   - target: ../../catalog/sun-et-al-2025-rain-bus-dwell-time-shenyang.md
+    relationship: cites
+  - target: ../../catalog/bocker-van-amen-helbich-2017-elderly-travel-weather-rotterdam.md
+    relationship: cites
+  - target: ../../catalog/faber-et-al-2022-weather-modality-styles.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
