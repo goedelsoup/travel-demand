@@ -1,0 +1,9 @@
+format_version: 1
+phase: read-singapore-design-factors
+type: Investigation
+input:
+  commit: ca8536369be18a5685fa20096676be434fa1305e
+  manifest_sha256: 00104cffb2a102fa4cff5c37ffc55f376c889163bab1d0ca1d8ba06af45b61c6
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  kuten: inquiry
+  kuten_revision: 2
