@@ -1,0 +1,41 @@
+class: finding
+label: Tao et al. 2018 — hourly rain lowers Brisbane's weekend bus ridership but not its weekday ridership
+description: |
+  In Brisbane bus smart-card data from February to April 2013, hourly rainfall had no
+  significant effect on system-wide weekday ridership (−41 per mm, p=0.691). On weekends it
+  lowered hourly ridership by 83 per mm (p<0.001), and rain in the previous hour by 24 more
+  (p=0.012). [verified] Rain improved the weekend model's fit more than any other weather
+  variable. [verified] At four destinations the rain effect took both signs. Weekday ridership
+  rose with rain at the university (+18 per mm) and at a shopping centre with on-road stops
+  (+5). Weekend ridership fell with rain at the CBD (−21). [verified] Source:
+  [Tao et al. 2018](../../catalog/tao-corcoran-rowe-hickman-2018-weather-bus-ridership.md),
+  Tables 3, 5 and 6.
+  Weekend journeys ending at all stops average about 2,800 an hour across the day. On that
+  base, −83 per mm is about 3% of an average weekend hour, and less at busier times. [inference]
+  So rain cuts discretionary bus trips and leaves routine weekday trips alone. [inference]
+  Whether the weekend fall is a shift to car or a trip not made cannot be told from bus data
+  alone. [inference]
+properties:
+  method: network-observation
+  effect_value: -83
+  effect_unit: change in system-wide hourly bus ridership per 1 mm of hourly rainfall, weekends (SARIMAX, ridership and rain both differenced at 48 hours); the weekday estimate is −41, not significant
+  study_period: "2013"
+  conditions: |
+    Translink smart-card transactions for Brisbane's bus network from 4 February to 28 April
+    2013, one subtropical wet season. Weather comes from 14 Bureau of Meteorology stations,
+    interpolated to stops by kriging. Each weather variable is in its own model, with public-
+    and school-holiday dummies, so the rain coefficient also carries weather that moves with
+    rain. Rail, ferry and other modes are not observed. Brisbane trips are about 85% car and 8%
+    public transport. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../travel-measure/transit-patronage.yml
+    relationship: observes
+  - target: ../jurisdiction/brisbane.yml
+    relationship: observed-in
+  - target: ../../catalog/tao-corcoran-rowe-hickman-2018-weather-bus-ridership.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

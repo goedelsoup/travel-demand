@@ -1,0 +1,17 @@
+class: jurisdiction
+label: Brisbane
+description: |
+  Brisbane, capital of Queensland, with about one million people in its local government area
+  and a subtropical climate with wet summers. About 85% of daily trips are by car and 8% by
+  public transport. Its bus network of over 400 routes includes an exclusive busway. [verified]
+  Source: [Tao et al. 2018](../../catalog/tao-corcoran-rowe-hickman-2018-weather-bus-ridership.md).
+properties:
+  level: municipal
+  currency: AUD
+links:
+  - target: ../jurisdiction/australia.yml
+    relationship: part-of
+  - target: ../../catalog/tao-corcoran-rowe-hickman-2018-weather-bus-ridership.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
