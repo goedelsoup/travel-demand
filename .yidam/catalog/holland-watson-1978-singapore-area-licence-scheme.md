@@ -23,6 +23,8 @@ impacts of the Area Licence Scheme", *Traffic Engineering & Control*, January 19
 
 Part 1 in full, from page images (the OCR is poor). Part 2, "Some design factors", was not
 read.
+Part 1 was re-read on 2026-10-19 from the World Bank reprint (10 pages, sha256 55f7e3f8…7af5),
+to find whether any count covers the whole day.
 
 ## What it establishes
 
@@ -45,7 +47,10 @@ read.
 ## What it does not establish
 
 The pre-07:30 base volume, so the shoulder rise cannot be converted to vehicles. Long-run
-persistence.
+persistence. Any count for the whole day: "The primary focus of the monitoring was on morning
+traffic entering the Restricted Zone, but some data were also collected in the afternoon,
+mainly on outbound traffic" (p.14), and the evening figure is for 16:00–19:00. So no peak share
+of daily traffic can be computed from it.
 
 ## What else it holds, unread
 
