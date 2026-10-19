@@ -1,0 +1,48 @@
+class: finding
+label: Garcia-López, Pasidis & Viladecans-Marsal 2020 — European highway VKT rises with lane-km at about the US rate
+description: |
+  Across 545 European functional urban areas in 1985, 1995 and 2005, the elasticity of highway
+  VKT with respect to highway lane-km was 1.206 in the authors' preferred panel IV, with a
+  standard error of 0.314. [verified] The other IV estimates in Tables 3 and 4 run from 1.10 to
+  1.56, and OLS from 0.24 to 0.97. [verified] The instrument is the length of Roman roads,
+  shifted by each country's highway building. [verified]
+  Source: [Garcia-López, Pasidis & Viladecans-Marsal 2020](../../catalog/garcia-lopez-pasidis-viladecans-marsal-2020-european-highway-congestion.md).
+  The authors call 1.2 slightly higher than the US rate. Its interval includes 1, and no test
+  of the difference is reported, so the evidence is that European highway capacity is filled at
+  about the US rate, not faster. [inference]
+  Where highways are tolled the estimated elasticity is smaller: 1.89 with no tolled highways
+  and 0.30 with all of them tolled. A longer rail network goes with less highway VKT, an
+  elasticity of −0.53 with respect to railroad km. [verified] The first-stage F statistics for
+  those estimates run from 2.1 to 11.2, mostly below 10, so these two moderations are weakly
+  identified. [inference]
+  Most of the tolls finance roads and are not congestion prices. [verified]
+  The source is a working paper before peer review; the published version was not read.
+  [verified]
+properties:
+  method: panel
+  effect_value: 1.206
+  effect_unit: elasticity of highway VKT with respect to highway lane-km (panel IV, FUA fixed effects)
+  conditions: |
+    UNECE Road Traffic Censuses of the E-road highway network, 1985, 1995 and 2005; VKT and
+    lane-km summed over the highway segments in each FUA. [verified] Other roads enter only as
+    controls, so the estimate is for highways. [verified] Table 2's average lane-km does not
+    agree with its average length and lanes; what that row reports is unstated. [verified]
+  study_period: "1985"
+  standing: verified
+links:
+  - target: ../pathway/induced-demand.yml
+    relationship: supports
+    claim_tag: verified
+    source: garcia-lopez-pasidis-viladecans-marsal-2020-european-highway-congestion
+  - target: ../valuation/vkt-lane-km-elasticity.yml
+    relationship: supports
+    claim_tag: inference
+    source: garcia-lopez-pasidis-viladecans-marsal-2020-european-highway-congestion
+  - target: ../jurisdiction/europe.yml
+    relationship: observed-in
+  - target: ../travel-measure/vehicle-kilometres-travelled.yml
+    relationship: observes
+  - target: ../../catalog/garcia-lopez-pasidis-viladecans-marsal-2020-european-highway-congestion.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

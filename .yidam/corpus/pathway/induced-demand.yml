@@ -6,6 +6,13 @@ description: |
   proportion to interstate lane-km. The extra traffic is residents' driving, commercial traffic
   and migration, and little of it is diverted from other roads. [verified]
   Source: [Duranton & Turner 2011](../../catalog/duranton-turner-2011-fundamental-law.md).
+  In 545 European urban areas, highway VKT rises with highway lane-km at an elasticity of
+  1.206 (standard error 0.314), and added lanes raise it more than added length. [verified]
+  Source: [Garcia-López, Pasidis & Viladecans-Marsal 2020](../../catalog/garcia-lopez-pasidis-viladecans-marsal-2020-european-highway-congestion.md).
+  So the response is not peculiar to US cities, though Europe's denser cities and wider rail
+  networks might have been expected to dampen it. [inference] The same paper finds it smaller
+  where highways are tolled, and highway VKT lower where the rail network is longer, but on
+  weak instruments. [inference]
   Residents driving more and further works through trip participation and destination choice;
   migration and commercial traffic lie partly outside this corpus's choices. [inference]
 properties:
@@ -23,6 +30,13 @@ properties:
       horizon: long-run
       claim_tag: verified
       source: duranton-turner-2011-fundamental-law
+    - measure: vehicle-kilometres-travelled
+      sign: increases
+      magnitude: 1.206
+      unit: elasticity of highway VKT with respect to highway lane-km, European urban areas
+      horizon: long-run
+      claim_tag: verified
+      source: garcia-lopez-pasidis-viladecans-marsal-2020-european-highway-congestion
   standing: verified
 links:
   - target: ../travel-measure/vehicle-kilometres-travelled.yml
@@ -34,6 +48,8 @@ links:
   - target: ../choice/destination-choice.yml
     relationship: operates-through
   - target: ../../catalog/duranton-turner-2011-fundamental-law.md
+    relationship: cites
+  - target: ../../catalog/garcia-lopez-pasidis-viladecans-marsal-2020-european-highway-congestion.md
     relationship: cites
   - target: ../pathway.ont.yml
     relationship: instance-of

@@ -6,8 +6,13 @@ description: |
   Source: [Duranton & Turner 2011](../../catalog/duranton-turner-2011-fundamental-law.md).
   A value near 1 means added interstate capacity is filled. [inference] It sizes the
   induced-demand pathway, and is a valuation in this corpus's sense: a rate that makes a
-  response quantifiable. [inference] Whether the same rate holds for non-interstate roads, or
-  outside the US, is [open].
+  response quantifiable. [inference] Outside the US, a panel of 545 European urban areas gives
+  1.206 for highway VKT with respect to highway lane-km, with a standard error of 0.314.
+  [verified] Source: [Garcia-López, Pasidis & Viladecans-Marsal 2020](../../catalog/garcia-lopez-pasidis-viladecans-marsal-2020-european-highway-congestion.md),
+  a working paper. That interval holds 1.03, so this value carries to European highways
+  without evidence of a different rate. [inference] Japan's 1.24 is cited by that paper and was
+  not read here. [verified] Whether the same rate holds for roads other than interstates and
+  highways is [open]
 properties:
   valuation_kind: elasticity
   value: 1.03
@@ -21,6 +26,8 @@ links:
   - target: ../finding/duranton-turner-2011-fundamental-law.yml
     relationship: estimated-in
   - target: ../../catalog/duranton-turner-2011-fundamental-law.md
+    relationship: cites
+  - target: ../../catalog/garcia-lopez-pasidis-viladecans-marsal-2020-european-highway-congestion.md
     relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of

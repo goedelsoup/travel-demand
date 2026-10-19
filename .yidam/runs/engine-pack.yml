@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: e5a9433b2a2a010a5bde6057f60c70714c4b54b8d70f0a1317b96a73d5895e29
+input_state: 84f6503bab5b5ff4ec7695f8216b05bc30b40485e8c2f928ff8964881c9f6645
 input:
-  commit: ca7602886360ee7c17df2451b6c859464b7fddc2
+  commit: 936032f0b6c674dc2f86357b54832f3c7520415c
   manifest_sha256: 00104cffb2a102fa4cff5c37ffc55f376c889163bab1d0ca1d8ba06af45b61c6
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -72,7 +72,7 @@ input:
   - path: .yidam/corpus/pathway/fare-mode-shift.yml
     sha256: 95e67dee9a58569abe9d1016f51578a45c4c4dfb95b96303239974e1d753acd2
   - path: .yidam/corpus/pathway/induced-demand.yml
-    sha256: 9557d977ca58693d46f0b8a4d92e91510b39c94a08801c043db156e8d48acbc5
+    sha256: 5ed31ef0bb454f903ce1f3f12cd7020886561f04bafaa2ee23f484b64a04df33
   - path: .yidam/corpus/pathway/suppressed-demand.yml
     sha256: ece8b144d59535b6bb8b4b48cac512d5db3e5c9b9c65d014a34fe5edbf332c96
   - path: .yidam/corpus/policy-instrument/road-capacity-change.yml
@@ -85,12 +85,12 @@ input:
     sha256: 784712b0662bb606e42ec3afcf6a62c2d3b01f3a069a3771cede38abf6b59248
   - path: .yidam/corpus/travel-measure/vehicle-kilometres-travelled.yml
     sha256: bcfd95e94c120cb84ff8fecc685c7749f57b439d8f0463b3c8da4fa10cc4d512
-  resolved_graph_sha256: fa4702aa29007dcd31af7d6fe14ca9122f1f9b12734367eed6b82236fc05d704
+  resolved_graph_sha256: 864591ee9925bbd3a9f6b8b6e59ca8a917394dd1e046f41da83d836e96e89105
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 091270a371879118ada6f0325aba785dc757160774247a256f37c8aee5e1fc64
+  sha256: d850e6aeab0538768606b9cde51650a6b16875122049b45cae495c565ca5171f
 - path: .yidam/computed/engine-pack.json
-  sha256: fe5c9a36eb1d13975acf6927e74e3dc323c4ac777d27988e419e3130c1a3eb11
+  sha256: 6b70ee0afc6a5bb2a74bb2c245b10ba7b8029741b56b5d655706677d08000813
