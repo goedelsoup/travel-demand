@@ -5,9 +5,14 @@ description: |
   percentile spread of travel time for SR-91 peak commuters: $19.56/h. [verified] The
   inter-quartile range across commuters is $26.49, wider than the median itself. [verified]
   Source: [Small, Winston & Yan 2005](../../catalog/small-winston-yan-2005-sr91-value-of-time-reliability.md).
-  Reliability is worth nearly as much as speed for this segment. [inference] The value is
-  stated in the percentile-spread measure and cannot be compared with standard-deviation
-  valuations without conversion. [inference]
+  Reliability is worth nearly as much as speed for this segment. [inference] Against the $21.46/h
+  median value of time from the same model, the ratio is 0.91 per hour of percentile spread.
+  If travel times were normal, the spread would be 0.84 standard deviations, giving a
+  standard-deviation reliability ratio of about 0.77. [inference] That falls inside the 0.6–0.9
+  Wardman et al. 2026 recommend and well above the UK's 0.4 for car. [inference] Sources:
+  [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) p. 19;
+  [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) para 6.3.4.
+  How far real, skewed travel times depart from that conversion is [open].
 properties:
   valuation_kind: value-of-reliability
   value: 19.56
@@ -27,6 +32,10 @@ links:
   - target: ../finding/small-winston-yan-2005-sr91.yml
     relationship: estimated-in
   - target: ../../catalog/small-winston-yan-2005-sr91-value-of-time-reliability.md
+    relationship: cites
+  - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
+    relationship: cites
+  - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
     relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of
