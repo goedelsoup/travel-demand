@@ -39,6 +39,7 @@ Sorted by: kind, then alphabetically.
 | [eliasson-stockholm-trial.yml](finding/eliasson-stockholm-trial.yml) | finding | Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held | 7 | 8v / 2i / 0o | 1v / 0i / 0o | 47 |
 | [holland-watson-1978-singapore-shoulder.yml](finding/holland-watson-1978-singapore-shoulder.yml) | finding | Holland & Watson — Singapore's area licence pushed cars into the shoulder before the window | 7 | 5v / 1i / 0o | 2v / 0i / 0o | 42 |
 | [hymel-small-van-dender-2010-state-vmt.yml](finding/hymel-small-van-dender-2010-state-vmt.yml) | finding | Hymel, Small & Van Dender 2010 — statewide induced demand about 0.16 in the long run | 6 | 3v / 1i / 0o | 1v / 1i / 0o | 39 |
+| [koppelman-bhat-2006-bay-area-work-nesting.yml](finding/koppelman-bhat-2006-bay-area-work-nesting.yml) | finding | Koppelman and Bhat 2006 — Bay Area commuters' motorized modes share unobserved utility, shared rides most of all | 6 | 4v / 1i / 1o | 2v / 1i / 0o | 44 |
 | [lee-county-off-peak-discount.yml](finding/lee-county-off-peak-discount.yml) | finding | Lee County — a 50% shoulder discount moved eligible drivers, not the bridge's profile | 5 | 5v / 1i / 0o | 1v / 0i / 0o | 36 |
 | [mcfadden-bart-forecast.yml](finding/mcfadden-bart-forecast.yml) | finding | McFadden — pre-BART logit forecast matched observed BART share | 6 | 7v / 2i / 0o | 1v / 0i / 0o | 43 |
 | [paulley-2006-fare-elasticities.yml](finding/paulley-2006-fare-elasticities.yml) | finding | Paulley et al. 2006 — UK bus fare elasticity about −0.4 short run, −1.0 long run | 6 | 3v / 0i / 0o | 2v / 0i / 0o | 34 |
@@ -58,10 +59,13 @@ Sorted by: kind, then alphabetically.
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 1 | 1v / 0i / 0o | — | 14 |
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 1 | 0v / 2i / 0o | — | 13 |
 | [activity-based.yml](model/activity-based.yml) | model | Activity-Based Model | 2 | 0v / 1i / 0o | — | 20 |
+| [koppelman-bhat-2006-bay-area-work-nested-logit.yml](model/koppelman-bhat-2006-bay-area-work-nested-logit.yml) | model | Koppelman and Bhat 2006 Bay Area Work-Trip Nested Logit (Model 26W) | 3 | 4v / 1i / 0o | — | 30 |
 | [mcfadden-1974-car-bus-logit.yml](model/mcfadden-1974-car-bus-logit.yml) | model | McFadden 1974 Bay Area Car–Bus Logit | 3 | 5v / 1i / 0o | — | 25 |
 | [mixed-logit.yml](model/mixed-logit.yml) | model | Mixed Logit | 2 | 0v / 1i / 0o | — | 16 |
 | [multinomial-logit.yml](model/multinomial-logit.yml) | model | Multinomial Logit | 3 | 6v / 1i / 0o | — | 34 |
-| [nested-logit.yml](model/nested-logit.yml) | model | Nested Logit | 3 | 9v / 1i / 1o | — | 39 |
+| [nested-logit.yml](model/nested-logit.yml) | model | Nested Logit | 4 | 11v / 2i / 1o | — | 49 |
+| [koppelman-bhat-2006-bay-area-work-nl-motorized-nest-logsum.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-motorized-nest-logsum.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL motorized nest logsum parameter (Model 26W) | 5 | 1v / 0i / 0o | — | 26 |
+| [koppelman-bhat-2006-bay-area-work-nl-shared-ride-nest-logsum.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-shared-ride-nest-logsum.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL shared-ride nest logsum parameter (Model 26W) | 5 | 1v / 0i / 0o | — | 26 |
 | [mcfadden-1974-car-bus-logit-auto-constant.yml](parameter/mcfadden-1974-car-bus-logit-auto-constant.yml) | parameter | McFadden 1974 car–bus logit auto constant (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
 | [mcfadden-1974-car-bus-logit-bus-first-wait-x-wage.yml](parameter/mcfadden-1974-car-bus-logit-bus-first-wait-x-wage.yml) | parameter | McFadden 1974 car–bus logit bus first wait coefficient (Model 1) | 4 | 2v / 0i / 0o | — | 24 |
 | [mcfadden-1974-car-bus-logit-bus-transfer-wait-x-wage.yml](parameter/mcfadden-1974-car-bus-logit-bus-transfer-wait-x-wage.yml) | parameter | McFadden 1974 car–bus logit bus transfer wait coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
