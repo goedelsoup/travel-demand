@@ -13,7 +13,15 @@ description: |
   [the expert group's slides](../../catalog/stockholm-trial-expert-group-2006-summary.md) and
   [Börjesson 2018](../../catalog/borjesson-2018-swedish-charges-long-term.md).
   So area-wide VKT fell by a few percent, not by the fifth seen at the cordon: most trips in
-  the county never cross it. [inference] A measured county VKT figure is [open]
+  the county never cross it. [inference]
+  In London, vehicle-km were measured directly. Inside the charged zone they fell 15% in the
+  first year, close to the 18% fall in vehicles entering. On the boundary road they rose 1%,
+  and were back at the 2002 level by 2006. [verified] Source:
+  [TfL 2007](../../catalog/tfl-2007-congestion-charging-fifth-monitoring-report.md).
+  So inside a charged area, VKT falls by nearly as much as the crossings, and the bypass road
+  absorbs little of it. [inference] The zone carries under 2% of London's vehicle-km [verified],
+  so the effect on London's total is a fraction of a percent. [inference] A measured
+  region-wide VKT change, for Stockholm County or Greater London, is [open]
   Part of the reduction operates through mode choice: commute trips leaving the car mostly
   moved to transit, while discretionary trips almost never did. [verified]
   Source: [Eliasson 2007](../../catalog/eliasson-2007-stockholm-effects-summary.md).
@@ -45,6 +53,20 @@ properties:
       horizon: short-run
       claim_tag: verified
       source: eliasson-2014-stockholm-charges-overview
+    - measure: vehicle-kilometres-travelled
+      sign: decreases
+      magnitude: -15.0
+      unit: percent change in weekday vehicle-km inside the charged zone in charging hours, vehicles with four or more wheels, central London 2003 versus 2002
+      horizon: short-run
+      claim_tag: verified
+      source: tfl-2007-congestion-charging-fifth-monitoring-report
+    - measure: screenline-traffic
+      sign: decreases
+      magnitude: -18.0
+      unit: percent change in weekday vehicles with four or more wheels entering the charged zone in charging hours, central London 2003 versus 2002
+      horizon: short-run
+      claim_tag: verified
+      source: tfl-2007-congestion-charging-fifth-monitoring-report
   standing: verified
 links:
   - target: ../travel-measure/screenline-traffic.yml
@@ -66,6 +88,8 @@ links:
   - target: ../../catalog/stockholm-trial-expert-group-2006-summary.md
     relationship: cites
   - target: ../../catalog/borjesson-2018-swedish-charges-long-term.md
+    relationship: cites
+  - target: ../../catalog/tfl-2007-congestion-charging-fifth-monitoring-report.md
     relationship: cites
   - target: ../pathway.ont.yml
     relationship: instance-of
