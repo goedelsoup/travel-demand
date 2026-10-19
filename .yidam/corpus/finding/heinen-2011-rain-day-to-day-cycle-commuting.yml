@@ -1,0 +1,43 @@
+class: finding
+label: Heinen, Maat & van Wee 2011 — daily rain lowers part-time commuters' cycling, with no detectable difference between segments
+description: |
+  In a year-long panel of 633 Dutch part-time cycle commuters, each day's rain amount lowered
+  the choice to cycle to work. The coefficient was −0.002 per 0.1 mm (p<0.01), stable across a
+  random-intercept model and a subsample with 10 or more responses. [verified] Rain duration
+  had a weaker effect (−0.002 per 0.1 hour, p<0.1). [verified] Split into occasional cyclists
+  (who cycle on at most a third of commute days) and frequent cyclists (at least two thirds),
+  the rain coefficients kept the same point estimate and lost significance. [verified]
+  Occasional cyclists responded to temperature and sunshine, frequent cyclists to wind.
+  [verified] Rain was no more deterrent for commuters in business attire; that interaction
+  was not significant. [verified] Source:
+  [Heinen, Maat & van Wee 2011](../../catalog/heinen-maat-van-wee-2011-day-to-day-bicycle-commuting.md),
+  Table 5.2 and sections 5.5.1–5.5.2.
+  −0.002 per 0.1 mm is −0.02 per mm. A 10 mm day lowers the log-odds of cycling by 0.2, about
+  18% lower odds, and an average 2.6 mm day by about 5%. [inference] Pleasant weather and wind
+  separate the two groups, but rain does not. [inference]
+properties:
+  method: panel
+  effect_value: -0.002
+  effect_unit: logit (GEE) coefficient per 0.1 mm of daily precipitation on cycling to work rather than any other mode, part-time cycle commuters
+  study_period: "2008"
+  conditions: |
+    The panel is self-selected part-time cycle commuters, who cycle the whole way to work at
+    least once a year. They live in Delft, Zwolle, Midden-Delfland and Pijnacker-Nootdorp or
+    work at several large companies. Each was surveyed on random weekdays about every two weeks
+    from June 2008 to June 2009, giving 8,680 commute days. Mean commute is 6.7 km, and 94% own
+    a car. Weather is the daily KNMI record at Rotterdam or Marknesse. Controls are gender, age,
+    education, car ownership, work and trip characteristics, distance, darkness, sample source
+    and municipality. Of the person traits, only the frequent/occasional split and business
+    attire are interacted with rain. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../travel-measure/mode-share.yml
+    relationship: observes
+  - target: ../jurisdiction/netherlands.yml
+    relationship: observed-in
+  - target: ../../catalog/heinen-maat-van-wee-2011-day-to-day-bicycle-commuting.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

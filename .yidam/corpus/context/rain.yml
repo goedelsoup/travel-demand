@@ -19,8 +19,16 @@ description: |
   So the German split by area gives no consistent order of rain sensitivity. It neither
   confirms nor refutes the dependence on cycling share, since shares there span only 9–14%.
   [inference]
-  The shift by traveller segment (age, sex, purpose, car availability), the effect on waiting
-  for transit, and the total effect including changes to trip distance and chaining are [open].
+  Among Dutch part-time cycle commuters followed for a year, each day's rain amount lowered the
+  choice to cycle to work (logit −0.002 per 0.1 mm). Occasional and frequent cyclists had the
+  same point estimate, significant in neither group alone. Rain was no more deterrent for
+  commuters in business attire. [verified] Source:
+  [Heinen, Maat & van Wee 2011](../../catalog/heinen-maat-van-wee-2011-day-to-day-bicycle-commuting.md).
+  A 10 mm day lowers the odds of cycling to work by about 18%. The split shows no difference in
+  rain sensitivity between habitual and occasional cyclists, though neither group alone is
+  large enough to show a significant rain effect. Sunshine and wind do separate them. [inference]
+  The shift by age, sex, income or car availability, the effect on waiting for transit, and
+  the total effect including changes to trip distance and chaining are [open].
   It works by raising the perceived cost of out-of-vehicle time, walking and waiting
   exposed, rather than in-vehicle time. [inference]
 properties:
@@ -33,6 +41,8 @@ links:
   - target: ../../catalog/bocker-uteng-liu-dijst-2019-weather-daily-mobility.md
     relationship: cites
   - target: ../../catalog/galich-nieland-2023-weather-mode-choice-spatial-areas.md
+    relationship: cites
+  - target: ../../catalog/heinen-maat-van-wee-2011-day-to-day-bicycle-commuting.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

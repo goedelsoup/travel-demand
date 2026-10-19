@@ -31,7 +31,7 @@ Sorted by: kind, then alphabetically.
 | [parking-choice.yml](choice/parking-choice.yml) | choice | Parking Choice | 2 | 0v / 1i / 0o | — | 19 |
 | [route-choice.yml](choice/route-choice.yml) | choice | Route Choice | 2 | 0v / 1i / 0o | — | 21 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
-| [rain.yml](context/rain.yml) | context | Rain | 5 | 4v / 4i / 1o | — | 38 |
+| [rain.yml](context/rain.yml) | context | Rain | 6 | 5v / 5i / 1o | — | 48 |
 | [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [arup-its-accent-2015-uk-values-of-time.yml](finding/arup-its-accent-2015-uk-values-of-time.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices) | 6 | 4v / 0i / 0o | 2v / 1i / 0o | 40 |
 | [bocker-2019-rain-mode-choice.yml](finding/bocker-2019-rain-mode-choice.yml) | finding | Böcker et al. 2019 — rain cuts cycling against car only where cycling is common | 8 | 6v / 3i / 0o | — | 50 |
@@ -40,6 +40,7 @@ Sorted by: kind, then alphabetically.
 | [eliasson-stockholm-trial.yml](finding/eliasson-stockholm-trial.yml) | finding | Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held | 7 | 8v / 2i / 0o | 1v / 0i / 0o | 47 |
 | [galich-nieland-2023-rain-mode-choice-by-area.yml](finding/galich-nieland-2023-rain-mode-choice-by-area.yml) | finding | Galich & Nieland 2023 — rain's effect on cycling in Germany varies by spatial area, with no clear order | 5 | 6v / 2i / 0o | — | 45 |
 | [garcia-lopez-pasidis-viladecans-marsal-2020-european-fundamental-law.yml](finding/garcia-lopez-pasidis-viladecans-marsal-2020-european-fundamental-law.yml) | finding | Garcia-López, Pasidis & Viladecans-Marsal 2020 — European highway VKT rises with lane-km at about the US rate | 6 | 9v / 2i / 0o | 1v / 1i / 0o | 48 |
+| [heinen-2011-rain-day-to-day-cycle-commuting.yml](finding/heinen-2011-rain-day-to-day-cycle-commuting.yml) | finding | Heinen, Maat & van Wee 2011 — daily rain lowers part-time commuters' cycling, with no detectable difference between segments | 5 | 6v / 2i / 0o | — | 43 |
 | [holland-watson-1978-singapore-shoulder.yml](finding/holland-watson-1978-singapore-shoulder.yml) | finding | Holland & Watson — Singapore's area licence pushed cars into the shoulder before the window | 7 | 5v / 1i / 0o | 2v / 0i / 0o | 42 |
 | [hymel-small-van-dender-2010-state-vmt.yml](finding/hymel-small-van-dender-2010-state-vmt.yml) | finding | Hymel, Small & Van Dender 2010 — statewide induced demand about 0.16 in the long run | 6 | 3v / 1i / 0o | 1v / 1i / 0o | 39 |
 | [koppelman-bhat-2006-bay-area-shop-other-nesting.yml](finding/koppelman-bhat-2006-bay-area-shop-other-nesting.yml) | finding | Koppelman and Bhat 2006 — Bay Area shop/other trips nest the private car, which work trips reject | 5 | 4v / 1i / 1o | 1v / 1i / 0o | 43 |
