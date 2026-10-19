@@ -1,0 +1,43 @@
+id: sibling-boundaries
+summary: Route-choice evidence splits by scale with traffic-design; cruising for parking goes to traffic-design; activity scheduling goes to land-use-activity, and this corpus takes the schedule as input
+context: |
+  Genesis recorded three ownership questions as `?` nodes rather than settle them by
+  scaffolding:
+    - choice/route-choice.yml — whether route-choice evidence and the volume-delay relation are
+      held here, in traffic-design, or split. traffic-design already holds route-choice findings
+      for micromobility and for children on the school journey, and the facility performance,
+      such as the BPR curve, that route choice responds to.
+    - choice/parking-choice.yml — whether the search for a kerbside space (cruising) is a travel
+      decision or driver behaviour on a facility.
+    - model/activity-based.yml — whether the scheduling step of an activity-based model belongs
+      to land-use-activity, which holds activities and when they happen.
+  The questions stayed open from genesis through eleven phases. The elector settled all three on
+  2026-10-19.
+decision: |
+  Route choice: split by scale. This corpus holds route choice as a network decision: how
+  travellers trade off time, reliability and tolls between routes, and the assignment methods
+  and equilibria that load those choices onto a network. traffic-design holds route behaviour
+  on a facility (such as micromobility and school-journey route findings) and the volume-delay
+  functions. This corpus reads those functions across the boundary as the delay that closes
+  the assignment loop, and does not hold copies.
+
+  Parking: this corpus keeps parking choice, which is where to park given price, walk and time
+  limits. Cruising, the search on the street, belongs to traffic-design. Expected search time
+  stays a decision attribute here, read from traffic-design rather than modelled here.
+
+  Activity scheduling: the scheduling step (day pattern, which activities, when) belongs to
+  land-use-activity. This corpus takes the schedule as input and holds the travel half of an
+  activity-based model: tours, their destinations and modes, and the stops and trip modes
+  within them. The activity-based model node's unit of analysis moves from activity-schedule to
+  tour.
+rationale: |
+  Each split follows the line genesis drew: this corpus holds the travel decision, and its
+  siblings hold the activities that generate trips and the facilities that carry them. Network
+  route choice and assignment are decisions that span facilities. A volume-delay curve is a
+  property of one facility, and so is a driver circling a block. Which activities a person does
+  and when they do them is the generation side. Holding each concept once, and reading it
+  across the boundary, avoids two corpora carrying values that can drift apart.
+
+  This record settles what travel-demand holds. It does not bind the siblings, and they have
+  not been asked. If traffic-design or land-use-activity declines a concept assigned to it,
+  that is a new question for this corpus, not a breach of this record.
