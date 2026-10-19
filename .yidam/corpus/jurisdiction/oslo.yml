@@ -1,0 +1,16 @@
+class: jurisdiction
+label: Oslo
+description: |
+  The Oslo city region: a humid continental climate with 763 mm of precipitation a year, and
+  4.5% of surveyed trips by bicycle and 16.4% by public transport in 2013–2014. [verified]
+  Source: [Böcker et al. 2019](../../catalog/bocker-uteng-liu-dijst-2019-weather-daily-mobility.md).
+properties:
+  level: municipal
+  currency: NOK
+links:
+  - target: ../jurisdiction/norway.yml
+    relationship: part-of
+  - target: ../../catalog/bocker-uteng-liu-dijst-2019-weather-daily-mobility.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

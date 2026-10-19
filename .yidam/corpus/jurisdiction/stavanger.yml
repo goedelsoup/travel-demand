@@ -1,0 +1,16 @@
+class: jurisdiction
+label: Stavanger
+description: |
+  The Stavanger–Sandnes city region on Norway's west coast: a maritime climate with 1,180 mm of
+  precipitation a year, low density, and 68.1% of surveyed trips by car in 2013–2014. [verified]
+  Source: [Böcker et al. 2019](../../catalog/bocker-uteng-liu-dijst-2019-weather-daily-mobility.md).
+properties:
+  level: municipal
+  currency: NOK
+links:
+  - target: ../jurisdiction/norway.yml
+    relationship: part-of
+  - target: ../../catalog/bocker-uteng-liu-dijst-2019-weather-daily-mobility.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
