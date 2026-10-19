@@ -1,0 +1,46 @@
+id: road-capacity
+summary: A change in a road network's lane-km is held as a policy instrument, the cause of induced and suppressed demand, while the capacity of any one facility stays traffic-design's
+context: |
+  Two pathways, induced demand and suppressed demand, have road capacity as their cause. The
+  corpus held no node for that cause. So the pathways could say what moves but not what moves
+  it, and the engine pack could not publish either as an effect: an effect needs a cause node
+  (decision engine-pack, candidate [open] questions).
+
+  No class fit. policy-instrument's kinds were all prices or access restrictions. context holds
+  conditions such as weather, and generalized-cost holds what a traveller pays, not what a
+  network supplies. traffic-design holds facilities and their design parameters, such as lane
+  width, but nothing for a network's total lane-km (read 2026-10-19, not written to).
+
+  The evidence is about changes at network scale. Duranton and Turner relate a metropolitan
+  area's interstate VKT to its interstate lane-km. Cairns, Atkins and Goodwin count traffic on
+  a treated road plus its alternative routes, after roadspace is reallocated or lost.
+decision: |
+  Add `road-capacity-change` to policy-instrument's `instrument_kind` values, and hold one node,
+  policy-instrument/road-capacity-change.yml.
+    - Its `design` covers both directions: lane-km added, and roadspace taken away by
+      reallocation or closure.
+    - It alters in-vehicle time and triggers the induced-demand and suppressed-demand pathways.
+  The capacity of a single facility, such as a link's flow per lane or a lane's width, stays
+  with traffic-design, and the volume-delay relation stays there too (decision
+  sibling-boundaries). This node holds the network-scale change that the two pathways respond
+  to.
+
+  The engine pack gains two effects, with this node as cause and no magnitudes:
+    - added lane-km increases VKT, through induced demand;
+    - taking roadspace away decreases screenline traffic, through suppressed demand.
+rationale: |
+  - **A lever, not a condition.** Lane-km is added or removed by a decision: a highway
+    programme, a bus lane or a pedestrianised street. That is what the class describes, "a
+    lever that changes the costs or options a traveller faces". [inference] Disasters and
+    maintenance closures in Cairns's evidence are not levers. They remove capacity the same
+    way, so they serve as natural experiments on the lever's effect rather than as instances of
+    a different cause. [inference]
+  - **One node for both directions.** Induced and suppressed demand are one relation read in
+    two directions: the corpus's suppressed-demand node calls itself "the reverse of induced
+    demand". Two cause nodes would hold one concept twice. [inference] The two responses are
+    not assumed to be symmetric, and nothing here says they are. Whether they are is [open].
+  - **Split by scale, as before.** sibling-boundaries gave this corpus the decisions that span
+    facilities and gave traffic-design the properties of one facility. A network's lane-km is
+    the first kind. [inference]
+  - **No new class.** One node does not justify a class. If capacity later needs properties a
+    policy instrument lacks, such as lane-km by road type, that is a reason to revisit this.

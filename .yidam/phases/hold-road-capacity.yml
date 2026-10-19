@@ -1,0 +1,9 @@
+format_version: 1
+phase: hold-road-capacity
+type: Investigation
+input:
+  commit: 07cea6da05c5eb17260c2100d5ecffb860057dbe
+  manifest_sha256: 63a826f5536e7fb8708939a5c92aeee8daf9904732524adbbd2980aafb43fd97
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  kuten: inquiry
+  kuten_revision: 2

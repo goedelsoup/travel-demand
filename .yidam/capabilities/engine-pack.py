@@ -59,6 +59,9 @@ NAMES = {}
 
 CORDON = "pathway/cordon-charge-trip-reduction.yml"
 FARE = "pathway/fare-mode-shift.yml"
+INDUCED = "pathway/induced-demand.yml"
+SUPPRESSED = "pathway/suppressed-demand.yml"
+CAPACITY = "policy-instrument/road-capacity-change.yml"
 
 
 def src(node, span, tier_span=None, note=None):
@@ -93,6 +96,20 @@ EFFECTS = [
                    "fifteen years. Off-peak riders respond about twice as much as peak riders. [verified]",
                    "The cause is a rise in the fare, the monetary cost of a transit trip. UK bus evidence; "
                    "the pathway's effect list gives elasticities of -0.42 short-run and -1.01 long-run.")},
+    {"id": "added-lane-km-raises-vkt", "cause": CAPACITY,
+     "mechanism": INDUCED, "measure": "travel-measure/vehicle-kilometres-travelled.yml",
+     "sign": "increase", "tier": "verified",
+     "source": src(INDUCED, "In US metropolitan areas, interstate VKT rises in",
+                   "and migration, and little of it is diverted from other roads. [verified]",
+                   "The cause is added interstate lane-km in a US metropolitan area; the pathway's "
+                   "effect list gives a long-run elasticity of 1.03.")},
+    {"id": "roadspace-removal-cuts-screenline-traffic", "cause": CAPACITY,
+     "mechanism": SUPPRESSED, "measure": "travel-measure/screenline-traffic.yml",
+     "sign": "decrease", "tier": "verified",
+     "source": src(SUPPRESSED, "When roadspace is taken away, by pedestrianisation, bus",
+                   "traffic, counting alternative routes. 51 showed a decrease and 11 an increase. [verified]",
+                   "The cause is roadspace taken away; the measure counts the treated road and its "
+                   "alternative routes. The pathway's effect list gives a median of -10.6%.")},
 ]
 
 # ── the graph ─────────────────────────────────────────────────────────────────
