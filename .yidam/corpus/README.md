@@ -71,6 +71,7 @@ Sorted by: kind, then alphabetically.
 | [peer-2015-train-peak-trip-reward-netherlands.yml](finding/peer-2015-train-peak-trip-reward-netherlands.yml) | finding | Rail Spitsmijden — off-peak rewards cut volunteer train commuters' peak trips by about a fifth, and about half the cut stayed after rewards ended | 4 | 2v / 1i / 0o | 1v / 0i / 0o | 37 |
 | [sabir-2011-hourly-rain-mode-choice-netherlands.yml](finding/sabir-2011-hourly-rain-mode-choice-netherlands.yml) | finding | Sabir 2011 — in Dutch national travel diaries of 1996–2005 rain in the hour of departure moves about three points of trip share from the bicycle to the car | 5 | 2v / 1i / 0o | — | 44 |
 | [sakamoto-2015-torrential-rain-departure-shift-tokai.yml](finding/sakamoto-2015-torrential-rain-departure-shift-tokai.yml) | finding | Sakamoto & Fujita 2015 — on a torrential-rain evening in Tokai, 59% of train commuters left more than 30 minutes off their usual time, twice as many later as earlier | 4 | 3v / 1i / 0o | — | 39 |
+| [small-1999-sr91-stated-scheduling-cost.yml](finding/small-1999-sr91-stated-scheduling-cost.yml) | finding | Small et al. 1999 — SR 91 travellers in a stated-preference survey pay $2.87 to avoid a late work arrival, 31 cents a late minute, and 98 cents more to stay within their employer's tolerance | 3 | 2v / 1i / 0o | — | 40 |
 | [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 6 | 6v / 1i / 0o | 2v / 1i / 0o | 43 |
 | [spitsmijden-peak-avoidance-reward.yml](finding/spitsmijden-peak-avoidance-reward.yml) | finding | Spitsmijden — paying volunteers to avoid the peak halved their peak passages, mostly by retiming | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 31 |
 | [stockholm-trial-area-traffic.yml](finding/stockholm-trial-area-traffic.yml) | finding | Stockholm trial — traffic away from the cordon fell far less than across it | 8 | 7v / 1i / 0o | 1v / 0i / 0o | 47 |
@@ -83,8 +84,8 @@ Sorted by: kind, then alphabetically.
 | [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 3 | 0v / 2i / 0o | — | 16 |
 | [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
 | [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 7 | 7v / 2i / 2o | — | 54 |
-| [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 9 | 10v / 5i / 1o | — | 64 |
-| [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 5 | 6v / 5i / 1o | — | 43 |
+| [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 10 | 12v / 6i / 1o | — | 74 |
+| [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 6 | 7v / 6i / 1o | — | 53 |
 | [a-coruna.yml](jurisdiction/a-coruna.yml) | jurisdiction | A Coruña | 3 | 1v / 0i / 0o | — | 17 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 2 | 1v / 0i / 0o | — | 14 |
 | [belgium.yml](jurisdiction/belgium.yml) | jurisdiction | Belgium | 2 | 1v / 0i / 0o | — | 13 |

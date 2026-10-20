@@ -1,0 +1,40 @@
+class: finding
+label: Small et al. 1999 — SR 91 travellers in a stated-preference survey pay $2.87 to avoid a late work arrival, 31 cents a late minute, and 98 cents more to stay within their employer's tolerance
+description: |
+  Residents along SR 91 in Orange and Riverside counties, surveyed by mail in 1995, chose six
+  times between trips described by average travel time, five equally likely arrival times early
+  or late, and cost (959 respondents, 5624 choices). In the preferred model a minute of travel
+  was worth $0.056; a minute early cost $0.028, $0.078 and $0.128 at 5, 10 and 15 minutes early,
+  with a small benefit up to about three minutes early; being late at all cost $2.87 on a work
+  trip and $1.80 otherwise; each late minute $0.310; and arriving beyond the respondent's own
+  stated tolerance after the official work start $0.98 more. With these terms the standard
+  deviation of travel time was insignificant and of the wrong sign, and the authors conclude
+  that "scheduling costs account for all the aversion to travel-time uncertainty". [verified]
+  Source:
+  [Small, Noland, Chu & Lewis 1999](../../catalog/small-noland-chu-lewis-1999-nchrp-431-congestion-predictability.md),
+  sections 3.1–3.4 and 5.2.2, Tables 24–25.
+  So a late minute is worth 5.5 travel minutes here, and between 11 and 2.4 early minutes
+  depending on how early; at 10 minutes early the ratio is 4.0, near Small 1982's 3.9. Being
+  late at all on a work trip weighs as much as about nine late minutes. The travel-time value
+  is one the authors call low because of the question format, which would inflate any ratio
+  to it. [inference]
+properties:
+  method: stated-preference
+  effect_value: 0.310
+  effect_unit: "1995 dollars per expected minute of late arrival, binary logit over stated choices (coefficient −0.3181, t −13.38, over cost −1.0256); plus $2.87 per late work arrival and $0.98 per arrival beyond the stated tolerance"
+  study_period: "1995"
+  conditions: |
+    Mail survey of addresses in zip codes along SR 91, Orange and Riverside counties,
+    California, July and November 1995, while HOV and toll lanes were being built; 38.4% of the
+    mailing completed both parts. Hypothetical trips customised to the respondent's own trip
+    length; work-trip questions only for regular car commuters; both work and non-work trips in
+    the model. t-statistics not corrected for repeated choices by a respondent. The
+    questionnaire wording is not in the report. [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/small-noland-chu-lewis-1999-nchrp-431-congestion-predictability.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
