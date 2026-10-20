@@ -8,6 +8,9 @@ description: |
   In go card data of 2015–16, regular bus riders' morning departures were as concentrated on
   rain days as on dry ones. [verified] Source:
   [Kim & Corcoran 2025](../../catalog/kim-corcoran-2025-departure-time-peakedness-seq.md).
+  Frequent riders boarded later than usual in morning rain and earlier in evening-peak rain.
+  [verified] Source:
+  [Wei 2019](../../catalog/wei-2019-weather-transit-travel-behaviour-thesis.md).
 properties:
   level: municipal
   currency: AUD
@@ -17,6 +20,8 @@ links:
   - target: ../../catalog/tao-corcoran-rowe-hickman-2018-weather-bus-ridership.md
     relationship: cites
   - target: ../../catalog/kim-corcoran-2025-departure-time-peakedness-seq.md
+    relationship: cites
+  - target: ../../catalog/wei-2019-weather-transit-travel-behaviour-thesis.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
