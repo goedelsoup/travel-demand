@@ -87,7 +87,7 @@ Sorted by: kind, then alphabetically.
 | [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
 | [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 7 | 7v / 2i / 2o | — | 54 |
 | [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 10 | 12v / 6i / 1o | — | 74 |
-| [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 6 | 7v / 6i / 1o | — | 53 |
+| [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 7 | 8v / 7i / 1o | — | 67 |
 | [a-coruna.yml](jurisdiction/a-coruna.yml) | jurisdiction | A Coruña | 3 | 1v / 0i / 0o | — | 17 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 2 | 1v / 0i / 0o | — | 14 |
 | [belgium.yml](jurisdiction/belgium.yml) | jurisdiction | Belgium | 2 | 1v / 0i / 0o | — | 13 |
@@ -157,7 +157,7 @@ Sorted by: kind, then alphabetically.
 | [paulley-bus-fare-elasticity.yml](valuation/paulley-bus-fare-elasticity.yml) | valuation | UK Bus Fare Elasticity | 5 | 3v / 0i / 0o | — | 29 |
 | [small-1982-schedule-delay-early.yml](valuation/small-1982-schedule-delay-early.yml) | valuation | Small 1982 Early-Arrival Penalty | 8 | 5v / 1i / 1o | — | 42 |
 | [small-1982-schedule-delay-late.yml](valuation/small-1982-schedule-delay-late.yml) | valuation | Small 1982 Late-Arrival Penalty | 8 | 5v / 1i / 1o | — | 43 |
-| [small-winston-yan-value-of-reliability.yml](valuation/small-winston-yan-value-of-reliability.yml) | valuation | SR-91 Commuter Value of Reliability | 9 | 3v / 3i / 1o | — | 41 |
+| [small-winston-yan-value-of-reliability.yml](valuation/small-winston-yan-value-of-reliability.yml) | valuation | SR-91 Commuter Value of Reliability | 10 | 3v / 4i / 1o | — | 49 |
 | [small-winston-yan-value-of-time.yml](valuation/small-winston-yan-value-of-time.yml) | valuation | SR-91 Commuter Value of Time | 7 | 3v / 1i / 1o | — | 33 |
 | [tag-business-value-of-time.yml](valuation/tag-business-value-of-time.yml) | valuation | TAG Employers' Business Value of Time (UK, 2023) | 7 | 6v / 1i / 0o | — | 52 |
 | [tag-car-reliability-ratio.yml](valuation/tag-car-reliability-ratio.yml) | valuation | UK Appraisal Reliability Ratio for Car (TAG) | 7 | 8v / 3i / 0o | — | 55 |
