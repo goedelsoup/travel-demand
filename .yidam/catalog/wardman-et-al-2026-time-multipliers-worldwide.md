@@ -1,6 +1,6 @@
 ---
 name: Wardman et al. 2026 — Value of time multipliers, review and meta-analysis of worldwide evidence
-description: "2872 multipliers from 606 studies in 52 countries, 1963–2023. Mean walk 1.67 (95% CI 1.61–1.73) and wait 1.72 (1.64–1.80); revealed preference multipliers are larger than stated preference ones, and walk and wait multipliers have fallen over time. Challenges the multiplier of 2: about 1.75 for walk on RP evidence (wait stays near 2), about 1.5 for both on SP. Open access, read in full."
+description: "2872 multipliers from 606 studies in 52 countries, 1963–2023. Mean walk 1.67 (95% CI 1.61–1.73) and wait 1.72 (1.64–1.80); revealed preference multipliers are larger than stated preference ones, and walk and wait multipliers have fallen over time. Challenges the multiplier of 2: about 1.75 for walk on RP evidence (wait stays near 2), about 1.5 for both on SP. Car time in congested traffic averages 1.48 times free-flow time (moderate 1.31, heavy 2.09), with no change over time or by data type and about 14% more outside major metropolises; implied heavy-congestion multipliers are 1.84 in a major metropolis and 2.10 elsewhere. Open access, read in full."
 type: paper
 obtained: true
 retrieved: 2026-10-18
@@ -26,7 +26,10 @@ It extends [Wardman 2013](wardman-2013-value-of-time-multipliers-europe.md).
 
 ## What was read
 
-The whole paper (PDF 895,645 bytes, sha256 d053b94a…a8f).
+The whole paper (PDF 895,645 bytes, sha256 d053b94a…a8f). It was fetched again on 20 October
+2026, with the same checksum, and the congested-time passages (section 1.2 and footnote 5,
+p. 3; Table 1 and p. 4; Table 5 and p. 10; p. 12; Table 7, p. 14; p. 16; pp. 18–20 and Table 8)
+were read again for the figures below.
 
 ## What it establishes
 
@@ -56,6 +59,33 @@ The whole paper (PDF 895,645 bytes, sha256 d053b94a…a8f).
   data run from 0.54 (non-commuting, SP, inter-urban) to 0.85 (commuting, RP, urban); 1.28 for
   commuting, RP, urban up to 2010. "A range between 0.6 and 0.9 would seem more appropriate",
   lower for inter-urban trips.
+- **Congested time** (section 1.2 and footnote 5, p. 3; Table 5 and p. 10; pp. 12, 16, 18;
+  Tables 7–8, pp. 14, 19; p. 20). Car time in congested traffic, "expressed relative to car time
+  spent in free flow traffic conditions", is coded three ways: with no distinction of degree
+  (Cong-nd), moderate (often "time slowed down by other traffic, light traffic or light
+  congestion") and heavy ("stop/start traffic conditions, heavy traffic or heavy congestion").
+
+  | Attribute | Mean | s.e. | 95% CI | Values | Studies | Median |
+  |---|---|---|---|---|---|---|
+  | Cong-nd | 1.48 | 0.036 | 1.41–1.55 | 192 | 55 | 1.35 |
+  | Cong-mod | 1.31 | 0.054 | 1.20–1.42 | 69 | 19 | 1.19 |
+  | Cong-hvy | 2.09 | 0.133 | 1.82–2.36 | 69 | 19 | 1.73 |
+
+  Only 5% of congestion multipliers are below 1, the lowest 0.77. In the meta-model (Model III),
+  relative to a base shared with walk and heavy congestion, Cong-nd is −0.329 (t 8.0) and
+  Cong-mod −0.363 (t 7.2) in logs, and congestion and parking search together are 13.9% higher
+  outside major metropolises (t 3.3), which the authors read as metropolitan drivers "being
+  resigned to congestion". "No intertemporal or data type effects were detected." Congestion
+  multipliers came out 22% larger where reliability was also in the model, which the authors
+  dropped as "contrary to expectation" (p. 12). Implied multipliers: Cong-nd 1.33 in a major
+  metropolis and 1.51 elsewhere (Table 8, S25–S26); moderate 1.28 and 1.46, heavy 1.84 and 2.10
+  (p. 18). The authors call official guidance "generally supported" but recommend the implied
+  multipliers "and particularly the distinction between moderate and heavy congestion" (p. 20).
+- **Official congestion guidance** (Table 1, pp. 5–6; p. 4). The EU and Sweden use 1.5 with no
+  degree; Norway's car-driver multipliers, moderate against heavy, are 1.1 and 1.4 (business),
+  1.2 and 2.3 (commuting) and 1.3 and 2.4 (leisure), "relative to somewhat average traffic
+  conditions", with 0.8–1 for free flow; Singapore uses 1.06 for light and 1.35 for heavy. No
+  congestion multiplier is listed for the United States or the UK.
 - **RP against SP** (section 4.4, pp. 16–17). Walk, access/egress and connection multipliers are
   17.9% larger from revealed than from stated preference data, and wait multipliers 33.5% larger.
   RP makes up 12% of the observations.
@@ -72,12 +102,16 @@ The whole paper (PDF 895,645 bytes, sha256 d053b94a…a8f).
 ## What it does not establish
 
 Which data type to prefer: the authors leave the RP-or-SP choice open. No post-Covid effect, for
-lack of data. No interchange penalties or crowding. No weather, shelter or stop-amenity
+lack of data. No interchange penalties or crowding. Whether any one study, such as
+Small et al. 1999 (NCHRP Report 431), is among the congestion values: the study list is in a
+supplementary file that was not read, and the reference list cites that report only for
+estimating schedule delay and reliability together (p. 3). No weather, shelter or stop-amenity
 variable is collected (section 3, Table 6), so the multipliers say nothing about waiting in rain.
 
 ## What else it holds, unread
 
-Read in full; the meta-model coefficients (Table 7) are not extracted here, apart from TwoTerms.
+Read in full; the meta-model coefficients (Table 7) are not extracted here, apart from TwoTerms and
+the congestion terms. The supplementary file listing the studies was not retrieved.
 
 ## Defects
 

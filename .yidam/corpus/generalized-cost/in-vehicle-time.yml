@@ -15,10 +15,22 @@ description: |
   So a congestion weight on in-vehicle time from that study is not a constant: it runs from
   about 8 on a 10-minute trip to about 2 on an hour's trip, and the authors place it toward the
   upper end for US cities. [inference]
+  Worldwide, a minute of car time in congested traffic averages 1.48 free-flow minutes, 1.31
+  in moderate and 2.09 in heavy congestion, across 55, 19 and 19 studies. [verified] Source:
+  [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md)
+  Table 5, p. 10.
+  So the SR 91 weight on the median 26-minute trip, about 3.8, lies above the heavy-congestion
+  mean's interval (1.82–2.36), and the 2.5 mark-up just above it; only on trips near an hour
+  does the SR 91 weight, about 2.2, fall inside. That fits the authors' own placing of their
+  values toward the upper end. The report equates congestion with Level of Service E or F, and
+  how its survey described congestion to respondents was not read, so the match to "heavy" is
+  itself an assumption. [inference]
 properties:
   component_kind: in-vehicle-time
   natural_unit: minutes
 links:
+  - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
+    relationship: cites
   - target: ../../catalog/small-noland-chu-lewis-1999-nchrp-431-congestion-predictability.md
     relationship: cites
   - target: ../choice/mode-choice.yml

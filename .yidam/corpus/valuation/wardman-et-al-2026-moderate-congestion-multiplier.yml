@@ -1,0 +1,27 @@
+class: valuation
+label: Moderate Congestion Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026)
+description: |
+  Across 69 estimates from 19 studies, a minute of car time in moderate congestion — often
+  described to respondents as "time slowed down by other traffic, light traffic or light
+  congestion" — is valued at 1.31 times a minute in free flow on average (95% CI 1.20–1.42;
+  median 1.19). [verified] Source:
+  [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5,
+  p. 10, footnote 5, p. 3. The meta-model implies 1.28 in a major metropolis and 1.46 elsewhere
+  (p. 18). [verified]
+properties:
+  valuation_kind: congested-time-multiplier
+  value: 1.31
+  value_unit: ratio to the free-flow in-vehicle value of car time
+  range: |
+    95% CI of the mean 1.20–1.42. Implied by the meta-model: 1.28 in a major metropolis, 1.46
+    elsewhere. [verified]
+  standing: verified
+links:
+  - target: ../generalized-cost/in-vehicle-time.yml
+    relationship: prices
+  - target: ../finding/wardman-et-al-2026-worldwide-time-multipliers.yml
+    relationship: estimated-in
+  - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of

@@ -1,5 +1,5 @@
 class: finding
-label: Wardman et al. 2026 — worldwide walk and wait multipliers average 1.67 and 1.72 and are falling; early and late arrival 0.96 and 2.23
+label: Wardman et al. 2026 — worldwide walk and wait multipliers average 1.67 and 1.72 and are falling; early and late arrival 0.96 and 2.23; congested car time 1.48
 description: |
   A meta-analysis of 2872 time multipliers from 606 studies in 52 countries, 1963–2023. Mean
   walk time is 1.67 times in-vehicle time (95% CI 1.61–1.73) and mean wait time 1.72
@@ -19,6 +19,11 @@ description: |
   The reliability ratio averages 0.93, is a third lower after 2010, and the authors recommend
   0.6–0.9 (Table 5, p. 10; p. 19). [verified] TAG's car ratio of 0.4 lies below that range.
   [inference]
+  Car time in congested traffic averages 1.48 times free-flow car time where degree is not
+  distinguished, 1.31 in moderate and 2.09 in heavy congestion, with no change over time or by
+  data type and about 14% higher outside major metropolises (Table 5, p. 10; Table 7, p. 14;
+  pp. 16, 18). [verified] So a single congestion weight of 1.5, as the EU and Sweden use, is
+  close to the undistinguished mean but hides a spread of 1.3 to 2.1 by degree. [inference]
 properties:
   method: meta-analysis
   effect_value: 1.72
@@ -63,6 +68,18 @@ links:
   - target: ../valuation/tag-car-reliability-ratio.yml
     relationship: contests
     claim_tag: inference
+    source: wardman-et-al-2026-time-multipliers-worldwide
+  - target: ../valuation/wardman-et-al-2026-congested-time-multiplier.yml
+    relationship: supports
+    claim_tag: verified
+    source: wardman-et-al-2026-time-multipliers-worldwide
+  - target: ../valuation/wardman-et-al-2026-moderate-congestion-multiplier.yml
+    relationship: supports
+    claim_tag: verified
+    source: wardman-et-al-2026-time-multipliers-worldwide
+  - target: ../valuation/wardman-et-al-2026-heavy-congestion-multiplier.yml
+    relationship: supports
+    claim_tag: verified
     source: wardman-et-al-2026-time-multipliers-worldwide
   - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
     relationship: cites
