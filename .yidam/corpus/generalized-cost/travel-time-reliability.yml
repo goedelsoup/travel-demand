@@ -37,6 +37,21 @@ description: |
   Those standard deviations mix day-to-day variation with the rise and fall of the mean over
   the day, and the paper gives no 80th percentile. So the conversion for day-to-day
   variability at a fixed time of day remains [open].
+  On US urban freeway sections, fitted curves give the 80th percentile, the median and the
+  standard deviation of the Travel Time Index as functions of its mean: 80th = mean^1.365,
+  median = mean^0.8601, standard deviation = 0.6182(mean − 1)^0.5404. Each point pools every
+  5-minute period of a peak or midday slice over a year, and the index is capped at free flow.
+  [verified] Source:
+  [SHRP 2 L03](../../catalog/shrp2-l03-2012-reliability-mitigation-analytical-procedures.md)
+  pp. 130, 138–139 and Appendix G, p. 251.
+  Taken together, those curves put the 80th-minus-median spread at 0.30 standard deviations
+  at a mean index of 1.1, 0.76 at 1.5 and 1.23 at 2.0: below the normal's 0.84 in light
+  congestion, above it in heavy. The report's revised curves give no median; measured from
+  the mean instead, they keep the 80th percentile 0.53–0.76 standard deviations up over the
+  same range, where the original curves give 0.22–0.93. [inference]
+  So no single conversion holds even on one class of road: it moves with congestion and with
+  the form of the fitted curve, and curves through many sections do not give any one
+  section's ratio. The conversion stays [open].
   Once scheduling costs are priced, spread itself may cost nothing more. In a 1995 SR 91
   stated-preference survey, a minute of standard deviation was worth $0.210 alone, but with
   expected minutes early and late and the probabilities of being late in the model it was
@@ -62,6 +77,8 @@ links:
   - target: ../../catalog/small-noland-chu-lewis-1999-nchrp-431-congestion-predictability.md
     relationship: cites
   - target: ../../catalog/fosgerau-fukuda-2010-travel-time-distribution-urban-road.md
+    relationship: cites
+  - target: ../../catalog/shrp2-l03-2012-reliability-mitigation-analytical-procedures.md
     relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of
