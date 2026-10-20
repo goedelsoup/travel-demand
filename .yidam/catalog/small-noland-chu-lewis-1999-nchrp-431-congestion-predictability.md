@@ -1,6 +1,6 @@
 ---
 name: "Small, Noland, Chu & Lewis 1999 — NCHRP Report 431: Valuation of travel-time savings and predictability in congested conditions for highway user-cost estimation"
-description: "NCHRP Report 431 (Transportation Research Board, National Academy Press, 1999); the summary, Chapters 1 and 3, sections 2.2.1, 4.1–4.2 in part and 5.2, and the passenger part of Appendix C were read from TRB's scanned PDF. A two-step mail survey of residents along SR 91 in Orange and Riverside counties, California, mailed in mid- and late 1995: 1348 usable background surveys and 959 stated preference surveys, each with six pairwise choices among trips described by average travel time, five equally likely arrival times early or late, and cost. With travel-time spread alone, a minute of standard deviation is worth $0.210 and a minute of travel $0.065. With expected minutes early (quadratic), the probability of being late, expected minutes late, and the probability of arriving beyond the stated tolerance after the official work start, the standard deviation loses all explanatory power. In the preferred model a commuter pays $2.87 to avoid being late at all, $0.31 a minute of lateness, and $0.98 more to avoid passing the tolerance, against $0.03–0.13 a minute early at 5–15 minutes early and $0.056 a minute of travel. The questionnaire itself is not in the PDF."
+description: "NCHRP Report 431 (Transportation Research Board, National Academy Press, 1999); the summary, Chapters 1 and 3, sections 2.2.1, 4.1–4.2 in part, 5.1 and 5.2, and the passenger part of Appendix C were read from TRB's scanned PDF. A two-step mail survey of residents along SR 91 in Orange and Riverside counties, California, mailed in mid- and late 1995: 1348 usable background surveys and 959 stated preference surveys, each with six pairwise choices among trips described by average travel time, five equally likely arrival times early or late, and cost. With travel-time spread alone, a minute of standard deviation is worth $0.210 and a minute of travel $0.065. With expected minutes early (quadratic), the probability of being late, expected minutes late, and the probability of arriving beyond the stated tolerance after the official work start, the standard deviation loses all explanatory power. In the preferred model a commuter pays $2.87 to avoid being late at all, $0.31 a minute of lateness, and $0.98 more to avoid passing the tolerance, against $0.03–0.13 a minute early at 5–15 minutes early and $0.056 a minute of travel. A second experiment traded total time, the fraction of it congested and cost: a minute of total time is worth $0.1055 ($6.33/h, a third of the median wage), and moving one minute from free-flow to congested traffic costs $7.855 divided by total trip minutes, $0.30 at the median 26 minutes, which the authors call probably toward the upper end for US cities. The questionnaire itself is not in the PDF."
 type: report
 obtained: true
 retrieved: 2026-10-20
@@ -30,7 +30,7 @@ journal article. It is by the author of Small 1982, and is not that paper.
 TRB's PDF, 83 pages, 6,222,336 bytes, sha256 b4dfbc67…0044, a scan of the printed report made
 in April 2015, from OCR text. Read: the summary; Chapter 1; section 2.2.1 on scheduling theory
 and the start of 2.2.2; Chapter 3 (survey method); section 4.2 up to the lateness-tolerance
-table; section 5.2 with Tables 22–26; and the passenger part of Appendix C (design of the stated
+table; section 5.1 with Tables 18–21; section 5.2 with Tables 22–26; and the passenger part of Appendix C (design of the stated
 preference attribute levels). Coefficients were read from OCR of the tables and checked
 against the report's own derived values in Tables 23 and 25.
 
@@ -83,6 +83,38 @@ against the report's own derived values in Tables 23 and 25.
   The early terms imply a benefit up to about three minutes early, then a rising cost, which
   the authors read as people allowing "a small margin of error". A quadratic in lateness fitted
   worse than the tolerance penalty.
+- **Congested time** (section 5.1, Tables 18–20). A second experiment ("Experiment #2") had
+  respondents choose between trips described by total travel time, the fraction of it in
+  congested conditions and cost. In Model 1 (5644 choices) the coefficients are −0.1018
+  (−9.32) on total minutes, −7.3622 (−23.11) on the fraction congested and −0.9655 (−20.02) on
+  dollars: a minute of total time is worth $0.1055 ($6.33/h), 33% of the median wage, which
+  the authors place toward the low end of the literature and ascribe to the survey's focus on
+  congestion. Moving one minute from uncongested to congested travel costs $7.625/T, with T
+  total trip minutes; at the median 26 minutes that is $0.29, "nearly three times the value of
+  the time itself". In the preferred Model 5 (5056 choices) the value of total time rises with
+  household income, less than proportionally, from $2.64/h at $15,000 to $8.05/h at $95,000
+  (coefficients −0.09286 (−7.93) on minutes, −0.001044 (−7.05) on minutes × (income − 65),
+  −7.2716 (−21.56) on fraction congested, −0.9257 (−18.17) on dollars), and the congestion
+  increment is $7.855/T:
+
+  | Total trip minutes | 10 | 15 | 26 | 30 | 45 | 60 |
+  |---|---|---|---|---|---|---|
+  | Extra cost of a congested minute, Model 5 | $0.79 | $0.52 | $0.30 | $0.26 | $0.17 | $0.13 |
+
+  Employment status, sex, family size, age and carpooling had little or no effect, and income
+  acts on the value of total time, not on the congestion increment.
+- **Congested time as minutes** (section 5.1, Table 21). With congested minutes in place of the
+  fraction (Models 6–10), uncongested time is valued "essentially at zero" and a congested
+  minute at $0.204 more ($12.23/h). The authors trust the fractional models more, as they use
+  the variables "just as they were presented to people in the survey", and the preferred Model 5
+  fits better than its counterpart.
+- **Advice on congestion** (section 5.1.1 and the summary). Keep current values of total time;
+  add $7.855/T for each minute "in traffic at Level of Service E or F instead of in traffic at
+  Levels of Service A through D", "regardless of whether or not the congestion is recurrent,
+  because the effects of uncertainty are taken into account separately". The values are
+  "probably toward the upper end of the range likely to apply in various metropolitan areas in
+  the United States". The summary recommends, as an interim measure, multiplying the value of
+  time in congested periods by a "mark-up" factor of 2.5.
 - **Socio-economic variation** (Tables 25–26, Models 16–18). Children raise the penalty for being
   late (to $3.87 per late work arrival with two children in Model 18), and lower household
   income lowers the per-minute late value ($0.231 against $0.360).
@@ -97,6 +129,12 @@ against the report's own derived values in Tables 23 and 25.
   early arrival "arriving earlier than the preferred time" (section 5.2), but how "on time" was
   put to respondents was not read.
 - **Revealed behaviour.** All values are from hypothetical choices.
+- **How the 2.5 mark-up was derived.** It is stated in the summary; Chapter 7, where
+  user-cost estimation is discussed, was not read. Whether it is meant to cover unreliability as
+  well is suggested by the foreword ("including their associated unreliability") but was not
+  traced.
+- **What respondents took "congested" to mean.** The report equates it with Levels of Service E
+  and F; the questionnaire wording was not read.
 - **Ratios to travel time that can be taken at face value.** The authors say mean travel time
   was undervalued because of the format, which would inflate any ratio of scheduling values to
   it. That is an inference from their explanation.
@@ -105,7 +143,6 @@ against the report's own derived values in Tables 23 and 25.
 
 ## What else it holds, unread
 
-Section 5.1 and Tables S-1–S-2 on congested against free-flow time (only the summary was read),
 Chapter 2 beyond the first part of 2.2.2, the rest of Chapter 4's tables, the freight survey
 (Chapter 6, Appendices F–G), Chapter 7 on user-cost estimation, and Appendices A, D and E.
 
@@ -114,6 +151,9 @@ Chapter 2 beyond the first part of 2.2.2, the rest of Chapter 4's tables, the fr
 - **Text and table disagree on income.** Section 5.2.2 says lower-income people "are less
   resistant to arriving early", but the income interaction in Tables 25–26 is on expected
   minutes late.
+- **Sign dropped on uncongested time.** In Table 21's Model 6 the coefficient on total time is
+  +0.003154 (t 0.37), yet the text gives the value of uncongested time as "$0.0035 per minute"
+  without its sign.
 - **OCR-only text.** The PDF is an image scan; symbols in equations are garbled in the text
   layer (for example "J3" for β), and the table columns had to be matched against Table 25.
 
