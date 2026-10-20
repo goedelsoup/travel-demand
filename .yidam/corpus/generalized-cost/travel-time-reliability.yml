@@ -40,10 +40,11 @@ description: |
   On US urban freeway sections, fitted curves give the 80th percentile, the median and the
   standard deviation of the Travel Time Index as functions of its mean: 80th = mean^1.365,
   median = mean^0.8601, standard deviation = 0.6182(mean − 1)^0.5404. Each point pools every
-  5-minute period of a peak or midday slice over a year, and the index is capped at free flow.
-  [verified] Source:
+  5-minute period of a peak or midday slice over a year, weekdays only in the peaks, and the
+  index is capped at free flow. The pooling is deliberate: "reliability is defined over a long
+  period of time to allow all the factors to exert influence on it". [verified] Source:
   [SHRP 2 L03](../../catalog/shrp2-l03-2012-reliability-mitigation-analytical-procedures.md)
-  pp. 130, 138–139 and Appendix G, p. 251.
+  (2013) pp. 41–43, 130, 138–139 and Appendix G, p. 251.
   Taken together, those curves put the 80th-minus-median spread at 0.30 standard deviations
   at a mean index of 1.1, 0.76 at 1.5 and 1.23 at 2.0: below the normal's 0.84 in light
   congestion, above it in heavy. The report's revised curves give no median; measured from
