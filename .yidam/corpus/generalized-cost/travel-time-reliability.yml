@@ -99,6 +99,17 @@ description: |
   deviations side by side: in towns, one pooled across drivers and years for a whole trip; between
   them, a day-to-day one for each link. [inference] A percentile conversion must say which of the
   two it uses, and it stays [open].
+  The definitive guidance of April 2009 kept that equation for each origin–destination flow in
+  towns, rearranged at a constant free-flow speed of 44.5 km/h. It defines reliability as
+  variation travellers cannot predict, with time of day, day of week and season removed, and
+  measures it only by the standard deviation or the coefficient of variation. It says in words
+  that a few long delays weigh disproportionately on the standard deviation, and gives no
+  percentile. [verified] Source:
+  [DfT 2009, TAG Unit 3.5.7](../../catalog/dft-2009-webtag-unit-3-5-7-reliability.md) pp. 1, 3
+  and 11–12 (Internet Archive copy). The equation's source report says its standard deviation
+  also holds differences between drivers and a trend over time; the unit, as read, does not say
+  so. So UK urban appraisal valued a standard deviation that holds more than the variation it
+  defined. [inference] The guidance gives no conversion, and it stays [open].
   Once scheduling costs are priced, spread itself may cost nothing more. In a 1995 SR 91
   stated-preference survey, a minute of standard deviation was worth $0.210 alone, but with
   expected minutes early and late and the probabilities of being late in the model it was
