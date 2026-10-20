@@ -1,0 +1,41 @@
+class: finding
+label: Khan & Auld 2026 — in Chicago-region travel diaries an hour of light rain raises the odds of driving alone and of walking against cycling, and heavy rain where transit is frequent moves walkers to bus and rail
+description: |
+  In the Chicago region's 2018–19 household travel survey (94,481 mode choices), with hourly
+  weather from the single O'Hare station, an hour of light precipitation (under 0.20 in) raised
+  the odds of driving alone (0.5410) and walking (0.2488) against the bicycle in a mixed logit;
+  the bus and taxi terms failed the authors' multiple-testing correction. Heavy precipitation
+  (over 0.35 in) interacted with transit service frequency lowered walking (−0.3158) and raised
+  bus (0.2107) and rail (0.0954) against driving alone. [verified] Source:
+  [Khan & Auld 2026](../../catalog/khan-auld-2026-weather-activity-travel-chicago.md),
+  section 4, Table 5.
+  So light rain favours driving alone, by about 1.7 times the odds, and walking over cycling,
+  carpooling and rail, which carry no light-rain term; only heavy rain where transit is
+  frequent shifts walkers to transit. No share change can
+  be computed: the reference differs by row, no mode shares are given and the paper's
+  elasticities contradict its coefficients. The weather is one airport station for the region.
+  [inference]
+properties:
+  method: revealed-preference
+  effect_value: 0.5410
+  effect_unit: "mixed-logit coefficient of driving alone against the bicycle in an hour of light precipitation (under 0.20 in)"
+  study_period: "2018"
+  conditions: |
+    CMAP My Daily Travel survey 2018–19: 12,391 households, 30,683 respondents, 98,091 trips,
+    one- or two-day diaries, weighted. Hourly NOAA-NCEI weather from the O'Hare station only,
+    joined by date and hour. Mixed logit among SOV, HOV, walk, bike, bus, rail and taxi with
+    availability-based choice sets, generic travel time, demographic, built-environment and
+    transit-supply interactions. Holm-Bonferroni correction applied but failing terms kept.
+    Preprint, not the published version. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../travel-measure/mode-share.yml
+    relationship: observes
+  - target: ../jurisdiction/chicago.yml
+    relationship: observed-in
+  - target: ../../catalog/khan-auld-2026-weather-activity-travel-chicago.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

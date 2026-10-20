@@ -41,6 +41,15 @@ description: |
   and transit gains nothing, as in the four Dutch and Nordic regions and unlike the US. The
   diaries pool walking with cycling, and the first rain after a dry week raises the odds of
   walking or cycling, a sign the paper leaves unexplained. [inference]
+  In Chicago-region travel diaries of 2018–19, with hourly weather from one airport station,
+  an hour of light rain raised the odds of driving alone (0.5410) and walking (0.2488) against
+  cycling in a mixed logit. Heavy rain where transit service is frequent lowered walking
+  (−0.3158) and raised bus (0.2107) and rail (0.0954) against driving alone. The authors rank
+  precipitation below temperature, humidity, wind and visibility. [verified] Source:
+  [Khan & Auld 2026](../../catalog/khan-auld-2026-weather-activity-travel-chicago.md).
+  So hour by hour light rain favours driving alone and walking over cycling, and transit gains
+  only from heavy rain where service is frequent. The paper gives no share change, its elasticities contradict its
+  coefficients, and it is a preprint. [inference]
   Among Dutch part-time cycle commuters followed for a year, each day's rain amount lowered the
   choice to cycle to work (logit −0.002 per 0.1 mm). Occasional and frequent cyclists had the
   same point estimate, significant in neither group alone. Rain was no more deterrent for
@@ -201,6 +210,8 @@ links:
   - target: ../../catalog/belloc-gimenez-nadal-molina-2022-weather-commuting-us.md
     relationship: cites
   - target: ../../catalog/creemers-wets-cools-2015-weather-travel-behaviour-netherlands.md
+    relationship: cites
+  - target: ../../catalog/khan-auld-2026-weather-activity-travel-chicago.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

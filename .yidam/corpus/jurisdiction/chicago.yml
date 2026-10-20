@@ -5,6 +5,9 @@ description: |
   runs bus and rail in the city and 40 surrounding suburbs. Its rail stations include
   underground subway stations and above-ground stations with varying canopy cover. [verified]
   Source: [Miao, Welch & Sriraj 2016](../../catalog/miao-welch-sriraj-2016-extreme-weather-ridership-canopy.md).
+  The Chicago Metropolitan Agency for Planning's My Daily Travel survey of 2018–19 covers
+  12,391 households and 98,091 trips across the region. [verified] Source:
+  [Khan & Auld 2026](../../catalog/khan-auld-2026-weather-activity-travel-chicago.md).
 properties:
   level: municipal
   currency: USD
@@ -12,6 +15,8 @@ links:
   - target: ../jurisdiction/united-states.yml
     relationship: part-of
   - target: ../../catalog/miao-welch-sriraj-2016-extreme-weather-ridership-canopy.md
+    relationship: cites
+  - target: ../../catalog/khan-auld-2026-weather-activity-travel-chicago.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
