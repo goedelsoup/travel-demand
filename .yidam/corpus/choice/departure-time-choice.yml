@@ -16,6 +16,11 @@ description: |
   said they ever retime a work or school trip, about twice the 15.2% who change mode, and more
   retime shopping and leisure trips. [verified] Source:
   [Cools et al. 2010](../../catalog/cools-et-al-2010-weather-stated-adaptation-flanders.md).
+  In observed taxi flows in Zhuhai, though, the weekday morning peak stayed at 8 am on
+  heavy-rain days. [verified] Source:
+  [Guo et al. 2022](../../catalog/guo-et-al-2022-rainfall-taxi-mobility-zhuhai.md).
+  So stated retiming in rain is not yet matched by an observed shift of the morning peak; the
+  taxi data are aggregate and classed by daily rain. [inference]
   How many minutes rain moves an observed departure is [open].
 properties:
   dimension: departure-time
@@ -28,6 +33,8 @@ links:
   - target: ../../catalog/holland-watson-1978-singapore-area-licence-scheme.md
     relationship: cites
   - target: ../../catalog/cools-et-al-2010-weather-stated-adaptation-flanders.md
+    relationship: cites
+  - target: ../../catalog/guo-et-al-2022-rainfall-taxi-mobility-zhuhai.md
     relationship: cites
   - target: ../choice.ont.yml
     relationship: instance-of

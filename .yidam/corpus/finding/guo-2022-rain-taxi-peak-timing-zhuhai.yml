@@ -1,0 +1,36 @@
+class: finding
+label: Guo et al. 2022 — On heavy-rain weekdays in Zhuhai, the taxi morning peak stays at 8 am while afternoon and evening trips fall
+description: |
+  Across 22 days of August 2020 in central Zhuhai, mean daily taxi trips were 88,746 on six
+  heavy-rain weekdays against 92,987 on six dry ones, and 92,355 against 94,369 at weekends.
+  The weekday morning peak was at about 8 am in both conditions, at about 5,500–5,600 trips an
+  hour, and slightly higher in rain. The fall came in the afternoon and evening peaks. Trip
+  distance and duration barely changed. The authors conclude rain has no significant effect on
+  when peaks occur or how long they last. [verified] Source:
+  [Guo et al. 2022](../../catalog/guo-et-al-2022-rainfall-taxi-mobility-zhuhai.md), Figure 4 and section 6.
+  So in observed taxi flows, heavy-rain days remove later, more discretionary trips and leave
+  the morning peak where it was, with no sign of retiming. Days are classed by daily rain,
+  not rain at the hour; the flow is what a fixed fleet carried; and no difference is tested.
+  [inference]
+properties:
+  method: network-observation
+  effect_value: 0
+  effect_unit: hours by which the weekday morning-peak hour of taxi trips moves on heavy-rain days (8 am on both; read off Figure 4d)
+  study_period: "2020"
+  conditions: |
+    Pick-up and drop-off records of 3,284 taxis in Zhuhai Central Area, Guangdong, August 2020:
+    six rain weekdays and four rain weekend days, each with over 25 mm and over 6 hours of rain
+    at two city stations, against six dry weekdays and six dry weekend days. Means per day, no
+    statistical test. Only taxis are observed. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../travel-measure/peak-share.yml
+    relationship: observes
+  - target: ../jurisdiction/zhuhai.yml
+    relationship: observed-in
+  - target: ../../catalog/guo-et-al-2022-rainfall-taxi-mobility-zhuhai.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
