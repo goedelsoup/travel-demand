@@ -31,6 +31,16 @@ description: |
   walking lose. The comparison is between workers and counties without county fixed effects,
   the measure is minutes rather than trips, and the paper's weather units appear mislabelled.
   [inference]
+  In Dutch national travel diaries, where nearly half of trips are walked or cycled, how long it
+  has rained that day matters more than rain in the hour of the trip. In 2008, each tenth of an
+  hour of rain so far that day lowered the odds of a non-motorised mode against the car by
+  0.0038 in the logit, while public transport against the car was unaffected and the rain in
+  the trip's own hour was not significant enough to keep. [verified] Source:
+  [Creemers, Wets & Cools 2015](../../catalog/creemers-wets-cools-2015-weather-travel-behaviour-netherlands.md).
+  So each hour of rain earlier in the day lowers the odds of walking or cycling by about 4%,
+  and transit gains nothing, as in the four Dutch and Nordic regions and unlike the US. The
+  diaries pool walking with cycling, and the first rain after a dry week raises the odds of
+  walking or cycling, a sign the paper leaves unexplained. [inference]
   Among Dutch part-time cycle commuters followed for a year, each day's rain amount lowered the
   choice to cycle to work (logit −0.002 per 0.1 mm). Occasional and frequent cyclists had the
   same point estimate, significant in neither group alone. Rain was no more deterrent for
@@ -189,6 +199,8 @@ links:
   - target: ../../catalog/sakamoto-fujita-2015-torrential-rain-departure-tokai.md
     relationship: cites
   - target: ../../catalog/belloc-gimenez-nadal-molina-2022-weather-commuting-us.md
+    relationship: cites
+  - target: ../../catalog/creemers-wets-cools-2015-weather-travel-behaviour-netherlands.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

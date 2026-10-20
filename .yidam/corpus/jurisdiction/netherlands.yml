@@ -4,11 +4,16 @@ description: |
   The Netherlands, where the Spitsmijden experiments paid commuters to avoid the morning peak
   on the A12 between Zoetermeer and The Hague. [verified] Source:
   [Rouwendal, Verhoef & Knockaert 2010](../../catalog/rouwendal-verhoef-knockaert-2010-rewards-vs-charges.md).
+  In the national travel survey of 2008, hours of rain earlier in the day lowered the odds of
+  walking or cycling against the car. [verified] Source:
+  [Creemers, Wets & Cools 2015](../../catalog/creemers-wets-cools-2015-weather-travel-behaviour-netherlands.md).
 properties:
   level: national
   currency: EUR
 links:
   - target: ../../catalog/rouwendal-verhoef-knockaert-2010-rewards-vs-charges.md
+    relationship: cites
+  - target: ../../catalog/creemers-wets-cools-2015-weather-travel-behaviour-netherlands.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
