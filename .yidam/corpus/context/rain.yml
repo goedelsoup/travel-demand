@@ -187,6 +187,14 @@ description: |
   So rain does not scatter habitual transit departures or flatten the bus peak. The measure
   cannot show a shift earlier or later, the rain classification is not described, and riders
   who leave the bus in rain are not seen. [inference]
+  The direction of a shift depends on the time of day. In Brisbane go card data of 2015–16,
+  frequent adult riders boarded later than their own usual time in morning-peak rain (+0.097
+  of their own standard deviation) and off-peak, and earlier in evening-peak rain (−0.152) and
+  at night, with students and seniors alike. [verified] Source:
+  [Wei 2019](../../catalog/wei-2019-weather-transit-travel-behaviour-thesis.md).
+  So rain pushes the trip out later and pulls the trip home earlier. The shifts are not in
+  minutes, and a late bus in rain delays tap-on without any change in when the rider set out.
+  [inference]
   Whether the shift differs by income, any sex difference in observed rain behaviour, how rain
   changes the cost of waiting for transit, how far rain moves departures in observed travel,
   and the total effect including changes to trip
@@ -248,6 +256,8 @@ links:
   - target: ../../catalog/sabir-2011-weather-travel-behaviour-thesis.md
     relationship: cites
   - target: ../../catalog/kim-corcoran-2025-departure-time-peakedness-seq.md
+    relationship: cites
+  - target: ../../catalog/wei-2019-weather-transit-travel-behaviour-thesis.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

@@ -1,0 +1,43 @@
+class: finding
+label: Wei 2019 — in Brisbane go card data frequent riders board later than usual in morning rain and earlier in evening-peak rain
+description: |
+  For 22,360 frequent adult go card riders in Brisbane, July 2015 to June 2016, each journey's
+  boarding time was scored against the rider's own boarding times in standard deviations and
+  regressed on half-hourly rain, wind and heat index at the start stop's suburb. The rain
+  coefficient was +0.097 in the morning peak (6:30–8:30) and +0.156 off-peak, and −0.152 in
+  the evening peak (16:00–18:30) and −0.072 at night, all significant at 0.001; with rain and
+  a high heat index together the morning interaction was −0.503. Seniors, school students and
+  tertiary students showed later boarding in morning or daytime rain and tertiary and
+  secondary students earlier boarding in the afternoon peak. [verified] Source:
+  [Wei 2019](../../catalog/wei-2019-weather-transit-travel-behaviour-thesis.md), sections
+  3.3.3 and 6.1–6.3, Tables 6.1–6.14.
+  So observed transit riders shift in a direction that depends on the time of day: later in
+  morning rain, earlier on the way home. The size cannot be put in minutes, since rider
+  standard deviations are not given, and a late-running bus in rain would delay tap-on
+  without any change in when the rider set out. No sample sizes, standard errors or fit are
+  reported, the rain unit is stated as both mm/h and a rain class, and journeys moved out of
+  a period leave its sample. [inference]
+properties:
+  method: network-observation
+  effect_value: 0.097
+  effect_unit: "OLS coefficient of rain in the half hour on a frequent adult rider's boarding time in the morning peak, as a z-score against the rider's own boarding times; rain per mm/h or per rain class, stated both ways"
+  study_period: "2015"
+  conditions: |
+    TransLink go card records for Brisbane, July 2015 to June 2016. Adults with more than 201
+    journeys in the year (22,360 riders); all seniors on weekdays and all child and student
+    cards on school days. Journeys matched to half-hourly weather from six stations,
+    interpolated by inverse distance to the suburb of the start stop. Separate OLS models by
+    passenger type and period, with rain, wind and heat index and their interactions; no other
+    covariates listed. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../jurisdiction/brisbane.yml
+    relationship: observed-in
+  - target: ../jurisdiction/australia.yml
+    relationship: observed-in
+  - target: ../../catalog/wei-2019-weather-transit-travel-behaviour-thesis.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
