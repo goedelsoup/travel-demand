@@ -19,6 +19,18 @@ description: |
   So the German split by area gives no consistent order of rain sensitivity. It neither
   confirms nor refutes the dependence on cycling share, since shares there span only 9–14%.
   [inference]
+  In a car-dominated country, rain still moves commuters off public transport and walking. In
+  US time-use diaries of 2003–2019, a rainy day went with a share of commuting minutes by car
+  2.092 points higher from a mean of 92.6%, by public transport 1.128 points lower from 3.4%,
+  and on foot 0.731 points lower from 3.3%. Total commuting time did not change. The car and
+  transit shifts were about three times larger in the Northeast and Midwest than in the South
+  and West. [verified] Source:
+  [Belloc, Gimenez-Nadal & Molina 2022](../../catalog/belloc-gimenez-nadal-molina-2022-weather-commuting-us.md).
+  So rain in a car-dominated region moves little of all commuting but more than a quarter of
+  what is not by car, and there, unlike in the four Dutch and Nordic regions, transit and
+  walking lose. The comparison is between workers and counties without county fixed effects,
+  the measure is minutes rather than trips, and the paper's weather units appear mislabelled.
+  [inference]
   Among Dutch part-time cycle commuters followed for a year, each day's rain amount lowered the
   choice to cycle to work (logit −0.002 per 0.1 mm). Occasional and frequent cyclists had the
   same point estimate, significant in neither group alone. Rain was no more deterrent for
@@ -175,6 +187,8 @@ links:
   - target: ../../catalog/li-et-al-2026-rainfall-metro-entry-hangzhou.md
     relationship: cites
   - target: ../../catalog/sakamoto-fujita-2015-torrential-rain-departure-tokai.md
+    relationship: cites
+  - target: ../../catalog/belloc-gimenez-nadal-molina-2022-weather-commuting-us.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

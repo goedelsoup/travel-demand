@@ -1,0 +1,41 @@
+class: finding
+label: Belloc, Gimenez-Nadal & Molina 2022 — on rainy days US workers' commuting minutes are 2.1 points more by car, from public transport and walking, with no change in commuting time
+description: |
+  In American Time Use Survey diaries of 19,317 employees on a work day, 2003–2019, a rainy day
+  in the worker's county went with a share of commuting minutes by car 2.092 points higher
+  (SE 0.483) from a mean of 92.6%, by public transport 1.128 points lower (SE 0.312) from 3.4%,
+  and on foot 0.731 points lower (SE 0.313) from 3.3%. The bicycle share and total commuting
+  time did not change significantly. [verified] In the Northeast and Midwest the car and transit
+  coefficients were +3.722 and −2.324, against +1.286 and −0.642 in the South and West.
+  [verified] Source:
+  [Belloc, Gimenez-Nadal & Molina 2022](../../catalog/belloc-gimenez-nadal-molina-2022-weather-commuting-us.md),
+  Tables 2 and 6.
+  So on a rainy day more than a quarter of the commuting minutes not spent by car move to the
+  car (2.092 of 7.417 points), from transit and walking, without making the commute longer.
+  The comparison is between workers and between counties, with no county fixed effects, the
+  measure is minutes rather than trips, and the weather units in the paper appear mislabelled,
+  so how much rain makes a rainy day is uncertain. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 2.092
+  effect_unit: "percentage points of daily commuting minutes by car on a rainy day (public transport −1.128, walking −0.731)"
+  study_period: "2003"
+  conditions: |
+    American Time Use Survey, 2003–2019, one diary day per worker. Employees aged 16–65 with at
+    least 60 minutes of paid work and some commuting that day, in the 402 counties of more than
+    100,000 inhabitants that the survey identifies. Daily NOAA station precipitation, snowfall
+    and maximum temperature averaged by county; a rainy day is precipitation of at least 0.1 in
+    the paper's stated units. OLS with year, month, weekday and occupation fixed effects,
+    survey weights and robust standard errors. A discussion paper, not peer reviewed. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../travel-measure/mode-share.yml
+    relationship: observes
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/belloc-gimenez-nadal-molina-2022-weather-commuting-us.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
