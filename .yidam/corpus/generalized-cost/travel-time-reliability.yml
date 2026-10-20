@@ -23,8 +23,20 @@ description: |
   paras 6.5.1–6.5.3.
   Valuations per minute of standard deviation and per minute of percentile spread are not
   directly comparable. [verified] Converting needs the shape of the travel-time distribution:
-  for a normal one, the 80th-minus-50th spread is 0.84 standard deviations. [inference] How the
-  spread relates to the standard deviation on real, right-skewed distributions is [open].
+  for a normal one, the 80th-minus-50th spread is 0.84 standard deviations. [inference]
+  Real travel times are not normal. On a radial road into Copenhagen in 2007, travel times
+  standardized for time of day were strongly right-skewed and fat-tailed. A stable
+  distribution fitted the body of the distribution but not its extreme right tail, and such a
+  distribution has no finite standard deviation. [verified] Source:
+  [Fosgerau & Fukuda 2010](../../catalog/fosgerau-fukuda-2010-travel-time-distribution-urban-road.md)
+  sections 3.2, 5.3 and 6.2, Table 3 (preprint).
+  Pooled over the day, the upper quartile there lay 0.47–0.62 standard deviations above the
+  median on single links, and 0.85 over the whole 11 km road, against 0.67 for a normal. On
+  single links, rare long delays swell the standard deviation more than they widen the body of
+  the distribution. [inference] From the same source, Table 2.
+  Those standard deviations mix day-to-day variation with the rise and fall of the mean over
+  the day, and the paper gives no 80th percentile. So the conversion for day-to-day
+  variability at a fixed time of day remains [open].
   Once scheduling costs are priced, spread itself may cost nothing more. In a 1995 SR 91
   stated-preference survey, a minute of standard deviation was worth $0.210 alone, but with
   expected minutes early and late and the probabilities of being late in the model it was
@@ -48,6 +60,8 @@ links:
   - target: ../../catalog/arup-its-accent-2015-vtts-phase-2-report.md
     relationship: cites
   - target: ../../catalog/small-noland-chu-lewis-1999-nchrp-431-congestion-predictability.md
+    relationship: cites
+  - target: ../../catalog/fosgerau-fukuda-2010-travel-time-distribution-urban-road.md
     relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of

@@ -12,7 +12,13 @@ description: |
   Wardman et al. 2026 recommend and well above the UK's 0.4 for car. [inference] Sources:
   [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) p. 19;
   [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) para 6.3.4.
-  How far real, skewed travel times depart from that conversion is [open].
+  On a Copenhagen urban radial road, the upper quartile lay 0.47–0.85 standard deviations
+  above the median, against 0.67 for a normal. If SR-91's 80th-percentile spread departed from
+  the normal in the same proportions, the ratio would run from about 0.53 to 0.96. That is an
+  illustration from another road, another percentile, and spreads pooled over the day.
+  [inference] Source: [Fosgerau & Fukuda 2010](../../catalog/fosgerau-fukuda-2010-travel-time-distribution-urban-road.md)
+  Table 2 (preprint). How far SR-91's own travel times depart from the normal conversion is
+  [open].
 properties:
   valuation_kind: value-of-reliability
   value: 19.56
@@ -36,6 +42,8 @@ links:
   - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
     relationship: cites
   - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
+    relationship: cites
+  - target: ../../catalog/fosgerau-fukuda-2010-travel-time-distribution-urban-road.md
     relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of
