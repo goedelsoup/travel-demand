@@ -1,0 +1,44 @@
+class: finding
+label: Sabir 2011 — in Dutch national travel diaries of 1996–2005 rain in the hour of departure moves about three points of trip share from the bicycle to the car
+description: |
+  In the Dutch national travel surveys of 1996–2005, about 3.5 million trips by about 1 million
+  people, a multinomial logit of six modes with weather in the hour of departure at the
+  station nearest the origin gave, over all trips, a bicycle share 3.203 points lower and a car
+  share 3.920 points higher when more than 0.1 mm of rain fell in that hour, and 2.841 lower
+  and 3.357 higher with up to 0.1 mm, against no rain; bus, tram and metro gained 0.1–0.2
+  points. Commuting trips moved less (bicycle −1.212, car +1.359, most rain terms called
+  insignificant). In daily trip counts with day fixed effects, rain above 0.1 mm went with
+  7.89% fewer cycling trips and 0.63% fewer trips in all. [verified] Source:
+  [Sabir 2011](../../catalog/sabir-2011-weather-travel-behaviour-thesis.md), section 2.2,
+  chapter 3, Table 3.1, and chapter 4, Tables 4.1, 4.3 and 4.6.
+  So with a quarter of trips cycled, rain in the trip's own hour takes roughly an eighth of
+  cycling's share, nearly all of it to the car, while removing few trips. That rain in the hour
+  matters here, where Creemers, Wets & Cools 2015 dropped it in favour of the day's rain, may
+  come from the far larger sample. The choice set gives every traveller all six modes, the
+  logit forces proportional substitution, and significance is not recoverable from the text.
+  [inference]
+properties:
+  method: revealed-preference
+  effect_value: -3.203
+  effect_unit: "percentage points of the bicycle's share of all trips with more than 0.1 mm of rain in the hour of departure, against no rain"
+  study_period: "1996"
+  conditions: |
+    OVG/MON national travel surveys of Statistics Netherlands, 1996–2005, one diary day per
+    respondent spread over the year, trips by municipality of origin. KNMI hourly weather from
+    32 stations, the station nearest the origin in the hour of departure. Multinomial logit of
+    walking (reference), bicycle, car, bus/tram/metro, train and other, the same choice set for
+    all, with temperature bands, wind of 6 Bft or more, rain minutes and amount, a snow proxy,
+    age, income, sex, car ownership, season, working day, urbanisation and peak-hour dummies.
+    [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../travel-measure/mode-share.yml
+    relationship: observes
+  - target: ../jurisdiction/netherlands.yml
+    relationship: observed-in
+  - target: ../../catalog/sabir-2011-weather-travel-behaviour-thesis.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

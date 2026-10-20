@@ -10,6 +10,9 @@ description: |
   In the Mobility Panel's autumn diaries of 2013–2017, rainy days moved trips from the bicycle
   to the car without changing the total. [verified] Source:
   [Faber 2019](../../catalog/faber-2019-weather-travel-behaviour-thesis.md).
+  In the national travel surveys of 1996–2005, rain in the hour of departure moved about three
+  points of trip share from the bicycle to the car. [verified] Source:
+  [Sabir 2011](../../catalog/sabir-2011-weather-travel-behaviour-thesis.md).
 properties:
   level: national
   currency: EUR
@@ -19,6 +22,8 @@ links:
   - target: ../../catalog/creemers-wets-cools-2015-weather-travel-behaviour-netherlands.md
     relationship: cites
   - target: ../../catalog/faber-2019-weather-travel-behaviour-thesis.md
+    relationship: cites
+  - target: ../../catalog/sabir-2011-weather-travel-behaviour-thesis.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
