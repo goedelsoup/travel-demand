@@ -27,6 +27,11 @@ description: |
   penalty was estimated. [verified] Source: [Peer et al. 2014](../../catalog/peer-et-al-2014-long-run-short-run-scheduling-spitsmijden.md) Table 2.
   So a schedule-delay value holds only for the reference time it was measured from, and in
   these volunteers late was no dearer than early by the minute. [inference]
+  Dutch train commuters in a later reward experiment, 2012–2013, measured against stated
+  preferred times, valued travel at €15.5/h, an early hour at €6.62 in the morning and €4.95 in
+  the evening, and a late hour at €5.56 and €3.99. [verified] Source: [Peer, Knockaert & Verhoef 2015](../../catalog/peer-knockaert-verhoef-2015-train-commuters-scheduling-spitsmijden.md) Table 9.
+  Both revealed-preference samples are flexible volunteers measured from a stated time, so they
+  bear on that reference point and not on penalties against a fixed start. [inference]
   Models that also carry a reliability term give smaller schedule-delay penalties: early 0.31
   and late 2.00 worldwide. [verified] Source: [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5, p. 10.
 properties:
@@ -44,6 +49,8 @@ links:
   - target: ../../catalog/wardman-2013-value-of-time-multipliers-europe.md
     relationship: cites
   - target: ../../catalog/peer-et-al-2014-long-run-short-run-scheduling-spitsmijden.md
+    relationship: cites
+  - target: ../../catalog/peer-knockaert-verhoef-2015-train-commuters-scheduling-spitsmijden.md
     relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of

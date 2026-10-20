@@ -1,0 +1,37 @@
+class: finding
+label: Rail Spitsmijden — off-peak rewards cut volunteer train commuters' peak trips by about a fifth, and about half the cut stayed after rewards ended
+description: |
+  Dutch annual-pass holders paid €1.5–4.5 per off-peak trip on their own route, August 2012 to
+  April 2013, cut their peak trips by 21.76% against a 3-week pre-measurement (22.60% at the
+  high reward, 20.95% at the low), with trips per week unchanged at about 3.8. In the 4-week
+  post-measurement peak trips were still 10.12% below (11.12% in the conclusion). The morning
+  and evening peak shares of their trips sum to 69.5% before, 53.4% during and 62.5% after.
+  [verified] Source:
+  [Peer, Knockaert & Verhoef 2015](../../catalog/peer-knockaert-verhoef-2015-train-commuters-scheduling-spitsmijden.md),
+  section 4.3 and Tables 6–7.
+  So a rail reward retimes trips as the road rewards did, and part of the shift outlasts the
+  payment. The authors expect self-selection to bias the drop upwards, the response barely
+  depended on the reward level, and the measure is a share of participants' own trips, not of
+  train load. [inference]
+properties:
+  method: before-after
+  effect_value: 21.76
+  effect_unit: percent decrease in participants' peak trips per participant-week, reward period against pre-measurement
+  study_period: "2012"
+  conditions: |
+    1009 self-selected annual-pass holders, 1.2% of those invited, more often already
+    travelling off-peak than non-participants; 47,215 weekday commute trips recorded by a
+    smartphone app on each participant's registered route; peaks 6:30–9:00 outbound and
+    16:00–18:30 return. [verified]
+  standing: verified
+links:
+  - target: ../pathway/peak-spreading.yml
+    relationship: supports
+    claim_tag: verified
+    source: peer-knockaert-verhoef-2015-train-commuters-scheduling-spitsmijden
+  - target: ../jurisdiction/netherlands.yml
+    relationship: observed-in
+  - target: ../../catalog/peer-knockaert-verhoef-2015-train-commuters-scheduling-spitsmijden.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

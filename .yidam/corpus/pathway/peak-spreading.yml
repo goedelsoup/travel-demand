@@ -28,6 +28,11 @@ description: |
   Retiming dominates among volunteers paid to avoid the peak, about four-fifths of their
   adjusted trips. [verified] Source:
   [Rouwendal, Verhoef & Knockaert 2010](../../catalog/rouwendal-verhoef-knockaert-2010-rewards-vs-charges.md).
+  On Dutch trains, pass holders paid to travel off-peak cut their peak trips by 21.76%, nearly
+  the same at high and low rewards, and were still 10.12% below a month after the rewards
+  ended. [verified] Source:
+  [Peer, Knockaert & Verhoef 2015](../../catalog/peer-knockaert-verhoef-2015-train-commuters-scheduling-spitsmijden.md)
+  Table 6.
   So the pathway is real, but its size depends on the step in price at the window's edge and on
   how flexible travellers' hours are. A response within a subgroup should not be read as a
   change in a facility's peak share. [inference]
@@ -83,6 +88,8 @@ links:
   - target: ../../catalog/eliasson-2014-stockholm-charges-overview.md
     relationship: cites
   - target: ../../catalog/rouwendal-verhoef-knockaert-2010-rewards-vs-charges.md
+    relationship: cites
+  - target: ../../catalog/peer-knockaert-verhoef-2015-train-commuters-scheduling-spitsmijden.md
     relationship: cites
   - target: ../pathway.ont.yml
     relationship: instance-of

@@ -1,0 +1,36 @@
+class: finding
+label: Peer et al. 2015 — Dutch train commuters in a peak-avoidance experiment value an early or late hour at well under a travel hour, and early above late
+description: |
+  For 544 annual-pass holders in the Dutch rail Spitsmijden experiment, August 2012 to April
+  2013, choices among timetabled connections on their own route (22,174 trips recorded by GPS)
+  were modelled by multinomial logit, valued through rewards of €1.5–4.5 for off-peak trips.
+  Against preferred times stated in a survey, travel time was valued at €15.5/h, an early hour
+  at €6.62 in the morning and €4.95 in the evening, and a late hour at €5.56 and €3.99; a
+  transfer at €2.77. Expected crowding and unreliability were not significant. In a latent class
+  model one class in three had late above early in the morning. [verified] Source:
+  [Peer, Knockaert & Verhoef 2015](../../catalog/peer-knockaert-verhoef-2015-train-commuters-scheduling-spitsmijden.md),
+  sections 5.3–5.6, Tables 9–10.
+  So for train commuters, too, schedule delay against a stated preferred time costs less than
+  half a travel hour and late is not dearer than early on average, as for the road drivers of
+  2009. Both samples volunteered and were flexible, both measure from a stated time rather than
+  a contracted start, and neither has a fixed lateness penalty, so neither speaks to Small's
+  ratio for workers with fixed starts. [inference]
+properties:
+  method: revealed-preference
+  effect_value: 5.56
+  effect_unit: "euros per hour of arriving later than the stated preferred arrival time on the morning commute by train, multinomial logit valued through the off-peak reward (s.e. 0.65); travel time €15.5/h"
+  study_period: "2012"
+  conditions: |
+    Self-selected Dutch annual rail-pass holders, 1.2% of those invited, more flexible than
+    non-participants; 544 of 1009 participants after exclusions, about half having dropped out
+    before the end. Trips on one registered route, weekdays, recorded by a smartphone app;
+    choice sets, crowding and reliability from the operator's December 2013 timetable and
+    logbooks. [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/netherlands.yml
+    relationship: observed-in
+  - target: ../../catalog/peer-knockaert-verhoef-2015-train-commuters-scheduling-spitsmijden.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

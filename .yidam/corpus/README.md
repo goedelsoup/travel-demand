@@ -67,6 +67,8 @@ Sorted by: kind, then alphabetically.
 | [novales-2021-rain-boarding-lost-time.yml](finding/novales-2021-rain-boarding-lost-time.yml) | finding | Novales et al. 2021 — heavy rain adds 1.6 seconds to boarding at a sheltered A Coruña bus stop | 4 | 4v / 1i / 0o | — | 37 |
 | [paulley-2006-fare-elasticities.yml](finding/paulley-2006-fare-elasticities.yml) | finding | Paulley et al. 2006 — UK bus fare elasticity about −0.4 short run, −1.0 long run | 6 | 3v / 0i / 0o | 2v / 0i / 0o | 34 |
 | [peer-2014-long-run-short-run-schedule-delay-netherlands.yml](finding/peer-2014-long-run-short-run-schedule-delay-netherlands.yml) | finding | Peer et al. 2014 — Dutch peak commuters value schedule delay far more day to day than in setting their routine, and late no more than early | 3 | 2v / 1i / 0o | — | 37 |
+| [peer-2015-train-commuter-schedule-delay-netherlands.yml](finding/peer-2015-train-commuter-schedule-delay-netherlands.yml) | finding | Peer et al. 2015 — Dutch train commuters in a peak-avoidance experiment value an early or late hour at well under a travel hour, and early above late | 3 | 2v / 1i / 0o | — | 36 |
+| [peer-2015-train-peak-trip-reward-netherlands.yml](finding/peer-2015-train-peak-trip-reward-netherlands.yml) | finding | Rail Spitsmijden — off-peak rewards cut volunteer train commuters' peak trips by about a fifth, and about half the cut stayed after rewards ended | 4 | 2v / 1i / 0o | 1v / 0i / 0o | 37 |
 | [sabir-2011-hourly-rain-mode-choice-netherlands.yml](finding/sabir-2011-hourly-rain-mode-choice-netherlands.yml) | finding | Sabir 2011 — in Dutch national travel diaries of 1996–2005 rain in the hour of departure moves about three points of trip share from the bicycle to the car | 5 | 2v / 1i / 0o | — | 44 |
 | [sakamoto-2015-torrential-rain-departure-shift-tokai.yml](finding/sakamoto-2015-torrential-rain-departure-shift-tokai.yml) | finding | Sakamoto & Fujita 2015 — on a torrential-rain evening in Tokai, 59% of train commuters left more than 30 minutes off their usual time, twice as many later as earlier | 4 | 3v / 1i / 0o | — | 39 |
 | [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 6 | 6v / 1i / 0o | 2v / 1i / 0o | 43 |
@@ -80,7 +82,7 @@ Sorted by: kind, then alphabetically.
 | [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 3 | 0v / 2i / 0o | — | 16 |
 | [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
 | [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 7 | 7v / 2i / 2o | — | 54 |
-| [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 7 | 8v / 3i / 1o | — | 49 |
+| [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 8 | 9v / 4i / 1o | — | 56 |
 | [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 5 | 6v / 5i / 1o | — | 43 |
 | [a-coruna.yml](jurisdiction/a-coruna.yml) | jurisdiction | A Coruña | 3 | 1v / 0i / 0o | — | 17 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 2 | 1v / 0i / 0o | — | 14 |
@@ -130,7 +132,7 @@ Sorted by: kind, then alphabetically.
 | [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 13 | 6v / 6i / 1o | — | 102 |
 | [fare-mode-shift.yml](pathway/fare-mode-shift.yml) | pathway | Fare Change and Transit Patronage | 6 | 2v / 1i / 0o | — | 44 |
 | [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 7 | 2v / 5i / 0o | — | 55 |
-| [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 11 | 11v / 7i / 0o | — | 88 |
+| [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 12 | 12v / 7i / 0o | — | 95 |
 | [suppressed-demand.yml](pathway/suppressed-demand.yml) | pathway | Suppressed Demand from Reduced Road Capacity | 8 | 3v / 0i / 0o | — | 42 |
 | [london-congestion-charge.yml](policy-instrument/london-congestion-charge.yml) | policy-instrument | London Congestion Charge | 5 | 4v / 1i / 0o | — | 30 |
 | [road-capacity-change.yml](policy-instrument/road-capacity-change.yml) | policy-instrument | Road Capacity Change | 6 | 3v / 3i / 1o | — | 37 |
