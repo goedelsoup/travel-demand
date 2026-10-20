@@ -18,6 +18,17 @@ description: |
   guidance lists the UK car ratio as 1.4, which is TAG's public transport ratio. [verified]
   Source: [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md)
   Table 1, pp. 4–6.
+  TAG defines reliability as journey time variation travellers cannot predict, including
+  day-to-day variation from recurring congestion. [verified] Source:
+  [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) para 6.1.1,
+  p. 22. The 2015 reliability game named "breakdowns, unplanned roadworks, or general traffic"
+  as causes, and the study's own team argue that the 0.4 ratio may therefore capture "aspects
+  of both reliability and congestion". They would have congestion describe the body of the
+  travel time distribution and reliability its tail. [verified] Source:
+  [Batley, Dekker & Mackie 2022](../../catalog/batley-dekker-mackie-2022-cvtt-reanalysis.md)
+  section 6.3. So a congestion multiplier added to an appraisal that already applies the 0.4
+  ratio may count part of congestion twice, as a multiplier on a headline value that already
+  includes average traffic would. [inference]
 properties:
   valuation_kind: value-of-reliability
   value: 0.4
@@ -37,6 +48,8 @@ links:
   - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
     relationship: cites
   - target: ../../catalog/arup-its-accent-2015-vtts-phase-2-report.md
+    relationship: cites
+  - target: ../../catalog/batley-dekker-mackie-2022-cvtt-reanalysis.md
     relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of
