@@ -25,6 +25,18 @@ description: |
   values toward the upper end. The report equates congestion with Level of Service E or F, and
   how its survey described congestion to respondents was not read, so the match to "heavy" is
   itself an assumption. [inference]
+  In the UK's 2015 national study, a car minute in heavy traffic weighed 2.66 to 3.98
+  free-flow minutes, depending on purpose. The Department's reviewers judge these values
+  implausibly high and not robust: the heavy-traffic picture looked like gridlock, and
+  congestion may have been confounded with reliability. They put the UK literature at about
+  1.5, rarely above 2. In that study the free-flow value was only 0.50–0.70 of the headline
+  value of time, so respondents seem to have read the headline game as average traffic.
+  [verified] Source:
+  [WSP, RAND Europe & Mott MacDonald 2018](../../catalog/wsp-rand-mott-macdonald-2018-congestion-dependent-values-of-time.md)
+  sections 3.3 and 12.1.
+  So a congestion multiplier has to state its base. Applied to a headline value of time that
+  already includes typical traffic, a multiplier measured against free flow counts some of
+  the congestion twice. [inference]
 properties:
   component_kind: in-vehicle-time
   natural_unit: minutes
@@ -32,6 +44,8 @@ links:
   - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
     relationship: cites
   - target: ../../catalog/small-noland-chu-lewis-1999-nchrp-431-congestion-predictability.md
+    relationship: cites
+  - target: ../../catalog/wsp-rand-mott-macdonald-2018-congestion-dependent-values-of-time.md
     relationship: cites
   - target: ../choice/mode-choice.yml
     relationship: weighs-on

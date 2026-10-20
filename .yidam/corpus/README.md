@@ -32,6 +32,7 @@ Sorted by: kind, then alphabetically.
 | [route-choice.yml](choice/route-choice.yml) | choice | Route Choice | 2 | 0v / 1i / 0o | — | 21 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
 | [rain.yml](context/rain.yml) | context | Rain | 28 | 27v / 26i / 1o | — | 263 |
+| [arup-its-accent-2015-uk-car-congestion-multipliers.yml](finding/arup-its-accent-2015-uk-car-congestion-multipliers.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car time in heavy traffic weighs 2.66–3.98 free-flow minutes, which the Department's reviewers judge implausibly high | 4 | 3v / 1i / 0o | 0v / 1i / 0o | 51 |
 | [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [arup-its-accent-2015-uk-values-of-time.yml](finding/arup-its-accent-2015-uk-values-of-time.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices) | 6 | 4v / 0i / 0o | 2v / 1i / 0o | 40 |
 | [belloc-2022-rain-commute-mode-share-us.yml](finding/belloc-2022-rain-commute-mode-share-us.yml) | finding | Belloc, Gimenez-Nadal & Molina 2022 — on rainy days US workers' commuting minutes are 2.1 points more by car, from public transport and walking, with no change in commuting time | 5 | 3v / 1i / 0o | — | 41 |
@@ -82,7 +83,7 @@ Sorted by: kind, then alphabetically.
 | [wardman-2013-european-time-multipliers.yml](finding/wardman-2013-european-time-multipliers.yml) | finding | Wardman 2013 — European walk and wait multipliers average 1.68 and 1.80, below 2 | 6 | 4v / 3i / 0o | 0v / 4i / 0o | 47 |
 | [wardman-et-al-2026-worldwide-time-multipliers.yml](finding/wardman-et-al-2026-worldwide-time-multipliers.yml) | finding | Wardman et al. 2026 — worldwide walk and wait multipliers average 1.67 and 1.72 and are falling; early and late arrival 0.96 and 2.23; congested car time 1.48 | 14 | 6v / 4i / 0o | 9v / 3i / 0o | 87 |
 | [wei-2019-rain-boarding-time-shift-brisbane.yml](finding/wei-2019-rain-boarding-time-shift-brisbane.yml) | finding | Wei 2019 — in Brisbane go card data frequent riders board later than usual in morning rain and earlier in evening-peak rain | 5 | 2v / 1i / 0o | — | 43 |
-| [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 5 | 2v / 4i / 0o | — | 41 |
+| [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 6 | 3v / 5i / 0o | — | 55 |
 | [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
 | [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 7 | 7v / 2i / 2o | — | 54 |
 | [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 10 | 12v / 6i / 1o | — | 74 |
