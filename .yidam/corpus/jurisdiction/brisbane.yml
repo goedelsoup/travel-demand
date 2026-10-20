@@ -5,6 +5,9 @@ description: |
   and a subtropical climate with wet summers. About 85% of daily trips are by car and 8% by
   public transport. Its bus network of over 400 routes includes an exclusive busway. [verified]
   Source: [Tao et al. 2018](../../catalog/tao-corcoran-rowe-hickman-2018-weather-bus-ridership.md).
+  In go card data of 2015–16, regular bus riders' morning departures were as concentrated on
+  rain days as on dry ones. [verified] Source:
+  [Kim & Corcoran 2025](../../catalog/kim-corcoran-2025-departure-time-peakedness-seq.md).
 properties:
   level: municipal
   currency: AUD
@@ -12,6 +15,8 @@ links:
   - target: ../jurisdiction/australia.yml
     relationship: part-of
   - target: ../../catalog/tao-corcoran-rowe-hickman-2018-weather-bus-ridership.md
+    relationship: cites
+  - target: ../../catalog/kim-corcoran-2025-departure-time-peakedness-seq.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of

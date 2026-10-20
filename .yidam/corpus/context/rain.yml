@@ -154,8 +154,7 @@ description: |
   morning peak stayed at about 8 am on heavy-rain days, with no lower flow, while afternoon and
   evening trips fell and daily trips fell 4.6%. [verified] Source:
   [Guo et al. 2022](../../catalog/guo-et-al-2022-rainfall-taxi-mobility-zhuhai.md).
-  So the one observed timing evidence read here shows rain removing later trips rather than
-  moving the morning peak. It is aggregate taxi flow from a fixed fleet, classed by daily rain,
+  So these taxi flows show rain removing later trips rather than moving the morning peak. It is aggregate taxi flow from a fixed fleet, classed by daily rain,
   so it cannot show individual travellers retiming or rule out shifts within the hour.
   [inference]
   With rain matched to the hour, the trips lost in rain do not come straight back. At Hangzhou
@@ -180,6 +179,14 @@ description: |
   minutes later; no estimates are given. [verified] Source:
   [Sabir 2011](../../catalog/sabir-2011-weather-travel-behaviour-thesis.md).
   That is a null that cannot be sized or checked, and not about rain alone. [inference]
+  Regular bus riders keep their times in rain. In South East Queensland go card data of
+  2015–16, the share of regular riders' morning departures in the system's busiest 20 minutes
+  was the same on rain and no-rain days (0.16 in Brisbane), and riders' own departures were as
+  concentrated or slightly more (0.67 against 0.64). [verified] Source:
+  [Kim & Corcoran 2025](../../catalog/kim-corcoran-2025-departure-time-peakedness-seq.md).
+  So rain does not scatter habitual transit departures or flatten the bus peak. The measure
+  cannot show a shift earlier or later, the rain classification is not described, and riders
+  who leave the bus in rain are not seen. [inference]
   Whether the shift differs by income, any sex difference in observed rain behaviour, how rain
   changes the cost of waiting for transit, how far rain moves departures in observed travel,
   and the total effect including changes to trip
@@ -239,6 +246,8 @@ links:
   - target: ../../catalog/faber-2019-weather-travel-behaviour-thesis.md
     relationship: cites
   - target: ../../catalog/sabir-2011-weather-travel-behaviour-thesis.md
+    relationship: cites
+  - target: ../../catalog/kim-corcoran-2025-departure-time-peakedness-seq.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
