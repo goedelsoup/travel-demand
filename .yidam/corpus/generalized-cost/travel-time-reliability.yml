@@ -52,6 +52,15 @@ description: |
   So no single conversion holds even on one class of road: it moves with congestion and with
   the form of the fitted curve, and curves through many sections do not give any one
   section's ratio. The conversion stays [open].
+  Day-to-day variation alone, with time of day held fixed, is not normal either. On two
+  Adelaide arterial routes, probe vehicles repeated a trip starting at about the same time of
+  day over a year. Tests rejected the normal on all 16 links of one route and on 16 of 22 of
+  the other, a Burr Type XII distribution fitted most links, and eight links of the first route
+  were bimodal. [verified] Source:
+  [Susilawati, Taylor & Somenahalli 2010](../../catalog/susilawati-taylor-somenahalli-2010-adelaide-arterial-travel-time-distributions.md)
+  pp. 9–16 (conference paper). It reports no percentiles, so it does not give the conversion;
+  on links where the slower of two modes holds 9% to 67% of the runs, a single figure
+  for percentile spread over standard deviation would mean little. [inference]
   Once scheduling costs are priced, spread itself may cost nothing more. In a 1995 SR 91
   stated-preference survey, a minute of standard deviation was worth $0.210 alone, but with
   expected minutes early and late and the probabilities of being late in the model it was
@@ -79,6 +88,8 @@ links:
   - target: ../../catalog/fosgerau-fukuda-2010-travel-time-distribution-urban-road.md
     relationship: cites
   - target: ../../catalog/shrp2-l03-2012-reliability-mitigation-analytical-procedures.md
+    relationship: cites
+  - target: ../../catalog/susilawati-taylor-somenahalli-2010-adelaide-arterial-travel-time-distributions.md
     relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of
