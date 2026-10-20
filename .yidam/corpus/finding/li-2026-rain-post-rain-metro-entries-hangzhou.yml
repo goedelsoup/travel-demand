@@ -1,0 +1,41 @@
+class: finding
+label: Li et al. 2026 — Hangzhou metro entries stay below the dry level in the first hour after rain, with no rebound of delayed trips
+description: |
+  At 80 Hangzhou Metro stations on 18 weekdays of January 2019, with rain matched to the
+  station and hour, expected hourly entries at balanced stations off-peak were 4.95% lower in
+  the first hour of rain, 6.82% lower in later rain hours, and still 3.02% lower in the first
+  dry hour after rain. Stations whose morning flow is mostly entries lost 6.97%, 8.82% and
+  5.83%. In the evening peak the same stages were associated with more entries, +3.74%, +2.56%
+  and +4.42%. [verified] Source:
+  [Li et al. 2026](../../catalog/li-et-al-2026-rainfall-metro-entry-hangzhou.md), Tables A2,
+  A3 and A5.
+  Combining the posterior means gives about −4.6% for later rain hours and −2.9% for the
+  post-rain hour in the morning peak at balanced stations. [inference]
+  So trips lost in rain do not come back in the hour after it, off-peak or in the morning
+  peak. Whatever retiming there is either moves trips more than an hour or is outweighed by
+  trips dropped or moved earlier. The counts are entries, not travellers, so they cannot tell
+  a moved trip from a lost one. [inference]
+properties:
+  method: network-observation
+  effect_value: -3.02
+  effect_unit: percent change in expected hourly metro entries in the first dry hour after light-to-moderate rain, balanced stations, off-peak, against the same station and hour on dry dates (95% interval −5.07 to −1.01)
+  study_period: "2019-01"
+  conditions: |
+    Fare-gate entries on Hangzhou Metro lines 1, 2 and 4, 06:00–23:00, weekdays from 2 to 25
+    January 2019. Rain is gridded hourly data at about 7 km, averaged within 10 km of each
+    station; all rain hours are 0.25–7.5 mm, from 24 rain events, at a mean temperature of
+    3.24 °C. Bayesian negative binomial model with a station-hour dry baseline as offset,
+    temperature, peak dummies and station and date random intercepts. Associations, not
+    causal effects. Exits and other modes are not modelled. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../travel-measure/transit-patronage.yml
+    relationship: observes
+  - target: ../jurisdiction/hangzhou.yml
+    relationship: observed-in
+  - target: ../../catalog/li-et-al-2026-rainfall-metro-entry-hangzhou.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
