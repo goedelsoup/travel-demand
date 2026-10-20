@@ -25,13 +25,13 @@ Sorted by: kind, then alphabetically.
 | [car-driver.yml](alternative/car-driver.yml) | alternative | Car Driver | 4 | 0v / 1i / 0o | — | 18 |
 | [rapid-transit.yml](alternative/rapid-transit.yml) | alternative | Rapid Transit | 3 | 0v / 1i / 0o | — | 16 |
 | [stochastic-user-equilibrium.yml](assignment/stochastic-user-equilibrium.yml) | assignment | Stochastic User Equilibrium | 4 | 0v / 2i / 1o | — | 23 |
-| [departure-time-choice.yml](choice/departure-time-choice.yml) | choice | Departure-Time Choice | 5 | 4v / 4i / 2o | — | 40 |
+| [departure-time-choice.yml](choice/departure-time-choice.yml) | choice | Departure-Time Choice | 6 | 5v / 5i / 2o | — | 47 |
 | [destination-choice.yml](choice/destination-choice.yml) | choice | Destination Choice | 2 | 1v / 2i / 0o | — | 19 |
 | [mode-choice.yml](choice/mode-choice.yml) | choice | Mode Choice | 4 | 0v / 1i / 0o | — | 18 |
 | [parking-choice.yml](choice/parking-choice.yml) | choice | Parking Choice | 2 | 0v / 1i / 0o | — | 19 |
 | [route-choice.yml](choice/route-choice.yml) | choice | Route Choice | 2 | 0v / 1i / 0o | — | 21 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
-| [rain.yml](context/rain.yml) | context | Rain | 19 | 17v / 16i / 1o | — | 159 |
+| [rain.yml](context/rain.yml) | context | Rain | 20 | 18v / 17i / 1o | — | 169 |
 | [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [arup-its-accent-2015-uk-values-of-time.yml](finding/arup-its-accent-2015-uk-values-of-time.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices) | 6 | 4v / 0i / 0o | 2v / 1i / 0o | 40 |
 | [bocker-2017-rain-elderly-trip-frequency.yml](finding/bocker-2017-rain-elderly-trip-frequency.yml) | finding | Böcker, van Amen & Helbich 2017 — daily rain cuts trip-making by people over 65 in Greater Rotterdam, but not their mode choice | 4 | 5v / 2i / 0o | — | 39 |
@@ -52,6 +52,7 @@ Sorted by: kind, then alphabetically.
 | [koppelman-bhat-2006-bay-area-shop-other-nesting.yml](finding/koppelman-bhat-2006-bay-area-shop-other-nesting.yml) | finding | Koppelman and Bhat 2006 — Bay Area shop/other trips nest the private car, which work trips reject | 5 | 4v / 1i / 1o | 1v / 1i / 0o | 43 |
 | [koppelman-bhat-2006-bay-area-work-nesting.yml](finding/koppelman-bhat-2006-bay-area-work-nesting.yml) | finding | Koppelman and Bhat 2006 — Bay Area commuters' motorized modes share unobserved utility, shared rides most of all | 6 | 4v / 1i / 1o | 2v / 1i / 0o | 44 |
 | [lee-county-off-peak-discount.yml](finding/lee-county-off-peak-discount.yml) | finding | Lee County — a 50% shoulder discount moved eligible drivers, not the bridge's profile | 5 | 5v / 1i / 0o | 1v / 0i / 0o | 36 |
+| [li-2026-rain-post-rain-metro-entries-hangzhou.yml](finding/li-2026-rain-post-rain-metro-entries-hangzhou.yml) | finding | Li et al. 2026 — Hangzhou metro entries stay below the dry level in the first hour after rain, with no rebound of delayed trips | 5 | 2v / 2i / 0o | — | 41 |
 | [london-congestion-charge-zone-vkt.yml](finding/london-congestion-charge-zone-vkt.yml) | finding | London congestion charge — vehicle-km inside the zone fell about as much as entries, with little spill onto the boundary road | 6 | 8v / 2i / 0o | 1v / 0i / 0o | 44 |
 | [london-wide-traffic-congestion-charge.yml](finding/london-wide-traffic-congestion-charge.yml) | finding | Greater London's vehicle-km were level in the congestion charge's first year, while central London's fell 9% | 6 | 7v / 2i / 0o | 1v / 0i / 0o | 45 |
 | [mcfadden-bart-forecast.yml](finding/mcfadden-bart-forecast.yml) | finding | McFadden — pre-BART logit forecast matched observed BART share | 6 | 7v / 2i / 0o | 1v / 0i / 0o | 43 |
@@ -82,6 +83,7 @@ Sorted by: kind, then alphabetically.
 | [flanders.yml](jurisdiction/flanders.yml) | jurisdiction | Flanders | 3 | 1v / 0i / 0o | — | 16 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 2 | 1v / 0i / 0o | — | 15 |
 | [greater-rotterdam.yml](jurisdiction/greater-rotterdam.yml) | jurisdiction | Greater Rotterdam | 3 | 1v / 0i / 0o | — | 17 |
+| [hangzhou.yml](jurisdiction/hangzhou.yml) | jurisdiction | Hangzhou | 3 | 1v / 0i / 0o | — | 17 |
 | [london.yml](jurisdiction/london.yml) | jurisdiction | London | 3 | 2v / 0i / 0o | — | 17 |
 | [metro-manila.yml](jurisdiction/metro-manila.yml) | jurisdiction | Metro Manila | 3 | 1v / 0i / 0o | — | 17 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 1v / 0i / 0o | — | 14 |

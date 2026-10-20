@@ -21,6 +21,11 @@ description: |
   [Guo et al. 2022](../../catalog/guo-et-al-2022-rainfall-taxi-mobility-zhuhai.md).
   So stated retiming in rain is not yet matched by an observed shift of the morning peak; the
   taxi data are aggregate and classed by daily rain. [inference]
+  Hourly Hangzhou Metro entries, with rain matched to the hour, were still about 3% below the
+  dry level in the first hour after rain, off-peak. [verified] Source:
+  [Li et al. 2026](../../catalog/li-et-al-2026-rainfall-metro-entry-hangzhou.md).
+  So delayed trips are not released in the hour after rain, or are outweighed by trips
+  dropped; counts of entries cannot say which. [inference]
   How many minutes rain moves an observed departure is [open].
 properties:
   dimension: departure-time
@@ -35,6 +40,8 @@ links:
   - target: ../../catalog/cools-et-al-2010-weather-stated-adaptation-flanders.md
     relationship: cites
   - target: ../../catalog/guo-et-al-2022-rainfall-taxi-mobility-zhuhai.md
+    relationship: cites
+  - target: ../../catalog/li-et-al-2026-rainfall-metro-entry-hangzhou.md
     relationship: cites
   - target: ../choice.ont.yml
     relationship: instance-of

@@ -1,0 +1,17 @@
+class: jurisdiction
+label: Hangzhou
+description: |
+  A city in eastern China whose metro ran about 135 km and carried about 630 million passengers
+  in 2019, and which averages about 12 days with precipitation in January. [verified] Source:
+  [Li et al. 2026](../../catalog/li-et-al-2026-rainfall-metro-entry-hangzhou.md), citing the
+  Hangzhou statistics bureau and the WMO; those sources were not read.
+properties:
+  level: municipal
+  currency: CNY
+links:
+  - target: ../jurisdiction/china.yml
+    relationship: part-of
+  - target: ../../catalog/li-et-al-2026-rainfall-metro-entry-hangzhou.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

@@ -109,6 +109,14 @@ description: |
   moving the morning peak. It is aggregate taxi flow from a fixed fleet, classed by daily rain,
   so it cannot show individual travellers retiming or rule out shifts within the hour.
   [inference]
+  With rain matched to the hour, the trips lost in rain do not come straight back. At Hangzhou
+  Metro stations in January 2019, hourly entries off-peak were 4–9% lower during light rain and
+  still 3–6% lower in the first dry hour after it. In the evening peak, rain hours and the hour
+  after them had 2.6–4.4% more entries at balanced stations. [verified] Source:
+  [Li et al. 2026](../../catalog/li-et-al-2026-rainfall-metro-entry-hangzhou.md).
+  So no rebound of delayed trips shows within the hour after rain, while evening trips home
+  hold up or gain riders, perhaps from exposed modes. These are station entries, not
+  travellers, from 24 light rain events in one winter month. [inference]
   Whether the shift differs by income, any sex difference in observed rain behaviour, how rain
   changes the cost of waiting for transit, how far rain moves departures in observed travel,
   and the total effect including changes to trip
@@ -154,6 +162,8 @@ links:
   - target: ../../catalog/cools-et-al-2010-weather-stated-adaptation-flanders.md
     relationship: cites
   - target: ../../catalog/guo-et-al-2022-rainfall-taxi-mobility-zhuhai.md
+    relationship: cites
+  - target: ../../catalog/li-et-al-2026-rainfall-metro-entry-hangzhou.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
