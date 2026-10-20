@@ -31,7 +31,7 @@ Sorted by: kind, then alphabetically.
 | [parking-choice.yml](choice/parking-choice.yml) | choice | Parking Choice | 2 | 0v / 1i / 0o | — | 19 |
 | [route-choice.yml](choice/route-choice.yml) | choice | Route Choice | 2 | 0v / 1i / 0o | — | 21 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
-| [rain.yml](context/rain.yml) | context | Rain | 25 | 23v / 22i / 1o | — | 229 |
+| [rain.yml](context/rain.yml) | context | Rain | 26 | 25v / 24i / 1o | — | 244 |
 | [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [arup-its-accent-2015-uk-values-of-time.yml](finding/arup-its-accent-2015-uk-values-of-time.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices) | 6 | 4v / 0i / 0o | 2v / 1i / 0o | 40 |
 | [belloc-2022-rain-commute-mode-share-us.yml](finding/belloc-2022-rain-commute-mode-share-us.yml) | finding | Belloc, Gimenez-Nadal & Molina 2022 — on rainy days US workers' commuting minutes are 2.1 points more by car, from public transport and walking, with no change in commuting time | 5 | 3v / 1i / 0o | — | 41 |
@@ -65,6 +65,7 @@ Sorted by: kind, then alphabetically.
 | [nordbakke-olsen-2019-rain-car-reliance-by-sex.yml](finding/nordbakke-olsen-2019-rain-car-reliance-by-sex.yml) | finding | Nordbakke & Olsen 2019 — sex does not predict saying one always drives in rain, among Oslo and Stavanger adults who are not habitual drivers | 5 | 4v / 1i / 0o | — | 40 |
 | [novales-2021-rain-boarding-lost-time.yml](finding/novales-2021-rain-boarding-lost-time.yml) | finding | Novales et al. 2021 — heavy rain adds 1.6 seconds to boarding at a sheltered A Coruña bus stop | 4 | 4v / 1i / 0o | — | 37 |
 | [paulley-2006-fare-elasticities.yml](finding/paulley-2006-fare-elasticities.yml) | finding | Paulley et al. 2006 — UK bus fare elasticity about −0.4 short run, −1.0 long run | 6 | 3v / 0i / 0o | 2v / 0i / 0o | 34 |
+| [sabir-2011-hourly-rain-mode-choice-netherlands.yml](finding/sabir-2011-hourly-rain-mode-choice-netherlands.yml) | finding | Sabir 2011 — in Dutch national travel diaries of 1996–2005 rain in the hour of departure moves about three points of trip share from the bicycle to the car | 5 | 2v / 1i / 0o | — | 44 |
 | [sakamoto-2015-torrential-rain-departure-shift-tokai.yml](finding/sakamoto-2015-torrential-rain-departure-shift-tokai.yml) | finding | Sakamoto & Fujita 2015 — on a torrential-rain evening in Tokai, 59% of train commuters left more than 30 minutes off their usual time, twice as many later as earlier | 4 | 3v / 1i / 0o | — | 39 |
 | [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 6 | 6v / 1i / 0o | 2v / 1i / 0o | 43 |
 | [spitsmijden-peak-avoidance-reward.yml](finding/spitsmijden-peak-avoidance-reward.yml) | finding | Spitsmijden — paying volunteers to avoid the peak halved their peak passages, mostly by retiming | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 31 |
@@ -93,7 +94,7 @@ Sorted by: kind, then alphabetically.
 | [london.yml](jurisdiction/london.yml) | jurisdiction | London | 3 | 2v / 0i / 0o | — | 17 |
 | [metro-manila.yml](jurisdiction/metro-manila.yml) | jurisdiction | Metro Manila | 3 | 1v / 0i / 0o | — | 17 |
 | [nagoya.yml](jurisdiction/nagoya.yml) | jurisdiction | Nagoya | 3 | 1v / 0i / 0o | — | 16 |
-| [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 4 | 3v / 0i / 0o | — | 24 |
+| [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 5 | 4v / 0i / 0o | — | 29 |
 | [norway.yml](jurisdiction/norway.yml) | jurisdiction | Norway | 2 | 1v / 0i / 0o | — | 14 |
 | [oslo.yml](jurisdiction/oslo.yml) | jurisdiction | Oslo | 3 | 1v / 0i / 0o | — | 16 |
 | [philippines.yml](jurisdiction/philippines.yml) | jurisdiction | Philippines | 2 | 1v / 0i / 0o | — | 14 |
