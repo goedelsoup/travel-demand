@@ -4,10 +4,23 @@ description: |
   Time spent moving in the vehicle, whether driving or riding. Every other time component is
   valued relative to it, so it is the numeraire of generalized cost. [inference]
   It weighs on mode choice, where modes differ most in speed, and on route choice, where it is the attribute every route model includes. [inference]
+  Not every in-vehicle minute is valued alike. In a 1995 stated-preference survey of SR 91
+  travellers, moving one minute of a trip from free-flowing to congested traffic cost $7.855
+  divided by total trip minutes on top of a total-time value near $6/h: $0.30 on the median
+  26-minute trip, $0.13 on a 60-minute one; the authors recommend that increment for Level of
+  Service E or F and an interim mark-up of 2.5 on the value of time in congested periods.
+  [verified] Source:
+  [Small, Noland, Chu & Lewis 1999](../../catalog/small-noland-chu-lewis-1999-nchrp-431-congestion-predictability.md),
+  section 5.1.
+  So a congestion weight on in-vehicle time from that study is not a constant: it runs from
+  about 8 on a 10-minute trip to about 2 on an hour's trip, and the authors place it toward the
+  upper end for US cities. [inference]
 properties:
   component_kind: in-vehicle-time
   natural_unit: minutes
 links:
+  - target: ../../catalog/small-noland-chu-lewis-1999-nchrp-431-congestion-predictability.md
+    relationship: cites
   - target: ../choice/mode-choice.yml
     relationship: weighs-on
   - target: ../choice/route-choice.yml
