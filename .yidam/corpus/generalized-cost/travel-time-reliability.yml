@@ -61,6 +61,20 @@ description: |
   pp. 9–16 (conference paper). It reports no percentiles, so it does not give the conversion;
   on links where the slower of two modes holds 9% to 67% of the runs, a single figure
   for percentile spread over standard deviation would mean little. [inference]
+  The standard deviation in research for the DfT on urban forecasting is built differently again. GPS probe
+  data from English urban A roads, 2003–2006, gave CV = 0.16 CI^1.02 d^−0.39, where CV is the
+  standard deviation over the mean, CI the mean over night-time travel time and d the distance in
+  km. Each standard deviation pools every car and van in a 15- or 30-minute slot of neutral-month
+  weekdays over three and a half years. The authors say it therefore also holds differences
+  between drivers and a trend over time, which they cannot separate out, and records beyond four
+  standard deviations of the mean were dropped first. They find the distribution right-skewed but
+  call a normal "usually an acceptable approximation". [verified] Source:
+  [Black & Chin 2007](../../catalog/black-chin-2007-forecasting-urban-travel-time-variability-d1.md)
+  pp. 10–12, 16, 38 and 65 (Deliverable D1, Internet Archive copy). Trimming takes out the rare
+  long delays that swell a standard deviation most, while between-driver spread adds to it most in
+  free flow. So a conversion measured on day-to-day data at a fixed time would not carry over to
+  this standard deviation unchanged. [inference] The report gives no percentiles, and the
+  conversion stays [open].
   Once scheduling costs are priced, spread itself may cost nothing more. In a 1995 SR 91
   stated-preference survey, a minute of standard deviation was worth $0.210 alone, but with
   expected minutes early and late and the probabilities of being late in the model it was
@@ -90,6 +104,8 @@ links:
   - target: ../../catalog/shrp2-l03-2012-reliability-mitigation-analytical-procedures.md
     relationship: cites
   - target: ../../catalog/susilawati-taylor-somenahalli-2010-adelaide-arterial-travel-time-distributions.md
+    relationship: cites
+  - target: ../../catalog/black-chin-2007-forecasting-urban-travel-time-variability-d1.md
     relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of
