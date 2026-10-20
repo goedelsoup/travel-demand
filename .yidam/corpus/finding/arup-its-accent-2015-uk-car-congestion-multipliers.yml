@@ -30,15 +30,23 @@ description: |
   The multipliers rise with time spent in a condition, most for commuting. The authors find no
   fault in the original analysis; the multipliers are "high and robust to modelling
   scrutiny", though problems in the data cannot be ruled out. They still judge the evidence
-  some way off the bar for TAG, which had not adopted congestion multipliers by 2022, and
-  recommend a scoping study before a new survey. [verified] Batley, Dekker & Mackie 2022,
-  sections 1.1, 3.4–3.6, 8 and 9.
-  So the headline UK value of time sits between light and heavy traffic.
-  Measured against free flow, all three heavy-traffic weights lie above the interval of the
-  worldwide heavy-congestion mean (1.82–2.36), in either model. Measured against SP1, commuting
-  moves from 1.37 (below it) to 2.10 (inside it) between the two models, and employees'
-  business stays below; other non-work is inside in both. Which base and which specification a multiplier comes from matter as
-  much as its size. [inference]
+  some way off the bar for TAG, and recommend a scoping study before a new survey. [verified]
+  Batley, Dekker & Mackie 2022, sections 1.1, 3.4–3.6, 8 and 9.
+  On presentation, the re-analysis says SP3 merged the M6 Toll study's six traffic levels into
+  three, each shown with a stylised picture. It does not take up the reviewers' point that the
+  heavy-traffic picture looked like gridlock. [verified] Same source, section 6.2. So the
+  first of the reviewers' causes is neither confirmed nor answered by the original team.
+  [inference]
+  The May 2026 TAG unit still does not vary road values of time with congestion: "more
+  research is needed before reliable values can be derived on a robust basis". [verified]
+  Source: [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md)
+  para 4.4.3, p. 16.
+  So the headline UK value of time sits between light and heavy traffic. Measured against
+  free flow, all three heavy-traffic weights lie above the interval of the worldwide
+  heavy-congestion mean (1.82–2.36), in either model. Measured against SP1, commuting moves
+  from 1.37 (below it) to 2.10 (inside it) between the two models, employees' business stays
+  below, and other non-work is inside in both. Which base and which specification a multiplier
+  comes from matter as much as its size. [inference]
 properties:
   method: stated-preference
   effect_value: 2.66
@@ -62,6 +70,8 @@ links:
   - target: ../../catalog/wsp-rand-mott-macdonald-2018-congestion-dependent-values-of-time.md
     relationship: cites
   - target: ../../catalog/batley-dekker-mackie-2022-cvtt-reanalysis.md
+    relationship: cites
+  - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of
