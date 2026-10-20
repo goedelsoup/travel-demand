@@ -1,0 +1,45 @@
+class: finding
+label: UTDFP 1977 — Bay Area car commuters with fixed work starts weigh a congestion minute at 1.6 early minutes, and reschedule little when congestion rises
+description: |
+  For San Francisco Bay Area car commuters in the pre-BART UTDFP sample with a fixed official
+  work start between 6 and 10 a.m., a logit over twelve five-minute arrival intervals from 40
+  minutes before to 15 minutes after that start traded on-vehicle time against minutes early
+  before the official start and the probability of arriving late. For 158 drive-alone
+  commuters the coefficients were −0.127 (t 1.70), −0.0782 (t 8.37) and −2.72 (t 8.12), a
+  ratio of congestion to early time of 1.6; for 135 shared-ride commuters congestion time was
+  consistent with zero. Eleven Bay Bridge drivers gave a ratio of 4.4. The mean shift in
+  drive-alone arrival per unit proportional rise in congestion time was −0.46 minutes, and a
+  25% rise moved the cumulative arrival distribution by under half a percentage point at any
+  time. The authors say the model should "perhaps be regarded as an empirical fit rather than
+  as a utility-maximizing choice model". [verified] Source:
+  [McFadden, Talvitie & Associates 1977](../../catalog/mcfadden-talvitie-1977-utdfp-trip-timing-work-auto.md),
+  Vol. V Part III Chapter 3, pages 201–217, Tables 32–35.
+  So measured against a contracted start, being late at all weighs about as much as 35 early
+  minutes (2.72/0.0782) or 21 congestion minutes for drive-alone commuters, and these workers
+  move their arrival very little for more congestion: about a tenth of a minute for a 25% rise
+  (0.25 × 0.46). Lateness enters only as a probability, so there is no per-minute late value to
+  set beside Small 1982's ratio. [inference]
+properties:
+  method: revealed-preference
+  effect_value: 1.6
+  effect_unit: "ratio of the logit coefficient on on-vehicle (congestion) time to that on minutes early before the official work start, drive-alone commuters starting 6–10 a.m. (−0.127, t 1.70, against −0.0782, t 8.37)"
+  conditions: |
+    Car commuters from the 991-case UTDFP Bay Area sample taken before BART, cut to 360 with a
+    fixed work start and a usual arrival within a one-hour window of it, and to 158 drive-alone
+    and 135 shared-ride with starts between 6 and 10 a.m.; not a random sample. Usual arrival
+    and official start from the survey; on-vehicle times from a congestion-corrected network
+    program with floating-car data, interpolated; lateness probability from a normal travel
+    time with standard deviation 0.2 times the congestion delay. Most subjects faced under five
+    minutes of peak delay. The chapter does not date the survey. [verified]
+  standing: verified
+links:
+  - target: ../pathway/peak-spreading.yml
+    relationship: supports
+    claim_tag: verified
+    source: mcfadden-talvitie-1977-utdfp-trip-timing-work-auto
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/mcfadden-talvitie-1977-utdfp-trip-timing-work-auto.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

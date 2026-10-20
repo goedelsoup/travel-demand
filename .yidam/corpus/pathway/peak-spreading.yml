@@ -33,6 +33,13 @@ description: |
   ended. [verified] Source:
   [Peer, Knockaert & Verhoef 2015](../../catalog/peer-knockaert-verhoef-2015-train-commuters-scheduling-spitsmijden.md)
   Table 6.
+  Without any price, congestion alone moves trips little where schedules are fixed. In a 1977
+  model of Bay Area car commuters with official work starts, a 25% rise in congestion time moved
+  the drive-alone arrival distribution by under half a percentage point at any time, and the
+  mean shift in arrival per unit proportional rise was −0.46 minutes; most of the sample faced
+  under five minutes of peak delay. [verified] Source:
+  [McFadden, Talvitie & Associates 1977](../../catalog/mcfadden-talvitie-1977-utdfp-trip-timing-work-auto.md)
+  Tables 34–35.
   So the pathway is real, but its size depends on the step in price at the window's edge and on
   how flexible travellers' hours are. A response within a subgroup should not be read as a
   change in a facility's peak share. [inference]
@@ -90,6 +97,8 @@ links:
   - target: ../../catalog/rouwendal-verhoef-knockaert-2010-rewards-vs-charges.md
     relationship: cites
   - target: ../../catalog/peer-knockaert-verhoef-2015-train-commuters-scheduling-spitsmijden.md
+    relationship: cites
+  - target: ../../catalog/mcfadden-talvitie-1977-utdfp-trip-timing-work-auto.md
     relationship: cites
   - target: ../pathway.ont.yml
     relationship: instance-of

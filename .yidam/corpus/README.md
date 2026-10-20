@@ -76,13 +76,14 @@ Sorted by: kind, then alphabetically.
 | [stockholm-trial-area-traffic.yml](finding/stockholm-trial-area-traffic.yml) | finding | Stockholm trial — traffic away from the cordon fell far less than across it | 8 | 7v / 1i / 0o | 1v / 0i / 0o | 47 |
 | [sunga-2017-rain-waiting-time-manila.yml](finding/sunga-2017-rain-waiting-time-manila.yml) | finding | Sunga, Diaz & Napalang 2017 — Ortigas commuters say their wait for public transport grows from 16 to 51 minutes in intense rain | 4 | 3v / 1i / 0o | — | 36 |
 | [tao-2018-rain-hourly-bus-ridership.yml](finding/tao-2018-rain-hourly-bus-ridership.yml) | finding | Tao et al. 2018 — hourly rain lowers Brisbane's weekend bus ridership but not its weekday ridership | 5 | 4v / 3i / 0o | — | 41 |
+| [utdfp-1977-official-start-trip-timing-bay-area.yml](finding/utdfp-1977-official-start-trip-timing-bay-area.yml) | finding | UTDFP 1977 — Bay Area car commuters with fixed work starts weigh a congestion minute at 1.6 early minutes, and reschedule little when congestion rises | 4 | 2v / 1i / 0o | 1v / 0i / 0o | 45 |
 | [wardman-2013-european-time-multipliers.yml](finding/wardman-2013-european-time-multipliers.yml) | finding | Wardman 2013 — European walk and wait multipliers average 1.68 and 1.80, below 2 | 6 | 4v / 3i / 0o | 0v / 4i / 0o | 47 |
 | [wardman-et-al-2026-worldwide-time-multipliers.yml](finding/wardman-et-al-2026-worldwide-time-multipliers.yml) | finding | Wardman et al. 2026 — worldwide walk and wait multipliers average 1.67 and 1.72 and are falling; early and late arrival 0.96 and 2.23 | 11 | 5v / 3i / 0o | 6v / 3i / 0o | 70 |
 | [wei-2019-rain-boarding-time-shift-brisbane.yml](finding/wei-2019-rain-boarding-time-shift-brisbane.yml) | finding | Wei 2019 — in Brisbane go card data frequent riders board later than usual in morning rain and earlier in evening-peak rain | 5 | 2v / 1i / 0o | — | 43 |
 | [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 3 | 0v / 2i / 0o | — | 16 |
 | [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
 | [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 7 | 7v / 2i / 2o | — | 54 |
-| [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 8 | 9v / 4i / 1o | — | 56 |
+| [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 9 | 10v / 5i / 1o | — | 64 |
 | [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 5 | 6v / 5i / 1o | — | 43 |
 | [a-coruna.yml](jurisdiction/a-coruna.yml) | jurisdiction | A Coruña | 3 | 1v / 0i / 0o | — | 17 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 2 | 1v / 0i / 0o | — | 14 |
@@ -132,7 +133,7 @@ Sorted by: kind, then alphabetically.
 | [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 13 | 6v / 6i / 1o | — | 102 |
 | [fare-mode-shift.yml](pathway/fare-mode-shift.yml) | pathway | Fare Change and Transit Patronage | 6 | 2v / 1i / 0o | — | 44 |
 | [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 7 | 2v / 5i / 0o | — | 55 |
-| [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 12 | 12v / 7i / 0o | — | 95 |
+| [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 13 | 13v / 7i / 0o | — | 104 |
 | [suppressed-demand.yml](pathway/suppressed-demand.yml) | pathway | Suppressed Demand from Reduced Road Capacity | 8 | 3v / 0i / 0o | — | 42 |
 | [london-congestion-charge.yml](policy-instrument/london-congestion-charge.yml) | policy-instrument | London Congestion Charge | 5 | 4v / 1i / 0o | — | 30 |
 | [road-capacity-change.yml](policy-instrument/road-capacity-change.yml) | policy-instrument | Road Capacity Change | 6 | 3v / 3i / 1o | — | 37 |
