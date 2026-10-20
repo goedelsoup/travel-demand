@@ -38,6 +38,14 @@ description: |
   no per-minute late term. [verified] Source: [McFadden, Talvitie & Associates 1977](../../catalog/mcfadden-talvitie-1977-utdfp-trip-timing-work-auto.md) Table 32.
   So this measures from a fixed start with a penalty for being late at all, as Small does, but
   without a late-minute value it cannot settle how the two reference points compare. [inference]
+  One stated-preference study prices both reference points at once. SR 91 travellers in 1995
+  paid $0.310 a late minute and $2.87 to avoid a late work arrival, measured from the arrival
+  they were shown as on time, and $0.98 more to avoid passing their own stated tolerance after
+  the official work start; an early minute cost $0.028–0.128 at 5–15 minutes early. [verified]
+  Source: [Small, Noland, Chu & Lewis 1999](../../catalog/small-noland-chu-lewis-1999-nchrp-431-congestion-predictability.md) Tables 24–25. The report's worked example measures arrivals from a
+  preferred arrival time, but the questionnaire is not in it. [verified]
+  So against a soft reference, crossing the hard deadline carries an extra penalty worth about
+  three late minutes. [inference]
   Models that also carry a reliability term give smaller schedule-delay penalties: early 0.31
   and late 2.00 worldwide. [verified] Source: [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5, p. 10.
 properties:
@@ -59,6 +67,8 @@ links:
   - target: ../../catalog/peer-knockaert-verhoef-2015-train-commuters-scheduling-spitsmijden.md
     relationship: cites
   - target: ../../catalog/mcfadden-talvitie-1977-utdfp-trip-timing-work-auto.md
+    relationship: cites
+  - target: ../../catalog/small-noland-chu-lewis-1999-nchrp-431-congestion-predictability.md
     relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of

@@ -25,6 +25,14 @@ description: |
   directly comparable. [verified] Converting needs the shape of the travel-time distribution:
   for a normal one, the 80th-minus-50th spread is 0.84 standard deviations. [inference] How the
   spread relates to the standard deviation on real, right-skewed distributions is [open].
+  Once scheduling costs are priced, spread itself may cost nothing more. In a 1995 SR 91
+  stated-preference survey, a minute of standard deviation was worth $0.210 alone, but with
+  expected minutes early and late and the probabilities of being late in the model it was
+  insignificant and of the wrong sign. The authors set the $0.210 against half the wage rate
+  for a ratio of 1.31, and warn that the two kinds of model "should not be added together".
+  [verified] Source: [Small, Noland, Chu & Lewis 1999](../../catalog/small-noland-chu-lewis-1999-nchrp-431-congestion-predictability.md) Tables 22–24 and section 5.2.3.
+  Against the same model's own value of time, $3.92/h, the ratio would be about 3.2, another
+  case of the denominator deciding the ratio. [inference]
   It weighs on route choice: the SR-91 express lanes were bought largely for their reliability. [inference]
 properties:
   component_kind: reliability
@@ -38,6 +46,8 @@ links:
   - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
     relationship: cites
   - target: ../../catalog/arup-its-accent-2015-vtts-phase-2-report.md
+    relationship: cites
+  - target: ../../catalog/small-noland-chu-lewis-1999-nchrp-431-congestion-predictability.md
     relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of
