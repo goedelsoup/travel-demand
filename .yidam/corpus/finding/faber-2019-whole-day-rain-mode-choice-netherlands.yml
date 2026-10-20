@@ -1,0 +1,45 @@
+class: finding
+label: Faber 2019 — in Dutch autumn travel diaries rain averaged over the day explains cycling's loss to the car slightly better than rain at departure, but predicts mode no better
+description: |
+  In Netherlands Mobility Panel diaries of autumn 2013–2017, nine ways of attaching station
+  weather to home-based trips were compared in one multinomial logit of car, transit, bicycle
+  and walking. A whole-day average weighted by when trips are made fitted best (log-likelihood
+  −57,649 against −57,744 for weather at departure and −57,896 without weather), and its rain
+  coefficient for the bicycle against the car was −0.127 per standard deviation against
+  −0.074 at departure. Hit rates on the 2018 wave differed by at most 0.0028 across methods,
+  and weighted daily was below seven of the other eight. In trip counts per person-day, a
+  standard deviation of weighted daily rain (0.19 mm/h) went with 4.27% fewer bicycle trips,
+  2.67% more car trips and no change in total trips. [verified] Source:
+  [Faber 2019](../../catalog/faber-2019-weather-travel-behaviour-thesis.md), chapter 4,
+  Tables 4.4–4.6, and chapter 5, Tables 5.8–5.9.
+  So a rainy day moves trips from the bicycle to the car without removing them, and day-level
+  rain describes that about as well as rain in the trip's own hour. The better fit may come
+  from blurring station matching error, as the thesis itself says, rather than from people
+  deciding on the day's weather. Significance of the chapter 4 coefficients is not
+  recoverable from the text, the stated choice count does not fit the null log-likelihood,
+  and it is a master's thesis. [inference]
+properties:
+  method: revealed-preference
+  effect_value: -0.127
+  effect_unit: "multinomial-logit coefficient of the bicycle against the car per standard deviation of rain averaged over the day, weighted by the hourly distribution of trips"
+  study_period: "2013"
+  conditions: |
+    Netherlands Mobility Panel waves 2013–2017, three-day diaries in the weeks around the
+    autumn school holiday, September to November; 2018 wave as test set. Home-based trips
+    only; walking available up to 10 km, cycling up to 20 km, transit unless missing or much
+    slower than the car. KNMI 10-minute station weather from the nearest station with data
+    within 30 km of the postcode-area centroid. Multinomial logit with distance, temperature,
+    wind and rain, standardised, car as reference. Trip counts by negative binomial models with
+    demographic, spatial and calendar controls. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../travel-measure/mode-share.yml
+    relationship: observes
+  - target: ../jurisdiction/netherlands.yml
+    relationship: observed-in
+  - target: ../../catalog/faber-2019-weather-travel-behaviour-thesis.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

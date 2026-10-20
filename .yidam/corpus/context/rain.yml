@@ -41,6 +41,16 @@ description: |
   and transit gains nothing, as in the four Dutch and Nordic regions and unlike the US. The
   diaries pool walking with cycling, and the first rain after a dry week raises the odds of
   walking or cycling, a sign the paper leaves unexplained. [inference]
+  In the Netherlands Mobility Panel's autumn diaries of 2013–2017, rain averaged over the day,
+  weighted by when trips are made, fitted mode choice slightly better than rain at departure
+  (log-likelihood −57,649 against −57,744) and gave a larger bicycle-against-car coefficient
+  (−0.127 against −0.074 per standard deviation), but predicted the 2018 wave no better. A
+  standard deviation of that daily rain (0.19 mm/h) went with 4.27% fewer bicycle trips and
+  2.67% more car trips per person-day, total trips unchanged. [verified] Source:
+  [Faber 2019](../../catalog/faber-2019-weather-travel-behaviour-thesis.md).
+  So, as in the 2008 diaries, the day's rain carries the effect on cycling, and a rainy day
+  moves trips to the car rather than removing them. The thesis notes that day-level rain may
+  fit better only because it blurs station matching error; it is a master's thesis. [inference]
   In Chicago-region travel diaries of 2018–19, with hourly weather from one airport station,
   an hour of light rain raised the odds of driving alone (0.5410) and walking (0.2488) against
   cycling in a mixed logit. Heavy rain where transit service is frequent lowered walking
@@ -212,6 +222,8 @@ links:
   - target: ../../catalog/creemers-wets-cools-2015-weather-travel-behaviour-netherlands.md
     relationship: cites
   - target: ../../catalog/khan-auld-2026-weather-activity-travel-chicago.md
+    relationship: cites
+  - target: ../../catalog/faber-2019-weather-travel-behaviour-thesis.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
