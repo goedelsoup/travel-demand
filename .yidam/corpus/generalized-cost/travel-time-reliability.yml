@@ -75,6 +75,19 @@ description: |
   free flow. So a conversion measured on day-to-day data at a fixed time would not carry over to
   this standard deviation unchanged. [inference] The report gives no percentiles, and the
   conversion stays [open].
+  On English motorways the DfT's day-to-day standard deviation is closer to the quantity a
+  conversion needs: it is taken across dates within one 15-minute period of one day type, so
+  time of day, day of week and season are held fixed. But each observation is the average over
+  all vehicles in the period, and periods flagged as incidents, understood to be journey times
+  more than 2 standard deviations above the mean, are removed first. The authors warn that this
+  rule assumes normality and understates the standard deviation. The report gives no
+  percentiles. [verified] Source:
+  [Mott MacDonald 2008](../../catalog/mott-macdonald-2008-dtdv-functions-motorways.md)
+  pp. 1–5 (Internet Archive copy). Even for a normal distribution, cutting it 2 standard
+  deviations above the mean lowers the standard deviation by about 6% and moves the
+  80th-minus-50th spread from 0.84 to about 0.86 standard deviations. Skewed travel times would
+  move it further, by an amount that depends on the shape. [inference] So the conversion stays
+  [open], and any value of it must say which tail was cut away first.
   Once scheduling costs are priced, spread itself may cost nothing more. In a 1995 SR 91
   stated-preference survey, a minute of standard deviation was worth $0.210 alone, but with
   expected minutes early and late and the probabilities of being late in the model it was
@@ -106,6 +119,8 @@ links:
   - target: ../../catalog/susilawati-taylor-somenahalli-2010-adelaide-arterial-travel-time-distributions.md
     relationship: cites
   - target: ../../catalog/black-chin-2007-forecasting-urban-travel-time-variability-d1.md
+    relationship: cites
+  - target: ../../catalog/mott-macdonald-2008-dtdv-functions-motorways.md
     relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of
