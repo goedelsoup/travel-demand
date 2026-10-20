@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 244a6932c28177face4bb37c180fc4bd7af23fddda30c301a7d0917201c530d3
+input_state: 7509dc65953dc5c0efa65019e84720aa3ccd4eb0eee54da228b94ab893d86f47
 input:
-  commit: 434a740a7a8c02adfaac929a6b7df088bfb210ea
+  commit: ce0b6902548267d43a12a2145e7863c580d98894
   manifest_sha256: 1f04bf5b545f2b66d48fd2ee72268306d1c32ec142f890afa59266fbc3edb4ff
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -69,7 +69,7 @@ input:
   - path: .yidam/corpus/parameter/mcfadden-1974-car-bus-logit-family-income.yml
     sha256: 4b1e5aa44aabc530061cb1de1f188d7ffa8af4674f1c6dc69c86b77de7ff5c56
   - path: .yidam/corpus/pathway/cordon-charge-trip-reduction.yml
-    sha256: ef01cf39b4c53e070ef4ed94892f677d1297a9bf7e1cbaaf95a4dd3b38e42e3e
+    sha256: d7414747c0f61283fe0cafd99c7f6abfa1c5081f5e87ac6668998a1195ad6bc4
   - path: .yidam/corpus/pathway/fare-mode-shift.yml
     sha256: 95e67dee9a58569abe9d1016f51578a45c4c4dfb95b96303239974e1d753acd2
   - path: .yidam/corpus/pathway/induced-demand.yml
@@ -88,12 +88,12 @@ input:
     sha256: 784712b0662bb606e42ec3afcf6a62c2d3b01f3a069a3771cede38abf6b59248
   - path: .yidam/corpus/travel-measure/vehicle-kilometres-travelled.yml
     sha256: bcfd95e94c120cb84ff8fecc685c7749f57b439d8f0463b3c8da4fa10cc4d512
-  resolved_graph_sha256: 743c0037d57ad1da29470a0b4674aff8339d9a72055a5ace439f5686b58bc695
+  resolved_graph_sha256: 1394a054fa16c2c659e9101a660c3bd7dbe4e863d38b66df05bf0e11f1042a47
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 3df70e180fccc81dc6ef7889db141e51d4a9b750541466b476e02bf8ccbd3c7e
+  sha256: d616d2995fd93741ca91ebb1542f14dc18cb548e449debd317a7ebdf8c00c2eb
 - path: .yidam/computed/engine-pack.json
-  sha256: e84f861c81656a226c9d3914733e3df1781b757fce457c207b932ed406d407c3
+  sha256: 8fd6ef10c5ca133cadd8433b75b494f7768f5169c0965bf5d2d3439300ade8c4
