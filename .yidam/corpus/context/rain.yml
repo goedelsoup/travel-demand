@@ -51,6 +51,14 @@ description: |
   So, as in the 2008 diaries, the day's rain carries the effect on cycling, and a rainy day
   moves trips to the car rather than removing them. The thesis notes that day-level rain may
   fit better only because it blurs station matching error; it is a master's thesis. [inference]
+  In the Dutch national travel surveys of 1996–2005, about 3.5 million trips, rain of more than
+  0.1 mm in the hour of departure went with a bicycle share 3.2 points lower and a car share 3.9
+  points higher over all trips, bus, tram and metro gaining 0.2. Commuting moved least, and in
+  daily trip counts such rain cut cycling trips by 7.9% and all trips by 0.6%. [verified]
+  Source: [Sabir 2011](../../catalog/sabir-2011-weather-travel-behaviour-thesis.md).
+  So in the hour as on the day, rain moves Dutch trips from the bicycle mostly to the car, about
+  an eighth of cycling's share, and removes few of them. Every traveller is given all six modes
+  and significance is not recoverable from the text. [inference]
   In Chicago-region travel diaries of 2018–19, with hourly weather from one airport station,
   an hour of light rain raised the odds of driving alone (0.5410) and walking (0.2488) against
   cycling in a mixed logit. Heavy rain where transit service is frequent lowered walking
@@ -167,6 +175,11 @@ description: |
   So heavy rain moves departures by recalled half-hours and more, mostly later, and leaving
   early depends on knowing the rain where one is going. That is one event recalled four months
   later, with rain and stopped trains together. [inference]
+  For Dutch car commuters in 1996, a duration model of morning departure with hourly weather is
+  reported to show no evidence that bad weather makes them leave earlier, and snow about 5
+  minutes later; no estimates are given. [verified] Source:
+  [Sabir 2011](../../catalog/sabir-2011-weather-travel-behaviour-thesis.md).
+  That is a null that cannot be sized or checked, and not about rain alone. [inference]
   Whether the shift differs by income, any sex difference in observed rain behaviour, how rain
   changes the cost of waiting for transit, how far rain moves departures in observed travel,
   and the total effect including changes to trip
@@ -224,6 +237,8 @@ links:
   - target: ../../catalog/khan-auld-2026-weather-activity-travel-chicago.md
     relationship: cites
   - target: ../../catalog/faber-2019-weather-travel-behaviour-thesis.md
+    relationship: cites
+  - target: ../../catalog/sabir-2011-weather-travel-behaviour-thesis.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of
