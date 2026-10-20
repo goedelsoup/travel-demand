@@ -1,0 +1,27 @@
+class: valuation
+label: Congested Car Time Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026)
+description: |
+  Across 192 estimates from 55 studies worldwide that do not distinguish degrees of congestion,
+  a minute of car time in congested traffic is valued at 1.48 times a minute in free flow on
+  average (95% CI 1.41–1.55; median 1.35). [verified] Source:
+  [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5,
+  p. 10. The meta-model finds no change over time and no difference between revealed and stated
+  preference, and implies 1.33 in a major metropolis and 1.51 elsewhere. [verified] The EU and
+  Sweden use 1.5 (Table 1). [verified]
+properties:
+  valuation_kind: congested-time-multiplier
+  value: 1.48
+  value_unit: ratio to the free-flow in-vehicle value of car time
+  range: |
+    95% CI of the mean 1.41–1.55. Implied by the meta-model (Table 8, S25–S26): 1.33 in a major
+    metropolis, 1.51 elsewhere. [verified]
+  standing: verified
+links:
+  - target: ../generalized-cost/in-vehicle-time.yml
+    relationship: prices
+  - target: ../finding/wardman-et-al-2026-worldwide-time-multipliers.yml
+    relationship: estimated-in
+  - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
+    relationship: cites
+  - target: ../valuation.ont.yml
+    relationship: instance-of
