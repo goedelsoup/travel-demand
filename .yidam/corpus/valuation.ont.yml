@@ -12,7 +12,7 @@ properties:
   - name: valuation_kind
     type: string
     required: true
-    values: [value-of-time, value-of-reliability, schedule-delay-early, schedule-delay-late, out-of-vehicle-multiplier, elasticity, cross-elasticity]
+    values: [value-of-time, value-of-reliability, schedule-delay-early, schedule-delay-late, out-of-vehicle-multiplier, congested-time-multiplier, elasticity, cross-elasticity]
     description: Which kind of rate this is.
   - name: value
     type: number

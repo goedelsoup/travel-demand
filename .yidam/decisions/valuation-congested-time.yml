@@ -1,0 +1,29 @@
+id: valuation-congested-time
+summary: A valuation may be a congested-time multiplier — car time in congested traffic as a ratio to free-flow car time — as its own kind, not filed under out-of-vehicle multipliers
+context: |
+  `valuation_kind` is a closed set: value-of-time, value-of-reliability, schedule-delay-early,
+  schedule-delay-late, out-of-vehicle-multiplier, elasticity, cross-elasticity. Wardman et al.
+  2026, already in the catalog, gives meta-analysis means for car time in congested traffic as
+  a ratio to car time in free flow (Table 5: no distinction of degree 1.48, moderate 1.31,
+  heavy 2.09), alongside the walk, wait, early, late and reliability means that the corpus
+  already holds as valuations. None of the seven kinds describes them. The rate weighs an
+  in-vehicle minute against another in-vehicle minute, so "out-of-vehicle-multiplier" would be
+  false, and "value-of-time" is a money rate, not a ratio. The class contract forbids writing a
+  node to fit a set it does not belong to.
+decision: |
+  Add `congested-time-multiplier` to `valuation_kind`. Such a valuation prices
+  `generalized-cost/in-vehicle-time` and states its value as a ratio to free-flow in-vehicle
+  time, with the degree of congestion and how the source defined it in its prose. No other
+  property, edge or class changes.
+rationale: |
+  Alternatives considered:
+    - A `generalized-cost` node for congested time. Congested time is not a separate component
+      a traveller incurs beside in-vehicle time; it is in-vehicle time valued at a different
+      rate, which is what a valuation is. A new component would duplicate in-vehicle time.
+    - A wider "time-multiplier" kind covering both out-of-vehicle and congested time. It would
+      merge two kinds the corpus already distinguishes by the component they price, and
+      rename an existing value used by four nodes.
+    - Leaving the evidence as prose on the in-vehicle-time node. The means, intervals and
+      counts would then sit outside the gate.
+  Nothing outside the valuation nodes reads `valuation_kind`: the engine pack draws on
+  `parameter` nodes. Adding a value to the closed set fails no existing node.
