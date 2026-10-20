@@ -1,0 +1,45 @@
+class: finding
+label: Small et al. 1999 — SR 91 travellers in a stated-preference survey pay about 30 cents more for a congested minute than a free-flowing one on a 26-minute trip, an increment that shrinks with trip length
+description: |
+  Residents along SR 91 in Orange and Riverside counties, surveyed by mail in 1995, chose
+  between trips described by total travel time, the fraction of it in congested conditions and
+  cost. In Model 1 (5644 choices) a minute of total time was worth $0.1055 ($6.33/h), a third of
+  the median wage, and moving one minute from uncongested to congested travel cost $7.625
+  divided by total trip minutes: $0.29 at the median 26 minutes, "nearly three times the value
+  of the time itself". In the preferred Model 5 (5056 choices) the value of total time rose
+  with household income from $2.64/h at $15,000 to $8.05/h at $95,000, and the increment was
+  $7.855/T: $0.79 a minute on a 10-minute trip, $0.30 on 26 minutes, $0.13 on 60 minutes.
+  Income acted on the value of total time and not on the increment. With congested minutes in
+  place of the fraction, uncongested time was valued "essentially at zero" and a congested
+  minute at $0.204; the authors prefer the fractional form. They recommend adding $7.855/T for
+  each minute at Level of Service E or F rather than A–D, call the values "probably toward the
+  upper end of the range likely to apply" in US metropolitan areas, and in the summary propose
+  an interim "mark-up" of 2.5 on the value of time in congested periods. [verified] Source:
+  [Small, Noland, Chu & Lewis 1999](../../catalog/small-noland-chu-lewis-1999-nchrp-431-congestion-predictability.md),
+  summary and section 5.1, Tables 18–21.
+  So in Model 1 a congested minute on the median trip costs about 3.8 free-flowing minutes
+  ((0.1055 + 0.29)/0.1055), about 8 on a 10-minute trip and about 2.2 on a 60-minute one: the
+  form makes the penalty depend on the share of the trip congested, not on congested minutes,
+  so no single multiplier reproduces it, and the 2.5 sits inside that range. The authors say
+  the format undervalued total time, which would inflate these ratios. [inference]
+properties:
+  method: stated-preference
+  effect_value: 0.30
+  effect_unit: "1995 dollars of extra perceived cost for moving one minute from uncongested to congested travel on a 26-minute trip, Model 5 ($7.855 divided by total trip minutes; fraction-congested coefficient −7.2716, t −21.56, over cost −0.9257)"
+  study_period: "1995"
+  conditions: |
+    Mail survey of addresses in zip codes along SR 91, Orange and Riverside counties,
+    California, July and November 1995, while HOV and toll lanes were being built; respondents
+    faced severe congestion in daily travel. Pairwise hypothetical trips in a survey the authors
+    say focused attention on congestion; congestion was presented as a fraction of total time;
+    the report equates congested travel with Levels of Service E and F. t-statistics not
+    corrected for repeated choices by a respondent. The questionnaire wording is not in the
+    report. [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/small-noland-chu-lewis-1999-nchrp-431-congestion-predictability.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
