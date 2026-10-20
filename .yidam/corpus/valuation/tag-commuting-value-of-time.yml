@@ -13,6 +13,13 @@ description: |
   in the same ratio of 2.19. [verified] Its authors note the gap was about 9% in the 2003 study
   and 12% in a meta-analysis, and that it "requires additional research to be fully defensible".
   [verified] Source: [Arup, ITS Leeds and Accent 2015](../../catalog/arup-its-accent-2015-vtts-phase-2-report.md) Table 7.28, p. 245; p. 223.
+  TAG's £15.51 is that £11.21 times the same factor of 1.384 that turns every 2014 value into
+  2023 prices and values: the rise in the GDP deflator times growth in GDP per person, at an
+  elasticity of 1. [verified] Source:
+  [TAG Data Book v2.03](../../catalog/dft-2026-tag-data-book-v2-03.md) sheets Source VoT, A1.3.1
+  (formulas) and Annual Parameters.
+  One factor for all purposes leaves the ratio between them as the 2014 survey found it.
+  [inference]
   So TAG carries forward a commuting premium its own evidence base flags as unexplained. [inference] Whether
   it reflects a real difference or the 2015 survey design is [open].
 properties:

@@ -10,6 +10,10 @@ description: |
   has a 95% confidence interval of about ±70%, against just under ±30% for most others; the
   study's all-mode value, £5.12 at 2014 prices, was 24% below the previous UK value. [verified]
   Source: [Arup, ITS Leeds and Accent 2015](../../catalog/arup-its-accent-2015-vtts-phase-2-report.md) section 7.7, p. 249; Table 7.28, p. 245.
+  TAG's £7.08 is that £5.12 rebased by the GDP deflator from 2014 to 2023 and raised with GDP
+  per person at an elasticity of 1. [verified] Source:
+  [TAG Data Book v2.03](../../catalog/dft-2026-tag-data-book-v2-03.md) sheets Source VoT, A1.3.1
+  (formulas) and Annual Parameters.
 properties:
   valuation_kind: value-of-time
   value: 7.08
