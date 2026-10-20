@@ -25,8 +25,18 @@ description: |
   in 2002, while central London's fell 9% over the whole week. [verified] Source:
   [TfL 2009](../../catalog/tfl-2009-travel-in-london-report-1.md).
   So a central cordon charge leaves region-wide VKT too little changed to see in measured
-  totals. [inference] A region-wide effect net of the background trend, and a measured county
-  vehicle-km series for Stockholm, are [open]
+  totals. [inference]
+  Sweden's odometer statistics do not supply the missing Stockholm series. Swedish-registered
+  cars drove 0.8% more in 2006 than in 2005 and 1.8% more in 2007, but that is a national total
+  including driving abroad. Its county split follows the owner's address, puts company cars in
+  the company's county, and is open only from 2013; Trafikanalys itself says such figures do
+  not measure a region's traffic. [verified] Source:
+  [Trafikanalys 1999–2015 series and 2016 quality declaration](../../catalog/trafikanalys-korstrackor-1999-2015.md)
+  Table 1, introduction and quality declaration 1.1–1.2.
+  A fall of a few percent in one county's vehicle-km would move the national total by only that
+  county's share of it, so the national series can neither show nor rule out the effect.
+  [inference] A region-wide effect net of the background trend, and a measured county
+  vehicle-km series for Stockholm, remain [open].
   Part of the reduction operates through mode choice: commute trips leaving the car mostly
   moved to transit, while discretionary trips almost never did. [verified]
   Source: [Eliasson 2007](../../catalog/eliasson-2007-stockholm-effects-summary.md).
@@ -97,6 +107,8 @@ links:
   - target: ../../catalog/tfl-2007-congestion-charging-fifth-monitoring-report.md
     relationship: cites
   - target: ../../catalog/tfl-2009-travel-in-london-report-1.md
+    relationship: cites
+  - target: ../../catalog/trafikanalys-korstrackor-1999-2015.md
     relationship: cites
   - target: ../pathway.ont.yml
     relationship: instance-of
