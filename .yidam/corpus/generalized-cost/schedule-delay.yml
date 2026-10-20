@@ -20,6 +20,13 @@ description: |
   So the evidence agrees that late is dearer than travel and early cheaper, but puts late at
   roughly 2–2.5 times early, not Small's 3.9. [inference] Whether a preferred arrival time and an
   official start give comparable penalties is [open].
+  In revealed arrival choices of Dutch peak car commuters, 2009, the reference point itself
+  matters. Against a preferred arrival time stated in a questionnaire, an early hour cost €9.17
+  and a late hour €7.05, below travel time at €29.46; against the driver's own usual weekday
+  arrival, €21.62 and €20.22, with travel time at €5.20 and not significant. No fixed lateness
+  penalty was estimated. [verified] Source: [Peer et al. 2014](../../catalog/peer-et-al-2014-long-run-short-run-scheduling-spitsmijden.md) Table 2.
+  So a schedule-delay value holds only for the reference time it was measured from, and in
+  these volunteers late was no dearer than early by the minute. [inference]
   Models that also carry a reliability term give smaller schedule-delay penalties: early 0.31
   and late 2.00 worldwide. [verified] Source: [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5, p. 10.
 properties:
@@ -35,6 +42,8 @@ links:
   - target: ../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md
     relationship: cites
   - target: ../../catalog/wardman-2013-value-of-time-multipliers-europe.md
+    relationship: cites
+  - target: ../../catalog/peer-et-al-2014-long-run-short-run-scheduling-spitsmijden.md
     relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of
