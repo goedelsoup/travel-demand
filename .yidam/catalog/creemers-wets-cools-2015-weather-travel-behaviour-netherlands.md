@@ -1,5 +1,5 @@
 ---
-name: Creemers, Wets & Cools 2015 — Meteorological variation in daily travel behaviour: evidence from revealed preference data from the Netherlands
+name: "Creemers, Wets & Cools 2015 — Meteorological variation in daily travel behaviour: evidence from revealed preference data from the Netherlands"
 description: "Theoretical and Applied Climatology, 2015; the author's manuscript is open on ORBi (Liège). 120,770 trips from the Dutch national travel survey MON2008 matched to hourly weather from the nearest of 36 KNMI stations at the trip's origin municipality. Multinomial logit models estimated by generalised estimating equations for mode (car, public transport, non-motorised, other) and for trip purpose. In the mode model, each hour of rain so far that day lowers the odds of a non-motorised mode against the car by about 4% (−0.0038 per 0.1 h, SE 0.0006); rain had no significant effect on public transport against the car, and the rain amount and duration in the hour of the trip were not retained. The first rain in seven days goes with higher odds of non-motorised travel, which the paper does not discuss. In the purpose model, rain in the hour of departure lowers the odds of a leisure trip against a commute. Only coefficients are reported, with variables kept by significance. Read in full from the author's manuscript."
 type: paper
 obtained: true
