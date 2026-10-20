@@ -1,0 +1,40 @@
+class: finding
+label: Creemers, Wets & Cools 2015 — in Dutch travel diaries each hour of rain so far that day lowers the odds of walking or cycling against the car, with no detected effect of rain in the trip's own hour or on public transport
+description: |
+  In 120,770 trips from the Dutch national travel survey of 2008, with hourly weather from the
+  nearest station to the trip's origin, rain duration so far that day lowered the odds of a
+  non-motorised mode (cycling, moped or walking) against the car: −0.0038 per tenth of an hour
+  (SE 0.0006). It had no significant effect on public transport against the car (0.0012, SE
+  0.0014). Rain amount and duration in the hour of the trip were not retained at 5%. The first
+  rain in seven days raised the odds of a non-motorised mode (0.4554, SE 0.1189), which the
+  paper does not discuss. [verified] Source:
+  [Creemers, Wets & Cools 2015](../../catalog/creemers-wets-cools-2015-weather-travel-behaviour-netherlands.md),
+  section 4.2, Tables 6 and 7.
+  So each hour of rain earlier in the day lowers the odds of walking or cycling against the car
+  by about 4%, and five hours by about 17%, while rain only in the hour of the trip shows no
+  effect strong enough to be kept. Walking and cycling are pooled, the hourly terms were dropped
+  rather than estimated as zero, and the first-rain term runs the other way. [inference]
+properties:
+  method: revealed-preference
+  effect_value: -0.0038
+  effect_unit: "logit coefficient of a non-motorised mode (cycling, moped, walking) against the car per 0.1 h of rain so far that day"
+  study_period: "2008"
+  conditions: |
+    Dutch national travel survey MON2008: 18,102 households, 70.3% response, 120,770 weighted
+    trips; 47.9% car, 4.7% public transport, 45.9% non-motorised. Hourly weather from the
+    nearest of 36 KNMI stations to the origin municipality. Multinomial logit estimated by
+    generalised estimating equations, controlling for socio-demographics, urbanisation, purpose,
+    distance and peak hour, with physiologically equivalent temperature for thermal comfort.
+    Variables kept only when significant at 5%. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../travel-measure/mode-share.yml
+    relationship: observes
+  - target: ../jurisdiction/netherlands.yml
+    relationship: observed-in
+  - target: ../../catalog/creemers-wets-cools-2015-weather-travel-behaviour-netherlands.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
