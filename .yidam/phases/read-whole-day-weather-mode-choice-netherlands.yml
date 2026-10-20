@@ -1,0 +1,9 @@
+format_version: 1
+phase: read-whole-day-weather-mode-choice-netherlands
+type: Investigation
+input:
+  commit: 43929f1e571224eb6c12ace96aa49ffbb3486655
+  manifest_sha256: 1f04bf5b545f2b66d48fd2ee72268306d1c32ec142f890afa59266fbc3edb4ff
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  kuten: inquiry
+  kuten_revision: 2

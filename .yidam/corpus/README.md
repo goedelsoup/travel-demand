@@ -31,7 +31,7 @@ Sorted by: kind, then alphabetically.
 | [parking-choice.yml](choice/parking-choice.yml) | choice | Parking Choice | 2 | 0v / 1i / 0o | — | 19 |
 | [route-choice.yml](choice/route-choice.yml) | choice | Route Choice | 2 | 0v / 1i / 0o | — | 21 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
-| [rain.yml](context/rain.yml) | context | Rain | 24 | 22v / 21i / 1o | — | 217 |
+| [rain.yml](context/rain.yml) | context | Rain | 25 | 23v / 22i / 1o | — | 229 |
 | [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [arup-its-accent-2015-uk-values-of-time.yml](finding/arup-its-accent-2015-uk-values-of-time.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices) | 6 | 4v / 0i / 0o | 2v / 1i / 0o | 40 |
 | [belloc-2022-rain-commute-mode-share-us.yml](finding/belloc-2022-rain-commute-mode-share-us.yml) | finding | Belloc, Gimenez-Nadal & Molina 2022 — on rainy days US workers' commuting minutes are 2.1 points more by car, from public transport and walking, with no change in commuting time | 5 | 3v / 1i / 0o | — | 41 |
@@ -43,6 +43,7 @@ Sorted by: kind, then alphabetically.
 | [creemers-2015-rain-hours-non-motorised-netherlands.yml](finding/creemers-2015-rain-hours-non-motorised-netherlands.yml) | finding | Creemers, Wets & Cools 2015 — in Dutch travel diaries each hour of rain so far that day lowers the odds of walking or cycling against the car, with no detected effect of rain in the trip's own hour or on public transport | 5 | 2v / 1i / 0o | — | 40 |
 | [duranton-turner-2011-fundamental-law.yml](finding/duranton-turner-2011-fundamental-law.yml) | finding | Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km | 6 | 7v / 0i / 0o | 2v / 0i / 0o | 38 |
 | [eliasson-stockholm-trial.yml](finding/eliasson-stockholm-trial.yml) | finding | Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held | 7 | 8v / 2i / 0o | 1v / 0i / 0o | 47 |
+| [faber-2019-whole-day-rain-mode-choice-netherlands.yml](finding/faber-2019-whole-day-rain-mode-choice-netherlands.yml) | finding | Faber 2019 — in Dutch autumn travel diaries rain averaged over the day explains cycling's loss to the car slightly better than rain at departure, but predicts mode no better | 5 | 2v / 1i / 0o | — | 45 |
 | [faber-2022-rain-sensitivity-by-modality-style.yml](finding/faber-2022-rain-sensitivity-by-modality-style.yml) | finding | Faber et al. 2022 — multimodal Dutch travellers abandon the bicycle in bad weather far more than car-and-bike or car-mostly travellers | 5 | 4v / 1i / 0o | — | 42 |
 | [fan-2016-perceived-wait-by-stop-amenity.yml](finding/fan-2016-perceived-wait-by-stop-amenity.yml) | finding | Fan, Guthrie & Levinson 2016 — at a Twin Cities stop with no amenities a 10-minute wait is perceived as 21 minutes, and shelter, bench and real-time sign nearly close the gap | 3 | 4v / 1i / 0o | — | 37 |
 | [galich-nieland-2023-rain-mode-choice-by-area.yml](finding/galich-nieland-2023-rain-mode-choice-by-area.yml) | finding | Galich & Nieland 2023 — rain's effect on cycling in Germany varies by spatial area, with no clear order | 5 | 6v / 2i / 0o | — | 45 |
@@ -92,7 +93,7 @@ Sorted by: kind, then alphabetically.
 | [london.yml](jurisdiction/london.yml) | jurisdiction | London | 3 | 2v / 0i / 0o | — | 17 |
 | [metro-manila.yml](jurisdiction/metro-manila.yml) | jurisdiction | Metro Manila | 3 | 1v / 0i / 0o | — | 17 |
 | [nagoya.yml](jurisdiction/nagoya.yml) | jurisdiction | Nagoya | 3 | 1v / 0i / 0o | — | 16 |
-| [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 3 | 2v / 0i / 0o | — | 19 |
+| [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 4 | 3v / 0i / 0o | — | 24 |
 | [norway.yml](jurisdiction/norway.yml) | jurisdiction | Norway | 2 | 1v / 0i / 0o | — | 14 |
 | [oslo.yml](jurisdiction/oslo.yml) | jurisdiction | Oslo | 3 | 1v / 0i / 0o | — | 16 |
 | [philippines.yml](jurisdiction/philippines.yml) | jurisdiction | Philippines | 2 | 1v / 0i / 0o | — | 14 |

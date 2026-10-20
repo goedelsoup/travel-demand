@@ -7,6 +7,9 @@ description: |
   In the national travel survey of 2008, hours of rain earlier in the day lowered the odds of
   walking or cycling against the car. [verified] Source:
   [Creemers, Wets & Cools 2015](../../catalog/creemers-wets-cools-2015-weather-travel-behaviour-netherlands.md).
+  In the Mobility Panel's autumn diaries of 2013–2017, rainy days moved trips from the bicycle
+  to the car without changing the total. [verified] Source:
+  [Faber 2019](../../catalog/faber-2019-weather-travel-behaviour-thesis.md).
 properties:
   level: national
   currency: EUR
@@ -14,6 +17,8 @@ links:
   - target: ../../catalog/rouwendal-verhoef-knockaert-2010-rewards-vs-charges.md
     relationship: cites
   - target: ../../catalog/creemers-wets-cools-2015-weather-travel-behaviour-netherlands.md
+    relationship: cites
+  - target: ../../catalog/faber-2019-weather-travel-behaviour-thesis.md
     relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
