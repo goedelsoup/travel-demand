@@ -62,6 +62,20 @@ description: |
   pp. 9–16 (conference paper). It reports no percentiles, so it does not give the conversion;
   on links where the slower of two modes holds 9% to 67% of the runs, a single figure
   for percentile spread over standard deviation would mean little. [inference]
+  On one Dutch freeway route, the day-to-day distribution at a fixed departure time changes
+  shape through the day. On the A20 round Rotterdam in 2002, for each day of week and 15-minute
+  departure period, (T90 − T50)/(T50 − T10) was about 1 in free flow, 10–15 where congestion set
+  in or dissolved, and far below 1 deep in the peak. Each day's value was the median of the
+  period's 15 one-minute departures, so spread between drivers is removed. The paper argues that
+  mean and variance obscure rare high travel times, and reports no standard deviation and no
+  80th percentile. [verified] Source:
+  [van Lint, Tu & van Zuylen 2004](../../catalog/van-lint-tu-van-zuylen-2004-travel-time-reliability-freeways.md)
+  pp. 2–4, 6 and 8 (WCTR conference paper). At the edge of the peak the 80th-minus-median
+  spread can jump while the standard deviation barely moves. Suppose the same delay D falls on a
+  share q of days. Below q = 0.2 the spread is zero while the standard deviation is up to 0.4 D;
+  just above it the spread is D, about 2.5 standard deviations. [inference] So even day-to-day
+  at a fixed time on one route, the conversion depends on the departure time, and it stays
+  [open].
   The standard deviation in research for the DfT on urban forecasting is built differently again. GPS probe
   data from English urban A roads, 2003–2006, gave CV = 0.16 CI^1.02 d^−0.39, where CV is the
   standard deviation over the mean, CI the mean over night-time travel time and d the distance in
@@ -138,6 +152,8 @@ links:
   - target: ../../catalog/fosgerau-fukuda-2010-travel-time-distribution-urban-road.md
     relationship: cites
   - target: ../../catalog/shrp2-l03-2012-reliability-mitigation-analytical-procedures.md
+    relationship: cites
+  - target: ../../catalog/van-lint-tu-van-zuylen-2004-travel-time-reliability-freeways.md
     relationship: cites
   - target: ../../catalog/susilawati-taylor-somenahalli-2010-adelaide-arterial-travel-time-distributions.md
     relationship: cites
