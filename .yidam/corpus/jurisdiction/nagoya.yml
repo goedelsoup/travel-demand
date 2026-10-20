@@ -1,0 +1,16 @@
+class: jurisdiction
+label: Nagoya
+description: |
+  A city in the Tokai region of Japan, where most of the train commuters surveyed on
+  Ichinomiya-bound lines work. [verified] Source:
+  [Sakamoto & Fujita 2015](../../catalog/sakamoto-fujita-2015-torrential-rain-departure-tokai.md).
+properties:
+  level: municipal
+  currency: JPY
+links:
+  - target: ../jurisdiction/japan.yml
+    relationship: part-of
+  - target: ../../catalog/sakamoto-fujita-2015-torrential-rain-departure-tokai.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

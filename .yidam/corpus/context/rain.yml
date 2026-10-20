@@ -117,6 +117,15 @@ description: |
   So no rebound of delayed trips shows within the hour after rain, while evening trips home
   hold up or gain riders, perhaps from exposed modes. These are station entries, not
   travellers, from 24 light rain events in one winter month. [inference]
+  In extreme rain, individual departures do move. On the torrential-rain evening of 28 August
+  2008 around Nagoya, when trains stopped, 41% of 205 train commuters recalled leaving for home
+  within 30 minutes of their usual time, 39% later and 20% earlier. Rain of 50 mm/h or more at
+  home went with leaving earlier among those who had checked the weather or obtained weather
+  information; rain at the place of work did not. [verified] Source:
+  [Sakamoto & Fujita 2015](../../catalog/sakamoto-fujita-2015-torrential-rain-departure-tokai.md).
+  So heavy rain moves departures by recalled half-hours and more, mostly later, and leaving
+  early depends on knowing the rain where one is going. That is one event recalled four months
+  later, with rain and stopped trains together. [inference]
   Whether the shift differs by income, any sex difference in observed rain behaviour, how rain
   changes the cost of waiting for transit, how far rain moves departures in observed travel,
   and the total effect including changes to trip
@@ -164,6 +173,8 @@ links:
   - target: ../../catalog/guo-et-al-2022-rainfall-taxi-mobility-zhuhai.md
     relationship: cites
   - target: ../../catalog/li-et-al-2026-rainfall-metro-entry-hangzhou.md
+    relationship: cites
+  - target: ../../catalog/sakamoto-fujita-2015-torrential-rain-departure-tokai.md
     relationship: cites
   - target: ../context.ont.yml
     relationship: instance-of

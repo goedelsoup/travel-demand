@@ -1,0 +1,39 @@
+class: finding
+label: Sakamoto & Fujita 2015 — on a torrential-rain evening in Tokai, 59% of train commuters left more than 30 minutes off their usual time, twice as many later as earlier
+description: |
+  Asked four months later when they left for home on the evening of 28 August 2008, when
+  forecast torrential rain stopped trains around Nagoya, 41% of 205 train commuters said within
+  30 minutes of their usual time. 39% left later, about 23% more than 90 minutes later, and 20%
+  earlier, about 6% 90 minutes or more earlier. Travel time of 80 minutes or less fell from 80%
+  of commuters to 38%. [verified] In an ordered logit, leaving earlier went with usually leaving
+  at 17:00–20:59 (coefficients 5.87 for 17:00 down to 2.99 for 20:00) and with having checked
+  the weather or obtained weather information while rain at home was 50 mm/h or more (1.93,
+  t 3.36; 1.07, t 1.97). Rain at the place of work was not significant. [verified] Source:
+  [Sakamoto & Fujita 2015](../../catalog/sakamoto-fujita-2015-torrential-rain-departure-tokai.md),
+  section 5.2, Figure 7 and Table 4.
+  So in an extreme rain with services stopped, most commuters' departures moved by half an hour
+  or more, and more of them later than earlier. Those who moved earlier were mostly the earlier
+  usual leavers who knew rain was heavy at home. Later departures may be waiting out stopped
+  trains rather than chosen, the band shares are read off a bar chart, and rain cannot be
+  separated from the disruption. [inference]
+properties:
+  method: revealed-preference
+  effect_value: 59
+  effect_unit: "% of train commuters who left for home more than 30 minutes earlier or later than usual on the torrential-rain evening (39% later, 20% earlier)"
+  study_period: "2008-08"
+  conditions: |
+    Paper survey handed out at Ichinomiya and Konomiya stations, 16–26 December 2008: 2,430
+    handed out, 564 returned (23%), 205 used. 96% train commuters, about 70% leaving from Nagoya
+    city, mostly towards Ichinomiya. One evening of forecast torrential rain with train services
+    stopped. Hourly 1 km radar–gauge rain, reduced to the municipal peak, matched to each trip's
+    origin and destination around the departure hour. Recalled departure times. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../jurisdiction/nagoya.yml
+    relationship: observed-in
+  - target: ../../catalog/sakamoto-fujita-2015-torrential-rain-departure-tokai.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

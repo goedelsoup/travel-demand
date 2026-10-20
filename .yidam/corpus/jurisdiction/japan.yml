@@ -1,0 +1,15 @@
+class: jurisdiction
+label: Japan
+description: |
+  Japan. Its Tokai region, around Nagoya, has torrential rain almost every year, and on 28
+  August 2008 a forecast torrential rain stopped trains on the Tokaido line, the Nagoya main
+  line and the Tokaido Shinkansen. [verified] Source:
+  [Sakamoto & Fujita 2015](../../catalog/sakamoto-fujita-2015-torrential-rain-departure-tokai.md).
+properties:
+  level: national
+  currency: JPY
+links:
+  - target: ../../catalog/sakamoto-fujita-2015-torrential-rain-departure-tokai.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
