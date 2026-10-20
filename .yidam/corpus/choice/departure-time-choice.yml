@@ -26,7 +26,17 @@ description: |
   [Li et al. 2026](../../catalog/li-et-al-2026-rainfall-metro-entry-hangzhou.md).
   So delayed trips are not released in the hour after rain, or are outweighed by trips
   dropped; counts of entries cannot say which. [inference]
-  How many minutes rain moves an observed departure is [open].
+  On one evening of forecast torrential rain in the Tokai region in 2008, with trains stopped,
+  59% of train commuters around Nagoya recalled leaving for home more than 30 minutes off their
+  usual time: 39% later, about 23% by more than 90 minutes, and 20% earlier. Leaving earlier
+  went with usually leaving before 21:00 and with knowing that rain at home was 50 mm/h or
+  more. [verified] Source:
+  [Sakamoto & Fujita 2015](../../catalog/sakamoto-fujita-2015-torrential-rain-departure-tokai.md).
+  So in an extreme rain most departures move by half an hour or more, and more move later than
+  earlier, perhaps waiting out stopped trains rather than by choice. It is one recalled event,
+  and rain cannot be separated from the disruption. [inference]
+  How many minutes rain moves an observed departure in ordinary rain, or once disruption is
+  separated out, is [open].
 properties:
   dimension: departure-time
   decision_attributes: |
@@ -42,6 +52,8 @@ links:
   - target: ../../catalog/guo-et-al-2022-rainfall-taxi-mobility-zhuhai.md
     relationship: cites
   - target: ../../catalog/li-et-al-2026-rainfall-metro-entry-hangzhou.md
+    relationship: cites
+  - target: ../../catalog/sakamoto-fujita-2015-torrential-rain-departure-tokai.md
     relationship: cites
   - target: ../choice.ont.yml
     relationship: instance-of
