@@ -1,0 +1,51 @@
+class: finding
+label: Arup, ITS Leeds and Accent 2015 — UK car time in heavy traffic weighs 2.66–3.98 free-flow minutes, which the Department's reviewers judge implausibly high
+description: |
+  The 2015 UK national value of time study included a congestion game. It valued a car minute
+  in light traffic at 1.40 (commuting), 1.61 (employees' business) and 1.76 (other non-work)
+  free-flow minutes, and a minute in heavy traffic at 2.66, 2.99 and 3.98. Its free-flow value
+  was 0.50–0.70 of the headline value of time from the time-and-cost game. Light traffic was
+  0.88–0.98 of that headline value, and heavy traffic 1.71–2.00. [verified] Source:
+  [WSP, RAND Europe & Mott MacDonald 2018](../../catalog/wsp-rand-mott-macdonald-2018-congestion-dependent-values-of-time.md)
+  Tables 6–7 and 17, sections 3.2–3.3. These are the reviewers' copies of the 2015 tables;
+  the 2015 report was not read for them.
+  The reviewers, writing for the Department for Transport, find the heavy-traffic values
+  "implausibly high and therefore … not robust" and do not recommend them for models. Their
+  reasons:
+  - the heavy-traffic picture looked like gridlock while its text described moving traffic;
+  - respondents may have over-reacted to a game about congestion;
+  - congestion and reliability may have been confounded;
+  - the sample leaned to long trips;
+  - the model assumed a shared distribution of values.
+
+  They put the UK literature at about 1.5, rarely above 2. [verified] Same source, sections
+  3.3 and 12.1.
+  So the headline UK value of time already prices something close to light traffic. Measured
+  from that headline value rather than from free flow, the heavy-traffic weights (1.71–2.00)
+  sit at or just below the interval of the worldwide heavy-congestion mean (1.82–2.36).
+  Measured from free flow, all three lie above it. Which base a multiplier is applied to
+  matters as much as its size. [inference]
+properties:
+  method: stated-preference
+  effect_value: 2.66
+  effect_unit: "ratio of the value of a car minute in heavy traffic to a minute in free-flowing traffic, commuting (t 4.04 against 1)"
+  conditions: |
+    UK car users in the 2015 national value of time study; third stated preference game (SP3),
+    five pairs per respondent. Each option split its time into free-flowing, light-traffic and
+    heavy-traffic minutes, with a cost pivoted on the respondent's own trip. The conditions
+    were defined only by a sentence and a picture, with no speeds. About 80% of respondents
+    were intercepted at motorway, A-road and petrol stations, so long trips are over-sampled.
+    The multiplicative model was pooled across the three games. The survey dates were not read.
+    [verified]
+  standing: verified
+links:
+  - target: ../valuation/wardman-et-al-2026-heavy-congestion-multiplier.yml
+    relationship: contests
+    claim_tag: inference
+    source: wsp-rand-mott-macdonald-2018-congestion-dependent-values-of-time
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: observed-in
+  - target: ../../catalog/wsp-rand-mott-macdonald-2018-congestion-dependent-values-of-time.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
