@@ -29,11 +29,16 @@ description: |
   free-flow minutes, depending on purpose. The Department's reviewers judge these values
   implausibly high and not robust: the heavy-traffic picture looked like gridlock, and
   congestion may have been confounded with reliability. They put the UK literature at about
-  1.5, rarely above 2. In that study the free-flow value was only 0.50–0.70 of the headline
-  value of time, so respondents seem to have read the headline game as average traffic.
-  [verified] Source:
+  1.5, rarely above 2. [verified] Source:
   [WSP, RAND Europe & Mott MacDonald 2018](../../catalog/wsp-rand-mott-macdonald-2018-congestion-dependent-values-of-time.md)
   sections 3.3 and 12.1.
+  In that study a free-flow minute was worth only 0.42–0.51 of the headline value of time, and
+  a heavy-traffic minute 1.26–1.89 of it; the study's own team read the headline game as
+  average traffic. Their 2022 re-analysis finds no fault in the original modelling and heavy
+  traffic at 2.60–3.94 free-flow minutes without reference dependence, rising with time spent
+  in it. TAG had not adopted congestion multipliers by then. [verified] Source:
+  [Batley, Dekker & Mackie 2022](../../catalog/batley-dekker-mackie-2022-cvtt-reanalysis.md)
+  Tables 1.1 and 3.1, sections 1.1, 3.6 and 4.3.
   So a congestion multiplier has to state its base. Applied to a headline value of time that
   already includes typical traffic, a multiplier measured against free flow counts some of
   the congestion twice. [inference]
@@ -46,6 +51,8 @@ links:
   - target: ../../catalog/small-noland-chu-lewis-1999-nchrp-431-congestion-predictability.md
     relationship: cites
   - target: ../../catalog/wsp-rand-mott-macdonald-2018-congestion-dependent-values-of-time.md
+    relationship: cites
+  - target: ../../catalog/batley-dekker-mackie-2022-cvtt-reanalysis.md
     relationship: cites
   - target: ../choice/mode-choice.yml
     relationship: weighs-on
