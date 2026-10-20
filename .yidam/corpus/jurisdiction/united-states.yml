@@ -5,9 +5,14 @@ description: |
   reliability, and the metropolitan panel behind the fundamental law of road congestion, were
   gathered. [inference] Federal appraisal guidance states value of time as a share of wage,
   segmented by trip purpose. [inference]
+  In national time-use diaries, rain moves commuting minutes from public transport and walking
+  to the car, from a car share of about 93%. [verified] Source:
+  [Belloc, Gimenez-Nadal & Molina 2022](../../catalog/belloc-gimenez-nadal-molina-2022-weather-commuting-us.md).
 properties:
   level: national
   currency: USD
 links:
+  - target: ../../catalog/belloc-gimenez-nadal-molina-2022-weather-commuting-us.md
+    relationship: cites
   - target: ../jurisdiction.ont.yml
     relationship: instance-of
