@@ -1,0 +1,44 @@
+class: finding
+label: Kim & Corcoran 2025 — in South East Queensland smart-card data regular bus riders' departure times are as concentrated on rain days as on dry ones
+description: |
+  In twelve months of go card journeys, July 2015 to June 2016, by regular bus riders in
+  Brisbane, Gold Coast and Sunshine Coast (pairs of card and origin–destination with at least
+  50 journeys), the share of all morning departures in the system's busiest 20 minutes was
+  0.16 on rain and no-rain days alike in Brisbane and 0.13 on both in the other two cities. A
+  rider's own share of departures in their busiest 20 minutes averaged 0.67 on rain days
+  against 0.64 on others in Brisbane's morning, and differed by 0.01–0.03 either way
+  elsewhere. The authors find peakedness more tied to passenger type than to weather.
+  [verified] Source:
+  [Kim & Corcoran 2025](../../catalog/kim-corcoran-2025-departure-time-peakedness-seq.md),
+  sections 3.1 and 3.4, Table 2 and Figure 11.
+  So rain does not scatter regular bus riders' departure times or flatten the morning peak;
+  if anything their departures cluster slightly more. This cannot show whether rain moves
+  departures earlier or later, since the measure is concentration within each rider's own
+  busiest window. The rain classification is not described, no test is given, the values are
+  read from a bar chart, and riders who leave the bus in rain are not seen. [inference]
+properties:
+  method: network-observation
+  effect_value: 0
+  effect_unit: difference, rain days minus no-rain days, in the share of regular riders' morning bus departures in the system's busiest 20 minutes, Brisbane (0.16 on both; read off Figure 11)
+  study_period: "2015"
+  conditions: |
+    TransLink go card records, about 87% of trips on the network, for buses in Brisbane, Gold
+    Coast and Sunshine Coast, July 2015 to June 2016: 5,947,907 journeys by 29,640 cards. Only
+    card and origin–destination pairs with at least 50 journeys in the year; departure is the
+    boarding time at the origin stop in 5-minute bins; morning and evening split by the time
+    of each pair's busiest 5 minutes; pairs weighted equally. How rain days are defined is not
+    stated. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../travel-measure/peak-share.yml
+    relationship: observes
+  - target: ../jurisdiction/brisbane.yml
+    relationship: observed-in
+  - target: ../jurisdiction/australia.yml
+    relationship: observed-in
+  - target: ../../catalog/kim-corcoran-2025-departure-time-peakedness-seq.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
