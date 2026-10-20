@@ -1,0 +1,34 @@
+class: finding
+label: Cools et al. 2010 — Flemish respondents say heavy rain makes them retime trips about twice as often as change mode
+description: |
+  Asked how often they change a trip in heavy rain or thunderstorm, 29.7% of 586 Flemish
+  respondents said they ever postpone or advance a work or school trip, against 15.2% who
+  change mode, 15.0% route, 6.2% cancel and 5.6% go elsewhere. For shopping, 58.2% retime and
+  51.6% cancel; for leisure, 45.7% and 43.9%. Mode change was 14–16% for every purpose and did
+  not depend on it, while timing and cancellation did. Across weather types, the commuting
+  change most tied to the weather was time of day (Cramér's V 0.212) and the least, mode (0.123)
+  and location (0.094). [verified] Source:
+  [Cools et al. 2010](../../catalog/cools-et-al-2010-weather-stated-adaptation-flanders.md), Tables 2–7.
+  So in stated answers rain moves when people travel, and for discretionary trips whether they
+  travel that day, more than how they travel. Mode is the response least tied to the purpose.
+  These are stated, rain is asked together with thunderstorm, and the scale counts anyone who
+  changes in any share of such days. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 29.7
+  effect_unit: "% of respondents who say they ever postpone or advance a work or school trip in heavy rain or thunderstorm (against 15.2% who change mode)"
+  conditions: |
+    Stated adaptation survey in Flanders, published 2010, survey date not given: 586
+    respondents, 86.7% online and 13.3% on paper, weighted by age, gender and civil state. Six
+    weather types, three trip purposes, five changes, each answered as never, 1–25%, 26–50% or
+    more than 50% of cases. No weather record is matched. [verified]
+  standing: verified
+links:
+  - target: ../context/rain.yml
+    relationship: observed-under
+  - target: ../jurisdiction/flanders.yml
+    relationship: observed-in
+  - target: ../../catalog/cools-et-al-2010-weather-stated-adaptation-flanders.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

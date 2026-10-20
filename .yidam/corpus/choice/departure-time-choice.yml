@@ -12,6 +12,11 @@ description: |
   Commuters with fixed hours retime least: in Stockholm, the little retiming there was went
   with flexible working hours. [inference] That rests on the authors' slides; their paper,
   Karlström & Franklin 2009, was not obtained. [open]
+  Weather moves it too. Asked about heavy rain or thunderstorm, 29.7% of Flemish respondents
+  said they ever retime a work or school trip, about twice the 15.2% who change mode, and more
+  retime shopping and leisure trips. [verified] Source:
+  [Cools et al. 2010](../../catalog/cools-et-al-2010-weather-stated-adaptation-flanders.md).
+  How many minutes rain moves an observed departure is [open].
 properties:
   dimension: departure-time
   decision_attributes: |
@@ -21,6 +26,8 @@ links:
   - target: ../segment/commuters.yml
     relationship: made-by
   - target: ../../catalog/holland-watson-1978-singapore-area-licence-scheme.md
+    relationship: cites
+  - target: ../../catalog/cools-et-al-2010-weather-stated-adaptation-flanders.md
     relationship: cites
   - target: ../choice.ont.yml
     relationship: instance-of
