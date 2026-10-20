@@ -1,0 +1,13 @@
+class: jurisdiction
+label: China
+description: |
+  The People's Republic of China. Zhuhai, in Guangdong province, borders Macao. [verified]
+  Source: [Guo et al. 2022](../../catalog/guo-et-al-2022-rainfall-taxi-mobility-zhuhai.md).
+properties:
+  level: national
+  currency: CNY
+links:
+  - target: ../../catalog/guo-et-al-2022-rainfall-taxi-mobility-zhuhai.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of

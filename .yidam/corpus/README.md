@@ -25,13 +25,13 @@ Sorted by: kind, then alphabetically.
 | [car-driver.yml](alternative/car-driver.yml) | alternative | Car Driver | 4 | 0v / 1i / 0o | — | 18 |
 | [rapid-transit.yml](alternative/rapid-transit.yml) | alternative | Rapid Transit | 3 | 0v / 1i / 0o | — | 16 |
 | [stochastic-user-equilibrium.yml](assignment/stochastic-user-equilibrium.yml) | assignment | Stochastic User Equilibrium | 4 | 0v / 2i / 1o | — | 23 |
-| [departure-time-choice.yml](choice/departure-time-choice.yml) | choice | Departure-Time Choice | 4 | 3v / 3i / 2o | — | 33 |
+| [departure-time-choice.yml](choice/departure-time-choice.yml) | choice | Departure-Time Choice | 5 | 4v / 4i / 2o | — | 40 |
 | [destination-choice.yml](choice/destination-choice.yml) | choice | Destination Choice | 2 | 1v / 2i / 0o | — | 19 |
 | [mode-choice.yml](choice/mode-choice.yml) | choice | Mode Choice | 4 | 0v / 1i / 0o | — | 18 |
 | [parking-choice.yml](choice/parking-choice.yml) | choice | Parking Choice | 2 | 0v / 1i / 0o | — | 19 |
 | [route-choice.yml](choice/route-choice.yml) | choice | Route Choice | 2 | 0v / 1i / 0o | — | 21 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
-| [rain.yml](context/rain.yml) | context | Rain | 18 | 16v / 15i / 1o | — | 150 |
+| [rain.yml](context/rain.yml) | context | Rain | 19 | 17v / 16i / 1o | — | 159 |
 | [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [arup-its-accent-2015-uk-values-of-time.yml](finding/arup-its-accent-2015-uk-values-of-time.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices) | 6 | 4v / 0i / 0o | 2v / 1i / 0o | 40 |
 | [bocker-2017-rain-elderly-trip-frequency.yml](finding/bocker-2017-rain-elderly-trip-frequency.yml) | finding | Böcker, van Amen & Helbich 2017 — daily rain cuts trip-making by people over 65 in Greater Rotterdam, but not their mode choice | 4 | 5v / 2i / 0o | — | 39 |
@@ -45,6 +45,7 @@ Sorted by: kind, then alphabetically.
 | [fan-2016-perceived-wait-by-stop-amenity.yml](finding/fan-2016-perceived-wait-by-stop-amenity.yml) | finding | Fan, Guthrie & Levinson 2016 — at a Twin Cities stop with no amenities a 10-minute wait is perceived as 21 minutes, and shelter, bench and real-time sign nearly close the gap | 3 | 4v / 1i / 0o | — | 37 |
 | [galich-nieland-2023-rain-mode-choice-by-area.yml](finding/galich-nieland-2023-rain-mode-choice-by-area.yml) | finding | Galich & Nieland 2023 — rain's effect on cycling in Germany varies by spatial area, with no clear order | 5 | 6v / 2i / 0o | — | 45 |
 | [garcia-lopez-pasidis-viladecans-marsal-2020-european-fundamental-law.yml](finding/garcia-lopez-pasidis-viladecans-marsal-2020-european-fundamental-law.yml) | finding | Garcia-López, Pasidis & Viladecans-Marsal 2020 — European highway VKT rises with lane-km at about the US rate | 6 | 9v / 2i / 0o | 1v / 1i / 0o | 48 |
+| [guo-2022-rain-taxi-peak-timing-zhuhai.yml](finding/guo-2022-rain-taxi-peak-timing-zhuhai.yml) | finding | Guo et al. 2022 — On heavy-rain weekdays in Zhuhai, the taxi morning peak stays at 8 am while afternoon and evening trips fall | 5 | 2v / 1i / 0o | — | 36 |
 | [heinen-2011-rain-day-to-day-cycle-commuting.yml](finding/heinen-2011-rain-day-to-day-cycle-commuting.yml) | finding | Heinen, Maat & van Wee 2011 — daily rain lowers part-time commuters' cycling, with no detectable difference between segments | 5 | 6v / 2i / 0o | — | 43 |
 | [holland-watson-1978-singapore-shoulder.yml](finding/holland-watson-1978-singapore-shoulder.yml) | finding | Holland & Watson — Singapore's area licence pushed cars into the shoulder before the window | 7 | 5v / 1i / 0o | 2v / 0i / 0o | 42 |
 | [hymel-small-van-dender-2010-state-vmt.yml](finding/hymel-small-van-dender-2010-state-vmt.yml) | finding | Hymel, Small & Van Dender 2010 — statewide induced demand about 0.16 in the long run | 6 | 3v / 1i / 0o | 1v / 1i / 0o | 39 |
@@ -76,6 +77,7 @@ Sorted by: kind, then alphabetically.
 | [belgium.yml](jurisdiction/belgium.yml) | jurisdiction | Belgium | 2 | 1v / 0i / 0o | — | 13 |
 | [brisbane.yml](jurisdiction/brisbane.yml) | jurisdiction | Brisbane | 3 | 1v / 0i / 0o | — | 17 |
 | [chicago.yml](jurisdiction/chicago.yml) | jurisdiction | Chicago | 3 | 1v / 0i / 0o | — | 17 |
+| [china.yml](jurisdiction/china.yml) | jurisdiction | China | 2 | 1v / 0i / 0o | — | 13 |
 | [europe.yml](jurisdiction/europe.yml) | jurisdiction | Europe | 2 | 1v / 1i / 0o | — | 15 |
 | [flanders.yml](jurisdiction/flanders.yml) | jurisdiction | Flanders | 3 | 1v / 0i / 0o | — | 16 |
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 2 | 1v / 0i / 0o | — | 15 |
@@ -96,6 +98,7 @@ Sorted by: kind, then alphabetically.
 | [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 1 | 0v / 2i / 0o | — | 13 |
 | [utah.yml](jurisdiction/utah.yml) | jurisdiction | Utah | 3 | 1v / 0i / 0o | — | 18 |
 | [utrecht.yml](jurisdiction/utrecht.yml) | jurisdiction | Utrecht | 3 | 1v / 0i / 0o | — | 16 |
+| [zhuhai.yml](jurisdiction/zhuhai.yml) | jurisdiction | Zhuhai | 3 | 1v / 0i / 0o | — | 16 |
 | [activity-based.yml](model/activity-based.yml) | model | Activity-Based Model | 2 | 0v / 1i / 0o | — | 20 |
 | [koppelman-bhat-2006-bay-area-work-nested-logit.yml](model/koppelman-bhat-2006-bay-area-work-nested-logit.yml) | model | Koppelman and Bhat 2006 Bay Area Work-Trip Nested Logit (Model 26W) | 3 | 4v / 1i / 0o | — | 30 |
 | [mcfadden-1974-car-bus-logit.yml](model/mcfadden-1974-car-bus-logit.yml) | model | McFadden 1974 Bay Area Car–Bus Logit | 3 | 5v / 1i / 0o | — | 25 |

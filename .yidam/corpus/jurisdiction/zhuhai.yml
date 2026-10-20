@@ -1,0 +1,16 @@
+class: jurisdiction
+label: Zhuhai
+description: |
+  A city of 2.44 million in Guangdong, southern China, bordering Macao. Its central area, in
+  Xiangzhou district, holds 1.12 million people on 153 km², divided into 199 traffic analysis
+  zones. [verified] Source: [Guo et al. 2022](../../catalog/guo-et-al-2022-rainfall-taxi-mobility-zhuhai.md).
+properties:
+  level: municipal
+  currency: CNY
+links:
+  - target: ../jurisdiction/china.yml
+    relationship: part-of
+  - target: ../../catalog/guo-et-al-2022-rainfall-taxi-mobility-zhuhai.md
+    relationship: cites
+  - target: ../jurisdiction.ont.yml
+    relationship: instance-of
