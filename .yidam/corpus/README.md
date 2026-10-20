@@ -159,10 +159,10 @@ Sorted by: kind, then alphabetically.
 | [small-1982-schedule-delay-late.yml](valuation/small-1982-schedule-delay-late.yml) | valuation | Small 1982 Late-Arrival Penalty | 8 | 5v / 1i / 1o | — | 43 |
 | [small-winston-yan-value-of-reliability.yml](valuation/small-winston-yan-value-of-reliability.yml) | valuation | SR-91 Commuter Value of Reliability | 9 | 3v / 3i / 1o | — | 41 |
 | [small-winston-yan-value-of-time.yml](valuation/small-winston-yan-value-of-time.yml) | valuation | SR-91 Commuter Value of Time | 7 | 3v / 1i / 1o | — | 33 |
-| [tag-business-value-of-time.yml](valuation/tag-business-value-of-time.yml) | valuation | TAG Employers' Business Value of Time (UK, 2023) | 7 | 5v / 1i / 1o | — | 42 |
+| [tag-business-value-of-time.yml](valuation/tag-business-value-of-time.yml) | valuation | TAG Employers' Business Value of Time (UK, 2023) | 7 | 6v / 1i / 0o | — | 52 |
 | [tag-car-reliability-ratio.yml](valuation/tag-car-reliability-ratio.yml) | valuation | UK Appraisal Reliability Ratio for Car (TAG) | 7 | 8v / 3i / 0o | — | 55 |
-| [tag-commuting-value-of-time.yml](valuation/tag-commuting-value-of-time.yml) | valuation | TAG Commuting Value of Time (UK, 2023) | 7 | 6v / 1i / 1o | — | 40 |
-| [tag-other-non-work-value-of-time.yml](valuation/tag-other-non-work-value-of-time.yml) | valuation | TAG Other Non-Work Value of Time (UK, 2023) | 7 | 3v / 1i / 0o | — | 35 |
+| [tag-commuting-value-of-time.yml](valuation/tag-commuting-value-of-time.yml) | valuation | TAG Commuting Value of Time (UK, 2023) | 7 | 7v / 2i / 1o | — | 47 |
+| [tag-other-non-work-value-of-time.yml](valuation/tag-other-non-work-value-of-time.yml) | valuation | TAG Other Non-Work Value of Time (UK, 2023) | 7 | 4v / 1i / 0o | — | 39 |
 | [tag-public-transport-reliability-ratio.yml](valuation/tag-public-transport-reliability-ratio.yml) | valuation | UK Appraisal Reliability Ratio for Public Transport (TAG) | 4 | 2v / 1i / 0o | — | 29 |
 | [tag-walk-wait-multiplier.yml](valuation/tag-walk-wait-multiplier.yml) | valuation | TAG Walk and Wait Time Multiplier (UK) | 6 | 4v / 2i / 0o | — | 37 |
 | [vkt-lane-km-elasticity.yml](valuation/vkt-lane-km-elasticity.yml) | valuation | Elasticity of VKT with Respect to Lane-Kilometres | 5 | 4v / 3i / 1o | — | 33 |
