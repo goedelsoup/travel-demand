@@ -25,13 +25,13 @@ Sorted by: kind, then alphabetically.
 | [car-driver.yml](alternative/car-driver.yml) | alternative | Car Driver | 4 | 0v / 1i / 0o | — | 18 |
 | [rapid-transit.yml](alternative/rapid-transit.yml) | alternative | Rapid Transit | 3 | 0v / 1i / 0o | — | 16 |
 | [stochastic-user-equilibrium.yml](assignment/stochastic-user-equilibrium.yml) | assignment | Stochastic User Equilibrium | 4 | 0v / 2i / 1o | — | 23 |
-| [departure-time-choice.yml](choice/departure-time-choice.yml) | choice | Departure-Time Choice | 6 | 5v / 5i / 2o | — | 47 |
+| [departure-time-choice.yml](choice/departure-time-choice.yml) | choice | Departure-Time Choice | 7 | 6v / 6i / 2o | — | 59 |
 | [destination-choice.yml](choice/destination-choice.yml) | choice | Destination Choice | 2 | 1v / 2i / 0o | — | 19 |
 | [mode-choice.yml](choice/mode-choice.yml) | choice | Mode Choice | 4 | 0v / 1i / 0o | — | 18 |
 | [parking-choice.yml](choice/parking-choice.yml) | choice | Parking Choice | 2 | 0v / 1i / 0o | — | 19 |
 | [route-choice.yml](choice/route-choice.yml) | choice | Route Choice | 2 | 0v / 1i / 0o | — | 21 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
-| [rain.yml](context/rain.yml) | context | Rain | 20 | 18v / 17i / 1o | — | 169 |
+| [rain.yml](context/rain.yml) | context | Rain | 21 | 19v / 18i / 1o | — | 180 |
 | [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [arup-its-accent-2015-uk-values-of-time.yml](finding/arup-its-accent-2015-uk-values-of-time.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices) | 6 | 4v / 0i / 0o | 2v / 1i / 0o | 40 |
 | [bocker-2017-rain-elderly-trip-frequency.yml](finding/bocker-2017-rain-elderly-trip-frequency.yml) | finding | Böcker, van Amen & Helbich 2017 — daily rain cuts trip-making by people over 65 in Greater Rotterdam, but not their mode choice | 4 | 5v / 2i / 0o | — | 39 |
@@ -61,6 +61,7 @@ Sorted by: kind, then alphabetically.
 | [nordbakke-olsen-2019-rain-car-reliance-by-sex.yml](finding/nordbakke-olsen-2019-rain-car-reliance-by-sex.yml) | finding | Nordbakke & Olsen 2019 — sex does not predict saying one always drives in rain, among Oslo and Stavanger adults who are not habitual drivers | 5 | 4v / 1i / 0o | — | 40 |
 | [novales-2021-rain-boarding-lost-time.yml](finding/novales-2021-rain-boarding-lost-time.yml) | finding | Novales et al. 2021 — heavy rain adds 1.6 seconds to boarding at a sheltered A Coruña bus stop | 4 | 4v / 1i / 0o | — | 37 |
 | [paulley-2006-fare-elasticities.yml](finding/paulley-2006-fare-elasticities.yml) | finding | Paulley et al. 2006 — UK bus fare elasticity about −0.4 short run, −1.0 long run | 6 | 3v / 0i / 0o | 2v / 0i / 0o | 34 |
+| [sakamoto-2015-torrential-rain-departure-shift-tokai.yml](finding/sakamoto-2015-torrential-rain-departure-shift-tokai.yml) | finding | Sakamoto & Fujita 2015 — on a torrential-rain evening in Tokai, 59% of train commuters left more than 30 minutes off their usual time, twice as many later as earlier | 4 | 3v / 1i / 0o | — | 39 |
 | [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 6 | 6v / 1i / 0o | 2v / 1i / 0o | 43 |
 | [spitsmijden-peak-avoidance-reward.yml](finding/spitsmijden-peak-avoidance-reward.yml) | finding | Spitsmijden — paying volunteers to avoid the peak halved their peak passages, mostly by retiming | 4 | 3v / 1i / 0o | 1v / 0i / 0o | 31 |
 | [stockholm-trial-area-traffic.yml](finding/stockholm-trial-area-traffic.yml) | finding | Stockholm trial — traffic away from the cordon fell far less than across it | 8 | 7v / 1i / 0o | 1v / 0i / 0o | 47 |
@@ -84,8 +85,10 @@ Sorted by: kind, then alphabetically.
 | [germany.yml](jurisdiction/germany.yml) | jurisdiction | Germany | 2 | 1v / 0i / 0o | — | 15 |
 | [greater-rotterdam.yml](jurisdiction/greater-rotterdam.yml) | jurisdiction | Greater Rotterdam | 3 | 1v / 0i / 0o | — | 17 |
 | [hangzhou.yml](jurisdiction/hangzhou.yml) | jurisdiction | Hangzhou | 3 | 1v / 0i / 0o | — | 17 |
+| [japan.yml](jurisdiction/japan.yml) | jurisdiction | Japan | 2 | 1v / 0i / 0o | — | 15 |
 | [london.yml](jurisdiction/london.yml) | jurisdiction | London | 3 | 2v / 0i / 0o | — | 17 |
 | [metro-manila.yml](jurisdiction/metro-manila.yml) | jurisdiction | Metro Manila | 3 | 1v / 0i / 0o | — | 17 |
+| [nagoya.yml](jurisdiction/nagoya.yml) | jurisdiction | Nagoya | 3 | 1v / 0i / 0o | — | 16 |
 | [netherlands.yml](jurisdiction/netherlands.yml) | jurisdiction | Netherlands | 2 | 1v / 0i / 0o | — | 14 |
 | [norway.yml](jurisdiction/norway.yml) | jurisdiction | Norway | 2 | 1v / 0i / 0o | — | 14 |
 | [oslo.yml](jurisdiction/oslo.yml) | jurisdiction | Oslo | 3 | 1v / 0i / 0o | — | 16 |
