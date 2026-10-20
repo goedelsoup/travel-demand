@@ -33,8 +33,7 @@ description: |
   [WSP, RAND Europe & Mott MacDonald 2018](../../catalog/wsp-rand-mott-macdonald-2018-congestion-dependent-values-of-time.md)
   sections 3.3 and 12.1.
   In that study a free-flow minute was worth only 0.42–0.51 of the headline value of time, and
-  a heavy-traffic minute 1.26–1.89 of it; the study's own team read the headline game as
-  average traffic. Their 2022 re-analysis finds no fault in the original modelling and heavy
+  a heavy-traffic minute 1.26–1.89 of it. Their 2022 re-analysis finds no fault in the original modelling and heavy
   traffic at 2.60–3.94 free-flow minutes without reference dependence, rising with time spent
   in it. TAG had not adopted congestion multipliers by then. [verified] Source:
   [Batley, Dekker & Mackie 2022](../../catalog/batley-dekker-mackie-2022-cvtt-reanalysis.md)
@@ -44,9 +43,15 @@ description: |
   vary with congestion. [verified] Source:
   [TAG Unit A1.3](../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md) para 4.4.3,
   p. 16.
+  The study's own report gives two accounts of what the headline game asked: to imagine free
+  flow (p. 30), or the respondent's actual journey with time changing "because of changes in
+  congestion" (p. 220). Its headline commuting value, £11.70/h, is about twice its free-flow
+  value, £6.00/h, and lies between its light and heavy traffic values. [verified] Source:
+  [Arup, ITS Leeds and Accent 2015](../../catalog/arup-its-accent-2015-vtts-phase-2-report.md) pp. 30, 217 and 220.
   So a congestion multiplier has to state its base. Applied to a headline value of time that
   already includes typical traffic, a multiplier measured against free flow counts some of
-  the congestion twice. [inference]
+  the congestion twice. In the UK case, 2.66 times the headline commuting value would put a
+  heavy-traffic minute at £31.12/h, against the study's own £15.98/h. [inference]
 properties:
   component_kind: in-vehicle-time
   natural_unit: minutes
@@ -58,6 +63,8 @@ links:
   - target: ../../catalog/wsp-rand-mott-macdonald-2018-congestion-dependent-values-of-time.md
     relationship: cites
   - target: ../../catalog/batley-dekker-mackie-2022-cvtt-reanalysis.md
+    relationship: cites
+  - target: ../../catalog/arup-its-accent-2015-vtts-phase-2-report.md
     relationship: cites
   - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
     relationship: cites
