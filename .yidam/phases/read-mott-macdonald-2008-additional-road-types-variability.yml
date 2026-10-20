@@ -1,0 +1,9 @@
+format_version: 1
+phase: read-mott-macdonald-2008-additional-road-types-variability
+type: Investigation
+input:
+  commit: 4bae7c5ff3e74065b7d4e1f8078451a0070a1bd8
+  manifest_sha256: 1f04bf5b545f2b66d48fd2ee72268306d1c32ec142f890afa59266fbc3edb4ff
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  kuten: inquiry
+  kuten_revision: 2
