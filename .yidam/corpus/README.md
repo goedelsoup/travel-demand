@@ -31,9 +31,10 @@ Sorted by: kind, then alphabetically.
 | [parking-choice.yml](choice/parking-choice.yml) | choice | Parking Choice | 2 | 0v / 1i / 0o | — | 19 |
 | [route-choice.yml](choice/route-choice.yml) | choice | Route Choice | 2 | 0v / 1i / 0o | — | 21 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
-| [rain.yml](context/rain.yml) | context | Rain | 21 | 19v / 18i / 1o | — | 180 |
+| [rain.yml](context/rain.yml) | context | Rain | 22 | 20v / 19i / 1o | — | 194 |
 | [arup-its-accent-2015-uk-car-reliability-ratio.yml](finding/arup-its-accent-2015-uk-car-reliability-ratio.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK car reliability ratio 0.33–0.42, or 0.43–0.77 against the headline value of time | 4 | 4v / 1i / 0o | 1v / 0i / 0o | 32 |
 | [arup-its-accent-2015-uk-values-of-time.yml](finding/arup-its-accent-2015-uk-values-of-time.yml) | finding | Arup, ITS Leeds and Accent 2015 — UK commuting time £11.21/h, other non-work £5.12/h, business £18.23/h (2014 prices) | 6 | 4v / 0i / 0o | 2v / 1i / 0o | 40 |
+| [belloc-2022-rain-commute-mode-share-us.yml](finding/belloc-2022-rain-commute-mode-share-us.yml) | finding | Belloc, Gimenez-Nadal & Molina 2022 — on rainy days US workers' commuting minutes are 2.1 points more by car, from public transport and walking, with no change in commuting time | 5 | 3v / 1i / 0o | — | 41 |
 | [bocker-2017-rain-elderly-trip-frequency.yml](finding/bocker-2017-rain-elderly-trip-frequency.yml) | finding | Böcker, van Amen & Helbich 2017 — daily rain cuts trip-making by people over 65 in Greater Rotterdam, but not their mode choice | 4 | 5v / 2i / 0o | — | 39 |
 | [bocker-2017-rain-non-elderly-cycling.yml](finding/bocker-2017-rain-non-elderly-cycling.yml) | finding | Böcker, van Amen & Helbich 2017 — daily rain lowers cycling against car for people under 65 in Greater Rotterdam | 5 | 2v / 2i / 0o | — | 35 |
 | [bocker-2019-rain-mode-choice.yml](finding/bocker-2019-rain-mode-choice.yml) | finding | Böcker et al. 2019 — rain cuts cycling against car only where cycling is common | 8 | 6v / 3i / 0o | — | 50 |
@@ -100,7 +101,7 @@ Sorted by: kind, then alphabetically.
 | [sweden.yml](jurisdiction/sweden.yml) | jurisdiction | Sweden | 1 | 0v / 1i / 0o | — | 11 |
 | [twin-cities.yml](jurisdiction/twin-cities.yml) | jurisdiction | Twin Cities | 3 | 1v / 0i / 0o | — | 17 |
 | [united-kingdom.yml](jurisdiction/united-kingdom.yml) | jurisdiction | United Kingdom | 1 | 1v / 0i / 0o | — | 14 |
-| [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 1 | 0v / 2i / 0o | — | 13 |
+| [united-states.yml](jurisdiction/united-states.yml) | jurisdiction | United States | 2 | 1v / 2i / 0o | — | 18 |
 | [utah.yml](jurisdiction/utah.yml) | jurisdiction | Utah | 3 | 1v / 0i / 0o | — | 18 |
 | [utrecht.yml](jurisdiction/utrecht.yml) | jurisdiction | Utrecht | 3 | 1v / 0i / 0o | — | 16 |
 | [zhuhai.yml](jurisdiction/zhuhai.yml) | jurisdiction | Zhuhai | 3 | 1v / 0i / 0o | — | 16 |
