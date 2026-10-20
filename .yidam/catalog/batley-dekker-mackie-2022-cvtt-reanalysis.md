@@ -1,6 +1,6 @@
 ---
 name: "Batley, Dekker & Mackie 2022 — Congested Values of Travel Time (CVTT): Re-analysis of the 2014/15 SP Study"
-description: "A final report to the UK Department for Transport by ITS Leeds, dated March 2022 and published on gov.uk in April 2023, that re-estimates the car congestion game (SP3) of the 2014/15 national value of time study, the study whose multipliers the Department's 2018 reviewers judged implausibly high. Relative to the headline value of time from the first game (SP1), the 2014/15 sample-mean values of a car minute were 0.42–0.51 in free flow, 0.68–0.83 in light congestion and 1.26–1.89 in heavy congestion; against free flow, heavy congestion was 2.66–3.98. A simpler model on SP1 and SP3 alone, without reference dependence, gives heavy congestion at 2.60 (commuting), 3.08 (employees' business) and 3.94 (other non-work) free-flow minutes, and at 1.37–2.25 times the SP1 value. The authors find no fault in the original analysis and multipliers that are, if anything, slightly higher; the multipliers rise with time spent in congestion. They still judge the evidence some way off the bar for appraisal guidance and recommend a scoping study before any new survey. TAG had not adopted congestion multipliers at the time. Sections 1, 3, 4, 8 and 9 and the annex were read; sections 2 and 5–7 were not."
+description: "A final report to the UK Department for Transport by ITS Leeds, dated March 2022 and published on gov.uk in April 2023, that re-estimates the car congestion game (SP3) of the 2014/15 national value of time study, the study whose multipliers the Department's 2018 reviewers judged implausibly high. Relative to the headline value of time from the first game (SP1), the 2014/15 sample-mean values of a car minute were 0.42–0.51 in free flow, 0.68–0.83 in light congestion and 1.26–1.89 in heavy congestion; against free flow, heavy congestion was 2.66–3.98. A simpler model on SP1 and SP3 alone, without reference dependence, gives heavy congestion at 2.60 (commuting), 3.08 (employees' business) and 3.94 (other non-work) free-flow minutes, and at 1.37–2.25 times the SP1 value. The authors find no fault in the original analysis and multipliers that are, if anything, slightly higher; the multipliers rise with time spent in congestion. They still judge the evidence some way off the bar for appraisal guidance and recommend a scoping study before any new survey. TAG had not adopted congestion multipliers at the time. On presentation, the authors say SP3 merged the six traffic levels of the M6 Toll study into three, shown with stylised pictures, and they do not take up the reviewers' point that the heavy-traffic picture looked like gridlock. They argue that TAG's reliability ratio, from a game whose preamble named 'general traffic' as a cause of unreliability, may already capture part of congestion. Sections 1, 3, 4 and 6–9 and the annex were read; sections 2 and 5 were not."
 type: report
 obtained: true
 retrieved: 2026-10-20
@@ -38,8 +38,10 @@ Its author field is "Department for Transport"; it was made on 23 June 2022 and 
 
 Read: the glossary; section 1 with Tables 1.1 and 1.2; section 3 (data, the original model,
 the new base model and its variations for each purpose, and the 3.6 synthesis); section 4
-with Table 4.1; section 8 (synthesis); section 9 (recommendations); and the annex, Tables
-A.1–A.3.
+with Table 4.1; section 6 (survey presentation, and congestion against reliability); section
+7 (stated against revealed preference); section 8 (synthesis); section 9 (recommendations);
+and the annex, Tables A.1–A.3. The SP3 screen reproduced as Figure 6.1 and Hensher's screen
+in Figure 6.2 are images and were not read.
 
 ## What it establishes
 
@@ -101,6 +103,31 @@ A.1–A.3.
   to modelling scrutiny", but data problems such as the SP3 pictures cannot be ruled out. They
   are "higher than typical results from previous studies" and part of the difference from the
   original is "the confounding between reference dependence and congestion".
+- **How SP3 presented congestion** (6.2). SP3 used "a simplified version" of the M6 Toll
+  study's presentation, "consolidating six levels of congestion into three". Each level had an
+  "artificial stylised image", generic to all respondents so as not to bring in "extraneous
+  factors". The authors found no "demonstrable evidence of success with materially different
+  SP presentations". The section does not discuss whether the heavy-traffic picture looked
+  like gridlock.
+- **Alternative designs** (6.2). Hensher's Australian design splits time into "time in
+  free-flow" and "time slowed down" and shows reliability as a separate attribute in the same
+  choice. It has given "robust and plausible" values, but several uses were toll road studies,
+  where the authors say ex post evidence shows "systematic and substantial over-forecasting"
+  of toll road demand; they advise reviewing the role of the congestion multiplier there. The
+  authors suggest a new game in terms of free-flow time and minutes of delay, without the
+  word congestion.
+- **Congestion and reliability overlap** (6.3). The 2014/15 reliability game (SP2) named
+  "breakdowns, unplanned roadworks, or general traffic" as causes of unreliability, so the
+  0.4 reliability ratio taken for all purposes may capture "aspects of both reliability and
+  congestion". The authors would rather congestion describe the body of the travel time
+  distribution and reliability its tail, and suggest valuing recurrent delay through
+  congestion multipliers and rare large delays separately.
+- **Stated against revealed preference** (7). The picture "has not materially changed" since
+  2017: there are "no near-to-market options" for revealed preference values of time or of
+  congested time. A revealed preference congestion multiplier would need two or three route
+  options per car trip across a national sample, with time, cost, variability and congestion
+  inferred for each. The authors expect a joint approach eventually, and note that revealed
+  preference could use an objective congestion index, delay over free-flow time.
 - **Verdict on guidance** (8, 9). The authors accept that congestion should be weighted above
   free-flow time, but judge the TAG hurdle "some way off being jumped". The open issues:
   - context specificity (urban or interurban, short or long);
@@ -119,18 +146,19 @@ A.1–A.3.
 
 - **Independent confirmation.** The re-analysis is by members of the original study team, on
   the same data. It tests the modelling, not the survey.
-- **A congestion multiplier free of how SP3 was presented.** The pictures and wording WSP
-  questioned are discussed in section 6, which was not read.
-- **Whether TAG has adopted congestion multipliers since 2022.** The report says it had not;
-  later guidance was not checked.
+- **A congestion multiplier free of how SP3 was presented.** Section 6 describes the pictures
+  but does not answer the reviewers' gridlock objection, and neither SP3 screen was read.
+- **The toll road over-forecasting.** It is stated without sources in the passage read.
+- **Whether TAG has adopted congestion multipliers since 2022.** The report says it had not.
+  The May 2026 TAG unit A1.3 still declines to (see
+  [its catalog entry](dft-2026-tag-unit-a1-3-user-provider-impacts.md)).
 - **The 2014/15 report at first hand.** Tables 1.1, 1.2 and A.2–A.3 are copies by members of
   its team; the 2015 report itself was still not read for SP3.
 
 ## What else it holds, unread
 
 Section 2 (engineering and economic relationships of congestion); section 5 (the generalised
-cost function and the case for new stated preference work); section 6 (presentation of
-congestion in SP3); section 7 (stated and revealed preference).
+cost function and the case for new stated preference work); Figures 6.1 and 6.2.
 
 ## Defects
 

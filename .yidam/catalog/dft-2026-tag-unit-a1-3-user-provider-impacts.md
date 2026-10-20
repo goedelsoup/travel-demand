@@ -1,6 +1,6 @@
 ---
 name: DfT TAG Unit A1.3 (May 2026) — User and provider impacts
-description: "The UK Department for Transport's appraisal guidance on valuing travel time. Business values are willingness-to-pay values from the 2015 national VTTS study, varying with distance for car and rail. Walking, cycling access and waiting time are factored by 2 for all purposes, on the strength of Wardman et al. (2013). Sensitivity ranges are ±25% for business and commuting and ±60% for other non-work. Section 4 read."
+description: "The UK Department for Transport's appraisal guidance on valuing travel time. Business values are willingness-to-pay values from the 2015 national VTTS study, varying with distance for car and rail. Walking, cycling access and waiting time are factored by 2 for all purposes, on the strength of Wardman et al. (2013). Sensitivity ranges are ±25% for business and commuting and ±60% for other non-work. It still declines to vary road values of time with congestion, saying more research is needed (para 4.4.3). Sections 4 and 6 read."
 type: standard
 obtained: true
 retrieved: 2026-10-18
@@ -26,7 +26,9 @@ themselves are in the [TAG Data Book](dft-2026-tag-data-book-v2-03.md), Table A1
 ## What was read
 
 Section 4, "Values of travel time savings" (pp. 8–17), and section 6, "Reliability" (pp. 22–25),
-from the PDF retrieved 2026-10-18 (1,036,349 bytes, sha256 888840a5…0f07).
+from the PDF retrieved 2026-10-18 (1,036,349 bytes, sha256 888840a5…0f07). On 2026-10-20 the
+same file (same hash) was searched for "congest", and paras 4.4.3, 6.1.1, 6.2.1 and the
+change log (section 13) were read for it.
 
 ## What it establishes
 
@@ -49,6 +51,18 @@ from the PDF retrieved 2026-10-18 (1,036,349 bytes, sha256 888840a5…0f07).
   interchange, for all purposes. The basis cited is a meta-analysis of "over 130 estimates of
   wait time multipliers across Europe": Wardman et al. (2013), *Value of Time Multipliers: A
   Review and Meta-Analysis of European-Wide Evidence*.
+- **No congestion multiplier for road** (para 4.4.3, p. 16). "There is a wide body of evidence
+  suggesting people and businesses have a greater willingness-to-pay for time savings in
+  congested and crowded conditions." For rail, PDFH applies. "For other modes, while latest
+  research shows support for varying the VTTS according to crowing/congestion levels, more
+  research is needed before reliable values can be derived on a robust basis." The footnote
+  points to p. 217 of the 2015 study report, not to the later re-analysis. The May 2026 update
+  concerned road freight values of time (para 13.1.6, p. 32).
+- **What reliability covers** (paras 6.1.1 and 6.2.1, p. 22). Reliability means variation in
+  journey times "that individuals are unable to predict", from recurring congestion
+  (day-to-day variability) or incidents, excluding predictable variation by time of day, day of
+  week and season. On interurban roads below capacity, delays from congestion unrelated to
+  incidents "can be assumed to be allowed for in the journey time forecasts".
 - **Reliability, car** (paras 6.3.3–6.3.4, pp. 23–24). The reliability ratio is "Value of SD
   of travel time / Value of travel time". For car and non-freight LGVs, all purposes, it is
   0.4, from the 2015 national value of time study (ITS and Accent for DfT). Freight: 0.58 for
