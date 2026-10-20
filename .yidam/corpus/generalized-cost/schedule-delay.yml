@@ -32,6 +32,12 @@ description: |
   the evening, and a late hour at €5.56 and €3.99. [verified] Source: [Peer, Knockaert & Verhoef 2015](../../catalog/peer-knockaert-verhoef-2015-train-commuters-scheduling-spitsmijden.md) Table 9.
   Both revealed-preference samples are flexible volunteers measured from a stated time, so they
   bear on that reference point and not on penalties against a fixed start. [inference]
+  Against an official work start, Bay Area car commuters in the 1977 UTDFP study weighed a
+  minute of congestion at 1.6 minutes early when driving alone, and the probability of being
+  late at 2.72 against 0.0782 for an early minute; lateness entered only as a probability, with
+  no per-minute late term. [verified] Source: [McFadden, Talvitie & Associates 1977](../../catalog/mcfadden-talvitie-1977-utdfp-trip-timing-work-auto.md) Table 32.
+  So this measures from a fixed start with a penalty for being late at all, as Small does, but
+  without a late-minute value it cannot settle how the two reference points compare. [inference]
   Models that also carry a reliability term give smaller schedule-delay penalties: early 0.31
   and late 2.00 worldwide. [verified] Source: [Wardman et al. 2026](../../catalog/wardman-et-al-2026-time-multipliers-worldwide.md) Table 5, p. 10.
 properties:
@@ -51,6 +57,8 @@ links:
   - target: ../../catalog/peer-et-al-2014-long-run-short-run-scheduling-spitsmijden.md
     relationship: cites
   - target: ../../catalog/peer-knockaert-verhoef-2015-train-commuters-scheduling-spitsmijden.md
+    relationship: cites
+  - target: ../../catalog/mcfadden-talvitie-1977-utdfp-trip-timing-work-auto.md
     relationship: cites
   - target: ../generalized-cost.ont.yml
     relationship: instance-of
