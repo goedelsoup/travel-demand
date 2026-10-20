@@ -66,6 +66,7 @@ Sorted by: kind, then alphabetically.
 | [nordbakke-olsen-2019-rain-car-reliance-by-sex.yml](finding/nordbakke-olsen-2019-rain-car-reliance-by-sex.yml) | finding | Nordbakke & Olsen 2019 — sex does not predict saying one always drives in rain, among Oslo and Stavanger adults who are not habitual drivers | 5 | 4v / 1i / 0o | — | 40 |
 | [novales-2021-rain-boarding-lost-time.yml](finding/novales-2021-rain-boarding-lost-time.yml) | finding | Novales et al. 2021 — heavy rain adds 1.6 seconds to boarding at a sheltered A Coruña bus stop | 4 | 4v / 1i / 0o | — | 37 |
 | [paulley-2006-fare-elasticities.yml](finding/paulley-2006-fare-elasticities.yml) | finding | Paulley et al. 2006 — UK bus fare elasticity about −0.4 short run, −1.0 long run | 6 | 3v / 0i / 0o | 2v / 0i / 0o | 34 |
+| [peer-2014-long-run-short-run-schedule-delay-netherlands.yml](finding/peer-2014-long-run-short-run-schedule-delay-netherlands.yml) | finding | Peer et al. 2014 — Dutch peak commuters value schedule delay far more day to day than in setting their routine, and late no more than early | 3 | 2v / 1i / 0o | — | 37 |
 | [sabir-2011-hourly-rain-mode-choice-netherlands.yml](finding/sabir-2011-hourly-rain-mode-choice-netherlands.yml) | finding | Sabir 2011 — in Dutch national travel diaries of 1996–2005 rain in the hour of departure moves about three points of trip share from the bicycle to the car | 5 | 2v / 1i / 0o | — | 44 |
 | [sakamoto-2015-torrential-rain-departure-shift-tokai.yml](finding/sakamoto-2015-torrential-rain-departure-shift-tokai.yml) | finding | Sakamoto & Fujita 2015 — on a torrential-rain evening in Tokai, 59% of train commuters left more than 30 minutes off their usual time, twice as many later as earlier | 4 | 3v / 1i / 0o | — | 39 |
 | [small-winston-yan-2005-sr91.yml](finding/small-winston-yan-2005-sr91.yml) | finding | Small, Winston & Yan 2005 — SR-91 commuters value reliability almost as highly as time | 6 | 6v / 1i / 0o | 2v / 1i / 0o | 43 |
@@ -79,7 +80,7 @@ Sorted by: kind, then alphabetically.
 | [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 3 | 0v / 2i / 0o | — | 16 |
 | [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
 | [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 7 | 7v / 2i / 2o | — | 54 |
-| [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 6 | 7v / 2i / 1o | — | 40 |
+| [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 7 | 8v / 3i / 1o | — | 49 |
 | [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 5 | 6v / 5i / 1o | — | 43 |
 | [a-coruna.yml](jurisdiction/a-coruna.yml) | jurisdiction | A Coruña | 3 | 1v / 0i / 0o | — | 17 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 2 | 1v / 0i / 0o | — | 14 |

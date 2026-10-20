@@ -1,0 +1,37 @@
+class: finding
+label: Peer et al. 2014 — Dutch peak commuters value schedule delay far more day to day than in setting their routine, and late no more than early
+description: |
+  For 371 car commuters in the Spitsmijden reward experiment on the A12 Gouda–Zoetermeer link,
+  September to mid-December 2009, revealed arrival-time choices were modelled twice. Choosing
+  a usual weekday arrival against a preferred arrival time stated in a questionnaire, travel
+  time was valued at €29.46/h, an early hour at €9.17 and a late hour at €7.05. Choosing each
+  day's arrival against that usual arrival, the values were €5.20 (not significant), €21.62
+  and €20.22. All three long-run–short-run differences are significant, the pattern survives
+  the robustness checks, and the usual arrival, not the stated time, anchors day-to-day
+  schedule delay. [verified] Source:
+  [Peer et al. 2014](../../catalog/peer-et-al-2014-long-run-short-run-scheduling-spitsmijden.md),
+  sections 3–4, Tables 2–5.
+  So which reference time a penalty is measured from changes its size several-fold: against a
+  stated preferred time early and late cost about a third and a quarter of a travel hour,
+  against the routine about four times. Neither puts late at several times early. The drivers
+  volunteered, no fixed penalty for being late was estimated, and the long-run travel-time
+  value may carry some reliability cost. [inference]
+properties:
+  method: revealed-preference
+  effect_value: 20.22
+  effect_unit: "euros per hour of arriving later than the driver's usual weekday arrival, short-run multinomial logit valued through the €4 daily reward (t 5.66); the long-run value against a stated preferred time is €7.05"
+  study_period: "2009"
+  conditions: |
+    Spitsmijden experiment, €4 a day for avoiding a 9.21 km A12 link from 6:30 to 9:30; 371
+    self-selected drivers over 75 working days, with incomes above the Dutch average and stated
+    preferred arrival times between 6:30 and 9:30. Door-to-door travel times approximated from
+    a GPS-based regression. Multinomial logit over 15-minute arrival slots with panel sandwich
+    standard errors; no lateness dummy. [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/netherlands.yml
+    relationship: observed-in
+  - target: ../../catalog/peer-et-al-2014-long-run-short-run-scheduling-spitsmijden.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
