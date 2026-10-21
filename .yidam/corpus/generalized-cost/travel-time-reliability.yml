@@ -116,9 +116,10 @@ description: |
   .yidam/decisions/percentile-sd-ratio.yml). Where travel time scarcely varied, a coefficient of
   variation below 0.05, the 80th-minus-median spread was 0.88–1.04 standard deviations, pooled
   over each route's slots. Where it varied most, 0.10 and above, it was 0.61–0.78. Those slots
-  are the afternoon peak, 15:00–19:00, and on one route the middle of the day as well. A normal
-  sample of the same size would give 0.69–0.98 nine times in ten. Slot by slot the ratio ran from
-  0.14 to 1.38. On that one route between 11:00 and 14:00 it fell to about 0.21: the 80th
+  are the afternoon peak, 15:00–19:00, and on one route the middle of the day as well. Slot by
+  slot the ratio ran from 0.14 to 1.38, the middle 80% of each route's slots spanning at least
+  0.68–1.17, wider than the 0.69–0.98 within which sampling from a normal of that size would put
+  one slot's ratio nine times in ten. On that one route between 11:00 and 14:00 it fell to about 0.21: the 80th
   percentile stayed within half a minute of the median while a few days of long delays raised
   the standard deviation to 1.4–2.1 minutes. Leaving out rows less than half observed moved no
   pooled ratio by more than 0.04. [inference]
