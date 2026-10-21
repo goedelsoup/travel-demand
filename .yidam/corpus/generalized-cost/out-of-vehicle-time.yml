@@ -4,9 +4,16 @@ description: |
   Time spent walking to and from a stop or a car, and waiting. Bus demand falls with waiting
   time, with an elasticity of −0.64. [verified] Source:
   [Paulley et al. 2006](../../catalog/paulley-2006-demand-for-public-transport.md).
-  McFadden's pre-BART model overestimated willingness to walk to BART, so access time weighed
-  more than the model allowed. [verified] Source:
+  McFadden's pre-BART model overestimated willingness to walk to BART. [verified] Source:
   [McFadden 2001](../../catalog/mcfadden-2001-economic-choices.md).
+  Refitted to the post-BART sample, the same specification valued walk time at 338% of the
+  wage against 243% before, and gave BART with walk access a significantly negative constant.
+  The project's report reads the higher value partly as an artefact: post-BART walk times look
+  coded too short, the mean bus walk time being 1.78 times as long in the pre-BART sample, and
+  a variable biased low draws a coefficient biased high. It calls this tentative. [verified]
+  Source: [McFadden, Talvitie & Associates 1977, validation](../../catalog/mcfadden-talvitie-1977-utdfp-validation-pre-post-bart.md),
+  Table 17 and pages 134–135. So whether walking weighed more than the model allowed, or the
+  walks were longer than coded, is not settled by what was read. [inference]
   In McFadden's pre-BART model, wait time was worth about 2.0 times on-vehicle time, and a
   transfer wait 2.2 times, a difference not significant at 10%. The paper's printed dollar
   values give 1.9, from an on-vehicle value its coefficients do not reproduce. [inference] Source:
@@ -41,6 +48,8 @@ links:
   - target: ../choice/mode-choice.yml
     relationship: weighs-on
   - target: ../../catalog/mcfadden-1974-measurement-urban-travel-demand.md
+    relationship: cites
+  - target: ../../catalog/mcfadden-talvitie-1977-utdfp-validation-pre-post-bart.md
     relationship: cites
   - target: ../../catalog/dft-2026-tag-unit-a1-3-user-provider-impacts.md
     relationship: cites
