@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 497f3739379eb41e3fadfe9e5b8382da6b4cb6aba7ab2dc56020ec05a1431b88
+input_state: 0cae53efb9f2ee81e271a5a8a660ea23347c819ac44b0de20c702da60b2e7080
 input:
-  commit: 7efd31da40686298a862660b286140a5202db9b2
+  commit: 37b667382ab2664b226127a06b96f089a093ee5e
   manifest_sha256: ae21805c4839eff7ae62508d008df6965a12ac5eb3ea292777ae0afb7a0c9f80
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -131,7 +131,7 @@ input:
   - path: .yidam/corpus/policy-instrument/london-congestion-charge.yml
     sha256: a190e636c9c29a6f50cec6c455c4d656f03e321ea08b8227392cefb254dda217
   - path: .yidam/corpus/policy-instrument/road-capacity-change.yml
-    sha256: 7236611b4195ea1f91c47b328cd0082d5fd9eca5b81659ed11122e5849b43d20
+    sha256: f4611d2eef70545c0d1fbd1ff3445ba90155f7b0924c8ff8eda59759d08b0c81
   - path: .yidam/corpus/policy-instrument/stockholm-congestion-tax.yml
     sha256: 47c56550707e46060cb3fd1635b772245c74a464ba81a0601655bc8c49cf7ac3
   - path: .yidam/corpus/travel-measure/screenline-traffic.yml
@@ -140,12 +140,12 @@ input:
     sha256: 784712b0662bb606e42ec3afcf6a62c2d3b01f3a069a3771cede38abf6b59248
   - path: .yidam/corpus/travel-measure/vehicle-kilometres-travelled.yml
     sha256: bcfd95e94c120cb84ff8fecc685c7749f57b439d8f0463b3c8da4fa10cc4d512
-  resolved_graph_sha256: 05985acfa98c58c6b7d86a2a407f5e46259a2344e9a0f09c3321919c5142bf16
+  resolved_graph_sha256: fc73963a430211e34721712e6c0ef9fd012eb9ecd9f2aa1cb9e8b85e71bb724b
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 52b79d10f65028aeb87dfcccd6a9ea4f155c2367afaf7c6bd3151513a6189610
+  sha256: bc07d6e8aa3421a338175ab5e1faebc959ea6e85b1fc5a78f57bc6050ea1e98e
 - path: .yidam/computed/engine-pack.json
-  sha256: 1162e1ac7087885ff718618bf91c8d529afacf79ab674afb696a6e985344dce2
+  sha256: 8fb33fd6ff3454fe2fade6e3061386bfad8473aeb5495231dea78fd08e73267d

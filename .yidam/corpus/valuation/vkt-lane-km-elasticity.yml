@@ -27,6 +27,16 @@ description: |
   sets the long run is reported between about 0.6 and 1.0, but without an identification as
   strong as Duranton & Turner's. [inference] Whether arterials and lesser roads alone fill at the
   interstate rate is [open].
+  A 2022 review restates one study for arterials alone. Melo et al. (2012), on US urbanized
+  areas from 1982 to 2010, give 0.98 in the longer run for principal and minor arterials. They
+  instrument with lagged values, which the review does not count among its best-vetted
+  designs. [verified] The review reads its table as close to 1.0 for interstates through minor
+  arterials, perhaps higher for interstates, and judges collectors likely lower and local
+  roads lowest. Its calculator applies 0.75 to freeways, expressways and principal arterials.
+  [verified] Source: [Volker & Handy 2022](../../catalog/volker-handy-2022-updating-induced-travel-calculator.md),
+  Table 1, pages 9–10 and 19–20, and Appendix A. Melo et al. was not read here. So the one
+  arterial-only estimate held is near the interstate rate, but it is one restated study on
+  weaker instruments. That leaves the question above open. [inference]
   For local roads the gap is in the evidence. A 2025 article reports that no study of induced
   travel on local roads has been published. Noland (2001), it says, covers several road classes
   but not local roads. [verified] It offers an implied elasticity in place of an estimate. The
@@ -57,6 +67,8 @@ links:
   - target: ../../catalog/handy-boarnet-2014-highway-capacity-induced-travel.md
     relationship: cites
   - target: ../../catalog/noland-2025-local-road-induced-travel.md
+    relationship: cites
+  - target: ../../catalog/volker-handy-2022-updating-induced-travel-calculator.md
     relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of
