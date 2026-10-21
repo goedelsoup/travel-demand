@@ -1,5 +1,5 @@
-# What may run in this repository. Every entry but engine-pack is declared and not built: none
-# of them has a `run`, so `yidam run` refuses each by name until one is written. Approved at bootstrap in
+# What may run in this repository. Every entry but engine-pack and percentile-sd-ratio is declared
+# and not built: none of them has a `run`, so `yidam run` refuses each by name until one is written. Approved at bootstrap in
 # .yidam/decisions/proposals.yml. The `scholarly` and `archive` source packs need no entry.
 
 # ── connectors (stubs in crates/) ─────────────────────────────────────────────
@@ -74,4 +74,13 @@ reads  = [
   ".yidam/corpus/travel-measure/vehicle-kilometres-travelled.yml",
 ]
 writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
+verb   = "compute"
+
+# Day-to-day percentile spreads beside their standard deviation, slot by slot, on the SHRP 2 L02
+# San Diego routes (2009). Decided in .yidam/decisions/percentile-sd-ratio.yml.
+[capability.percentile-sd-ratio]
+kind   = "calculator"
+run    = ["python3", ".yidam/capabilities/percentile-sd-ratio.py"]
+reads  = [".yidam/capabilities/percentile-sd-ratio.py", ".yidam/capabilities/l02-san-diego/**"]
+writes = [".yidam/computed/percentile-sd-ratio.yml"]
 verb   = "compute"

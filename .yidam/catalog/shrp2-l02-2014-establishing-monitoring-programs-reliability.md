@@ -14,7 +14,7 @@ location:
     description: ROSA P's record for the report
   - kind: url
     value: https://rosap.ntl.bts.gov/view/dot/3602
-    description: ROSA P's record for the supporting datasets (only the 3-page readme was read; the 84 MB archive was not downloaded)
+    description: ROSA P's record for the supporting datasets, recorded separately
 ---
 
 # SHRP 2 L02 2014, Establishing Monitoring Programs for Travel Time Reliability
@@ -32,7 +32,8 @@ of the second Strategic Highway Research Program, Reliability focus area, projec
 
 The supporting datasets, recorded at ROSA P as a separate item, hold 5-minute travel times for
 all days from January to September 2009 on three San Diego routes, from PeMS, according to their
-readme. They were not downloaded.
+readme. Three of their files are recorded as
+[SHRP 2 L02 supporting datasets](shrp2-l02-2016-supporting-datasets-san-diego-routes.md).
 
 ## What was read
 
@@ -91,8 +92,7 @@ axis labels came through. Table 6.4 came through as text and was read in full.
 
 Chapters 2–5 and 7 onwards: the survey of monitoring systems, data and sensor processing,
 regime identification, the case studies (San Diego, Northern Virginia, Sacramento, Atlanta,
-New York/New Jersey, Berkeley Highway Laboratory) and the use cases. The datasets at ROSA P
-item 3602.
+New York/New Jersey, Berkeley Highway Laboratory) and the use cases.
 
 ## Defects
 

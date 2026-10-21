@@ -106,6 +106,27 @@ description: |
   2.56 standard deviations, so a ratio set per minute of standard deviation and applied per
   minute of that spread would weigh variability about two and a half times as heavily.
   [inference] The conversion stays [open].
+  The same project deposited 5-minute route travel times, built from detector speeds, for three
+  alternative southbound freeway commutes in San Diego, January to September 2009. [verified]
+  Source:
+  [SHRP 2 L02 supporting datasets](../../catalog/shrp2-l02-2016-supporting-datasets-san-diego-routes.md)
+  (readme and the three route files). Taking each 5-minute slot across 177–190 non-holiday
+  weekdays as one day-to-day distribution, untrimmed, this repository set both statistics side
+  by side (computed in .yidam/computed/percentile-sd-ratio.yml, method in
+  .yidam/decisions/percentile-sd-ratio.yml). Where travel time scarcely varied, a coefficient of
+  variation below 0.05, the 80th-minus-median spread was 0.88–1.04 standard deviations, pooled
+  over each route's slots. Where it varied most, 0.10 and above, it was 0.61–0.78. Those slots
+  are the afternoon peak, 15:00–19:00, and on one route the middle of the day as well. Slot by
+  slot the ratio ran from 0.14 to 1.38, the middle 80% of each route's slots spanning at least
+  0.68–1.17, wider than the 0.69–0.98 within which sampling from a normal of that size would put
+  one slot's ratio nine times in ten. On that one route between 11:00 and 14:00 it fell to about 0.21: the 80th
+  percentile stayed within half a minute of the median while a few days of long delays raised
+  the standard deviation to 1.4–2.1 minutes. Leaving out rows less than half observed moved no
+  pooled ratio by more than 0.04. [inference]
+  So on these routes a standard deviation is about 1.3–1.7 times the 80th-minus-median spread
+  in the peak, and about equal to it near free flow. No one factor converts between them, even
+  day to day at a fixed time on one corridor. These are detector averages, with no spread
+  between drivers, on one corridor in one year. [inference] The conversion stays [open].
   The standard deviation in research for the DfT on urban forecasting is built differently again. GPS probe
   data from English urban A roads, 2003–2006, gave CV = 0.16 CI^1.02 d^−0.39, where CV is the
   standard deviation over the mean, CI the mean over night-time travel time and d the distance in
@@ -188,6 +209,8 @@ links:
   - target: ../../catalog/shrp2-l02-2014-establishing-monitoring-programs-reliability.md
     relationship: cites
   - target: ../../catalog/tu-2008-monitoring-travel-time-reliability-freeways.md
+    relationship: cites
+  - target: ../../catalog/shrp2-l02-2016-supporting-datasets-san-diego-routes.md
     relationship: cites
   - target: ../../catalog/susilawati-taylor-somenahalli-2010-adelaide-arterial-travel-time-distributions.md
     relationship: cites
