@@ -12,8 +12,11 @@ description: |
   Its two nest parameters and all 26 of its other coefficients are held as parameter nodes, each
   in the unit Table 9-3 prints. Its money terms are in 1990 cents and thousands of 1990 dollars.
   [verified] Like McFadden's 1974 model, it is a teaching estimate on old data. No source read
-  says whether its values transfer to another place or time; calling them unfit to transfer is
-  this corpus's judgment, not a finding. [inference]
+  tests whether its own values transfer to another place or time. [verified] The nearest
+  evidence is that 1970s work-trip logits failed statistical tests of transfer between cities
+  and, narrowly, over time in one region
+  ([UTDFP 1977](../finding/utdfp-1977-work-mode-choice-transferability.yml)); holding
+  these values as unfit to transfer extends that result to this model. [inference]
 properties:
   model_family: nested-logit
   unit_of_analysis: trip

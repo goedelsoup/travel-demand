@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 1388e7454f31ef86c96fcd568825ea685629231c0e4ace161cabf314ebb80b0b
+input_state: 0b286ca0416dc418ebb1754384d41601d076ce267b5b28edbc2d9e79887471eb
 input:
-  commit: 8083c314a673bbed94eb77832d3ceaec10ed914e
+  commit: 072d4973d15a7f5abe273e3e77e282a480e5f5e6
   manifest_sha256: ae21805c4839eff7ae62508d008df6965a12ac5eb3ea292777ae0afb7a0c9f80
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -37,9 +37,9 @@ input:
   - path: .yidam/corpus/model/activity-based.yml
     sha256: 6c7e9530e0675585a64396c1297ff67cf70b43d30343942bba5201bf63e7f3ca
   - path: .yidam/corpus/model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
-    sha256: d41e44d7b0e97d0c66c7beb1d425e530ade3ab48aedd3368face6995421a0201
+    sha256: 5cb3cc39b74beb30dfb9a0983cd56ff9219dbc71ffa1675088f381f96dc0bce8
   - path: .yidam/corpus/model/mcfadden-1974-car-bus-logit.yml
-    sha256: ed91dac52705b5e5e11d07c78b32c782f521d8963a3f59a417baffee30cc66ba
+    sha256: da5dc44700e4a8584e39333d01e3a903d34c7d6979ee7abdf40444cd51b2939b
   - path: .yidam/corpus/model/mixed-logit.yml
     sha256: b0ca940393621e5a89cce2b71c67361b03a3dc316ce6a85d3d3184b254d00db5
   - path: .yidam/corpus/model/multinomial-logit.yml
@@ -146,6 +146,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 12aba7901f5b5ce1b27cdd845a1f0752cceff8a01ee6ff4e2e410258e86939de
+  sha256: 5678e3a97b00210f36c8a12f191a74c800ea663a2ebb78b298e25c0b7ee01a40
 - path: .yidam/computed/engine-pack.json
-  sha256: 17db86a1740a7e41f466163f6d993ef29fab983ff5c5c1da8942fca871709fd9
+  sha256: bcbb31ef467f3727fe1e0bb1e97546fc1c9363af14fa39032ce0850618a60bef

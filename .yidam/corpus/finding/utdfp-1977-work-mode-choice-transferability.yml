@@ -1,0 +1,42 @@
+class: finding
+label: UTDFP 1977 — work-trip mode-choice logits fail statistical tests of transfer between cities and, narrowly, over time
+description: |
+  A three-mode work-trip logit (drive alone, bus with walk access, shared ride) of one common
+  specification, fitted to Washington DC 1968, Twin Cities 1970 and the Bay Area samples taken
+  before and after BART, was tested for equal coefficients by nested likelihood-ratio tests.
+  Two random samples from one city passed. Every between-city pair failed, with χ² of 38.6 to
+  106.2 against critical values of 22.36 and 23.68. Pre- against post-BART in the Bay Area
+  gave χ² 24.4 on 13 degrees of freedom, rejected at 5% (22.4) but not at 2.5% (24.7). CBD
+  against non-CBD travellers was rejected in two of four samples, urban against suburban in
+  both tested. The chapter concludes that "there is little ground to claim that the extant
+  work-trip mode-choice models are transferable", but allows "ballpark" forecasts for minor
+  changes in time and cost, and argues without a test that time and cost coefficients, and
+  forecast probabilities, are likelier to transfer than whole coefficient sets. [verified]
+  Source: [McFadden, Talvitie & Associates 1977](../../catalog/mcfadden-talvitie-1977-utdfp-transferability-mode-choice.md),
+  Vol. V Part IV Chapter 5, pages 375–394, Tables 62–67. The volume's executive summary puts
+  the between-city result more softly, as "some evidence of non-transferability", most probably
+  from differences in how variables were measured. [verified]
+  It is a source's finding that 1970s work-trip coefficient sets did not pass a statistical
+  test of transfer; it says nothing directly about the mode-choice models this corpus holds,
+  which it did not test. [inference]
+properties:
+  method: revealed-preference
+  effect_value: 24.4
+  effect_unit: "likelihood-ratio χ² for equal coefficients between the pre-BART and post-BART Bay Area samples, 13 degrees of freedom (critical 22.4 at 5%, 24.7 at 2.5%)"
+  conditions: |
+    Work trips; three alternatives only, BART choosers dropped from the post-BART sample. Cases:
+    WASH 5% 1,143, MINN 12% 847, pre-BART 858, post-BART 396. Out-of-vehicle time over distance
+    in the time test; separate walk and wait or plain out-of-vehicle time in some others. The
+    Twin Cities file lacked employment density. Bay Area terminal times were built from
+    employment density, and walk times are thought to be coded optimistically low; the authors
+    suspect network coding and variable measurement behind the differences. The Bay Area
+    surveys are not dated in what was read. Table 62 carries several apparent misprints.
+    [verified]
+  standing: verified
+links:
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/mcfadden-talvitie-1977-utdfp-transferability-mode-choice.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
