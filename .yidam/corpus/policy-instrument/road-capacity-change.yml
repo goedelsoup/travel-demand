@@ -18,7 +18,14 @@ description: |
   and behaviour; additions are measured in VMT, so the two are never set on one measure.
   [verified] Source: [Handy & Boarnet 2014](../../catalog/handy-boarnet-2014-highway-capacity-induced-travel.md),
   background page 2 and brief page 6. As of 2014 the gap was in the evidence, not only in
-  this corpus; later work was not searched. [inference]
+  this corpus. [inference]
+  A 2022 review behind California's induced-travel calculator reports no elasticity for a cut
+  either. Its calculator "cannot be used to estimate the VMT effects of capacity reductions".
+  Its "best estimate" that reductions are symmetric with increases rests on studies of
+  additions and on facility-level studies that "do not provide elasticity estimates".
+  [verified] Source: [Volker & Handy 2022](../../catalog/volker-handy-2022-updating-induced-travel-calculator.md),
+  page 18 and Appendix A. As of that review, symmetry was assumed, not measured; later work
+  was not searched. [inference]
 properties:
   instrument_kind: road-capacity-change
   design: |
@@ -40,6 +47,8 @@ links:
   - target: ../../catalog/cairns-atkins-goodwin-2002-disappearing-traffic.md
     relationship: cites
   - target: ../../catalog/handy-boarnet-2014-highway-capacity-induced-travel.md
+    relationship: cites
+  - target: ../../catalog/volker-handy-2022-updating-induced-travel-calculator.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of
