@@ -26,6 +26,9 @@ the Prize Lecture of 8 December 2000, also printed in *Nobel Lectures, Economics
 
 The lecture in full, from the Nobel Foundation scan. Page numbers are the book's (from 330),
 not the AER's. The table was checked against the page image, not only the OCR.
+Page 335 was read again on 2026-10-21 from the same scan (2,261,366 bytes, sha256
+3589a61fe884d72cc61aedf56273bf59b308464239774a7884dbcca6d1cbd0db), by OCR, to set Table 1
+beside the UTDFP report.
 
 ## What it establishes
 
@@ -52,7 +55,16 @@ The AER typeset text; the rest of the lecture beyond the BART section was read b
 
 ## Defects
 
-None known.
+- **Table 1 does not say it is a conditional forecast.** Its shares, its 631 subjects and its
+  cell counts are those of UTDFP Vol. V, Table 15A, with bus and BART access modes added
+  together: a prediction made after removing the BART-with-walk-access alternative and the
+  four people who chose it
+  ([McFadden, Talvitie & Associates 1977, validation](mcfadden-talvitie-1977-utdfp-validation-pre-post-bart.md)).
+  [inference] The lecture says the model "was evaluated at the realized attributes of the
+  alternatives, including the new BART alternative, that were available to each of the 631
+  subjects", and mentions overestimated "willingness to walk to BART" among its systematic
+  errors. It does not say that the unconditional forecast, in the same report, put BART at
+  about 12.3% against about 6.8%.
 
 ## Access constraints
 
