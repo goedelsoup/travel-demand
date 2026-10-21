@@ -97,7 +97,11 @@ read: the three San Diego Use Case 2 routes, San Diego Use Case 1 on I-8, and I-
 - **Route lengths** and the detector stations used, except I-66's 26 miles. The station
   configuration file was extracted but not read. What I-66's LANE_PTS_OBS counts is not stated.
 - **Which days had incidents, weather or special events** on the Use Case 2 routes or I-66. Only
-  the I-8 file carries a label, and how its labels were assigned was not read.
+  the I-8 file carries a label. The report sets out how labels were assigned for its three-route
+  San Diego use case: outliers first, each checked against web databases for an explanation,
+  so that events making no outlier could be missed
+  ([SHRP 2 L02 2014](shrp2-l02-2014-establishing-monitoring-programs-reliability.md), p. 79).
+  Whether the I-8 labels were made the same way is not stated in what was read. [inference]
 - **Spread between drivers.** Each value is an average over detector speeds, not a vehicle's
   travel time.
 
