@@ -2,7 +2,7 @@
 """Day-to-day percentile spreads against standard deviations, San Diego 2009 (SHRP 2 L02 data).
 
 Reads the three Use Case 2 route files under .yidam/capabilities/l02-san-diego/ and writes
-.yidam/computed/percentile-sd-ratio.yml. For each route and each 5-minute slot it takes the
+$YIDAM_OUT/.yidam/computed/percentile-sd-ratio.yml. For each route and each 5-minute slot it takes the
 non-holiday weekdays' aggregate travel times as one day-to-day distribution and reports its
 mean, standard deviation, 10th, 50th, 80th and 90th percentiles, and the ratios
 (P80 - P50) / SD and (P90 - P10) / SD. For a normal distribution these are 0.8416 and 2.5631.
@@ -21,7 +21,7 @@ import random
 import statistics as st
 
 INPUT_DIR = ".yidam/capabilities/l02-san-diego"
-OUTPUT = ".yidam/computed/percentile-sd-ratio.yml"
+OUTPUT = os.path.join(os.environ["YIDAM_OUT"], ".yidam", "computed", "percentile-sd-ratio.yml")
 
 ROUTES = [
     ("route-1", "I-5", "route-1.csv.gz"),
@@ -160,6 +160,7 @@ def main():
         "# Written by .yidam/capabilities/percentile-sd-ratio.py; method in",
         "# .yidam/decisions/percentile-sd-ratio.yml. Every figure here is computed, not measured",
         "# by a source, and enters the corpus only as [inference].",
+        "input_commit: " + os.environ.get("YIDAM_INPUT_COMMIT", ""),
         "source: .yidam/catalog/shrp2-l02-2016-supporting-datasets-san-diego-routes.md",
         "travel_time: Mainline_Agg, minutes, all lanes",
         "distribution: one value per non-holiday weekday for a fixed 5-minute slot",
