@@ -166,7 +166,7 @@ Sorted by: kind, then alphabetically.
 | [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 13 | 13v / 7i / 0o | — | 104 |
 | [suppressed-demand.yml](pathway/suppressed-demand.yml) | pathway | Suppressed Demand from Reduced Road Capacity | 8 | 3v / 0i / 0o | — | 42 |
 | [london-congestion-charge.yml](policy-instrument/london-congestion-charge.yml) | policy-instrument | London Congestion Charge | 5 | 4v / 1i / 0o | — | 30 |
-| [road-capacity-change.yml](policy-instrument/road-capacity-change.yml) | policy-instrument | Road Capacity Change | 6 | 3v / 3i / 1o | — | 37 |
+| [road-capacity-change.yml](policy-instrument/road-capacity-change.yml) | policy-instrument | Road Capacity Change | 7 | 4v / 4i / 1o | — | 45 |
 | [singapore-area-licence-scheme.yml](policy-instrument/singapore-area-licence-scheme.yml) | policy-instrument | Singapore Area Licence Scheme | 6 | 7v / 1i / 0o | — | 33 |
 | [stockholm-congestion-tax.yml](policy-instrument/stockholm-congestion-tax.yml) | policy-instrument | Stockholm Congestion Tax | 6 | 4v / 0i / 0o | — | 31 |
 | [business-travellers.yml](segment/business-travellers.yml) | segment | Business Travellers | 3 | 4v / 1i / 0o | — | 24 |
@@ -192,7 +192,7 @@ Sorted by: kind, then alphabetically.
 | [tag-other-non-work-value-of-time.yml](valuation/tag-other-non-work-value-of-time.yml) | valuation | TAG Other Non-Work Value of Time (UK, 2023) | 7 | 4v / 1i / 0o | — | 39 |
 | [tag-public-transport-reliability-ratio.yml](valuation/tag-public-transport-reliability-ratio.yml) | valuation | UK Appraisal Reliability Ratio for Public Transport (TAG) | 4 | 2v / 1i / 0o | — | 29 |
 | [tag-walk-wait-multiplier.yml](valuation/tag-walk-wait-multiplier.yml) | valuation | TAG Walk and Wait Time Multiplier (UK) | 6 | 4v / 2i / 0o | — | 37 |
-| [vkt-lane-km-elasticity.yml](valuation/vkt-lane-km-elasticity.yml) | valuation | Elasticity of VKT with Respect to Lane-Kilometres | 5 | 4v / 3i / 1o | — | 33 |
+| [vkt-lane-km-elasticity.yml](valuation/vkt-lane-km-elasticity.yml) | valuation | Elasticity of VKT with Respect to Lane-Kilometres | 6 | 7v / 4i / 1o | — | 49 |
 | [wardman-et-al-2026-congested-time-multiplier.yml](valuation/wardman-et-al-2026-congested-time-multiplier.yml) | valuation | Congested Car Time Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026) | 4 | 4v / 0i / 0o | — | 27 |
 | [wardman-et-al-2026-heavy-congestion-multiplier.yml](valuation/wardman-et-al-2026-heavy-congestion-multiplier.yml) | valuation | Heavy Congestion Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026) | 4 | 3v / 0i / 0o | — | 29 |
 | [wardman-et-al-2026-moderate-congestion-multiplier.yml](valuation/wardman-et-al-2026-moderate-congestion-multiplier.yml) | valuation | Moderate Congestion Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026) | 4 | 3v / 0i / 0o | — | 27 |
