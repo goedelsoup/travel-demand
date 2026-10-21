@@ -179,8 +179,8 @@ Sorted by: kind, then alphabetically.
 | [transit-patronage.yml](travel-measure/transit-patronage.yml) | travel-measure | Transit Patronage | 4 | 1v / 1i / 0o | — | 21 |
 | [vehicle-kilometres-travelled.yml](travel-measure/vehicle-kilometres-travelled.yml) | travel-measure | Vehicle-Kilometres Travelled | 5 | 0v / 2i / 0o | — | 24 |
 | [fuel-price-traffic-elasticity.yml](valuation/fuel-price-traffic-elasticity.yml) | valuation | Fuel-Price Elasticity of Road Traffic | 3 | 4v / 0i / 0o | — | 25 |
-| [mcfadden-1974-value-of-time.yml](valuation/mcfadden-1974-value-of-time.yml) | valuation | McFadden 1974 Commuter Value of Time | 6 | 3v / 2i / 2o | — | 34 |
-| [mcfadden-1974-wait-time-multiplier.yml](valuation/mcfadden-1974-wait-time-multiplier.yml) | valuation | McFadden 1974 Wait-Time Multiplier | 6 | 4v / 3i / 1o | — | 38 |
+| [mcfadden-1974-value-of-time.yml](valuation/mcfadden-1974-value-of-time.yml) | valuation | McFadden 1974 Commuter Value of Time | 7 | 5v / 4i / 2o | — | 45 |
+| [mcfadden-1974-wait-time-multiplier.yml](valuation/mcfadden-1974-wait-time-multiplier.yml) | valuation | McFadden 1974 Wait-Time Multiplier | 7 | 7v / 4i / 1o | — | 48 |
 | [paulley-bus-fare-elasticity.yml](valuation/paulley-bus-fare-elasticity.yml) | valuation | UK Bus Fare Elasticity | 5 | 3v / 0i / 0o | — | 29 |
 | [small-1982-schedule-delay-early.yml](valuation/small-1982-schedule-delay-early.yml) | valuation | Small 1982 Early-Arrival Penalty | 8 | 5v / 1i / 1o | — | 42 |
 | [small-1982-schedule-delay-late.yml](valuation/small-1982-schedule-delay-late.yml) | valuation | Small 1982 Late-Arrival Penalty | 8 | 5v / 1i / 1o | — | 43 |
