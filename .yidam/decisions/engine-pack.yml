@@ -133,6 +133,39 @@ decision: |
     - 4 effects, 0 scenarios, 0 fixtures and 0 source terms;
     - the same 6 parameters and 4 models omitted;
     - it validates against the schema at 097b804, and all 9 of its sources hold.
+
+  **Model 26W's units (city-engine 716bb20).** city-engine asked, by a prompt the maintainer
+  carried over, whether the pack could carry the 16 Model 26W coefficients it omitted for unit.
+  Its schema at 716bb20 lists units that fit all of them.
+    - Units. The capability maps each enum spelling added since 097b804 to itself; no node uses
+      one. It maps Table 9-3's spellings as the parameter nodes write them:
+      - per minute → 1/min (2);
+      - per (minute of out-of-vehicle time per mile) → 1/(min/mi) (1);
+      - per (vehicle per worker) → 1/(veh/worker) (4);
+      - per (employees / square mile) → 1/(employees/mi^2) (5);
+      - per (1990 cents per 1000 1990 dollars) → 1/(cents/1000 dollars) (1);
+      - per (1,000's of 1990 dollars) → 1/(1000 USD1990) (3).
+      As before, only the pack's `unit` field changes; the value and its span stay as the node
+      states them, and the engine converts.
+    - The cost-by-income ratio. The node's [inference] that the price year cancels stands. Cost
+      and income are both in 1990 money, and deflating both by one price index leaves their
+      ratio unchanged. So a unit with no year fits it, provided the engine supplies cost and
+      income in the same year's money. That is the schema's own condition. Whether a 1990 Bay
+      Area worker's response to that ratio carries to another place or time is a separate
+      question, which the model node answers as unfit to transfer. [inference]
+    - The bike income coefficient is withheld. Its node holds the printed −0.0970 as [verified]
+      for what Table 9-3 prints. It also infers, from Models 17W, 25W and 27W, that −0.0097 is
+      the likely value. The capability lists it in `WITHHELD`, and the omissions file gives that
+      reason. It comes in, at whichever value, once the node settles the misprint.
+  At input commit a5e46dd the pack holds:
+    - 28 parameters in 2 sets under 2 models: 27 of Model 26W's 28 and McFadden's auto
+      constant;
+    - 6 effects, 0 scenarios, 0 fixtures and 0 source terms;
+    - 7 omitted parameters: the bike income coefficient, and McFadden's six for units the
+      schema lacks: per (min per 1-way × $/hr), per (cents per round trip) and per ($/yr);
+    - the same 4 family models omitted.
+  Every exported unit is in the enum at 716bb20, and every span holds. Validating the whole
+  pack against the schema was not run here; the check was of the unit enum only.
 rationale: |
   - **The corpus publishes its own pack**, so a revision that breaks a quoted span fails here
     rather than in the engine's check. That is traffic-design's reason, and it holds here.
@@ -144,6 +177,10 @@ rationale: |
     model the pack does not hold, or a sample the engine cannot run. A fixture whose target is
     reachable only by reinterpreting the figure would test the reinterpretation, not the
     model. The scenario concepts listed above are what would unblock them.
+  - **Withhold a value its own node doubts.** An engine running Model 26W without the bike
+    income term can see that the model is incomplete. If it ran with the term ten times too
+    large, nothing would show. The node is not edited to settle it; the misprint stays an
+    inference until a source settles it, and the pack waits on that.
   - **Discrete choice serves two levels.** A logit's probabilities apply to one simulated
     traveller (micro) as readily as to a zone's travellers enumerated in aggregate (macro).
     Network loading (meso) belongs to assignment, which this corpus holds no runnable model
