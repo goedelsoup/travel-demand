@@ -5,25 +5,29 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/percentile-sd-ratio.py
-input_state: a71e67bce120cb9f5ec498532aef68bc3f1358c2e7616d0693c0e97f06eda822
+input_state: e40d04b2f69abafe27e1c1af9cc23f3f6120389f45479bce8b5c70303ff7c251
 input:
-  commit: 77943297f3583652528664cdc69366ea1ce3665b
-  manifest_sha256: 76ba6308fb1dacf53b40eb4a4603f65cbb21182f28331b4684dc165042a18161
+  commit: 545e61bef3effb3eb5abcf94720b97142dd0960e
+  manifest_sha256: ae21805c4839eff7ae62508d008df6965a12ac5eb3ea292777ae0afb7a0c9f80
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
   - .yidam/capabilities/percentile-sd-ratio.py
-  - .yidam/capabilities/l02-san-diego/**
+  - .yidam/capabilities/l02/**
   files:
-  - path: .yidam/capabilities/l02-san-diego/route-1.csv.gz
+  - path: .yidam/capabilities/l02/i66-westbound.csv.gz
+    sha256: 8e6d7e0411efdace171db8551fac99dd518679429ab15846bd91817b90d93c3c
+  - path: .yidam/capabilities/l02/i8-westbound.csv.gz
+    sha256: ffb013f5657d12046f801e553e9a3dcb3409a50363784b3b2863c86de349bfc1
+  - path: .yidam/capabilities/l02/route-1.csv.gz
     sha256: a9bfac15c805f2a41ee868440004c6d8658438046ebec18201390f24a460338f
-  - path: .yidam/capabilities/l02-san-diego/route-2.csv.gz
+  - path: .yidam/capabilities/l02/route-2.csv.gz
     sha256: 4ea9b1a513e46342b1dd7888101bf57ac2cb69d3fc8773f8a26e277d055331d1
-  - path: .yidam/capabilities/l02-san-diego/route-3.csv.gz
+  - path: .yidam/capabilities/l02/route-3.csv.gz
     sha256: 636cd7686f87120cc62507df7d7c07100ef38d26ccac8bf88785b42c00fa7ef6
   - path: .yidam/capabilities/percentile-sd-ratio.py
-    sha256: a41e7ce373890e8306312e06dbfafd4de14260741a72122195574be7018f6aaf
+    sha256: 9db11c3cc166e0d7cfbf54f71966ac7d9537c347bb9be28163c48477526da92e
 writes:
 - .yidam/computed/percentile-sd-ratio.yml
 outputs:
 - path: .yidam/computed/percentile-sd-ratio.yml
-  sha256: 541835d702713a5faa3ea9ffb0723b19f6fd3a785c9920a6ffd72d04ff354945
+  sha256: 0296744f72b24ff52917857f21b8531a334bbd6783cf5046fdde22553cf03fbc
