@@ -6,8 +6,12 @@ description: |
   inter-quartile range across commuters is $10.47. [verified]
   Source: [Small, Winston & Yan 2005](../../catalog/small-winston-yan-2005-sr91-value-of-time-reliability.md).
   It is a median over a wide distribution, so using it as a single value understates the
-  high-value commuters that express lanes serve. [inference] The paper states no price year;
-  nominal 1999–2000 dollars is a reading, not a statement. [open]
+  high-value commuters that express lanes serve. [inference]
+  Neither the paper nor its online supplement states a price year or deflates anything. The
+  cost variable is the published toll at the time the commuter passed the toll sign. The
+  surveys ran from late 1999 to September 2000. The paper sets the value at about 93% of a
+  wage built from BLS data for 2000. [verified] So it is in nominal dollars of tolls paid in
+  late 1999 and 2000, with no other year's prices behind it. [inference]
 properties:
   valuation_kind: value-of-time
   value: 21.46
