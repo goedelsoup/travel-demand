@@ -1,9 +1,9 @@
 ---
 name: Koppelman and Bhat 2006 — A Self Instructing Course in Mode Choice Modeling, Multinomial and Nested Logit Models
-description: "A course written for the US Federal Transit Administration that estimates multinomial and nested logit mode choice models on 5,029 San Francisco Bay Area home-to-work trips from MTC's 1990 household travel survey. Of fifteen nesting structures for work trips, Model 26W is the simplest acceptable one: a motorized nest (logsum parameter 0.725) containing a shared-ride nest (0.242), rejecting the MNL at the 0.028 level. A private-automobile nest repeatedly estimates above one (1.46–1.48) and is rejected as inconsistent with utility maximization. For 3,157 shop/other trips, all four single nests are feasible, private automobile among them at 0.231, and the authors name no single preferred structure. Sections 7.1, 8.2.1, 8.4 and 9.1–9.4 read."
+description: "A course written for the US Federal Transit Administration that estimates multinomial and nested logit mode choice models on 5,029 San Francisco Bay Area home-to-work trips from MTC's 1990 household travel survey. Of fifteen nesting structures for work trips, Model 26W is the simplest acceptable one: a motorized nest (logsum parameter 0.725) containing a shared-ride nest (0.242), rejecting the MNL at the 0.028 level. A private-automobile nest repeatedly estimates above one (1.46–1.48) and is rejected as inconsistent with utility maximization. For 3,157 shop/other trips, all four single nests are feasible, private automobile among them at 0.231, and the authors name no single preferred structure. Table 9-3 also gives 26W's other coefficients, on cost divided by income (1990 cents per thousand 1990 dollars), travel time in minutes, out-of-vehicle time divided by distance, household income in thousands of 1990 dollars, vehicles per worker, a CBD dummy, work-zone employment density and mode constants; its bike income coefficient, −0.0970, is ten times its neighbours' and probably misprinted. Sections 5.6–5.7, 6.2.6, 7.1, 8.2.1, 8.4 and 9.1–9.4 read."
 type: report
 obtained: true
-retrieved: 2026-10-19
+retrieved: 2026-10-21
 ttl_days: 3650
 location:
   - kind: url
@@ -23,8 +23,10 @@ Transportation, Federal Transit Administration. Dated January 31, 2006 and modif
 
 ## What was read
 
-From the PDF retrieved 2026-10-19 (1,299,713 bytes, sha256 e735d59e…cd5e): the work-trip data
-description (section 5.6, p. 72), the shop/other data description (section 7.1, pp. 139–140), the interpretation of the logsum parameter (section 8.2.1, p.
+From the PDF retrieved 2026-10-19 (1,299,713 bytes, sha256 e735d59e…cd5e), and the same file
+retrieved again on 2026-10-21 with the same hash: the work-trip data description and the basic
+specification (sections 5.6–5.7, pp. 72–75), the refinement to Model 17W (section 6.2.6 and
+Table 6-13, pp. 127–129), the shop/other data description (section 7.1, pp. 139–140), the interpretation of the logsum parameter (section 8.2.1, p.
 163), statistical testing of nesting structures (section 8.4, pp. 172–173), the nested models for
 work trips (sections 9.1–9.2 and Tables 9-1 to 9-5, pp. 175–192), the nested models for
 shop/other trips (section 9.3 and Tables 9-6 to 9-9, pp. 192–199), practical issues (section 9.4,
@@ -37,6 +39,29 @@ course's own.
   Household Travel Survey, conducted by the Metropolitan Transportation Commission in spring
   and fall 1990. Six alternatives: drive alone, shared ride 2, shared ride 3+, transit, bike and
   walk. Level of service from MTC's zone-to-zone skims.
+- **Units of the work-trip variables** (Table 5-1, p. 73; sections 5.7 and 6.2.6; Tables 6-13
+  and 9-3). Average costs are in 1990 cents; times are in minutes. Travel time and cost are
+  generic across the six modes; income is alternative-specific with drive alone as base (p. 74).
+  Model 17W divides cost by income, "1990 cents per 1000 1990 $", splits travel time into
+  motorized and non-motorized, and adds out-of-vehicle time divided by distance in miles for the
+  motorized modes. It constrains income to zero for the shared rides and vehicles per worker to
+  be equal for the two shared rides, which a likelihood-ratio test against Model 16W does not
+  reject (3.8 on 3 degrees of freedom, 0.28).
+- **Model 26W's coefficients** (Table 9-3, p. 183), coefficient (t), drive alone the base
+  throughout:
+  - travel cost by income (1990 cents per 1000 1990 dollars) −0.0336 (−3.3);
+  - travel time, motorized modes −0.0149 (−4.4), non-motorized −0.0461 (−8.3), in minutes;
+  - out-of-vehicle time by distance (mi.), motorized modes −0.113 (−6.6);
+  - household income (1,000's of 1990 dollars): all private vehicle modes 0, transit −0.0040
+    (−3.0), bike −0.0970 (−2.2), walk −0.0068 (−2.3);
+  - vehicles per worker: shared ride (any) −0.224 (−4.2), transit −0.700 (−5.1), bike −0.742
+    (−3.4), walk −0.774 (−5.4);
+  - CBD destination dummy: shared ride 2 0.291 (3.5), shared ride 3+ 0.471 (3.7), transit 0.927
+    (4.6), bike 0.486 (1.4), walk 0.122 (0.5);
+  - work-zone employment density (employees / square mile): shared ride 2 0.0014 (4.4), shared
+    ride 3+ 0.0014 (4.4), transit 0.0023 (4.9), bike 0.0015 (1.2), walk 0.0023 (3.0);
+  - constants: shared ride 2 −1.23 (−5.4), shared ride 3+ −1.62 (−4.5), transit −0.401 (−2.3),
+    bike −1.38 (−3.5), walk 0.337 (0.9).
 - **The logsum parameter's range** (section 8.2.1, p. 163). θ between zero and one is
   appropriate for the nested logit; θ = 1 collapses it to the MNL; θ = 0 means perfect
   correlation; θ above one or below zero is "not consistent with the theoretical derivation", and
@@ -108,8 +133,8 @@ parent θ; a standard error derived from them would be a number the source does 
 
 ## What else it holds, unread
 
-The MNL theory and specification chapters (1–7), including the work model refinement to Model
-17W and the shop/other MNL refinement to Model 14 S/O beyond section 7.1; the rest of chapter 10, on multiple optima; and the appendices.
+The MNL theory chapters (1–4), chapter 5 beyond p. 75, chapter 6 before section 6.2.6 and
+after p. 129, chapter 7 beyond section 7.1, including the shop/other MNL refinement to Model 14 S/O beyond section 7.1; the rest of chapter 10, on multiple optima; and the appendices.
 
 ## Defects
 
@@ -125,6 +150,15 @@ The MNL theory and specification chapters (1–7), including the work model refi
   Model 22 S/O. What those three test is not stated.
 - pp. 195–196 say Models 23 S/O and 24 S/O "strongly reject" the single-nest models. Table 9-8
   gives 24 S/O against its upper nest alone (Model 16 S/O) χ² = 3.60, significance 0.058.
+- **Model 26W's bike income coefficient** (Table 9-3, p. 183) is −0.0970 (t = −2.2), where
+  Models 17W, 25W and 27W give −0.0086, −0.0091 and −0.0077 with t-statistics of −1.7 to −2.0.
+  At that t-statistic its standard error would be about ten times theirs; −0.0097 is the likely
+  value. [inference]
+- **Shared-ride employment density in 26W** (Table 9-3) is 0.0014 (4.4) for both shared rides,
+  where 17W gives 0.0016 and 0.0023; no constraint is stated for it, as one is for vehicles per
+  worker. Whether it is a constraint or a misprint is not stated.
+- **Income units.** Table 6-13 labels income "1990 dollars"; Table 9-3, with the same 17W
+  values, "1,000's of 1990 dollars".
 - Table 9-9 labels income in "1000 1989 dollars"; every other table says 1990.
 - Each page's header carries the January 31, 2006 date, although the title page says the course
   was modified on June 30, 2006.

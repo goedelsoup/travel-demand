@@ -8,7 +8,12 @@ description: |
   Its time coefficients are imprecise: equal weighting of all time components cannot be
   rejected at 10%, and the walk coefficient is effectively zero. [verified] McFadden calls the
   results those of a pilot study, "tentative". [verified] Its Model 1 coefficients are held as
-  parameter nodes; they are a historical anchor, not values to transfer. [inference]
+  parameter nodes. The paper states no survey year and no price year for its cents and dollars:
+  only that interviewing came before BART opened and that the sample was planned from an earlier
+  survey and the 1970 Census. [verified] Which year's prices its money terms are in is [open];
+  the sample is described in McFadden (1973b), which was not read. The coefficients are a
+  historical anchor; calling them unfit to transfer is this corpus's judgment, not a finding of
+  the paper. [inference]
 properties:
   model_family: multinomial-logit
   unit_of_analysis: trip

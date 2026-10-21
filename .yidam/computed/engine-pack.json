@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "travel-demand",
-  "corpus_commit": "0f93ab22383bc2ba3ff6f8c8f7054c1aef7fa75a",
+  "corpus_commit": "8083c314a673bbed94eb77832d3ceaec10ed914e",
   "produced_by": {
     "kind": "capability",
     "name": "travel-demand/.yidam/capabilities/engine-pack.py",
@@ -25,6 +25,126 @@
           "id": "table-9-3-model-26w",
           "label": "Table 9-3 Model 26W (koppelman-bhat-2006-self-instructing-course-mode-choice)",
           "parameters": [
+            {
+              "name": "nl_cbd_bike",
+              "symbol": "cbd_bike",
+              "value": 0.486,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-cbd-bike.yml",
+                "span": "value: 0.486",
+                "tier_span": "0.486, t = 1.4. [verified]"
+              }
+            },
+            {
+              "name": "nl_cbd_shared_ride_2",
+              "symbol": "cbd_sr2",
+              "value": 0.291,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-cbd-shared-ride-2.yml",
+                "span": "value: 0.291",
+                "tier_span": "0.291, t = 3.5. [verified]"
+              }
+            },
+            {
+              "name": "nl_cbd_shared_ride_3plus",
+              "symbol": "cbd_sr3p",
+              "value": 0.471,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-cbd-shared-ride-3plus.yml",
+                "span": "value: 0.471",
+                "tier_span": "0.471, t = 3.7. [verified]"
+              }
+            },
+            {
+              "name": "nl_cbd_transit",
+              "symbol": "cbd_transit",
+              "value": 0.927,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-cbd-transit.yml",
+                "span": "value: 0.927",
+                "tier_span": "0.927, t = 4.6. [verified]"
+              }
+            },
+            {
+              "name": "nl_cbd_walk",
+              "symbol": "cbd_walk",
+              "value": 0.122,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-cbd-walk.yml",
+                "span": "value: 0.122",
+                "tier_span": "0.122, t = 0.5. [verified]"
+              }
+            },
+            {
+              "name": "nl_constant_bike",
+              "symbol": "asc_bike",
+              "value": -1.38,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-constant-bike.yml",
+                "span": "value: -1.38",
+                "tier_span": "−1.38, t = −3.5. [verified]"
+              }
+            },
+            {
+              "name": "nl_constant_shared_ride_2",
+              "symbol": "asc_sr2",
+              "value": -1.23,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-constant-shared-ride-2.yml",
+                "span": "value: -1.23",
+                "tier_span": "−1.23, t = −5.4. [verified]"
+              }
+            },
+            {
+              "name": "nl_constant_shared_ride_3plus",
+              "symbol": "asc_sr3p",
+              "value": -1.62,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-constant-shared-ride-3plus.yml",
+                "span": "value: -1.62",
+                "tier_span": "−1.62, t = −4.5. [verified]"
+              }
+            },
+            {
+              "name": "nl_constant_transit",
+              "symbol": "asc_transit",
+              "value": -0.401,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-constant-transit.yml",
+                "span": "value: -0.401",
+                "tier_span": "−0.401, t = −2.3. [verified]"
+              }
+            },
+            {
+              "name": "nl_constant_walk",
+              "symbol": "asc_walk",
+              "value": 0.337,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-constant-walk.yml",
+                "span": "value: 0.337",
+                "tier_span": "0.337, t = 0.9. [verified]"
+              }
+            },
             {
               "name": "nl_motorized_nest_logsum",
               "symbol": "theta_M",

@@ -9,8 +9,11 @@ description: |
   maximization and is not rejected by any other. They call the final choice among four
   candidates "largely a matter of judgment". [verified] Source:
   [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md), Table 9-3 and pp. 181–187.
-  Its two nest parameters are held as parameter nodes. Like McFadden's 1974 model, it is a
-  teaching estimate on old data, not a value to transfer. [inference]
+  Its two nest parameters and all 26 of its other coefficients are held as parameter nodes, each
+  in the unit Table 9-3 prints. Its money terms are in 1990 cents and thousands of 1990 dollars.
+  [verified] Like McFadden's 1974 model, it is a teaching estimate on old data. No source read
+  says whether its values transfer to another place or time; calling them unfit to transfer is
+  this corpus's judgment, not a finding. [inference]
 properties:
   model_family: nested-logit
   unit_of_analysis: trip

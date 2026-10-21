@@ -1,0 +1,23 @@
+class: parameter
+label: Koppelman and Bhat 2006 Bay Area work-trip NL shared-ride vehicles per worker coefficient (Model 26W)
+description: |
+  The coefficient on vehicles per worker, on both shared-ride modes alike, with drive alone the base, in the
+  [Bay Area work-trip nested logit](../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml):
+  −0.224, t = −4.2. [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) Table 9-3, p. 183.
+properties:
+  symbol: vpw_shared_ride
+  parameter_set: Table 9-3 Model 26W
+  value: -0.224
+  unit: "per (vehicle per worker)"
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
+    relationship: parameter-of
+  - target: ../segment/commuters.yml
+    relationship: expresses
+  - target: ../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
