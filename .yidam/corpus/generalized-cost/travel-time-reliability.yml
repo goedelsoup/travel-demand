@@ -148,6 +148,19 @@ description: |
   half the spread between routes near free flow. A conversion fitted to one corridor would not carry to the next, and any value
   of it would have to say which tail was cut away first, as the motorway standard deviation
   below does. [inference] The conversion stays [open].
+  How those two files were made limits what they show. The project labelled events in its
+  three-route San Diego study after the fact: starting from the most extreme travel rates, it
+  searched web databases for an incident, weather or special event to explain each, and warned
+  that events making no outlier might be missed. On I-66, probe-vehicle runs showed the
+  detector-based travel times too steady to be accurate under most congested conditions.
+  [verified] Source:
+  [SHRP 2 L02 2014](../../catalog/shrp2-l02-2014-establishing-monitoring-programs-reliability.md)
+  pp. 40, 79 and 93. If I-8's labels were made the same way, which the pages read do not say,
+  an event day is labelled because it was already slow, so removing labelled rows cuts the
+  upper tail by construction, as the motorway rule of 2 standard deviations does. The 0.25 rise
+  is then a measure of that cut, not of what weather and incidents do to a distribution. And a
+  smoothed series on I-66 would understate both statistics in the peak, by amounts the report
+  does not give, and how it moves their ratio is not known. [inference] The conversion stays [open].
   The standard deviation in research for the DfT on urban forecasting is built differently again. GPS probe
   data from English urban A roads, 2003–2006, gave CV = 0.16 CI^1.02 d^−0.39, where CV is the
   standard deviation over the mean, CI the mean over night-time travel time and d the distance in
