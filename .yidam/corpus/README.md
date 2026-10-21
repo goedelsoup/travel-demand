@@ -80,6 +80,7 @@ Sorted by: kind, then alphabetically.
 | [sunga-2017-rain-waiting-time-manila.yml](finding/sunga-2017-rain-waiting-time-manila.yml) | finding | Sunga, Diaz & Napalang 2017 — Ortigas commuters say their wait for public transport grows from 16 to 51 minutes in intense rain | 4 | 3v / 1i / 0o | — | 36 |
 | [tao-2018-rain-hourly-bus-ridership.yml](finding/tao-2018-rain-hourly-bus-ridership.yml) | finding | Tao et al. 2018 — hourly rain lowers Brisbane's weekend bus ridership but not its weekday ridership | 5 | 4v / 3i / 0o | — | 41 |
 | [utdfp-1977-official-start-trip-timing-bay-area.yml](finding/utdfp-1977-official-start-trip-timing-bay-area.yml) | finding | UTDFP 1977 — Bay Area car commuters with fixed work starts weigh a congestion minute at 1.6 early minutes, and reschedule little when congestion rises | 4 | 2v / 1i / 0o | 1v / 0i / 0o | 45 |
+| [utdfp-1977-work-mode-choice-transferability.yml](finding/utdfp-1977-work-mode-choice-transferability.yml) | finding | UTDFP 1977 — work-trip mode-choice logits fail statistical tests of transfer between cities and, narrowly, over time | 3 | 3v / 1i / 0o | — | 42 |
 | [wardman-2013-european-time-multipliers.yml](finding/wardman-2013-european-time-multipliers.yml) | finding | Wardman 2013 — European walk and wait multipliers average 1.68 and 1.80, below 2 | 6 | 4v / 3i / 0o | 0v / 4i / 0o | 47 |
 | [wardman-et-al-2026-worldwide-time-multipliers.yml](finding/wardman-et-al-2026-worldwide-time-multipliers.yml) | finding | Wardman et al. 2026 — worldwide walk and wait multipliers average 1.67 and 1.72 and are falling; early and late arrival 0.96 and 2.23; congested car time 1.48 | 14 | 6v / 4i / 0o | 9v / 3i / 0o | 87 |
 | [wei-2019-rain-boarding-time-shift-brisbane.yml](finding/wei-2019-rain-boarding-time-shift-brisbane.yml) | finding | Wei 2019 — in Brisbane go card data frequent riders board later than usual in morning rain and earlier in evening-peak rain | 5 | 2v / 1i / 0o | — | 43 |
@@ -119,8 +120,8 @@ Sorted by: kind, then alphabetically.
 | [utrecht.yml](jurisdiction/utrecht.yml) | jurisdiction | Utrecht | 3 | 1v / 0i / 0o | — | 16 |
 | [zhuhai.yml](jurisdiction/zhuhai.yml) | jurisdiction | Zhuhai | 3 | 1v / 0i / 0o | — | 16 |
 | [activity-based.yml](model/activity-based.yml) | model | Activity-Based Model | 2 | 0v / 1i / 0o | — | 20 |
-| [koppelman-bhat-2006-bay-area-work-nested-logit.yml](model/koppelman-bhat-2006-bay-area-work-nested-logit.yml) | model | Koppelman and Bhat 2006 Bay Area Work-Trip Nested Logit (Model 26W) | 3 | 5v / 1i / 0o | — | 33 |
-| [mcfadden-1974-car-bus-logit.yml](model/mcfadden-1974-car-bus-logit.yml) | model | McFadden 1974 Bay Area Car–Bus Logit | 3 | 6v / 1i / 1o | — | 30 |
+| [koppelman-bhat-2006-bay-area-work-nested-logit.yml](model/koppelman-bhat-2006-bay-area-work-nested-logit.yml) | model | Koppelman and Bhat 2006 Bay Area Work-Trip Nested Logit (Model 26W) | 3 | 6v / 1i / 0o | — | 36 |
+| [mcfadden-1974-car-bus-logit.yml](model/mcfadden-1974-car-bus-logit.yml) | model | McFadden 1974 Bay Area Car–Bus Logit | 3 | 6v / 2i / 1o | — | 33 |
 | [mixed-logit.yml](model/mixed-logit.yml) | model | Mixed Logit | 2 | 0v / 1i / 0o | — | 16 |
 | [multinomial-logit.yml](model/multinomial-logit.yml) | model | Multinomial Logit | 3 | 6v / 1i / 0o | — | 34 |
 | [nested-logit.yml](model/nested-logit.yml) | model | Nested Logit | 4 | 12v / 2i / 2o | — | 53 |
