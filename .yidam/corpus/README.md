@@ -185,7 +185,7 @@ Sorted by: kind, then alphabetically.
 | [small-1982-schedule-delay-early.yml](valuation/small-1982-schedule-delay-early.yml) | valuation | Small 1982 Early-Arrival Penalty | 8 | 5v / 1i / 1o | — | 42 |
 | [small-1982-schedule-delay-late.yml](valuation/small-1982-schedule-delay-late.yml) | valuation | Small 1982 Late-Arrival Penalty | 8 | 5v / 1i / 1o | — | 43 |
 | [small-winston-yan-value-of-reliability.yml](valuation/small-winston-yan-value-of-reliability.yml) | valuation | SR-91 Commuter Value of Reliability | 10 | 3v / 4i / 1o | — | 49 |
-| [small-winston-yan-value-of-time.yml](valuation/small-winston-yan-value-of-time.yml) | valuation | SR-91 Commuter Value of Time | 7 | 3v / 1i / 1o | — | 33 |
+| [small-winston-yan-value-of-time.yml](valuation/small-winston-yan-value-of-time.yml) | valuation | SR-91 Commuter Value of Time | 7 | 4v / 2i / 0o | — | 37 |
 | [tag-business-value-of-time.yml](valuation/tag-business-value-of-time.yml) | valuation | TAG Employers' Business Value of Time (UK, 2023) | 7 | 6v / 1i / 0o | — | 52 |
 | [tag-car-reliability-ratio.yml](valuation/tag-car-reliability-ratio.yml) | valuation | UK Appraisal Reliability Ratio for Car (TAG) | 7 | 9v / 3i / 0o | — | 56 |
 | [tag-commuting-value-of-time.yml](valuation/tag-commuting-value-of-time.yml) | valuation | TAG Commuting Value of Time (UK, 2023) | 7 | 7v / 2i / 1o | — | 47 |
