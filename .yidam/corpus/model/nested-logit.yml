@@ -27,7 +27,13 @@ description: |
   feasible at 0.231 and the authors name no single preferred structure
   ([shop/other finding](../finding/koppelman-bhat-2006-bay-area-shop-other-nesting.yml)).
   [verified] Part of that contrast may come from shop/other's differently defined alternatives.
-  [open] λ for other populations, and for purposes beyond these two, is not held. [open]
+  [open] One other population's tree is held. For 2010 Massachusetts work trips, a tree chosen
+  by optimization over nesting structures, once insignificant nests are collapsed, nests car,
+  transit, walk and bike together, with walk and bike in a nest inside. It leaves car pool 2
+  and car pool 3+ unnested. [verified] Source: [Aboutaleb, Ben-Akiva & Jaillet 2020](../../catalog/aboutaleb-ben-akiva-jaillet-2020-learning-nested-logit-structure.md),
+  a preprint, section 5.2, Figure 6 and Table 5. Its estimates are scales for the uncollapsed
+  tree, not λ for the collapsed one, so λ for other populations, and for purposes beyond work
+  and shop/other, is still not held. [open]
 properties:
   model_family: nested-logit
   unit_of_analysis: trip
@@ -48,6 +54,8 @@ links:
   - target: ../../catalog/train-2009-discrete-choice-methods-with-simulation.md
     relationship: cites
   - target: ../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md
+    relationship: cites
+  - target: ../../catalog/aboutaleb-ben-akiva-jaillet-2020-learning-nested-logit-structure.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
