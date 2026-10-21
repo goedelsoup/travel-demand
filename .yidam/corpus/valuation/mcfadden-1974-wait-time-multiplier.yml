@@ -14,6 +14,14 @@ description: |
   known. [open]
   Either way the difference is not significant: equal weighting of all time components cannot
   be rejected at 10%. [verified] Walk time has no usable value in this model. [verified]
+  A 1977 volume's models on a WTS sample of 161 East Bay commuters, likely the same one, print
+  transfer wait at 149, 148 and 224% of the wage against on-vehicle 52, 46 and 73%. [verified]
+  Those are ratios of 2.9, 3.2 and 3.1; its maximum model gives 1.7, and a model with two
+  headway variables 0.07. [inference] There too, equal weighting of walk, on-vehicle and
+  transfer-wait time is accepted at 5%. [verified] Source:
+  [McFadden, Talvitie & Associates 1977](../../catalog/mcfadden-talvitie-1977-utdfp-transferability-mode-choice.md),
+  Part II, Chapter 1, Tables 2–6 and page 70. First wait there enters as headway, not as
+  wait time, so no first-wait ratio is comparable. [verified]
 properties:
   valuation_kind: out-of-vehicle-multiplier
   value: 2.0
@@ -33,6 +41,8 @@ links:
   - target: ../model/mcfadden-1974-car-bus-logit.yml
     relationship: estimated-with
   - target: ../../catalog/mcfadden-1974-measurement-urban-travel-demand.md
+    relationship: cites
+  - target: ../../catalog/mcfadden-talvitie-1977-utdfp-transferability-mode-choice.md
     relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of

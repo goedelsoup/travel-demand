@@ -10,6 +10,15 @@ description: |
   other printed values. [inference] Whether 32% is a misprint or rests on a computation the
   paper does not state is not known. [open] The paper states no price year; dollars of about
   1972 is a reading. [open]
+  A 1977 volume of the same project fits five models to a WTS sample of 161 East Bay commuters,
+  likely the same one, with cost divided by the post-tax wage and time not interacted with it.
+  They value on-vehicle time at 46–73% of the wage. [verified] Its goods–leisure test favours
+  that form over multiplying time by the wage, the form Model 1 uses. [verified] Source:
+  [McFadden, Talvitie & Associates 1977](../../catalog/mcfadden-talvitie-1977-utdfp-transferability-mode-choice.md),
+  Part II, Chapter 1, Tables 2–6 and pages 76–83. Those models have three alternatives and
+  round-trip times, and none restates Model 1, so they do not settle the 32%. [inference] On
+  this sample the value moves by tens of points of the wage with specification, against which
+  the gap between 28% and 32% is small. [inference]
 properties:
   valuation_kind: value-of-time
   value: 1.23
@@ -29,6 +38,8 @@ links:
   - target: ../model/mcfadden-1974-car-bus-logit.yml
     relationship: estimated-with
   - target: ../../catalog/mcfadden-1974-measurement-urban-travel-demand.md
+    relationship: cites
+  - target: ../../catalog/mcfadden-talvitie-1977-utdfp-transferability-mode-choice.md
     relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of
