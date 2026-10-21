@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "travel-demand",
-  "corpus_commit": "37b667382ab2664b226127a06b96f089a093ee5e",
+  "corpus_commit": "a5e46dd1a6ad04e95c7a4be0097da64abbca28df",
   "produced_by": {
     "kind": "capability",
     "name": "travel-demand/.yidam/capabilities/engine-pack.py",
@@ -146,6 +146,102 @@
               }
             },
             {
+              "name": "nl_cost_by_income",
+              "symbol": "cost_by_income",
+              "value": -0.0336,
+              "unit": "1/(cents/1000 dollars)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-cost-by-income.yml",
+                "span": "value: -0.0336",
+                "tier_span": "−0.0336, t = −3.3. [verified]"
+              }
+            },
+            {
+              "name": "nl_employment_density_bike",
+              "symbol": "empden_bike",
+              "value": 0.0015,
+              "unit": "1/(employees/mi^2)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-bike.yml",
+                "span": "value: 0.0015",
+                "tier_span": "0.0015, t = 1.2. [verified]"
+              }
+            },
+            {
+              "name": "nl_employment_density_shared_ride_2",
+              "symbol": "empden_sr2",
+              "value": 0.0014,
+              "unit": "1/(employees/mi^2)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-2.yml",
+                "span": "value: 0.0014",
+                "tier_span": "0.0014, t = 4.4. [verified]"
+              }
+            },
+            {
+              "name": "nl_employment_density_shared_ride_3plus",
+              "symbol": "empden_sr3p",
+              "value": 0.0014,
+              "unit": "1/(employees/mi^2)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-3plus.yml",
+                "span": "value: 0.0014",
+                "tier_span": "0.0014, t = 4.4. [verified]"
+              }
+            },
+            {
+              "name": "nl_employment_density_transit",
+              "symbol": "empden_transit",
+              "value": 0.0023,
+              "unit": "1/(employees/mi^2)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-transit.yml",
+                "span": "value: 0.0023",
+                "tier_span": "0.0023, t = 4.9. [verified]"
+              }
+            },
+            {
+              "name": "nl_employment_density_walk",
+              "symbol": "empden_walk",
+              "value": 0.0023,
+              "unit": "1/(employees/mi^2)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-walk.yml",
+                "span": "value: 0.0023",
+                "tier_span": "0.0023, t = 3.0. [verified]"
+              }
+            },
+            {
+              "name": "nl_income_transit",
+              "symbol": "income_transit",
+              "value": -0.004,
+              "unit": "1/(1000 USD1990)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-income-transit.yml",
+                "span": "value: -0.004",
+                "tier_span": "−0.0040, t = −3.0. [verified]"
+              }
+            },
+            {
+              "name": "nl_income_walk",
+              "symbol": "income_walk",
+              "value": -0.0068,
+              "unit": "1/(1000 USD1990)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-income-walk.yml",
+                "span": "value: -0.0068",
+                "tier_span": "−0.0068, t = −2.3. [verified]"
+              }
+            },
+            {
               "name": "nl_motorized_nest_logsum",
               "symbol": "theta_M",
               "value": 0.725,
@@ -158,6 +254,18 @@
               }
             },
             {
+              "name": "nl_ovt_by_distance",
+              "symbol": "ovt_by_distance",
+              "value": -0.113,
+              "unit": "1/(min/mi)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-ovt-by-distance.yml",
+                "span": "value: -0.113",
+                "tier_span": "−0.113, t = −6.6. [verified]"
+              }
+            },
+            {
               "name": "nl_shared_ride_nest_logsum",
               "symbol": "theta_SR",
               "value": 0.242,
@@ -167,6 +275,78 @@
                 "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-shared-ride-nest-logsum.yml",
                 "span": "value: 0.242",
                 "tier_span": "0.242, with t = −6.6 against the motorized nest's 0.725, the null for a nest inside another. [verified]"
+              }
+            },
+            {
+              "name": "nl_time_motorized",
+              "symbol": "tt_motorized",
+              "value": -0.0149,
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-time-motorized.yml",
+                "span": "value: -0.0149",
+                "tier_span": "−0.0149, t = −4.4. [verified]"
+              }
+            },
+            {
+              "name": "nl_time_non_motorized",
+              "symbol": "tt_non_motorized",
+              "value": -0.0461,
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-time-non-motorized.yml",
+                "span": "value: -0.0461",
+                "tier_span": "−0.0461, t = −8.3. [verified]"
+              }
+            },
+            {
+              "name": "nl_vehicles_per_worker_bike",
+              "symbol": "vpw_bike",
+              "value": -0.742,
+              "unit": "1/(veh/worker)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-vehicles-per-worker-bike.yml",
+                "span": "value: -0.742",
+                "tier_span": "−0.742, t = −3.4. [verified]"
+              }
+            },
+            {
+              "name": "nl_vehicles_per_worker_shared_ride",
+              "symbol": "vpw_shared_ride",
+              "value": -0.224,
+              "unit": "1/(veh/worker)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-vehicles-per-worker-shared-ride.yml",
+                "span": "value: -0.224",
+                "tier_span": "−0.224, t = −4.2. [verified]"
+              }
+            },
+            {
+              "name": "nl_vehicles_per_worker_transit",
+              "symbol": "vpw_transit",
+              "value": -0.7,
+              "unit": "1/(veh/worker)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-vehicles-per-worker-transit.yml",
+                "span": "value: -0.7",
+                "tier_span": "−0.700, t = −5.1. [verified]"
+              }
+            },
+            {
+              "name": "nl_vehicles_per_worker_walk",
+              "symbol": "vpw_walk",
+              "value": -0.774,
+              "unit": "1/(veh/worker)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-vehicles-per-worker-walk.yml",
+                "span": "value: -0.774",
+                "tier_span": "−0.774, t = −5.4. [verified]"
               }
             }
           ]
