@@ -4,7 +4,10 @@ description: |
   The coefficient on household income in thousands of 1990 dollars, on bike, with every private-vehicle mode at zero, in the
   [Bay Area work-trip nested logit](../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml):
   −0.0970, t = −2.2. [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) Table 9-3, p. 183.
-  It is ten times the bike income coefficient of Models 17W, 25W and 27W (−0.0077 to −0.0091) at a similar t-statistic, so −0.0097 is the likely value and −0.0970 a misprint. [inference]
+  It is about ten times the bike income coefficient of Models 17W, 25W and 27W (−0.0077 to −0.0091), at a similar t-statistic. [verified]
+  Table 9-4's Models 28W to 31W give −0.0092 to −0.0107. Among them is 28W, which is 26W with a non-motorized nest added and most other coefficients close to 26W's, at −0.0102 (t = −3.0).
+  Table 9-5 prints −0.0970 again, but it reprints Table 9-3's 26W column, so it is not a second reading. [verified] Source: the same, pp. 186–188.
+  So −0.0970 is very likely a misprint for a value near −0.01. −0.0097, the printed digits shifted one place, is the likely value, but no source read prints it. [inference]
 properties:
   symbol: income_bike
   parameter_set: Table 9-3 Model 26W
