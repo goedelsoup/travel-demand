@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 0cae53efb9f2ee81e271a5a8a660ea23347c819ac44b0de20c702da60b2e7080
+input_state: 7ae2b68964c1be0f110f4d8f8b6e3059e8ae95758b4ea909edff45ad8fb30c8d
 input:
-  commit: 37b667382ab2664b226127a06b96f089a093ee5e
+  commit: a5e46dd1a6ad04e95c7a4be0097da64abbca28df
   manifest_sha256: ae21805c4839eff7ae62508d008df6965a12ac5eb3ea292777ae0afb7a0c9f80
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -27,7 +27,7 @@ input:
   - .yidam/corpus/travel-measure/vehicle-kilometres-travelled.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 2c29ab4e4c4fc61f592bcf1a00ec63c8237ddc61f50d20da9de928202bda6dc7
+    sha256: 2d7339db2ff8f0d66d3367aad3e1315b4f56b216897d4539ebc78a1dff7ba0c0
   - path: .yidam/corpus/generalized-cost/monetary-cost.yml
     sha256: faf3f297fa0bf5b656556703e5630f61e67ca595da41a06b60c4dce8ca68a76b
   - path: .yidam/corpus/model/ACTIONS.md
@@ -146,6 +146,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: bc07d6e8aa3421a338175ab5e1faebc959ea6e85b1fc5a78f57bc6050ea1e98e
+  sha256: ac73afab138da3802eff762af985c89c7d7c762aa22407193ae0a8eab09abcd3
 - path: .yidam/computed/engine-pack.json
-  sha256: 8fb33fd6ff3454fe2fade6e3061386bfad8473aeb5495231dea78fd08e73267d
+  sha256: 2756266fa9dab15093b82a748a0ec53949934b8ca19ce92fe9fe5f7b6a5e744e
