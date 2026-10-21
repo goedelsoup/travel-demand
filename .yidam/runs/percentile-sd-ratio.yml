@@ -1,0 +1,27 @@
+format_version: 2
+step: percentile-sd-ratio
+kind: calculator
+verb: compute
+run:
+- python3
+- .yidam/capabilities/percentile-sd-ratio.py
+input_state: 9f1bbe7f969cf2a90b3db10a03d109005a66c99175bf36b94456739519986d4a
+input:
+  commit: 66be004a227337099807b4e69f35c6bc7b42df67
+  manifest_sha256: 76ba6308fb1dacf53b40eb4a4603f65cbb21182f28331b4684dc165042a18161
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  reads:
+  - .yidam/capabilities/percentile-sd-ratio.py
+  - .yidam/capabilities/l02-san-diego/**
+  files:
+  - path: .yidam/capabilities/l02-san-diego/route-1.csv.gz
+    sha256: a9bfac15c805f2a41ee868440004c6d8658438046ebec18201390f24a460338f
+  - path: .yidam/capabilities/l02-san-diego/route-2.csv.gz
+    sha256: 4ea9b1a513e46342b1dd7888101bf57ac2cb69d3fc8773f8a26e277d055331d1
+  - path: .yidam/capabilities/l02-san-diego/route-3.csv.gz
+    sha256: 636cd7686f87120cc62507df7d7c07100ef38d26ccac8bf88785b42c00fa7ef6
+  - path: .yidam/capabilities/percentile-sd-ratio.py
+    sha256: b3d75e717acdddf71ee72946d8426ff2eaae4ee9b6bff7e85cf4f4ac1d01a58f
+writes:
+- .yidam/computed/percentile-sd-ratio.yml
+outputs: []
