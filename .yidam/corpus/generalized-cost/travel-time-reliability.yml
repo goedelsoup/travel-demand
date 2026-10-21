@@ -93,6 +93,19 @@ description: |
   when the shapes differ. In high congestion the summed percentiles put the route's
   80th-minus-median spread at 0.96 minutes, against 0.68 observed. [inference] A ratio measured
   on links does not carry over to routes, and the conversion stays [open].
+  The Delft group behind the A20 measures took variability as the 90th-minus-10th percentile
+  spread rather than the standard deviation. In its assignment example it priced that spread at
+  1.2 times the value of time "for the simplicity sake", beside a recommended 0.8 per minute of
+  standard deviation, and added: "Whether the value of standard deviation is valid for the
+  percentile travel time should be further studied." On the A20 the coefficient of variation
+  marked 41% of time-of-day and day-of-week periods unreliable where a skew-width measure marked
+  12%. Its percentiles pool route travel times by inflow, not by departure time, and no standard
+  deviation is given beside them. [verified] Source:
+  [Tu 2008](../../catalog/tu-2008-monitoring-travel-time-reliability-freeways.md) pp. 18, 46,
+  64–66 and 118 (doctoral dissertation). For a normal distribution the 90th-minus-10th spread is
+  2.56 standard deviations, so a ratio set per minute of standard deviation and applied per
+  minute of that spread would weigh variability about two and a half times as heavily.
+  [inference] The conversion stays [open].
   The standard deviation in research for the DfT on urban forecasting is built differently again. GPS probe
   data from English urban A roads, 2003–2006, gave CV = 0.16 CI^1.02 d^−0.39, where CV is the
   standard deviation over the mean, CI the mean over night-time travel time and d the distance in
@@ -173,6 +186,8 @@ links:
   - target: ../../catalog/van-lint-tu-van-zuylen-2004-travel-time-reliability-freeways.md
     relationship: cites
   - target: ../../catalog/shrp2-l02-2014-establishing-monitoring-programs-reliability.md
+    relationship: cites
+  - target: ../../catalog/tu-2008-monitoring-travel-time-reliability-freeways.md
     relationship: cites
   - target: ../../catalog/susilawati-taylor-somenahalli-2010-adelaide-arterial-travel-time-distributions.md
     relationship: cites

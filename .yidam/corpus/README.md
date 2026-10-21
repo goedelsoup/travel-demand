@@ -87,7 +87,7 @@ Sorted by: kind, then alphabetically.
 | [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
 | [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 7 | 7v / 2i / 2o | — | 54 |
 | [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 10 | 12v / 6i / 1o | — | 74 |
-| [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 13 | 16v / 15i / 8o | — | 184 |
+| [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 14 | 17v / 16i / 9o | — | 199 |
 | [a-coruna.yml](jurisdiction/a-coruna.yml) | jurisdiction | A Coruña | 3 | 1v / 0i / 0o | — | 17 |
 | [australia.yml](jurisdiction/australia.yml) | jurisdiction | Australia | 2 | 1v / 0i / 0o | — | 14 |
 | [belgium.yml](jurisdiction/belgium.yml) | jurisdiction | Belgium | 2 | 1v / 0i / 0o | — | 13 |
