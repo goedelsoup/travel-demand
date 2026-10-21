@@ -13,6 +13,12 @@ description: |
   This is the network-scale change; the capacity of one facility, and how its delay grows with
   volume, are traffic-design's. [inference] Whether a cut sheds traffic at the rate an addition
   draws it is not established by either source. [open]
+  A 2014 review for the California Air Resources Board found no systematic US study of the
+  effect of a permanent capacity reduction on VMT. Its reduction cases are traffic counts
+  and behaviour; additions are measured in VMT, so the two are never set on one measure.
+  [verified] Source: [Handy & Boarnet 2014](../../catalog/handy-boarnet-2014-highway-capacity-induced-travel.md),
+  background page 2 and brief page 6. As of 2014 the gap was in the evidence, not only in
+  this corpus; later work was not searched. [inference]
 properties:
   instrument_kind: road-capacity-change
   design: |
@@ -32,6 +38,8 @@ links:
   - target: ../../catalog/duranton-turner-2011-fundamental-law.md
     relationship: cites
   - target: ../../catalog/cairns-atkins-goodwin-2002-disappearing-traffic.md
+    relationship: cites
+  - target: ../../catalog/handy-boarnet-2014-highway-capacity-induced-travel.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of

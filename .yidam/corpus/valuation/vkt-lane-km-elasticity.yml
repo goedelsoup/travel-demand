@@ -11,8 +11,22 @@ description: |
   [verified] Source: [Garcia-López, Pasidis & Viladecans-Marsal 2020](../../catalog/garcia-lopez-pasidis-viladecans-marsal-2020-european-highway-congestion.md),
   a working paper. That interval holds 1.03, so this value carries to European highways
   without evidence of a different rate. [inference] Japan's 1.24 is cited by that paper and was
-  not read here. [verified] Whether the same rate holds for roads other than interstates and
-  highways is [open]
+  not read here. [verified]
+  Beyond interstates the evidence is weaker. Duranton & Turner's own estimates for other
+  metropolitan roads are OLS only, 0.67 to 0.89, which the paper treats as suggestive.
+  [verified] Source: [Duranton & Turner 2011](../../catalog/duranton-turner-2011-fundamental-law.md).
+  A 2014 review for the California Air Resources Board restates earlier US studies with wider
+  road sets. On California state highways the long run is 0.60 to 0.90 (Hansen & Huang 1997)
+  or 0.79 at five years (Cervero & Hansen 2002). On freeways and arterials together it is 0.90
+  (Noland & Cowart 2000). On all road types by state it is 0.70 to 1.00 (Noland 2001). The
+  review prints no value for arterials or collectors alone, and those studies were not read
+  here. [verified] Source: [Handy & Boarnet 2014](../../catalog/handy-boarnet-2014-highway-capacity-induced-travel.md),
+  brief Table 1 and background Table 1. Those figures come from fixed-effects and
+  distributed-lag models; the one study that tried instruments, Noland & Cowart, judged them
+  "less than ideal", and its 0.90 is the distributed-lag figure. [verified] So on broader road
+  sets the long run is reported between about 0.6 and 1.0, but without an identification as
+  strong as Duranton & Turner's. [inference] Whether arterials and lesser roads alone fill at the
+  interstate rate is [open].
 properties:
   valuation_kind: elasticity
   value: 1.03
@@ -28,6 +42,8 @@ links:
   - target: ../../catalog/duranton-turner-2011-fundamental-law.md
     relationship: cites
   - target: ../../catalog/garcia-lopez-pasidis-viladecans-marsal-2020-european-highway-congestion.md
+    relationship: cites
+  - target: ../../catalog/handy-boarnet-2014-highway-capacity-induced-travel.md
     relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of
