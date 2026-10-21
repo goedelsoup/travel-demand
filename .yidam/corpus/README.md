@@ -61,7 +61,7 @@ Sorted by: kind, then alphabetically.
 | [li-2026-rain-post-rain-metro-entries-hangzhou.yml](finding/li-2026-rain-post-rain-metro-entries-hangzhou.yml) | finding | Li et al. 2026 — Hangzhou metro entries stay below the dry level in the first hour after rain, with no rebound of delayed trips | 5 | 2v / 2i / 0o | — | 41 |
 | [london-congestion-charge-zone-vkt.yml](finding/london-congestion-charge-zone-vkt.yml) | finding | London congestion charge — vehicle-km inside the zone fell about as much as entries, with little spill onto the boundary road | 6 | 8v / 2i / 0o | 1v / 0i / 0o | 44 |
 | [london-wide-traffic-congestion-charge.yml](finding/london-wide-traffic-congestion-charge.yml) | finding | Greater London's vehicle-km were level in the congestion charge's first year, while central London's fell 9% | 6 | 7v / 2i / 0o | 1v / 0i / 0o | 45 |
-| [mcfadden-bart-forecast.yml](finding/mcfadden-bart-forecast.yml) | finding | McFadden — pre-BART logit forecast matched observed BART share | 6 | 7v / 2i / 0o | 1v / 0i / 0o | 43 |
+| [mcfadden-bart-forecast.yml](finding/mcfadden-bart-forecast.yml) | finding | McFadden — pre-BART logit forecast matched observed BART share once BART with walk access was set aside | 7 | 10v / 2i / 0o | 1v / 0i / 0o | 63 |
 | [miao-2016-shelter-heavy-rain-bus-ridership.yml](finding/miao-2016-shelter-heavy-rain-bus-ridership.yml) | finding | Miao, Welch & Sriraj 2016 — bus stop shelters offset little of the heavy-rain ridership loss in Utah | 5 | 2v / 2i / 0o | — | 37 |
 | [miao-2016-subway-heavy-rain-rail-ridership.yml](finding/miao-2016-subway-heavy-rain-rail-ridership.yml) | finding | Miao, Welch & Sriraj 2016 — Chicago subway stations lose less ridership on heavy-rain days than above-ground stations, and canopies do not help | 5 | 2v / 2i / 0o | — | 36 |
 | [nordbakke-olsen-2019-rain-car-reliance-by-sex.yml](finding/nordbakke-olsen-2019-rain-car-reliance-by-sex.yml) | finding | Nordbakke & Olsen 2019 — sex does not predict saying one always drives in rain, among Oslo and Stavanger adults who are not habitual drivers | 5 | 4v / 1i / 0o | — | 40 |
@@ -86,7 +86,7 @@ Sorted by: kind, then alphabetically.
 | [wei-2019-rain-boarding-time-shift-brisbane.yml](finding/wei-2019-rain-boarding-time-shift-brisbane.yml) | finding | Wei 2019 — in Brisbane go card data frequent riders board later than usual in morning rain and earlier in evening-peak rain | 5 | 2v / 1i / 0o | — | 43 |
 | [in-vehicle-time.yml](generalized-cost/in-vehicle-time.yml) | generalized-cost | In-Vehicle Time | 9 | 6v / 5i / 0o | — | 76 |
 | [monetary-cost.yml](generalized-cost/monetary-cost.yml) | generalized-cost | Monetary Cost | 3 | 0v / 2i / 0o | — | 17 |
-| [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 7 | 7v / 2i / 2o | — | 54 |
+| [out-of-vehicle-time.yml](generalized-cost/out-of-vehicle-time.yml) | generalized-cost | Out-of-Vehicle Time | 8 | 8v / 3i / 2o | — | 63 |
 | [schedule-delay.yml](generalized-cost/schedule-delay.yml) | generalized-cost | Schedule Delay | 10 | 12v / 6i / 1o | — | 74 |
 | [travel-time-reliability.yml](generalized-cost/travel-time-reliability.yml) | generalized-cost | Travel-Time Reliability | 15 | 20v / 21i / 12o | — | 256 |
 | [a-coruna.yml](jurisdiction/a-coruna.yml) | jurisdiction | A Coruña | 3 | 1v / 0i / 0o | — | 17 |

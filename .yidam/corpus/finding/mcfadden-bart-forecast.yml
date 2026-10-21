@@ -1,5 +1,5 @@
 class: finding
-label: McFadden — pre-BART logit forecast matched observed BART share
+label: McFadden — pre-BART logit forecast matched observed BART share once BART with walk access was set aside
 description: |
   A multinomial logit mode-choice model estimated on 1972 Bay Area commuters, before BART
   opened, predicted a BART work-trip share of 6.3% (s.e. 2.5%). Among 631 commuters surveyed
@@ -8,22 +8,40 @@ description: |
   errors", and names systematic errors: walking to BART was overestimated and driving alone
   underestimated. [verified]
   Source: [McFadden 2001](../../catalog/mcfadden-2001-economic-choices.md).
-  It is the standard demonstration that a disaggregate logit can forecast demand for an
-  alternative absent from its estimation data, though one forecast inside a wide error band
-  is weak proof. [inference]
+  The 6.3% is a conditional forecast. The project's report gives the same shares, standard
+  errors and 631 cases for its Model 11 with BART with walk access removed from every choice
+  set and its four choosers removed from the sample. [inference, from matching figures] With
+  that alternative kept, n = 635, the same model put BART at about 12.3% against about 6.8%,
+  BART with walk access at 7.5% against 0.63%, and transit as a whole 37% too high; the simpler
+  pre-BART models forecast worse. [verified] Model 11 itself was arrived at "after some
+  experience using post-BART data", though its changes from the strictly pre-BART Model 9 rest
+  on pre-BART tests. [verified] The report traces the errors to BART with walk access being
+  unlike bus with walk access and to post-BART walk times coded too short, and calls this
+  tentative. [verified]
+  Source: [McFadden, Talvitie & Associates 1977, validation](../../catalog/mcfadden-talvitie-1977-utdfp-validation-pre-post-bart.md),
+  Vol. V Part II Chapter 3, Tables 15, 15A, 16 and 19.
+  Read from the 2001 lecture alone, it looks like a demonstration that a disaggregate logit can
+  forecast demand for an alternative absent from its estimation data. The report shows less: the logit
+  forecast BART with bus or auto access closely, and BART with walk access badly, using a model
+  refined after the post-BART data were in hand. One forecast inside a wide error band is weak
+  proof either way. [inference]
   The outcome it observes is BART's share of work trips. [verified]
   The 6.3% forecast is not the one in McFadden's 1974 paper, whose binary car–bus model,
   extended to BART, forecast 14.1% for its own sample and was called preliminary. [verified]
   Source: [McFadden 1974](../../catalog/mcfadden-1974-measurement-urban-travel-demand.md).
-  The 2001 account is of a later four-alternative model. [inference]
+  The 2001 account is of a later model, estimated on four alternatives and forecasting among
+  six once BART with walk access is set aside. [inference]
 properties:
   method: before-after
   effect_value: 6.3
-  effect_unit: percent forecast BART share of work trips (s.e. 2.5; observed 6.2)
+  effect_unit: percent forecast BART share of work trips, conditional on BART with walk access not being chosen (s.e. 2.5; observed 6.2)
   conditions: |
-    San Francisco Bay Area journey-to-work; model estimated on 1972 pre-BART data, tested on
-    631 subjects surveyed after BART began. [verified] Four alternatives: auto alone, carpool,
-    bus, BART. [verified]
+    San Francisco Bay Area journey-to-work; model estimated on pre-BART data with 1972 network
+    times, tested on 631 subjects surveyed after BART began, with 1975 network times. [verified]
+    Estimated over auto alone, carpool, bus with walk access and bus with auto access; forecast
+    over those and BART with bus or auto access, reported in 2001 as four groups: auto alone,
+    carpool, bus, BART. BART's constants were set by the project's judgment. Post-BART walk
+    times are thought to be coded too short. [verified]
   study_period: "1972"
   standing: verified
 links:
@@ -38,6 +56,8 @@ links:
   - target: ../../catalog/mcfadden-2001-economic-choices.md
     relationship: cites
   - target: ../../catalog/mcfadden-1974-measurement-urban-travel-demand.md
+    relationship: cites
+  - target: ../../catalog/mcfadden-talvitie-1977-utdfp-validation-pre-post-bart.md
     relationship: cites
   - target: ../finding.ont.yml
     relationship: instance-of

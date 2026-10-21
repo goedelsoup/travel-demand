@@ -1,0 +1,9 @@
+format_version: 1
+phase: read-utdfp-bart-validation
+type: Investigation
+input:
+  commit: 83b48e6990f675ca52c464e1c5a796496e0b5604
+  manifest_sha256: ae21805c4839eff7ae62508d008df6965a12ac5eb3ea292777ae0afb7a0c9f80
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  kuten: inquiry
+  kuten_revision: 2
