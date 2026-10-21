@@ -1,0 +1,24 @@
+class: parameter
+label: Koppelman and Bhat 2006 Bay Area work-trip NL bike household income coefficient (Model 26W)
+description: |
+  The coefficient on household income in thousands of 1990 dollars, on bike, with every private-vehicle mode at zero, in the
+  [Bay Area work-trip nested logit](../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml):
+  −0.0970, t = −2.2. [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) Table 9-3, p. 183.
+  It is ten times the bike income coefficient of Models 17W, 25W and 27W (−0.0077 to −0.0091) at a similar t-statistic, so −0.0097 is the likely value and −0.0970 a misprint. [inference]
+properties:
+  symbol: income_bike
+  parameter_set: Table 9-3 Model 26W
+  value: -0.097
+  unit: "per (1,000's of 1990 dollars)"
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
+    relationship: parameter-of
+  - target: ../segment/commuters.yml
+    relationship: expresses
+  - target: ../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

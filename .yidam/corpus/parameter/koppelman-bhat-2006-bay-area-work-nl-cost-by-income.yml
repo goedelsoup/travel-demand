@@ -1,0 +1,24 @@
+class: parameter
+label: Koppelman and Bhat 2006 Bay Area work-trip NL travel cost by income coefficient (Model 26W)
+description: |
+  The coefficient on travel cost divided by household income, "1990 cents per 1000 1990 dollars", generic across modes, in the
+  [Bay Area work-trip nested logit](../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml):
+  −0.0336, t = −3.3. [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) Table 9-3, p. 183.
+  Both sums are in 1990 dollars, so the price year cancels; the ratio still carries a scale of cents per thousand dollars. [inference]
+properties:
+  symbol: cost_by_income
+  parameter_set: Table 9-3 Model 26W
+  value: -0.0336
+  unit: "per (1990 cents per 1000 1990 dollars)"
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
+    relationship: parameter-of
+  - target: ../segment/commuters.yml
+    relationship: expresses
+  - target: ../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

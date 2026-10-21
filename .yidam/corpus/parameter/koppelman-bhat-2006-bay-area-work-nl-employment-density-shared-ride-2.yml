@@ -1,0 +1,24 @@
+class: parameter
+label: Koppelman and Bhat 2006 Bay Area work-trip NL shared ride 2 work-zone employment density coefficient (Model 26W)
+description: |
+  The coefficient on employment density in the work zone, on shared ride 2, with drive alone the base, in the
+  [Bay Area work-trip nested logit](../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml):
+  0.0014, t = 4.4. [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) Table 9-3, p. 183.
+  Both shared rides print 0.0014 (4.4); no constraint is stated for it. [verified]
+properties:
+  symbol: empden_sr2
+  parameter_set: Table 9-3 Model 26W
+  value: 0.0014
+  unit: "per (employees / square mile)"
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
+    relationship: parameter-of
+  - target: ../segment/commuters.yml
+    relationship: expresses
+  - target: ../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of
