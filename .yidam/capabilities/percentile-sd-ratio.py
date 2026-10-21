@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Day-to-day percentile spreads against standard deviations, San Diego 2009 (SHRP 2 L02 data).
+"""Day-to-day percentile spreads against standard deviations, 2008-2009 (SHRP 2 L02 data).
 
-Reads the three Use Case 2 route files under .yidam/capabilities/l02-san-diego/ and writes
+Reads five route travel-time files under .yidam/capabilities/l02/ (three San Diego Use Case 2
+routes, I-8 westbound in San Diego and I-66 westbound in Northern Virginia) and writes
 $YIDAM_OUT/.yidam/computed/percentile-sd-ratio.yml. For each route and each 5-minute slot it takes the
-non-holiday weekdays' aggregate travel times as one day-to-day distribution and reports its
+non-holiday weekdays' travel times as one day-to-day distribution and reports its
 mean, standard deviation, 10th, 50th, 80th and 90th percentiles, and the ratios
 (P80 - P50) / SD and (P90 - P10) / SD. For a normal distribution these are 0.8416 and 2.5631.
 
@@ -20,26 +21,51 @@ import os
 import random
 import statistics as st
 
-INPUT_DIR = ".yidam/capabilities/l02-san-diego"
+INPUT_DIR = ".yidam/capabilities/l02"
 OUTPUT = os.path.join(os.environ["YIDAM_OUT"], ".yidam", "computed", "percentile-sd-ratio.yml")
 
+MIN_OBSERVED = 50  # the San Diego sensitivity run drops rows with PCT_Observed below this
+
+
+def observed_enough(r):
+    return float(r["PCT_Observed"]) >= MIN_OBSERVED
+
+
+def no_event(r):
+    return r["Event"] == "None"
+
+
+# key, description, file, travel-time column, sensitivity (label, row filter) or None.
 ROUTES = [
-    ("route-1", "I-5", "route-1.csv.gz"),
-    ("route-2", "I-805, I-15 and I-5", "route-2.csv.gz"),
-    ("route-3", "I-805, SR-163 and I-5", "route-3.csv.gz"),
+    ("route-1", "San Diego Use Case 2 Study Route 1, southbound via I-5", "route-1.csv.gz",
+     "Mainline_Agg", ("PCT_Observed below 50 dropped", observed_enough)),
+    ("route-2", "San Diego Use Case 2 Study Route 2, southbound via I-805, I-15 and I-5", "route-2.csv.gz",
+     "Mainline_Agg", ("PCT_Observed below 50 dropped", observed_enough)),
+    ("route-3", "San Diego Use Case 2 Study Route 3, southbound via I-805, SR-163 and I-5", "route-3.csv.gz",
+     "Mainline_Agg", ("PCT_Observed below 50 dropped", observed_enough)),
+    ("i8-westbound", "San Diego Use Case 1, I-8 westbound, La Mesa to I-5", "i8-westbound.csv.gz",
+     "Travel_Time", ("rows whose Event is not None dropped", no_event)),
+    ("i66-westbound", "I-66 westbound, Northern Virginia, 26 miles", "i66-westbound.csv.gz",
+     "TRAVEL_TIME", None),
 ]
 
-# US federal holidays falling on weekdays in January-October 2009.
+# US federal holidays falling on weekdays from November 2008 to November 2009.
 HOLIDAYS = {
+    dt.date(2008, 11, 11),
+    dt.date(2008, 11, 27),
+    dt.date(2008, 12, 25),
     dt.date(2009, 1, 1),
     dt.date(2009, 1, 19),
     dt.date(2009, 2, 16),
     dt.date(2009, 5, 25),
     dt.date(2009, 7, 3),
     dt.date(2009, 9, 7),
+    dt.date(2009, 10, 12),
+    dt.date(2009, 11, 11),
+    dt.date(2009, 11, 26),
 }
 
-MIN_OBSERVED = 50  # the sensitivity run drops rows with PCT_Observed below this
+SLOTS_PER_DAY = 288  # a day with fewer rows (I-66's last, cut off mid-day) is dropped whole
 NORMAL_R80 = 0.8416  # z(0.8)
 NORMAL_R9010 = 2.5631  # 2 z(0.9)
 NULL_SEED = 20090101
@@ -55,22 +81,27 @@ def pct(xs, p):
 
 
 def slot_minutes(t):
-    h, m = t.split(":")
+    h, m = t.split(":")[:2]
     return int(h) * 60 + int(m)
 
 
-def load(name, min_observed):
-    cells = {}
-    days = set()
+def load(name, column, keep=None):
+    by_day = {}
     with gzip.open(f"{INPUT_DIR}/{name}", "rb") as raw:
         for r in csv.DictReader(io.TextIOWrapper(raw, encoding="utf-8", newline="")):
             d = dt.datetime.strptime(r["DATE"], "%m/%d/%Y").date()
             if d.weekday() >= 5 or d in HOLIDAYS:
                 continue
-            if float(r["PCT_Observed"]) < min_observed:
-                continue
-            days.add(d)
-            cells.setdefault(slot_minutes(r["TIME"]), []).append(float(r["Mainline_Agg"]))
+            by_day.setdefault(d, []).append(r)
+    cells = {}
+    days = set()
+    for d, rs in by_day.items():
+        if len(rs) < SLOTS_PER_DAY:
+            continue
+        days.add(d)
+        for r in rs:
+            if keep is None or keep(r):
+                cells.setdefault(slot_minutes(r["TIME"]), []).append(float(r[column]))
     return days, cells
 
 
@@ -162,37 +193,40 @@ def main():
         "# by a source, and enters the corpus only as [inference].",
         "input_commit: " + os.environ.get("YIDAM_INPUT_COMMIT", ""),
         "source: .yidam/catalog/shrp2-l02-2016-supporting-datasets-san-diego-routes.md",
-        "travel_time: Mainline_Agg, minutes, all lanes",
-        "distribution: one value per non-holiday weekday for a fixed 5-minute slot",
+        "travel_time: minutes, from the column each route names",
+        "distribution: one value per complete non-holiday weekday for a fixed 5-minute slot",
         "percentile_rule: linear interpolation between order statistics (type 7)",
         "sd_rule: sample standard deviation, n - 1",
         "holidays_excluded: [" + ", ".join(d.isoformat() for d in sorted(HOLIDAYS)) + "]",
         f"normal_r80: {NORMAL_R80}",
         f"normal_r9010: {NORMAL_R9010}",
-        "sensitivity: the same, dropping rows with PCT_Observed below " + str(MIN_OBSERVED),
         "slot_columns: [" + ", ".join(SLOT_COLUMNS) + "]",
         "routes:",
     ]
     ns = set()
-    for key, via, name in ROUTES:
-        days, cells = load(name, 0)
+    for key, what, name, column, sensitivity in ROUTES:
+        days, cells = load(name, column)
         rows = []
         for m in sorted(cells):
             r = describe(cells[m])
             r["time"] = f"{m // 60:02d}:{m % 60:02d}"
             rows.append(r)
             ns.add(r["n"])
-        _, cells_obs = load(name, MIN_OBSERVED)
-        rows_obs = [describe(cells_obs[m]) for m in sorted(cells_obs) if len(cells_obs[m]) > 2]
         lines.append(f"  {key}:")
-        lines.append(f"    via: {via}")
+        lines.append(f"    route: {what}")
+        lines.append(f"    column: {column}")
         lines.append(f"    days: {len(days)}")
         lines.append(f"    first: {min(days).isoformat()}")
         lines.append(f"    last: {max(days).isoformat()}")
         lines.append("    summary:")
         emit_map(lines, summarise(rows), 6)
-        lines.append("    sensitivity_summary:")
-        emit_map(lines, summarise(rows_obs), 6)
+        if sensitivity is not None:
+            label, keep = sensitivity
+            _, cells_s = load(name, column, keep)
+            rows_s = [describe(cells_s[m]) for m in sorted(cells_s) if len(cells_s[m]) > 2]
+            lines.append(f"    sensitivity: {label}")
+            lines.append("    sensitivity_summary:")
+            emit_map(lines, summarise(rows_s), 6)
         lines.append("    slots:")
         for r in rows:
             lines.append("      - [" + ", ".join(r["time"] if c == "time" else fmt(r[c]) for c in SLOT_COLUMNS) + "]")

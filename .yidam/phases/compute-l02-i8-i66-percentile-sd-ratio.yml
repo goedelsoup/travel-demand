@@ -1,0 +1,9 @@
+format_version: 1
+phase: compute-l02-i8-i66-percentile-sd-ratio
+type: Investigation
+input:
+  commit: 0a9214180ea4ca289af5a31104961968a1f3e49e
+  manifest_sha256: 76ba6308fb1dacf53b40eb4a4603f65cbb21182f28331b4684dc165042a18161
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  kuten: inquiry
+  kuten_revision: 2

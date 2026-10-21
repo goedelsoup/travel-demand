@@ -127,6 +127,27 @@ description: |
   in the peak, and about equal to it near free flow. No one factor converts between them, even
   day to day at a fixed time on one corridor. These are detector averages, with no spread
   between drivers, on one corridor in one year. [inference] The conversion stays [open].
+  The same deposit holds 5-minute route travel times for westbound I-8 in San Diego on 78
+  non-holiday weekdays from November 2008 to February 2009, each slot labelled None, Weather,
+  Incident or Special Event, and for 26 miles of westbound I-66 in Northern Virginia on 227
+  weekdays from January to November 2009. [verified] Source:
+  [SHRP 2 L02 supporting datasets](../../catalog/shrp2-l02-2016-supporting-datasets-san-diego-routes.md)
+  (readme and the two files). Computed the same way, in the same file, the pattern does not
+  repeat. On I-8, untrimmed, the 80th-minus-median spread was 0.44 standard deviations pooled
+  over all slots: 0.52 where the coefficient of variation was below 0.05 and 0.42 where it was
+  0.10 or above. In 211 of 288 slots it fell below the 0.63 that sampling 78 days from a normal
+  would go under one time in twenty. Dropping the rows labelled with an event raised the pooled
+  ratio to 0.69, and to 0.80 near free flow, so on that corridor most of what lifted the
+  standard deviation above the spread was in the labelled days. On I-66 it ran the other way
+  from San Diego: 0.67 pooled where travel time scarcely varied and 0.85 where it varied most,
+  the morning from about 05:30 to 11:30 and the evening from about 16:15 to 19:00. Nearly half its
+  slots, 136 of 288, fell below the normal band for 227 days, and 27 above it. [inference]
+  So across five routes in two regions the ratio near free flow ranged from about 0.5 to 1.0,
+  and in the most variable slots from about 0.4 to 0.85, with no consistent rise or fall
+  between them. Removing I-8's labelled incidents and weather moved its ratio by about 0.25,
+  half the spread between routes near free flow. A conversion fitted to one corridor would not carry to the next, and any value
+  of it would have to say which tail was cut away first, as the motorway standard deviation
+  below does. [inference] The conversion stays [open].
   The standard deviation in research for the DfT on urban forecasting is built differently again. GPS probe
   data from English urban A roads, 2003–2006, gave CV = 0.16 CI^1.02 d^−0.39, where CV is the
   standard deviation over the mean, CI the mean over night-time travel time and d the distance in
