@@ -27,6 +27,17 @@ description: |
   sets the long run is reported between about 0.6 and 1.0, but without an identification as
   strong as Duranton & Turner's. [inference] Whether arterials and lesser roads alone fill at the
   interstate rate is [open].
+  For local roads the gap is in the evidence. A 2025 article reports that no study of induced
+  travel on local roads has been published. Noland (2001), it says, covers several road classes
+  but not local roads. [verified] It offers an implied elasticity in place of an estimate. The
+  traffic of a hypothetical 80-house development on 4.32 new lane-km is set against each
+  county's local-road VKT and lane-km. On New Jersey and Maryland data this gives county values
+  from 0.025 to 1.383. The pooled average is 0.097 at 2 round trips per household per day and
+  0.484 at 10. [verified] Source: [Noland 2025](../../catalog/noland-2025-local-road-induced-travel.md),
+  Tables 3–5. Those values follow from the assumed trip rate and the premise that every
+  household is new to the region; no traffic on a built road was observed. So they do not
+  measure how local-road travel responds to capacity, and do not settle the question above.
+  [inference]
 properties:
   valuation_kind: elasticity
   value: 1.03
@@ -44,6 +55,8 @@ links:
   - target: ../../catalog/garcia-lopez-pasidis-viladecans-marsal-2020-european-highway-congestion.md
     relationship: cites
   - target: ../../catalog/handy-boarnet-2014-highway-capacity-induced-travel.md
+    relationship: cites
+  - target: ../../catalog/noland-2025-local-road-induced-travel.md
     relationship: cites
   - target: ../valuation.ont.yml
     relationship: instance-of
