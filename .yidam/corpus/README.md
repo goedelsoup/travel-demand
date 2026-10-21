@@ -192,7 +192,7 @@ Sorted by: kind, then alphabetically.
 | [tag-other-non-work-value-of-time.yml](valuation/tag-other-non-work-value-of-time.yml) | valuation | TAG Other Non-Work Value of Time (UK, 2023) | 7 | 4v / 1i / 0o | — | 39 |
 | [tag-public-transport-reliability-ratio.yml](valuation/tag-public-transport-reliability-ratio.yml) | valuation | UK Appraisal Reliability Ratio for Public Transport (TAG) | 4 | 2v / 1i / 0o | — | 29 |
 | [tag-walk-wait-multiplier.yml](valuation/tag-walk-wait-multiplier.yml) | valuation | TAG Walk and Wait Time Multiplier (UK) | 6 | 4v / 2i / 0o | — | 37 |
-| [vkt-lane-km-elasticity.yml](valuation/vkt-lane-km-elasticity.yml) | valuation | Elasticity of VKT with Respect to Lane-Kilometres | 6 | 7v / 4i / 1o | — | 49 |
+| [vkt-lane-km-elasticity.yml](valuation/vkt-lane-km-elasticity.yml) | valuation | Elasticity of VKT with Respect to Lane-Kilometres | 7 | 9v / 5i / 1o | — | 62 |
 | [wardman-et-al-2026-congested-time-multiplier.yml](valuation/wardman-et-al-2026-congested-time-multiplier.yml) | valuation | Congested Car Time Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026) | 4 | 4v / 0i / 0o | — | 27 |
 | [wardman-et-al-2026-heavy-congestion-multiplier.yml](valuation/wardman-et-al-2026-heavy-congestion-multiplier.yml) | valuation | Heavy Congestion Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026) | 4 | 3v / 0i / 0o | — | 29 |
 | [wardman-et-al-2026-moderate-congestion-multiplier.yml](valuation/wardman-et-al-2026-moderate-congestion-multiplier.yml) | valuation | Moderate Congestion Multiplier, Worldwide Meta-Analysis Mean (Wardman et al. 2026) | 4 | 3v / 0i / 0o | — | 27 |
