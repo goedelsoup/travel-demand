@@ -1,0 +1,73 @@
+id: percentile-sd-ratio
+summary: A percentile-sd-ratio calculator sets the 80th-minus-50th and 90th-minus-10th percentile spreads of day-to-day travel times beside their standard deviation, slot by slot, on the three San Diego routes of the SHRP 2 L02 data, and writes the result to .yidam/computed/ as a report rather than onto any node
+context: |
+  The corpus holds an [open] question in generalized-cost/travel-time-reliability.yml: how a
+  percentile spread such as the 80th minus the median converts to the standard deviation of
+  day-to-day travel times at a fixed departure time. The two are not interchangeable unless the
+  distribution's shape is known; for a normal distribution the 80th-minus-50th spread is 0.8416
+  standard deviations and the 90th-minus-10th spread 2.5631.
+
+  Every source read so far reports one or the other, never both for one distribution:
+    - WebTAG 3.5.7 and the Mott MacDonald reports use the standard deviation and no percentile;
+    - van Lint, Tu and van Zuylen (2004) and Tu (2008) use percentiles and no standard deviation;
+    - SHRP 2 L02 (2014) uses whole distributions and reports no standard deviation beside a
+      percentile.
+  Tu (2008, p. 118) leaves open "whether the value of standard deviation is valid for the
+  percentile travel time".
+
+  The SHRP 2 L02 supporting datasets hold, for three San Diego routes, a route travel time for
+  every 5-minute slot of every day from January to September 2009
+  (catalog/shrp2-l02-2016-supporting-datasets-san-diego-routes.md). From them both statistics
+  can be computed for the same day-to-day distribution. No source states the result, so it is a
+  computation this repository makes, and the prelude asks that it be one a manifest can
+  perform rather than one invoked by hand.
+decision: |
+  Build `percentile-sd-ratio`, a calculator.
+    - It reads the three route files, committed unchanged and gzipped under
+      `.yidam/capabilities/l02-san-diego/`, and its own script.
+    - It writes `.yidam/computed/percentile-sd-ratio.yml`, a report with no `format_version`,
+      so it is listed and not read as a signal table.
+    - It uses the standard library only, and its output is deterministic for a given input tree.
+
+  **The distribution.** One value per day for a fixed 5-minute slot: the all-lanes aggregate,
+  Mainline_Agg, in minutes. Saturdays, Sundays and the six US federal holidays that fall on
+  weekdays from January to October 2009 are left out. All remaining days are kept: no incident,
+  weather or outlier trimming, because the question is about the untrimmed distribution and the
+  files carry no regime labels.
+
+  **Statistics per slot.** n, mean, sample standard deviation (n − 1), the 10th, 50th, 80th and
+  90th percentiles by linear interpolation between order statistics, (P80 − P50)/SD,
+  (P90 − P10)/SD and the coefficient of variation.
+
+  **Summaries per route.** The spread of each ratio across the 288 slots, the pooled ratio
+  Σ(P80 − P50)/ΣSD, and both again within three bands of the coefficient of variation: below
+  0.05, 0.05 to 0.10, and 0.10 and above.
+
+  **Sensitivity.** The same summaries after dropping rows whose PCT_Observed is below 50.
+
+  **What sampling alone gives.** (P80 − P50)/SD in 2,000 normal samples of each n the routes
+  have, from Python's random.Random seeded with 20090101 + n, so that a slot's ratio can be
+  read against the scatter a normal distribution would show at that sample size.
+
+  **Placement.** The output stays in `.yidam/computed/`. No figure is written onto a node as a
+  value. A node may describe the result only as [inference], citing the dataset's catalog
+  entry and naming this file.
+rationale: |
+  - **Computed figures are not measurements.** Writing a ratio onto the reliability node as a
+    property would assert it as something a source reported. The computed file carries its
+    method, and the node can say what it shows and how far it reaches.
+  - **A declared step rather than a hand computation.** The commit that lands the file names
+    its input commit, so anyone can rerun it and get the same bytes.
+  - **Untrimmed, by slot, by weekday.** The question is how a spread converts to a standard
+    deviation of the distribution that appraisal guidance means: day-to-day variation at a
+    fixed time of day, with time-of-day and day-of-week variation removed (WebTAG 3.5.7). That
+    is what one slot across weekdays approximates. Trimming incidents would change exactly the
+    tail that separates the two statistics.
+  - **Bands of the coefficient of variation** stand in for the operating regimes the L02 report
+    uses, which the files do not label. The cut points are round numbers, not estimates.
+    [inference]
+  - **The null band** guards against reading sampling noise as a property of the distribution:
+    with about 180 days, the ratio of a normal sample scatters by about ±0.15.
+  - **One corridor, one year, detector averages.** The result can show that the conversion is
+    or is not stable on these routes. It cannot settle the conversion in general, so the
+    corpus's question stays [open] whatever the file says.
