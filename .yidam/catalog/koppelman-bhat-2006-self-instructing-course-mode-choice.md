@@ -152,11 +152,15 @@ after p. 129, chapter 7 beyond section 7.1, including the shop/other MNL refinem
   gives 24 S/O against its upper nest alone (Model 16 S/O) χ² = 3.60, significance 0.058.
 - **Model 26W's bike income coefficient** (Table 9-3, p. 183) is −0.0970 (t = −2.2), where
   Models 17W, 25W and 27W give −0.0086, −0.0091 and −0.0077 with t-statistics of −1.7 to −2.0.
-  At that t-statistic its standard error would be about ten times theirs; −0.0097 is the likely
-  value. [inference]
+  At that t-statistic its standard error would be about ten times theirs. Table 9-4 (p. 186)
+  gives −0.0092 to −0.0107 for Models 28W to 31W, and −0.0102 (−3.0) for 28W, which is 26W with
+  a non-motorized nest added. Table 9-5 (p. 188) repeats −0.0970, but it reprints Table 9-3's 26W
+  column and is not an independent reading. −0.0097 is the likely value; no printing of the
+  course that gives it was found. [inference]
 - **Shared-ride employment density in 26W** (Table 9-3) is 0.0014 (4.4) for both shared rides,
   where 17W gives 0.0016 and 0.0023; no constraint is stated for it, as one is for vehicles per
-  worker. Whether it is a constraint or a misprint is not stated.
+  worker. Whether it is a constraint or a misprint is not stated. Models 28W, 30W and 31W (Table
+  9-4) also print one value for both shared rides, which fits an unstated constraint. [inference]
 - **Income units.** Table 6-13 labels income "1990 dollars"; Table 9-3, with the same 17W
   values, "1,000's of 1990 dollars".
 - Table 9-9 labels income in "1000 1989 dollars"; every other table says 1990.
