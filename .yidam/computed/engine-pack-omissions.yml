@@ -1,10 +1,10 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 0f93ab22383bc2ba3ff6f8c8f7054c1aef7fa75a
+input_commit: 8083c314a673bbed94eb77832d3ceaec10ed914e
 exported:
   models: 2
   parameter_sets: 2
-  parameters: 3
+  parameters: 13
   scenarios: 0
   fixtures: 0
   effects: 6
@@ -23,6 +23,38 @@ omitted_models:
   - node: model/nested-logit.yml
     reason: "no parameter node is parameter-of it"
 omitted_parameters:
+  - node: parameter/koppelman-bhat-2006-bay-area-work-nl-cost-by-income.yml
+    reason: "unit 'per (1990 cents per 1000 1990 dollars)' has no engine unit"
+  - node: parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-bike.yml
+    reason: "unit 'per (employees / square mile)' has no engine unit"
+  - node: parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-2.yml
+    reason: "unit 'per (employees / square mile)' has no engine unit"
+  - node: parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-3plus.yml
+    reason: "unit 'per (employees / square mile)' has no engine unit"
+  - node: parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-transit.yml
+    reason: "unit 'per (employees / square mile)' has no engine unit"
+  - node: parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-walk.yml
+    reason: "unit 'per (employees / square mile)' has no engine unit"
+  - node: parameter/koppelman-bhat-2006-bay-area-work-nl-income-bike.yml
+    reason: "unit \"per (1,000's of 1990 dollars)\" has no engine unit"
+  - node: parameter/koppelman-bhat-2006-bay-area-work-nl-income-transit.yml
+    reason: "unit \"per (1,000's of 1990 dollars)\" has no engine unit"
+  - node: parameter/koppelman-bhat-2006-bay-area-work-nl-income-walk.yml
+    reason: "unit \"per (1,000's of 1990 dollars)\" has no engine unit"
+  - node: parameter/koppelman-bhat-2006-bay-area-work-nl-ovt-by-distance.yml
+    reason: "unit 'per (minute of out-of-vehicle time per mile)' has no engine unit"
+  - node: parameter/koppelman-bhat-2006-bay-area-work-nl-time-motorized.yml
+    reason: "unit 'per minute' has no engine unit"
+  - node: parameter/koppelman-bhat-2006-bay-area-work-nl-time-non-motorized.yml
+    reason: "unit 'per minute' has no engine unit"
+  - node: parameter/koppelman-bhat-2006-bay-area-work-nl-vehicles-per-worker-bike.yml
+    reason: "unit 'per (vehicle per worker)' has no engine unit"
+  - node: parameter/koppelman-bhat-2006-bay-area-work-nl-vehicles-per-worker-shared-ride.yml
+    reason: "unit 'per (vehicle per worker)' has no engine unit"
+  - node: parameter/koppelman-bhat-2006-bay-area-work-nl-vehicles-per-worker-transit.yml
+    reason: "unit 'per (vehicle per worker)' has no engine unit"
+  - node: parameter/koppelman-bhat-2006-bay-area-work-nl-vehicles-per-worker-walk.yml
+    reason: "unit 'per (vehicle per worker)' has no engine unit"
   - node: parameter/mcfadden-1974-car-bus-logit-bus-first-wait-x-wage.yml
     reason: "unit 'per (min per 1-way × $/hr)' has no engine unit"
   - node: parameter/mcfadden-1974-car-bus-logit-bus-transfer-wait-x-wage.yml
