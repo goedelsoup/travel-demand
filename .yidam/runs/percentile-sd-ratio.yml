@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/percentile-sd-ratio.py
-input_state: 9f1bbe7f969cf2a90b3db10a03d109005a66c99175bf36b94456739519986d4a
+input_state: a71e67bce120cb9f5ec498532aef68bc3f1358c2e7616d0693c0e97f06eda822
 input:
-  commit: 66be004a227337099807b4e69f35c6bc7b42df67
+  commit: 77943297f3583652528664cdc69366ea1ce3665b
   manifest_sha256: 76ba6308fb1dacf53b40eb4a4603f65cbb21182f28331b4684dc165042a18161
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -21,7 +21,9 @@ input:
   - path: .yidam/capabilities/l02-san-diego/route-3.csv.gz
     sha256: 636cd7686f87120cc62507df7d7c07100ef38d26ccac8bf88785b42c00fa7ef6
   - path: .yidam/capabilities/percentile-sd-ratio.py
-    sha256: b3d75e717acdddf71ee72946d8426ff2eaae4ee9b6bff7e85cf4f4ac1d01a58f
+    sha256: a41e7ce373890e8306312e06dbfafd4de14260741a72122195574be7018f6aaf
 writes:
 - .yidam/computed/percentile-sd-ratio.yml
-outputs: []
+outputs:
+- path: .yidam/computed/percentile-sd-ratio.yml
+  sha256: 541835d702713a5faa3ea9ffb0723b19f6fd3a785c9920a6ffd72d04ff354945
