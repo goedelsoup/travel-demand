@@ -3,7 +3,7 @@ name: McFadden 1974 — The measurement of urban travel demand
 description: "The pre-BART conditional logit study: binary car–bus models on 160 Bay Area commuters, with coefficients, values of time (wait time valued at about twice on-vehicle time), elasticities and a preliminary car–bus–BART forecast. Read in full from the author-hosted scan."
 type: paper
 obtained: true
-retrieved: 2026-10-19
+retrieved: 2026-10-21
 ttl_days: 365
 location:
   - kind: identifier
@@ -26,7 +26,8 @@ Daniel McFadden, "The measurement of urban travel demand", *Journal of Public Ec
 The published version in full, a scan without a text layer, read by OCR. Tables 2 and 5 were
 checked against the page images. Table 2 and p. 320 were re-read from the page images of the
 scan retrieved 2026-10-19 (1,785,961 bytes, sha256 66ff0f83…12e4), to reconcile the values of
-time with the coefficients.
+time with the coefficients. On 2026-10-21 the same scan, same hash, was OCRed again at 300 dpi
+and searched for the survey's date; pp. 316–318 and 324 were re-read.
 
 ## What it establishes
 
@@ -60,7 +61,18 @@ time with the coefficients.
   justified only by convenience"; residential self-selection may exaggerate response; "as in any
   pilot study, the results reported above are tentative".
 
+- **When the data were collected** (pp. 316–317, 324). Only bounds: the Work Travel Study
+  was "undertaken to examine factors in the choice of travel mode to work among Bay Area
+  residents prior to the opening of the new Bay Area Rapid Transit System"; its sample was
+  planned from "Data from a previous survey and from the 1970 Census"; the BART forecast uses
+  "engineering forecasts of BART service levels made in July 1972". A reinterview was planned
+  for 1975.
+
 ## What it does not establish
+
+- **A survey year or a price year.** The paper states neither, so the year of the cents in the
+  cost variable, of the after-tax wage in $/hr and of family income in $/yr is not given. The
+  sample's description is drawn from McFadden (1973b, ch. II), which was not read.
 
 The four-alternative forecast of a 6.3% BART share recounted in McFadden's 2001 lecture is from
 later work; this paper's forecast is the three-alternative one above. No explicit
@@ -91,4 +103,4 @@ Author-hosted scan; no licence stated.
 
 ## Currency
 
-Data from about 1972; a pilot study on a specialised sample.
+Data from before BART opened, the year not stated; a pilot study on a specialised sample.
