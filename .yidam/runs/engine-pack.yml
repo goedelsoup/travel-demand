@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: b320570c36d7f344b6ba821c3a06767574bddf9a6b0a9e97642ac29686e7dbd9
+input_state: 71e6ebc31e844ade600e017c2cd7106c94e00f21f66ab1be9d14575fd70a3601
 input:
-  commit: d775640c97996ce1562e928ddc8eaee0800ba4bd
+  commit: b85c1cc311cdd4db5b8ba789af54b74d26330931
   manifest_sha256: ae21805c4839eff7ae62508d008df6965a12ac5eb3ea292777ae0afb7a0c9f80
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -45,7 +45,7 @@ input:
   - path: .yidam/corpus/model/multinomial-logit.yml
     sha256: 98d58dce30ebe965dc263655ce8ffb7f026ae14afea59b8a0c63fd34c1af06dc
   - path: .yidam/corpus/model/nested-logit.yml
-    sha256: 9fd48f91ed2d59a8cc1ac1b197469f807d35eb329271a5f3a1f514b998b28cc2
+    sha256: ffafc578b18a1798bb9f3a8ae62467a537ae2be5f266db8117565402d8b090c1
   - path: .yidam/corpus/parameter/ACTIONS.md
     sha256: 02caa3e1654b54f61630785289e52cca8f63051529e8db475e5299459a952b8c
   - path: .yidam/corpus/parameter/README.md
@@ -140,12 +140,12 @@ input:
     sha256: 784712b0662bb606e42ec3afcf6a62c2d3b01f3a069a3771cede38abf6b59248
   - path: .yidam/corpus/travel-measure/vehicle-kilometres-travelled.yml
     sha256: bcfd95e94c120cb84ff8fecc685c7749f57b439d8f0463b3c8da4fa10cc4d512
-  resolved_graph_sha256: fc73963a430211e34721712e6c0ef9fd012eb9ecd9f2aa1cb9e8b85e71bb724b
+  resolved_graph_sha256: d5250bba7bd98b072dace4f06ecd9b31a7f516b362407593fa4df459c1117aa8
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 3f53fd79a625f6cd6781b529fc3e484f2d849507436754097197a5a91c6ccf01
+  sha256: 021de66bbd7bcba0928b89653fe908ca0a840f568d103a2e502bdc5d1eaaf609
 - path: .yidam/computed/engine-pack.json
-  sha256: 9af69ddea411f61c27fba1eadd1e5656f8a6ecf5cc5325982c4aeebd25f33327
+  sha256: 5785218ff07b97f297816e2e8d732b0c60bc96b6aece1fd1330b581eb6a3137e
