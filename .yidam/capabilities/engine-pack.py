@@ -34,11 +34,15 @@ REACH = 600  # city-engine crates/pack/src/spans.rs TIER_SPAN_REACH, bytes
 # parameter class's word for a pure number, maps to 1; and each other spelling below names its
 # schema unit without doubt. Only the pack's `unit` field changes: the value and its span stay
 # as the node states them. A unit not here has no SI conversion in the engine, and its
-# parameter is omitted rather than converted. The choice coefficients this corpus mostly holds,
-# such as per (min per 1-way × $/hr), are not in the schema at city-engine 097b804.
+# parameter is omitted rather than converted. McFadden's coefficients, such as per (min per
+# 1-way × $/hr), are not in the schema at city-engine 716bb20; Model 26W's are.
 UNITS = {u: u for u in ("1", "m", "s", "m/s", "km/h", "m/s^2", "1/m^2", "1/(m*s)", "1/s", "veh",
                         "persons", "%", "ft", "mi", "d", "yr", "degC", "ug/m^3", "dB", "dB/degC",
-                        "g/(veh*km)", "min/week")}
+                        "g/(veh*km)", "min/week", "1/in", "1/ft", "1/yr", "K", "persons/veh", "ln",
+                        "index", "count", "thousands", "ln/index", "1/(1000 ft^2 GFA)",
+                        "1/(1000 ft^2 GLA)", "1/dwelling", "ft^2", "acre", "min", "h/d", "1/min",
+                        "1/(min/mi)", "1/(veh/worker)", "1/(employees/mi^2)",
+                        "1/(cents/1000 dollars)", "1/(km/h)", "1/(1000 USD1990)")}
 UNITS.update({
     "dimensionless": "1",
     "percent": "%",
@@ -50,7 +54,23 @@ UNITS.update({
     "\u03bcg/m3": "ug/m^3", "\u03bcg/m\u00b3": "ug/m^3",  # Greek mu, the same prefix
     "dB/\u00b0C": "dB/degC",
     "minutes/week": "min/week",
+    # Koppelman and Bhat's Table 9-3, as its parameter nodes spell it.
+    "per minute": "1/min",
+    "per (minute of out-of-vehicle time per mile)": "1/(min/mi)",
+    "per (vehicle per worker)": "1/(veh/worker)",
+    "per (employees / square mile)": "1/(employees/mi^2)",
+    # Cost over income, both in 1990 money: the schema's unit for a same-year ratio, no year.
+    "per (1990 cents per 1000 1990 dollars)": "1/(cents/1000 dollars)",
+    "per (1,000's of 1990 dollars)": "1/(1000 USD1990)",
 })
+
+# Parameter nodes left out although their unit and span would carry, each with the reason. A
+# value its own node reads as a misprint is not handed to an engine until the node settles it:
+# an incomplete model is visible to the engine, a wrong coefficient is not.
+WITHHELD = {
+    "parameter/koppelman-bhat-2006-bay-area-work-nl-income-bike.yml":
+        "its node reads the printed -0.0970 as a likely misprint for -0.0097 [inference]",
+}
 
 # model_family → the levels the model serves. A discrete choice model gives each traveller's
 # choice probabilities: run over agents it is micro, enumerated over a zone's travellers macro.
@@ -314,6 +334,8 @@ def after_shared(stem, model_stem):
 
 def parameter(path, node):
     """(model, set key, set label, entry) or (None, reason)."""
+    if path in WITHHELD:
+        return None, WITHHELD[path]
     props, links = node["props"], node["links"]
     models = [short(resolved) for rel, _, resolved, ok in links if rel == "parameter-of" and ok]
     if len(models) != 1:
