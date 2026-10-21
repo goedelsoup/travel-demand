@@ -76,6 +76,23 @@ description: |
   just above it the spread is D, about 2.5 standard deviations. [inference] So even day-to-day
   at a fixed time on one route, the conversion depends on the departure time, and it stays
   [open].
+  A route's spread cannot be built from its links' standard deviations as if the links were
+  independent. On a 6-mile stretch of I-5 in Sacramento, vehicles' travel times on successive
+  segments were strongly correlated, and the report warns that "one cannot add the variances".
+  Adding the same percentile across the segments reproduced the route's percentiles to within
+  about 1.5% in uncongested, low and moderate congestion, and overstated them by up to 5% above
+  the 70th percentile in high congestion. The same report expects the average travel times of
+  one 5-minute slot across a year to be multimodal, their modes coming from operating regimes
+  such as incidents and weather. It reports no standard deviation beside a percentile.
+  [verified] Source:
+  [SHRP 2 L02](../../catalog/shrp2-l02-2014-establishing-monitoring-programs-reliability.md)
+  (2014) pp. 10, 68 and 71–74, Table 6.4. Where that rule holds, percentile spreads add along a
+  route, but standard deviations add only when the links' distributions have the same shape;
+  otherwise the route's is smaller than the sum. So the route's ratio of spread to standard
+  deviation is at least the links' ratios averaged by their standard deviations, and above it
+  when the shapes differ. In high congestion the summed percentiles put the route's
+  80th-minus-median spread at 0.96 minutes, against 0.68 observed. [inference] A ratio measured
+  on links does not carry over to routes, and the conversion stays [open].
   The standard deviation in research for the DfT on urban forecasting is built differently again. GPS probe
   data from English urban A roads, 2003–2006, gave CV = 0.16 CI^1.02 d^−0.39, where CV is the
   standard deviation over the mean, CI the mean over night-time travel time and d the distance in
@@ -154,6 +171,8 @@ links:
   - target: ../../catalog/shrp2-l03-2012-reliability-mitigation-analytical-procedures.md
     relationship: cites
   - target: ../../catalog/van-lint-tu-van-zuylen-2004-travel-time-reliability-freeways.md
+    relationship: cites
+  - target: ../../catalog/shrp2-l02-2014-establishing-monitoring-programs-reliability.md
     relationship: cites
   - target: ../../catalog/susilawati-taylor-somenahalli-2010-adelaide-arterial-travel-time-distributions.md
     relationship: cites
