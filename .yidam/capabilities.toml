@@ -81,6 +81,6 @@ verb   = "compute"
 [capability.percentile-sd-ratio]
 kind   = "calculator"
 run    = ["python3", ".yidam/capabilities/percentile-sd-ratio.py"]
-reads  = [".yidam/capabilities/percentile-sd-ratio.py", ".yidam/capabilities/l02-san-diego/**"]
+reads  = [".yidam/capabilities/percentile-sd-ratio.py", ".yidam/capabilities/l02/**"]
 writes = [".yidam/computed/percentile-sd-ratio.yml"]
 verb   = "compute"
