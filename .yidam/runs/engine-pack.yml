@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 0b286ca0416dc418ebb1754384d41601d076ce267b5b28edbc2d9e79887471eb
+input_state: 497f3739379eb41e3fadfe9e5b8382da6b4cb6aba7ab2dc56020ec05a1431b88
 input:
-  commit: 072d4973d15a7f5abe273e3e77e282a480e5f5e6
+  commit: 7efd31da40686298a862660b286140a5202db9b2
   manifest_sha256: ae21805c4839eff7ae62508d008df6965a12ac5eb3ea292777ae0afb7a0c9f80
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -131,7 +131,7 @@ input:
   - path: .yidam/corpus/policy-instrument/london-congestion-charge.yml
     sha256: a190e636c9c29a6f50cec6c455c4d656f03e321ea08b8227392cefb254dda217
   - path: .yidam/corpus/policy-instrument/road-capacity-change.yml
-    sha256: f173582a07558e8c16c3d56e2673c3ed3eea26dd79a9bf13e829127eca250a46
+    sha256: 7236611b4195ea1f91c47b328cd0082d5fd9eca5b81659ed11122e5849b43d20
   - path: .yidam/corpus/policy-instrument/stockholm-congestion-tax.yml
     sha256: 47c56550707e46060cb3fd1635b772245c74a464ba81a0601655bc8c49cf7ac3
   - path: .yidam/corpus/travel-measure/screenline-traffic.yml
@@ -140,12 +140,12 @@ input:
     sha256: 784712b0662bb606e42ec3afcf6a62c2d3b01f3a069a3771cede38abf6b59248
   - path: .yidam/corpus/travel-measure/vehicle-kilometres-travelled.yml
     sha256: bcfd95e94c120cb84ff8fecc685c7749f57b439d8f0463b3c8da4fa10cc4d512
-  resolved_graph_sha256: 5c5f21cd95943bf18684f04d0b76257fa2620e3e9a25a87a3eaf29e8f1fe63f4
+  resolved_graph_sha256: 05985acfa98c58c6b7d86a2a407f5e46259a2344e9a0f09c3321919c5142bf16
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 5678e3a97b00210f36c8a12f191a74c800ea663a2ebb78b298e25c0b7ee01a40
+  sha256: 52b79d10f65028aeb87dfcccd6a9ea4f155c2367afaf7c6bd3151513a6189610
 - path: .yidam/computed/engine-pack.json
-  sha256: bcbb31ef467f3727fe1e0bb1e97546fc1c9363af14fa39032ce0850618a60bef
+  sha256: 1162e1ac7087885ff718618bf91c8d529afacf79ab674afb696a6e985344dce2
