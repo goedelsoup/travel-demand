@@ -5,6 +5,8 @@ description: |
   [Bay Area work-trip nested logit](../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml):
   0.0014, t = 4.4. [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) Table 9-3, p. 183.
   Both shared rides print 0.0014 (4.4); no constraint is stated for it. [verified]
+  The label is not the variable's scale, whose median is 24 and maximum 1,068 in the estimation data. [inference] [MTC data](../../catalog/larch-mtc-work-1990-mode-choice-data.md).
+  Per acre or per 1,000 a square mile is not stated. [open]
 properties:
   symbol: empden_sr3p
   parameter_set: Table 9-3 Model 26W
@@ -19,6 +21,8 @@ links:
   - target: ../segment/commuters.yml
     relationship: expresses
   - target: ../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md
+    relationship: cites
+  - target: ../../catalog/larch-mtc-work-1990-mode-choice-data.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of
