@@ -4,7 +4,7 @@ description: |
   The coefficient on out-of-vehicle travel time divided by distance in miles, for the motorized modes, in the
   [Bay Area work-trip nested logit](../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml):
   −0.113, t = −6.6. [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) Table 9-3, p. 183.
-  It is added to total travel time, which already counts the out-of-vehicle minutes, so a motorized minute out of the vehicle weighs −0.0149 − 0.113 / distance and one in it −0.0149 (equation 6.5). [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) section 6.2.2, pp. 114–119, and Table 6-13; [MTC work data](../../catalog/larch-mtc-work-1990-mode-choice-data.md).
+  It is added to total travel time, which already counts the out-of-vehicle minutes. [verified] Source: the same, section 6.2.2, equation 6.5.
 properties:
   symbol: ovt_by_distance
   parameter_set: Table 9-3 Model 26W

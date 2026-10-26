@@ -4,7 +4,7 @@ description: |
   The coefficient on travel time in minutes for bike and walk, in the
   [Bay Area work-trip nested logit](../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml):
   −0.0461, t = −8.3. [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) Table 9-3, p. 183.
-  The time is total travel time: for bike, in-vehicle plus out-of-vehicle, averaging 28.0 and 3.7 minutes; for walk, the walk time alone, which Table 5-1 prints as out-of-vehicle time. [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) section 6.2.2, pp. 114–119, and Table 6-13; [MTC work data](../../catalog/larch-mtc-work-1990-mode-choice-data.md).
+  The time is total travel time: for bike in-vehicle plus out-of-vehicle, for walk the walk time. [verified] Source: the same, section 6.2.2; [MTC data](../../catalog/larch-mtc-work-1990-mode-choice-data.md).
 properties:
   symbol: tt_non_motorized
   parameter_set: Table 9-3 Model 26W

@@ -4,7 +4,7 @@ description: |
   The coefficient on travel time in minutes for the motorized modes (drive alone, both shared rides and transit), in the
   [Bay Area work-trip nested logit](../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml):
   −0.0149, t = −4.4. [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) Table 9-3, p. 183.
-  The time is total travel time, in-vehicle plus out-of-vehicle, from Model 7W on (equation 6.5); 26W's motorized utilities add the out-of-vehicle-by-distance term to it rather than replacing any of it. [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) section 6.2.2, pp. 114–119, and Table 6-13; [MTC work data](../../catalog/larch-mtc-work-1990-mode-choice-data.md).
+  The time is in-vehicle plus out-of-vehicle; the out-of-vehicle-by-distance term is added to it. [verified] Source: the same, section 6.2.2, equation 6.5.
 properties:
   symbol: tt_motorized
   parameter_set: Table 9-3 Model 26W

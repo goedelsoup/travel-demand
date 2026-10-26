@@ -4,9 +4,8 @@ description: |
   The coefficient on employment density in the work zone, on walk, with drive alone the base, in the
   [Bay Area work-trip nested logit](../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml):
   0.0023, t = 3.0. [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) Table 9-3, p. 183.
-  In the estimation data, on which Model 17W reproduces exactly, the work-zone density this multiplies has median 24.0, maximum 1,068 and a core-CBD mean of 431. [verified] Source: [MTC work data](../../catalog/larch-mtc-work-1990-mode-choice-data.md).
-  So the printed unit is not the variable's scale, and read per employee a square mile the term is overstated about 640 or 1,000 times. [inference]
-  Whether the unit is employees per acre or thousands of employees per square mile is not stated. [open]
+  The label is not the variable's scale, whose median is 24 and maximum 1,068 in the estimation data. [inference] [MTC data](../../catalog/larch-mtc-work-1990-mode-choice-data.md).
+  Per acre or per 1,000 a square mile is not stated. [open]
 properties:
   symbol: empden_walk
   parameter_set: Table 9-3 Model 26W
