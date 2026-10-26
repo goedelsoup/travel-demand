@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 1c099f275e8ab553c91519e7b1c4203b4fbd997482cd744f99e338050b20719d
+input_state: bbbea22695a4111383e9f0935256c7a3bb382aaa0e48bdefaa00fbb8301de40d
 input:
-  commit: dc966a4f74865ddd72548840219a15276590cdab
+  commit: e6b5260277e3d89200b14b2121654cfe61cb9577
   manifest_sha256: ae21805c4839eff7ae62508d008df6965a12ac5eb3ea292777ae0afb7a0c9f80
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -73,15 +73,15 @@ input:
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-cost-by-income.yml
     sha256: aa64c9eee94baa3b305397bd5355aec97a9431de5dbe7f85a18e4c388ac436ce
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-bike.yml
-    sha256: 569f7a21d7d72989aef08228039dd0cc5dc96b85c5c0d7f661c50c4d54a376be
+    sha256: 76f44e9e8bccd9f87bb10e6bfb3ddb2e3d5868ff30d8ec10d3c68d58ea79d709
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-2.yml
-    sha256: 23af3644ed57c52bb56c6292d8dc0d1e1d5c5ffa67a2a128f02a98fba8db1184
+    sha256: fddd90df18f5882e586b6c5aeb0ef0da489a11613f63729ebb4a3bdc2416b273
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-3plus.yml
-    sha256: 4a5ba5ff11343a0b3b1821252c9e42a9fecd81071c162fe809d8041dabc44b7c
+    sha256: d6be4ee616883b72d024aa02116daa3bdef883080d99c7117206d8511d272344
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-transit.yml
-    sha256: 29e661dd8b31b9c34ef92e418d7f5dcf508b7f33652fcfb936156bc4f23bf893
+    sha256: fe4fdfee9a44b453cf9adb3b5dfc0e597845f6a385a2fee40c350f47db511d48
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-walk.yml
-    sha256: 20e687bee0d1a2a55479469a01ec4302a1a07432ef9f2df5043482afe8f310d2
+    sha256: e8bd9118dd68a6bba75990b9da33a51fac0138b974ff07ea7ac47ca3597ea962
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-income-bike.yml
     sha256: c1f4aaad2a1c8c2bb3f40acef4983e9461f5956dfb44c6d828a983539e7bd102
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-income-transit.yml
@@ -91,13 +91,13 @@ input:
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-motorized-nest-logsum.yml
     sha256: 3ff0ebf3d64462f249d190e53dda61606cb4910b75f879556f9dc1d1ec71977d
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-ovt-by-distance.yml
-    sha256: c810a7435957447959b28deb863f586692454f59a18a104b5992ea467d56ae46
+    sha256: bb23457ad1b2c60113c7fa2f27bf6b9c2e546a506b17d02d204f2609f3314791
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-shared-ride-nest-logsum.yml
     sha256: b065dc5d50e4f076a4a86ed0b149b1ca8fddbb420e5f5f9fba375b19ea841bd9
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-time-motorized.yml
-    sha256: 58749f6ce2d32075585ee3506fa6fe3bf423f949bae76aacfabde944577e34a1
+    sha256: e919d05c7e6688df22a2225542af4c6bfd270cf2905d224dad805e5975429c76
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-time-non-motorized.yml
-    sha256: 7f18133ea7774017938b8e5c58ebe79c43bdedb90b4971d531de8e53f5fe8150
+    sha256: e2b20a72da0a88f21701f73dbd024bcb25957f7d22ec05c4cd49f930c38bfc19
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-vehicles-per-worker-bike.yml
     sha256: 0d9d7a8302665e211b7f3abe9798d8e6381f51176b03881ea70a9787a6738bb0
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-vehicles-per-worker-shared-ride.yml
@@ -146,6 +146,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 941b9a4e386af778dbb351da8d88d373c975d49f825ef2baa8a5600568b5e112
+  sha256: 1991f25c13be6375013bfbe31b8999420482efd8eb3bdfc009555c108730af6f
 - path: .yidam/computed/engine-pack.json
-  sha256: 4af5be105f8f5a753c1a724e4871a3ac771f793c8c954fdde62367a6360b413d
+  sha256: 76afe89c25141d8bbd02c7bc4a99d00092359d1528ee1a5a63f6d2161724e9dc
