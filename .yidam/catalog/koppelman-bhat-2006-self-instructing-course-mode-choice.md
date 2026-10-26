@@ -1,6 +1,6 @@
 ---
 name: Koppelman and Bhat 2006 — A Self Instructing Course in Mode Choice Modeling, Multinomial and Nested Logit Models
-description: "A course written for the US Federal Transit Administration that estimates multinomial and nested logit mode choice models on 5,029 San Francisco Bay Area home-to-work trips from MTC's 1990 household travel survey. Of fifteen nesting structures for work trips, Model 26W is the simplest acceptable one: a motorized nest (logsum parameter 0.725) containing a shared-ride nest (0.242), rejecting the MNL at the 0.028 level. A private-automobile nest repeatedly estimates above one (1.46–1.48) and is rejected as inconsistent with utility maximization. For 3,157 shop/other trips, all four single nests are feasible, private automobile among them at 0.231, and the authors name no single preferred structure. Table 9-3 also gives 26W's other coefficients, on cost divided by income (1990 cents per thousand 1990 dollars), travel time in minutes, out-of-vehicle time divided by distance, household income in thousands of 1990 dollars, vehicles per worker, a CBD dummy, work-zone employment density and mode constants; its bike income coefficient, −0.0970, is ten times its neighbours' and probably misprinted. Sections 5.6–5.7, 6.2.6, 7.1, 8.2.1, 8.4 and 9.1–9.4 read."
+description: "A course written for the US Federal Transit Administration that estimates multinomial and nested logit mode choice models on 5,029 San Francisco Bay Area home-to-work trips from MTC's 1990 household travel survey. Of fifteen nesting structures for work trips, Model 26W is the simplest acceptable one: a motorized nest (logsum parameter 0.725) containing a shared-ride nest (0.242), rejecting the MNL at the 0.028 level. A private-automobile nest repeatedly estimates above one (1.46–1.48) and is rejected as inconsistent with utility maximization. For 3,157 shop/other trips, all four single nests are feasible, private automobile among them at 0.231, and the authors name no single preferred structure. Table 9-3 also gives 26W's other coefficients, on cost divided by income (1990 cents per thousand 1990 dollars), total travel time in minutes, in-vehicle plus out-of-vehicle (section 6.2.2), out-of-vehicle time divided by distance, household income in thousands of 1990 dollars, vehicles per worker, a CBD dummy, work-zone employment density and mode constants; its bike income coefficient, −0.0970, is ten times its neighbours' and probably misprinted. Density is labelled employees per square mile, a scale the estimation data show it cannot be. Sections 5.4, 5.6–5.7, 6.2.2–6.2.6, 6.4, 7.1, 8.2.1, 8.4 and 9.1–9.4 and Figure A.3 read."
 type: report
 obtained: true
 retrieved: 2026-10-21
@@ -24,14 +24,16 @@ Transportation, Federal Transit Administration. Dated January 31, 2006 and modif
 ## What was read
 
 From the PDF retrieved 2026-10-19 (1,299,713 bytes, sha256 e735d59e…cd5e), and the same file
-retrieved again on 2026-10-21 with the same hash: the work-trip data description and the basic
-specification (sections 5.6–5.7, pp. 72–75), the refinement to Model 17W (section 6.2.6 and
-Table 6-13, pp. 127–129), the shop/other data description (section 7.1, pp. 139–140), the interpretation of the logsum parameter (section 8.2.1, p.
+retrieved again on 2026-10-21 and 2026-10-26 with the same hash: how mode data are assembled
+(section 5.4, pp. 68–69), the work-trip data description and the basic
+specification (sections 5.6–5.7, pp. 72–75), the travel-time, decision-maker and trip-context
+specifications (sections 6.2.2–6.2.5 and Tables 6-3 to 6-12, pp. 111–127), the refinement to
+Model 17W (section 6.2.6 and Table 6-13, pp. 127–129), the chapter summary (section 6.4, p. 137), the shop/other data description (section 7.1, pp. 139–140), the interpretation of the logsum parameter (section 8.2.1, p.
 163), statistical testing of nesting structures (section 8.4, pp. 172–173), the nested models for
 work trips (sections 9.1–9.2 and Tables 9-1 to 9-5, pp. 175–192), the nested models for
 shop/other trips (section 9.3 and Tables 9-6 to 9-9, pp. 192–199), practical issues (section 9.4,
-pp. 199–200) and the opening of chapter 10 on multiple optima (p. 201). Page numbers are the
-course's own.
+pp. 199–200), the opening of chapter 10 on multiple optima (p. 201) and the LIMDEP command
+file (Figure A.3, p. 235). Page numbers are the course's own.
 
 ## What it establishes
 
@@ -42,11 +44,27 @@ course's own.
 - **Units of the work-trip variables** (Table 5-1, p. 73; sections 5.7 and 6.2.6; Tables 6-13
   and 9-3). Average costs are in 1990 cents; times are in minutes. Travel time and cost are
   generic across the six modes; income is alternative-specific with drive alone as base (p. 74).
-  Model 17W divides cost by income, "1990 cents per 1000 1990 $", splits travel time into
-  motorized and non-motorized, and adds out-of-vehicle time divided by distance in miles for the
-  motorized modes. It constrains income to zero for the shared rides and vehicles per worker to
+  Model 17W divides cost by income, "1990 cents per 1000 1990 $", a change Model 16W makes
+  (section 6.2.5). It constrains income to zero for the shared rides and vehicles per worker to
   be equal for the two shared rides, which a likelihood-ratio test against Model 16W does not
   reject (3.8 on 3 degrees of freedom, 0.28).
+- **What travel time counts** (section 6.2.2, pp. 111–119; section 6.4, p. 137). Model 5W splits
+  the basic model's total travel time into motorized and non-motorized. Model 7W replaces
+  motorized in- and out-of-vehicle time with "total travel time (the sum of in-vehicle and
+  out-of-vehicle time) and out-of-vehicle time divided by distance" (p. 114, equation 6.5), so a
+  minute out of the vehicle costs β1 + β2/distance and a minute in it β1. 7W is adopted as "our
+  preferred travel time specification" (p. 119), and every later work model adds to it without
+  changing its time terms: 10W–12W add automobile availability to 7W, 13W–15W trip context to
+  11W, 16W cost over income to 15W, and 17W constrains 16W. The summary names the terms "total
+  travel time for non-motorized modes" and "out-of-vehicle time by distance". Chapter 9 nests
+  17W's utilities. So `travel time` in Tables 6-13 and 9-3 is in-vehicle plus out-of-vehicle
+  time for every mode, and the distance term is added to it, not substituted. [verified]
+  Refitting 17W on the estimation file with total time reproduces Table 6-13 exactly
+  ([MTC work data](larch-mtc-work-1990-mode-choice-data.md)). [verified]
+- **Where the times come from** (section 5.4, pp. 68–69). Network skims give zone-to-zone
+  in-vehicle times; highway out-of-vehicle time is "a nominal value to reflect walk
+  access/egress to/from the car"; transit out-of-vehicle time comes from schedules, transfers and
+  stop locations; bike and walk times from zone-to-zone distance and an assumed speed.
 - **Model 26W's coefficients** (Table 9-3, p. 183), coefficient (t), drive alone the base
   throughout:
   - travel cost by income (1990 cents per 1000 1990 dollars) −0.0336 (−3.3);
@@ -133,8 +151,8 @@ parent θ; a standard error derived from them would be a number the source does 
 
 ## What else it holds, unread
 
-The MNL theory chapters (1–4), chapter 5 beyond p. 75, chapter 6 before section 6.2.6 and
-after p. 129, chapter 7 beyond section 7.1, including the shop/other MNL refinement to Model 14 S/O beyond section 7.1; the rest of chapter 10, on multiple optima; and the appendices.
+The MNL theory chapters (1–4), chapter 5 before section 5.4 and beyond p. 75, sections 6.1,
+6.2.1 and 6.3, chapter 7 beyond section 7.1, including the shop/other MNL refinement to Model 14 S/O beyond section 7.1; the rest of chapter 10, on multiple optima; and the appendices beyond Figure A.3.
 
 ## Defects
 
@@ -163,6 +181,15 @@ after p. 129, chapter 7 beyond section 7.1, including the shop/other MNL refinem
   9-4) also print one value for both shared rides, which fits an unstated constraint. [inference]
 - **Income units.** Table 6-13 labels income "1990 dollars"; Table 9-3, with the same 17W
   values, "1,000's of 1990 dollars".
+- **The scale of employment density.** Every table from 6-9 (p. 123) to 9-3 labels work-zone
+  employment density "employees / square mile" or "Emp/sq. mi.", and the course gives no mean
+  or range for it: Table 5-1 summarises times and costs only. The variable the coefficients
+  multiply, `WkEmpDen` in the LIMDEP command file (p. 235), has median 24.0, maximum 1,068 and
+  a core-CBD mean of 431 in the estimation file, on which 17W reproduces exactly
+  ([MTC work data](larch-mtc-work-1990-mode-choice-data.md)). [verified] So the label is not the
+  variable's scale: a coefficient of 0.0023 moves utility by 0.0023 per unit of that variable,
+  about 1.0 across the core CBD's mean, not 0.0023 per employee a square mile. [inference]
+  Whether the unit is employees per acre or thousands per square mile is not stated. [open]
 - Table 9-9 labels income in "1000 1989 dollars"; every other table says 1990.
 - Each page's header carries the January 31, 2006 date, although the title page says the course
   was modified on June 30, 2006.
