@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "travel-demand",
-  "corpus_commit": "b85c1cc311cdd4db5b8ba789af54b74d26330931",
+  "corpus_commit": "dc966a4f74865ddd72548840219a15276590cdab",
   "produced_by": {
     "kind": "capability",
     "name": "travel-demand/.yidam/capabilities/engine-pack.py",
@@ -166,7 +166,7 @@
               "source": {
                 "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-bike.yml",
                 "span": "value: 0.0015",
-                "tier_span": "0.0015, t = 1.2. [verified]"
+                "tier_span": "In the estimation data, on which Model 17W reproduces exactly, the work-zone density this multiplies has median 24.0, maximum 1,068 and a core-CBD mean of 431. [verified]"
               }
             },
             {
@@ -178,7 +178,7 @@
               "source": {
                 "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-2.yml",
                 "span": "value: 0.0014",
-                "tier_span": "0.0014, t = 4.4. [verified]"
+                "tier_span": "Both shared rides print 0.0014 (4.4); no constraint is stated for it. [verified]"
               }
             },
             {
@@ -190,7 +190,7 @@
               "source": {
                 "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-3plus.yml",
                 "span": "value: 0.0014",
-                "tier_span": "0.0014, t = 4.4. [verified]"
+                "tier_span": "Both shared rides print 0.0014 (4.4); no constraint is stated for it. [verified]"
               }
             },
             {
@@ -202,7 +202,7 @@
               "source": {
                 "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-transit.yml",
                 "span": "value: 0.0023",
-                "tier_span": "0.0023, t = 4.9. [verified]"
+                "tier_span": "In the estimation data, on which Model 17W reproduces exactly, the work-zone density this multiplies has median 24.0, maximum 1,068 and a core-CBD mean of 431. [verified]"
               }
             },
             {
@@ -214,7 +214,7 @@
               "source": {
                 "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-walk.yml",
                 "span": "value: 0.0023",
-                "tier_span": "0.0023, t = 3.0. [verified]"
+                "tier_span": "In the estimation data, on which Model 17W reproduces exactly, the work-zone density this multiplies has median 24.0, maximum 1,068 and a core-CBD mean of 431. [verified]"
               }
             },
             {
@@ -262,7 +262,7 @@
               "source": {
                 "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-ovt-by-distance.yml",
                 "span": "value: -0.113",
-                "tier_span": "−0.113, t = −6.6. [verified]"
+                "tier_span": "It is added to total travel time, which already counts the out-of-vehicle minutes, so a motorized minute out of the vehicle weighs −0.0149 − 0.113 / distance and one in it −0.0149 (equation 6.5). [verified]"
               }
             },
             {
@@ -286,7 +286,7 @@
               "source": {
                 "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-time-motorized.yml",
                 "span": "value: -0.0149",
-                "tier_span": "−0.0149, t = −4.4. [verified]"
+                "tier_span": "The time is total travel time, in-vehicle plus out-of-vehicle, from Model 7W on (equation 6.5); 26W's motorized utilities add the out-of-vehicle-by-distance term to it rather than replacing any of it. [verified]"
               }
             },
             {
@@ -298,7 +298,7 @@
               "source": {
                 "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-time-non-motorized.yml",
                 "span": "value: -0.0461",
-                "tier_span": "−0.0461, t = −8.3. [verified]"
+                "tier_span": "The time is total travel time: for bike, in-vehicle plus out-of-vehicle, averaging 28.0 and 3.7 minutes; for walk, the walk time alone, which Table 5-1 prints as out-of-vehicle time. [verified]"
               }
             },
             {

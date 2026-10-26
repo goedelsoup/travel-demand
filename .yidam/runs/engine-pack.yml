@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 71e6ebc31e844ade600e017c2cd7106c94e00f21f66ab1be9d14575fd70a3601
+input_state: 1c099f275e8ab553c91519e7b1c4203b4fbd997482cd744f99e338050b20719d
 input:
-  commit: b85c1cc311cdd4db5b8ba789af54b74d26330931
+  commit: dc966a4f74865ddd72548840219a15276590cdab
   manifest_sha256: ae21805c4839eff7ae62508d008df6965a12ac5eb3ea292777ae0afb7a0c9f80
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -73,15 +73,15 @@ input:
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-cost-by-income.yml
     sha256: aa64c9eee94baa3b305397bd5355aec97a9431de5dbe7f85a18e4c388ac436ce
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-bike.yml
-    sha256: 327d46e38ef8a23739fecad438886845b260df2a5fd52654d5cc10e5339c9b22
+    sha256: 569f7a21d7d72989aef08228039dd0cc5dc96b85c5c0d7f661c50c4d54a376be
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-2.yml
-    sha256: 697b859ba42f35139c32b4a6693e77477c96f729b1b279940ae744575e136fb5
+    sha256: 23af3644ed57c52bb56c6292d8dc0d1e1d5c5ffa67a2a128f02a98fba8db1184
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-3plus.yml
-    sha256: ee92ed01890a48ade090174ad6c19f014eacc8d455c30d28b4cb77b1b170a2de
+    sha256: 4a5ba5ff11343a0b3b1821252c9e42a9fecd81071c162fe809d8041dabc44b7c
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-transit.yml
-    sha256: 8837b0297aa0b45f4f36bc58cc3eec84a2663aba2679bafe7c0c43e83149ae0b
+    sha256: 29e661dd8b31b9c34ef92e418d7f5dcf508b7f33652fcfb936156bc4f23bf893
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-walk.yml
-    sha256: f2425e6065e5080b9c04f649ea0a854e4e334edf13046c03b07050e5ab24abf8
+    sha256: 20e687bee0d1a2a55479469a01ec4302a1a07432ef9f2df5043482afe8f310d2
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-income-bike.yml
     sha256: c1f4aaad2a1c8c2bb3f40acef4983e9461f5956dfb44c6d828a983539e7bd102
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-income-transit.yml
@@ -91,13 +91,13 @@ input:
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-motorized-nest-logsum.yml
     sha256: 3ff0ebf3d64462f249d190e53dda61606cb4910b75f879556f9dc1d1ec71977d
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-ovt-by-distance.yml
-    sha256: f9c0b7524550e0f42b638fe9f523215a8cf34a3ca03fec9dabdf4b9e33d43a02
+    sha256: c810a7435957447959b28deb863f586692454f59a18a104b5992ea467d56ae46
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-shared-ride-nest-logsum.yml
     sha256: b065dc5d50e4f076a4a86ed0b149b1ca8fddbb420e5f5f9fba375b19ea841bd9
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-time-motorized.yml
-    sha256: 0df21e4390bee8e5c316b1763e13e1f5316b2b48a919c5d77dd2ff376c7349dc
+    sha256: 58749f6ce2d32075585ee3506fa6fe3bf423f949bae76aacfabde944577e34a1
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-time-non-motorized.yml
-    sha256: 542893375170975783eb20c969b36b086e857896508fb1adf4509a5b0b2ed0aa
+    sha256: 7f18133ea7774017938b8e5c58ebe79c43bdedb90b4971d531de8e53f5fe8150
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-vehicles-per-worker-bike.yml
     sha256: 0d9d7a8302665e211b7f3abe9798d8e6381f51176b03881ea70a9787a6738bb0
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-vehicles-per-worker-shared-ride.yml
@@ -140,12 +140,12 @@ input:
     sha256: 784712b0662bb606e42ec3afcf6a62c2d3b01f3a069a3771cede38abf6b59248
   - path: .yidam/corpus/travel-measure/vehicle-kilometres-travelled.yml
     sha256: bcfd95e94c120cb84ff8fecc685c7749f57b439d8f0463b3c8da4fa10cc4d512
-  resolved_graph_sha256: d5250bba7bd98b072dace4f06ecd9b31a7f516b362407593fa4df459c1117aa8
+  resolved_graph_sha256: 8c49930cd4fb9e517744ebf33b6e2297bb576bd70e451ed827813ece7fe9da04
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 021de66bbd7bcba0928b89653fe908ca0a840f568d103a2e502bdc5d1eaaf609
+  sha256: 941b9a4e386af778dbb351da8d88d373c975d49f825ef2baa8a5600568b5e112
 - path: .yidam/computed/engine-pack.json
-  sha256: 5785218ff07b97f297816e2e8d732b0c60bc96b6aece1fd1330b581eb6a3137e
+  sha256: 4af5be105f8f5a753c1a724e4871a3ac771f793c8c954fdde62367a6360b413d
