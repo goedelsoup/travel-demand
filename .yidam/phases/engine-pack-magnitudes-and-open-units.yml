@@ -1,0 +1,9 @@
+format_version: 1
+phase: engine-pack-magnitudes-and-open-units
+type: Synthesis
+input:
+  commit: 4b7904c986bae0887a32b026be1695dd538e9a42
+  manifest_sha256: ae21805c4839eff7ae62508d008df6965a12ac5eb3ea292777ae0afb7a0c9f80
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  kuten: inquiry
+  kuten_revision: 2

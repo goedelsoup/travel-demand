@@ -166,6 +166,42 @@ decision: |
     - the same 4 family models omitted.
   Every exported unit is in the enum at 716bb20, and every span holds. Validating the whole
   pack against the schema was not run here; the check was of the unit enum only.
+
+  **Magnitudes, and a unit the nodes hold open (city-engine's prompt of 2026-11).** city-engine
+  asked, by a prompt the maintainer carried over, whether the pack's density unit would follow
+  the nodes, and whether the road supply and cordon effects would carry a magnitude, as
+  land-use-activity's VMT effects now do.
+    - The five work-zone employment density coefficients of Model 26W are withheld. Their nodes
+      hold that Table 9-3's "per (employees / square mile)" is not the scale of the variable,
+      whose median is 24 and maximum 1,068 in the estimation data, and hold per acre or per
+      thousand a square mile [open]. Exported under 1/(employees/mi^2), an engine supplying
+      density in that unit would move utility about 640 to 1,000 times as much per zone as the
+      estimate does. [inference] They come in once a source states the unit. Without them the
+      model is not Model 26W: its constants were estimated beside them, and the transit term
+      alone is worth about 0.18 in utility at the sample's mean density and about 1.0 at the
+      core CBD's. [inference] An engine sees the gap; it would not see the wrong scale.
+    - Effects carry a magnitude where the node states one in a tagged span, in the unit the
+      node states it: a percent change as `%`, and an elasticity as `1`, both `relative`, as
+      land-use-activity does. Nothing is converted, and the basis names the measure, the
+      place and the years.
+      - Stockholm: −21.0% in weekday cordon crossings in the 2006 trial against 2005, and a
+        second effect, −22.1% in 2013 against 2005, once the pathway's prose stated both with a
+        tag (b1f8909).
+      - London: −15% in vehicle-km inside the zone, and −18% in vehicles entering it, 2003
+        against 2002.
+      - Added lane-km: 1.03, the elasticity of metropolitan interstate VKT with respect to
+        interstate lane-km, quoted from `valuation/vkt-lane-km-elasticity.yml`, which the
+        capability now reads. It holds for US interstates; on wider road sets the node reports
+        0.6 to 1.0 on weaker identification, and arterials and lesser roads alone are [open].
+      - Roadspace removal: −10.6%, the median of 62 results. Its base is the treated road's
+        prior traffic, counting alternative routes, not the total across a screenline, so
+        it is not a fall in screenline traffic as a share of that screenline's traffic.
+        [inference]
+      - The fare effect stays without one. Its prose rounds Paulley's elasticities to about 0.4
+        and about 1, and the exact −0.42 and −1.01 are in its effect list, which the span rule
+        does not read.
+  The engine's own figures, set beside these in its prompt, are not evidence here and fitted
+  nothing.
 rationale: |
   - **The corpus publishes its own pack**, so a revision that breaks a quoted span fails here
     rather than in the engine's check. That is traffic-design's reason, and it holds here.
@@ -177,7 +213,7 @@ rationale: |
     model the pack does not hold, or a sample the engine cannot run. A fixture whose target is
     reachable only by reinterpreting the figure would test the reinterpretation, not the
     model. The scenario concepts listed above are what would unblock them.
-  - **Withhold a value its own node doubts.** An engine running Model 26W without the bike
+  - **Withhold a value its own node doubts**, or a unit it holds open. An engine running Model 26W without the bike
     income term can see that the model is incomplete. If it ran with the term ten times too
     large, nothing would show. The node is not edited to settle it; the misprint stays an
     inference until a source settles it, and the pack waits on that.

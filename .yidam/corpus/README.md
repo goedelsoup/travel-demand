@@ -160,7 +160,7 @@ Sorted by: kind, then alphabetically.
 | [mcfadden-1974-car-bus-logit-car-bus-cost.yml](parameter/mcfadden-1974-car-bus-logit-car-bus-cost.yml) | parameter | McFadden 1974 car–bus logit cost coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
 | [mcfadden-1974-car-bus-logit-car-bus-on-vehicle-time-x-wage.yml](parameter/mcfadden-1974-car-bus-logit-car-bus-on-vehicle-time-x-wage.yml) | parameter | McFadden 1974 car–bus logit on-vehicle time coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
 | [mcfadden-1974-car-bus-logit-family-income.yml](parameter/mcfadden-1974-car-bus-logit-family-income.yml) | parameter | McFadden 1974 car–bus logit family income coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
-| [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 14 | 7v / 7i / 1o | — | 114 |
+| [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 14 | 8v / 7i / 1o | — | 116 |
 | [fare-mode-shift.yml](pathway/fare-mode-shift.yml) | pathway | Fare Change and Transit Patronage | 6 | 2v / 1i / 0o | — | 44 |
 | [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 7 | 2v / 5i / 0o | — | 55 |
 | [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 13 | 13v / 7i / 0o | — | 104 |
