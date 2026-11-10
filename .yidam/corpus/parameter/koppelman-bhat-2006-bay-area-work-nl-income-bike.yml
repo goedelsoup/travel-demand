@@ -3,15 +3,13 @@ label: Koppelman and Bhat 2006 Bay Area work-trip NL bike household income coeff
 description: |
   The coefficient on household income in thousands of 1990 dollars, on bike, with every private-vehicle mode at zero, in the
   [Bay Area work-trip nested logit](../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml):
-  −0.0970, t = −2.2. [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) Table 9-3, p. 183.
-  It is about ten times the bike income coefficient of Models 17W, 25W and 27W (−0.0077 to −0.0091), at a similar t-statistic. [verified]
-  Table 9-4's Models 28W to 31W give −0.0092 to −0.0107. Among them is 28W, which is 26W with a non-motorized nest added and most other coefficients close to 26W's, at −0.0102 (t = −3.0).
-  Table 9-5 prints −0.0970 again, but it reprints Table 9-3's 26W column, so it is not a second reading. [verified] Source: the same, pp. 186–188.
-  So −0.0970 is very likely a misprint for a value near −0.01. −0.0097, the printed digits shifted one place, is the likely value, but no source read prints it. [inference]
+  −0.0097, t = −2.2, where Table 9-3 prints −0.0970, a misprint. [verified] Sources: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) Table 9-3, p. 183;
+  a refit on the course's [estimation file](../../catalog/larch-mtc-work-1990-mode-choice-data.md), which returns −0.009696 and every other estimate as printed.
+  The printed value is ten times Models 17W and 25W to 31W's, −0.0077 to −0.0107. [verified]
 properties:
   symbol: income_bike
   parameter_set: Table 9-3 Model 26W
-  value: -0.097
+  value: -0.0097
   unit: "per (1,000's of 1990 dollars)"
   distribution: point
   basis: fitted
@@ -22,6 +20,8 @@ links:
   - target: ../segment/commuters.yml
     relationship: expresses
   - target: ../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md
+    relationship: cites
+  - target: ../../catalog/larch-mtc-work-1990-mode-choice-data.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of

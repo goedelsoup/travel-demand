@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "travel-demand",
-  "corpus_commit": "e6b5260277e3d89200b14b2121654cfe61cb9577",
+  "corpus_commit": "62db55064f64faa6faaa37c812386332163a377a",
   "produced_by": {
     "kind": "capability",
     "name": "travel-demand/.yidam/capabilities/engine-pack.py",
@@ -215,6 +215,18 @@
                 "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-walk.yml",
                 "span": "value: 0.0023",
                 "tier_span": "0.0023, t = 3.0. [verified]"
+              }
+            },
+            {
+              "name": "nl_income_bike",
+              "symbol": "income_bike",
+              "value": -0.0097,
+              "unit": "1/(1000 USD1990)",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-income-bike.yml",
+                "span": "value: -0.0097",
+                "tier_span": "−0.0097, t = −2.2, where Table 9-3 prints −0.0970, a misprint. [verified]"
               }
             },
             {

@@ -68,8 +68,7 @@ UNITS.update({
 # value its own node reads as a misprint is not handed to an engine until the node settles it:
 # an incomplete model is visible to the engine, a wrong coefficient is not.
 WITHHELD = {
-    "parameter/koppelman-bhat-2006-bay-area-work-nl-income-bike.yml":
-        "its node reads the printed -0.0970 as a likely misprint for -0.0097 [inference]",
+    # Empty since the refit of Model 26W settled its bike income misprint at −0.0097 (e6ae762).
 }
 
 # model_family → the levels the model serves. A discrete choice model gives each traveller's
