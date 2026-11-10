@@ -11,7 +11,9 @@ description: |
   [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md), Table 9-3 and pp. 181–187.
   Its two nest parameters and all 26 of its other coefficients are held as parameter nodes, each
   in the unit Table 9-3 prints. Its money terms are in 1990 cents and thousands of 1990 dollars.
-  [verified] Like McFadden's 1974 model, it is a teaching estimate on old data. No source read
+  [verified] Refitted on the course's own [estimation file](../../catalog/larch-mtc-work-1990-mode-choice-data.md), it returns
+  Table 9-3's log-likelihood and every estimate as printed but bike income, printed −0.0970 for
+  −0.0097. Its nest parameters are on the root's scale. [verified] Like McFadden's 1974 model, it is a teaching estimate on old data. No source read
   tests whether its own values transfer to another place or time. [verified] The nearest
   evidence is that 1970s work-trip logits failed statistical tests of transfer between cities
   and, narrowly, over time in one region
@@ -31,6 +33,8 @@ links:
   - target: ../choice/mode-choice.yml
     relationship: represents
   - target: ../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md
+    relationship: cites
+  - target: ../../catalog/larch-mtc-work-1990-mode-choice-data.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
