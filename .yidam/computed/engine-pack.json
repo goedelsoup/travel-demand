@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "travel-demand",
-  "corpus_commit": "62db55064f64faa6faaa37c812386332163a377a",
+  "corpus_commit": "dc95d96f682bf47633b66fae14e92df5864a11ef",
   "produced_by": {
     "kind": "capability",
     "name": "travel-demand/.yidam/capabilities/engine-pack.py",
@@ -155,66 +155,6 @@
                 "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-cost-by-income.yml",
                 "span": "value: -0.0336",
                 "tier_span": "−0.0336, t = −3.3. [verified]"
-              }
-            },
-            {
-              "name": "nl_employment_density_bike",
-              "symbol": "empden_bike",
-              "value": 0.0015,
-              "unit": "1/(employees/mi^2)",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-bike.yml",
-                "span": "value: 0.0015",
-                "tier_span": "0.0015, t = 1.2. [verified]"
-              }
-            },
-            {
-              "name": "nl_employment_density_shared_ride_2",
-              "symbol": "empden_sr2",
-              "value": 0.0014,
-              "unit": "1/(employees/mi^2)",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-2.yml",
-                "span": "value: 0.0014",
-                "tier_span": "0.0014, t = 4.4. [verified]"
-              }
-            },
-            {
-              "name": "nl_employment_density_shared_ride_3plus",
-              "symbol": "empden_sr3p",
-              "value": 0.0014,
-              "unit": "1/(employees/mi^2)",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-3plus.yml",
-                "span": "value: 0.0014",
-                "tier_span": "0.0014, t = 4.4. [verified]"
-              }
-            },
-            {
-              "name": "nl_employment_density_transit",
-              "symbol": "empden_transit",
-              "value": 0.0023,
-              "unit": "1/(employees/mi^2)",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-transit.yml",
-                "span": "value: 0.0023",
-                "tier_span": "0.0023, t = 4.9. [verified]"
-              }
-            },
-            {
-              "name": "nl_employment_density_walk",
-              "symbol": "empden_walk",
-              "value": 0.0023,
-              "unit": "1/(employees/mi^2)",
-              "tier": "verified",
-              "source": {
-                "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-walk.yml",
-                "span": "value: 0.0023",
-                "tier_span": "0.0023, t = 3.0. [verified]"
               }
             },
             {
@@ -406,12 +346,37 @@
       "mechanism": "pathway/cordon-charge-trip-reduction.yml",
       "measure": "travel-measure/screenline-traffic.yml",
       "sign": "decrease",
+      "magnitude": {
+        "value": -21.0,
+        "unit": "%",
+        "relative": true,
+        "basis": "weekday crossings of the Stockholm charging cordon, 2006 trial against 2005 (Eliasson 2014, Table 1)"
+      },
       "tier": "verified",
       "source": {
         "node": "pathway/cordon-charge-trip-reduction.yml",
-        "span": "In Stockholm the reduction was about a",
-        "tier_span": "fifth and held for seven years after the charge became permanent. [verified]",
-        "note": "About a fifth of weekday cordon crossings; the pathway's effect list gives -21.0% (2006 trial) and -22.1% (2013), both against 2005."
+        "span": "Weekday cordon crossings fell 21.0% in the 2006 trial",
+        "tier_span": "and by between 18.1% and 21.4% in each year from 2007 to 2012. [verified]",
+        "note": "The trial's short-run effect; see stockholm-charge-cuts-cordon-traffic-2013 for the permanent charge's."
+      }
+    },
+    {
+      "id": "stockholm-charge-cuts-cordon-traffic-2013",
+      "cause": "policy-instrument/stockholm-congestion-tax.yml",
+      "mechanism": "pathway/cordon-charge-trip-reduction.yml",
+      "measure": "travel-measure/screenline-traffic.yml",
+      "sign": "decrease",
+      "magnitude": {
+        "value": -22.1,
+        "unit": "%",
+        "relative": true,
+        "basis": "weekday crossings of the Stockholm charging cordon, 2013 against 2005, seven years after the charge became permanent (Eliasson 2014)"
+      },
+      "tier": "verified",
+      "source": {
+        "node": "pathway/cordon-charge-trip-reduction.yml",
+        "span": "22.1% in 2013, both against 2005,",
+        "tier_span": "and by between 18.1% and 21.4% in each year from 2007 to 2012. [verified]"
       }
     },
     {
@@ -420,6 +385,12 @@
       "mechanism": "pathway/cordon-charge-trip-reduction.yml",
       "measure": "travel-measure/vehicle-kilometres-travelled.yml",
       "sign": "decrease",
+      "magnitude": {
+        "value": -15.0,
+        "unit": "%",
+        "relative": true,
+        "basis": "weekday vehicle-km inside the central London charged zone in charging hours, vehicles with four or more wheels, 2003 against 2002 (TfL 2007)"
+      },
       "tier": "verified",
       "source": {
         "node": "pathway/cordon-charge-trip-reduction.yml",
@@ -434,6 +405,12 @@
       "mechanism": "pathway/cordon-charge-trip-reduction.yml",
       "measure": "travel-measure/screenline-traffic.yml",
       "sign": "decrease",
+      "magnitude": {
+        "value": -18.0,
+        "unit": "%",
+        "relative": true,
+        "basis": "weekday vehicles with four or more wheels entering the central London charged zone in charging hours, 2003 against 2002 (TfL 2007)"
+      },
       "tier": "verified",
       "source": {
         "node": "pathway/cordon-charge-trip-reduction.yml",
@@ -462,12 +439,17 @@
       "mechanism": "pathway/induced-demand.yml",
       "measure": "travel-measure/vehicle-kilometres-travelled.yml",
       "sign": "increase",
+      "magnitude": {
+        "value": 1.03,
+        "unit": "1",
+        "relative": true,
+        "basis": "elasticity of metropolitan interstate VKT with respect to interstate lane-km, ten-year differences by IV, 228 US MSAs, 1983-2003 (Duranton & Turner 2011)"
+      },
       "tier": "verified",
       "source": {
-        "node": "pathway/induced-demand.yml",
-        "span": "In US metropolitan areas, interstate VKT rises in",
-        "tier_span": "and migration, and little of it is diverted from other roads. [verified]",
-        "note": "The cause is added interstate lane-km in a US metropolitan area; the pathway's effect list gives a long-run elasticity of 1.03."
+        "node": "valuation/vkt-lane-km-elasticity.yml",
+        "span": "ten-year differences: 1.03 by IV, 1.00 in first differences. [verified]",
+        "note": "US interstates. On wider road sets the node reports 0.6 to 1.0 on weaker identification; whether arterials and lesser roads alone fill at the interstate rate is open."
       }
     },
     {
@@ -476,12 +458,18 @@
       "mechanism": "pathway/suppressed-demand.yml",
       "measure": "travel-measure/screenline-traffic.yml",
       "sign": "decrease",
+      "magnitude": {
+        "value": -10.6,
+        "unit": "%",
+        "relative": true,
+        "basis": "median of 62 results: change in traffic on the treated road and its alternative routes, as a percentage of the treated road's prior traffic (Cairns, Atkins & Goodwin 2002)"
+      },
       "tier": "verified",
       "source": {
         "node": "pathway/suppressed-demand.yml",
-        "span": "When roadspace is taken away, by pedestrianisation, bus",
+        "span": "results the median reduction was 10.6% and the mean 21.9% of the treated road's prior",
         "tier_span": "traffic, counting alternative routes. 51 showed a decrease and 11 an increase. [verified]",
-        "note": "The cause is roadspace taken away; the measure counts the treated road and its alternative routes. The pathway's effect list gives a median of -10.6%."
+        "note": "The base is the treated road's prior traffic, not the total across a screenline; the mean is -21.9% and the range -146.6% to +25.5%."
       }
     }
   ],
