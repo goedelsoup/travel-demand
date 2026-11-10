@@ -67,8 +67,15 @@ UNITS.update({
 # Parameter nodes left out although their unit and span would carry, each with the reason. A
 # value its own node reads as a misprint is not handed to an engine until the node settles it:
 # an incomplete model is visible to the engine, a wrong coefficient is not.
+DENSITY_OPEN = ("its node holds the unit open: the variable's median is 24 and maximum 1,068, "
+                "so not employees per square mile, and per acre or per 1,000 a square mile is "
+                "not stated [open]")
 WITHHELD = {
-    # Empty since the refit of Model 26W settled its bike income misprint at −0.0097 (e6ae762).
+    # Bike income came in once the refit of Model 26W settled its misprint at −0.0097 (e6ae762).
+    # The density terms stay out while their unit is open: under the printed unit an engine
+    # would scale them several hundredfold, and nothing would show it.
+    **{f"parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-{alt}.yml": DENSITY_OPEN
+       for alt in ("shared-ride-2", "shared-ride-3plus", "transit", "bike", "walk")},
 }
 
 # model_family → the levels the model serves. A discrete choice model gives each traveller's
@@ -100,6 +107,7 @@ INDUCED = "pathway/induced-demand.yml"
 SUPPRESSED = "pathway/suppressed-demand.yml"
 CAPACITY = "policy-instrument/road-capacity-change.yml"
 LONDON = "policy-instrument/london-congestion-charge.yml"
+VKT_ELASTICITY = "valuation/vkt-lane-km-elasticity.yml"
 
 
 def src(node, span, tier_span=None, note=None):
@@ -117,26 +125,51 @@ CURATED_SETS = {}
 SCENARIOS = []
 FIXTURES = []
 
-# Magnitudes are left out: the corpus states them as percent changes and elasticities, which
-# the schema's units do not carry without converting them.
+
+
+def pct(value, basis):
+    """A percent change as the node states it: `%`, relative. Nothing is converted."""
+    return {"value": value, "unit": "%", "relative": True, "basis": basis}
+
+
+# A magnitude is given where the node states one in a tagged span the effect quotes, in the
+# node's own unit; the fare effect has none, since its prose rounds the elasticities.
 EFFECTS = [
     {"id": "stockholm-charge-cuts-cordon-traffic", "cause": "policy-instrument/stockholm-congestion-tax.yml",
      "mechanism": CORDON, "measure": "travel-measure/screenline-traffic.yml",
-     "sign": "decrease", "tier": "verified",
-     "source": src(CORDON, "In Stockholm the reduction was about a",
-                   "fifth and held for seven years after the charge became permanent. [verified]",
-                   "About a fifth of weekday cordon crossings; the pathway's effect list gives -21.0% "
-                   "(2006 trial) and -22.1% (2013), both against 2005.")},
+     "sign": "decrease",
+     "magnitude": pct(-21.0, "weekday crossings of the Stockholm charging cordon, 2006 trial "
+                             "against 2005 (Eliasson 2014, Table 1)"),
+     "tier": "verified",
+     "source": src(CORDON, "Weekday cordon crossings fell 21.0% in the 2006 trial",
+                   "and by between 18.1% and 21.4% in each year from 2007 to 2012. [verified]",
+                   "The trial's short-run effect; see stockholm-charge-cuts-cordon-traffic-2013 "
+                   "for the permanent charge's.")},
+    {"id": "stockholm-charge-cuts-cordon-traffic-2013", "cause": "policy-instrument/stockholm-congestion-tax.yml",
+     "mechanism": CORDON, "measure": "travel-measure/screenline-traffic.yml",
+     "sign": "decrease",
+     "magnitude": pct(-22.1, "weekday crossings of the Stockholm charging cordon, 2013 against "
+                             "2005, seven years after the charge became permanent (Eliasson 2014)"),
+     "tier": "verified",
+     "source": src(CORDON, "22.1% in 2013, both against 2005,",
+                   "and by between 18.1% and 21.4% in each year from 2007 to 2012. [verified]")},
     {"id": "london-charge-cuts-zone-vkt", "cause": LONDON,
      "mechanism": CORDON, "measure": "travel-measure/vehicle-kilometres-travelled.yml",
-     "sign": "decrease", "tier": "verified",
+     "sign": "decrease",
+     "magnitude": pct(-15.0, "weekday vehicle-km inside the central London charged zone in "
+                             "charging hours, vehicles with four or more wheels, 2003 against "
+                             "2002 (TfL 2007)"),
+     "tier": "verified",
      "source": src(CORDON, "In London, vehicle-km were measured directly. Inside the charged zone they fell 15% in the",
                    "and were back at the 2002 level by 2006. [verified]",
                    "Vehicle-km inside the charged zone only; on the uncharged boundary road they rose 1%. "
                    "The pathway's effect list gives -15.0% (2003 against 2002).")},
     {"id": "london-charge-cuts-zone-entries", "cause": LONDON,
      "mechanism": CORDON, "measure": "travel-measure/screenline-traffic.yml",
-     "sign": "decrease", "tier": "verified",
+     "sign": "decrease",
+     "magnitude": pct(-18.0, "weekday vehicles with four or more wheels entering the central "
+                             "London charged zone in charging hours, 2003 against 2002 (TfL 2007)"),
+     "tier": "verified",
      "source": src(CORDON, "first year, close to the 18% fall in vehicles entering.",
                    "and were back at the 2002 level by 2006. [verified]",
                    "Vehicles with four or more wheels entering the zone in charging hours; the "
@@ -150,18 +183,27 @@ EFFECTS = [
                    "the pathway's effect list gives elasticities of -0.42 short-run and -1.01 long-run.")},
     {"id": "added-lane-km-raises-vkt", "cause": CAPACITY,
      "mechanism": INDUCED, "measure": "travel-measure/vehicle-kilometres-travelled.yml",
-     "sign": "increase", "tier": "verified",
-     "source": src(INDUCED, "In US metropolitan areas, interstate VKT rises in",
-                   "and migration, and little of it is diverted from other roads. [verified]",
-                   "The cause is added interstate lane-km in a US metropolitan area; the pathway's "
-                   "effect list gives a long-run elasticity of 1.03.")},
+     "sign": "increase",
+     "magnitude": {"value": 1.03, "unit": "1", "relative": True,
+                   "basis": "elasticity of metropolitan interstate VKT with respect to interstate "
+                            "lane-km, ten-year differences by IV, 228 US MSAs, 1983-2003 "
+                            "(Duranton & Turner 2011)"},
+     "tier": "verified",
+     "source": src(VKT_ELASTICITY, "ten-year differences: 1.03 by IV, 1.00 in first differences. [verified]",
+                   note="US interstates. On wider road sets the node reports 0.6 to 1.0 on weaker "
+                        "identification; whether arterials and lesser roads alone fill at the "
+                        "interstate rate is open.")},
     {"id": "roadspace-removal-cuts-screenline-traffic", "cause": CAPACITY,
      "mechanism": SUPPRESSED, "measure": "travel-measure/screenline-traffic.yml",
-     "sign": "decrease", "tier": "verified",
-     "source": src(SUPPRESSED, "When roadspace is taken away, by pedestrianisation, bus",
+     "sign": "decrease",
+     "magnitude": pct(-10.6, "median of 62 results: change in traffic on the treated road and its "
+                             "alternative routes, as a percentage of the treated road's prior "
+                             "traffic (Cairns, Atkins & Goodwin 2002)"),
+     "tier": "verified",
+     "source": src(SUPPRESSED, "results the median reduction was 10.6% and the mean 21.9% of the treated road's prior",
                    "traffic, counting alternative routes. 51 showed a decrease and 11 an increase. [verified]",
-                   "The cause is roadspace taken away; the measure counts the treated road and its "
-                   "alternative routes. The pathway's effect list gives a median of -10.6%.")},
+                   "The base is the treated road's prior traffic, not the total across a screenline; "
+                   "the mean is -21.9% and the range -146.6% to +25.5%.")},
 ]
 
 # ── the graph ─────────────────────────────────────────────────────────────────
