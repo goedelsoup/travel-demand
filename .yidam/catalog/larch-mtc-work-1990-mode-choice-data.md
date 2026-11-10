@@ -1,14 +1,14 @@
 ---
 name: MTC 1990 Bay Area work mode choice data, as distributed with Larch (MTCwork.csv.gz)
-description: "The estimation file behind Koppelman and Bhat's work-trip mode choice models: 22,033 available-alternative rows for 5,029 San Francisco Bay Area home-to-work trips from MTC's 1990 survey, with the variable names of the course's LIMDEP command file. It reproduces Table 5-1's availabilities, shares and mean times and costs, and refitting Model 17W on it returns Table 6-13's log-likelihood, −3444.185, and every coefficient and t-statistic. Motorized and bike total time is in-vehicle plus out-of-vehicle time. The work-zone employment density the coefficients multiply has mean 79.3, median 24.0 and maximum 1,068 over the 5,029 workers, and 431 on average for the 613 who work in the core CBD — far below what employees per square mile would be, so the course's printed unit cannot be the scale of the variable. The file states no units."
+description: "The estimation file behind Koppelman and Bhat's work-trip mode choice models: 22,033 available-alternative rows for 5,029 San Francisco Bay Area home-to-work trips from MTC's 1990 survey, with the variable names of the course's LIMDEP command file. It reproduces Table 5-1's availabilities, shares and mean times and costs, and refitting Model 17W on it returns Table 6-13's log-likelihood, −3444.185, and every coefficient and t-statistic. Refitting Model 26W, the nested logit, returns Table 9-3's log-likelihood, −3440.601, and all 28 of its estimates to the printed precision, except the bike income coefficient, which comes out at −0.0097 where the table prints −0.0970. Motorized and bike total time is in-vehicle plus out-of-vehicle time. The work-zone employment density the coefficients multiply has mean 79.3, median 24.0 and maximum 1,068 over the 5,029 workers, and 431 on average for the 613 who work in the core CBD — far below what employees per square mile would be, so the course's printed unit cannot be the scale of the variable. The file states no units."
 type: dataset
 obtained: true
-retrieved: 2026-10-26
+retrieved: 2026-11-10
 ttl_days: 3650
 location:
   - kind: url
     value: https://raw.githubusercontent.com/jpn--/larch/master/larch/data_warehouse/MTCwork.csv.gz
-    description: the file in Larch's data warehouse, last changed in Larch commit c5070d2 (8 January 2019), read at master f3d932a (downloaded; read in full by program)
+    description: the file in Larch's data warehouse, last changed in Larch commit c5070d2 (8 January 2019), read at master f3d932a (downloaded; read in full by program on 2026-10-26, and again, with the same sha256, on 2026-11-10 for the Model 26W refit)
 ---
 
 # MTC 1990 work mode choice data, as distributed with Larch
@@ -60,11 +60,31 @@ by a script, not committed: no calculator here reads it.
   acre is about 276,000 a square mile) or thousands of employees per square mile; which one is
   not stated in this file or in the course. [open]
 
+- **Model 26W reproduces from it** [verified]. A nested logit with 17W's utilities, drive
+  alone the base, nested root → {motorized → {drive alone, transit, shared ride → {SR2, SR3+}},
+  bike, walk}, each nest's logsum parameter on the scale of the root, converges at −3440.601,
+  Table 9-3's value. Each of its 28 estimates matches the printed value to the printed
+  precision except bike income, below. The motorized nest is 0.7253 and the shared-ride nest
+  0.2420, Table 9-3's 0.725 and 0.242, so 0.242 is on the root's scale, not a ratio to the
+  motorized nest's (that ratio is 0.334).
+  - **Bike income** is −0.009696, so Table 9-3's −0.0970 is a misprint for −0.0097. [verified]
+  - **Shared-ride employment density** is two free estimates, 0.001361 and 0.001393, which
+    both round to the printed 0.0014. Constraining them to one value gives −3440.629, not the
+    printed −3440.601, so the two equal entries are rounding, not a constraint. [verified]
+  - **t-statistics** are not all reproduced. With standard errors from the inverse numerical
+    Hessian, bike income's t is −1.86. From the outer product of the gradients (BHHH) it is
+    −2.19, near the printed −2.2, which fits −0.0097 and not a value ten times larger. Neither
+    estimator returns every printed t: cost by income gives −3.31 by the first and −4.00 by
+    the second, where −3.3 is printed, and motorized time −3.84 and −3.92, where −4.4 is
+    printed. Which variance estimator the course used for its nested logits is not stated.
+    [open]
+  Refitted 2026-11-10 by a script with numpy and scipy, by BFGS from 17W's estimates, on the
+  file of the hash above; the script is not committed, because no calculator here reads it.
+
 ## What it does not establish
 
 The unit of any density variable. Who prepared the file from MTC's survey and skims, and when.
-Model 26W itself: it is a nested logit and was not refitted here; that it uses the same
-variables is the course's statement, not this file's.
+The course's other nested logits, 23W to 31W, which were not refitted here.
 
 ## Access constraints
 
