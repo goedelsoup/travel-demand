@@ -1,6 +1,6 @@
 ---
 name: Koppelman and Bhat 2006 — A Self Instructing Course in Mode Choice Modeling, Multinomial and Nested Logit Models
-description: "A course written for the US Federal Transit Administration that estimates multinomial and nested logit mode choice models on 5,029 San Francisco Bay Area home-to-work trips from MTC's 1990 household travel survey. Of fifteen nesting structures for work trips, Model 26W is the simplest acceptable one: a motorized nest (logsum parameter 0.725) containing a shared-ride nest (0.242), rejecting the MNL at the 0.028 level. A private-automobile nest repeatedly estimates above one (1.46–1.48) and is rejected as inconsistent with utility maximization. For 3,157 shop/other trips, all four single nests are feasible, private automobile among them at 0.231, and the authors name no single preferred structure. Table 9-3 also gives 26W's other coefficients, on cost divided by income (1990 cents per thousand 1990 dollars), total travel time in minutes, in-vehicle plus out-of-vehicle (section 6.2.2), out-of-vehicle time divided by distance, household income in thousands of 1990 dollars, vehicles per worker, a CBD dummy, work-zone employment density and mode constants; its bike income coefficient, −0.0970, is ten times its neighbours' and probably misprinted. Density is labelled employees per square mile, a scale the estimation data show it cannot be. Sections 5.4, 5.6–5.7, 6.2.2–6.2.6, 6.4, 7.1, 8.2.1, 8.4 and 9.1–9.4 and Figure A.3 read."
+description: "A course written for the US Federal Transit Administration that estimates multinomial and nested logit mode choice models on 5,029 San Francisco Bay Area home-to-work trips from MTC's 1990 household travel survey. Of fifteen nesting structures for work trips, Model 26W is the simplest acceptable one: a motorized nest (logsum parameter 0.725) containing a shared-ride nest (0.242), rejecting the MNL at the 0.028 level. A private-automobile nest repeatedly estimates above one (1.46–1.48) and is rejected as inconsistent with utility maximization. For 3,157 shop/other trips, all four single nests are feasible, private automobile among them at 0.231, and the authors name no single preferred structure. Table 9-3 also gives 26W's other coefficients, on cost divided by income (1990 cents per thousand 1990 dollars), total travel time in minutes, in-vehicle plus out-of-vehicle (section 6.2.2), out-of-vehicle time divided by distance, household income in thousands of 1990 dollars, vehicles per worker, a CBD dummy, work-zone employment density and mode constants; its bike income coefficient, −0.0970, is a misprint for −0.0097, as a refit on the course's estimation file shows. Density is labelled employees per square mile, a scale the estimation data show it cannot be. Sections 5.4, 5.6–5.7, 6.2.2–6.2.6, 6.4, 7.1, 8.2.1, 8.4 and 9.1–9.4 and Figure A.3 read."
 type: report
 obtained: true
 retrieved: 2026-10-21
@@ -173,12 +173,18 @@ The MNL theory chapters (1–4), chapter 5 before section 5.4 and beyond p. 75, 
   At that t-statistic its standard error would be about ten times theirs. Table 9-4 (p. 186)
   gives −0.0092 to −0.0107 for Models 28W to 31W, and −0.0102 (−3.0) for 28W, which is 26W with
   a non-motorized nest added. Table 9-5 (p. 188) repeats −0.0970, but it reprints Table 9-3's 26W
-  column and is not an independent reading. −0.0097 is the likely value; no printing of the
-  course that gives it was found. [inference]
+  column and is not an independent reading. No printing of the course that gives the right
+  value was found. Refitting 26W on the course's estimation file returns −0.009696, with every
+  other estimate and the log-likelihood as printed, so −0.0970 is a misprint for −0.0097
+  ([MTC work data](larch-mtc-work-1990-mode-choice-data.md)). [verified]
 - **Shared-ride employment density in 26W** (Table 9-3) is 0.0014 (4.4) for both shared rides,
   where 17W gives 0.0016 and 0.0023; no constraint is stated for it, as one is for vehicles per
-  worker. Whether it is a constraint or a misprint is not stated. Models 28W, 30W and 31W (Table
-  9-4) also print one value for both shared rides, which fits an unstated constraint. [inference]
+  worker. Models 28W, 30W and 31W (Table 9-4) also print one value for both shared rides. In 26W
+  it is neither a constraint nor a misprint: the refit gives two free estimates, 0.001361 and
+  0.001393, which both round to 0.0014. Constraining them to one value gives a log-likelihood of
+  −3440.629, not the printed −3440.601
+  ([MTC work data](larch-mtc-work-1990-mode-choice-data.md)). [verified] Whether 28W, 30W and
+  31W constrain them is not known. [open]
 - **Income units.** Table 6-13 labels income "1990 dollars"; Table 9-3, with the same 17W
   values, "1,000's of 1990 dollars".
 - **The scale of employment density.** Every table from 6-9 (p. 123) to 9-3 labels work-zone
