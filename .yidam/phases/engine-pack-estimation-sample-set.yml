@@ -1,0 +1,9 @@
+format_version: 1
+phase: engine-pack-estimation-sample-set
+type: Synthesis
+input:
+  commit: 9c436bddcb3a52c0bac604cac22c8b1f9bc80846
+  manifest_sha256: ed652f8ee0bdec2f21985ddcfd9ae45db1cf5e4e1c37d20b955425dc5bef5260
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  kuten: inquiry
+  kuten_revision: 2
