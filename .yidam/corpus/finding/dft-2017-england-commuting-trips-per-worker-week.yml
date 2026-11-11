@@ -1,0 +1,37 @@
+class: finding
+label: England's workers made 5.7 commuting journeys a week in 2013/14, down from 7.1 in 1988/92
+description: |
+  In the National Travel Survey, commuting trips per worker in England fell from 7.1 journeys a
+  week in 1988/92 to 5.7 in 2013/14. [verified] In Wales the figure fell from 6.8 to 5.9 and in
+  Scotland from 7.6 to 6.1, and in the US trips to or from work per worker fell 4% from 1990
+  to 2009. [verified] Source:
+  [DfT 2017](../../catalog/dft-2017-commuting-trends-england-1988-2015.md).
+  A commuting trip is one direct from home to the usual workplace or back; a trip that stops
+  on the way counts as two trips of other purposes, and a worker with no usual workplace makes
+  none. [verified] The DfT puts the fall down to fewer days commuted, with more part-time and
+  home working, more trip-chaining and more workers without a usual workplace. [verified]
+  So 5.7 counts one-way direct journeys, not days at work: about 2.9 round trips a week, which
+  is less than the days a full-time worker works. [inference] A city with no data of its own
+  could take 5.7 one-way commutes per worker per week as a modern English mean and 7.1 as an
+  older one; neither is a measurement of that city. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 5.7
+  effect_unit: commuting journeys per worker per week (one-way, home to usual workplace or back)
+  study_period: "2013"
+  conditions: |
+    National Travel Survey, England, 2013/14, against 1988/92; all workers, survey means.
+    Commuting is the NTS purpose, so trips with an intermediate stop and trips to a workplace
+    that is not usual are excluded. [verified]
+  standing: verified
+links:
+  - target: ../segment/commuters.yml
+    relationship: describes
+    claim_tag: verified
+    source: dft-2017-commuting-trends-england-1988-2015
+  - target: ../jurisdiction/united-kingdom.yml
+    relationship: observed-in
+  - target: ../../catalog/dft-2017-commuting-trends-england-1988-2015.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

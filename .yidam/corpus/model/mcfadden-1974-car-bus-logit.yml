@@ -13,7 +13,11 @@ description: |
   survey and the 1970 Census. [verified] Which year's prices its money terms are in is [open];
   the sample is described in McFadden (1973b), an unpublished BART Impact Study report not
   found open. UTDFP's 1977 volume uses a 161-person "Work Travel Survey, East Bay" sample,
-  probably this one [inference], and does not date it either. The coefficients are a historical
+  probably this one [inference], and does not date it either. The surveys' methods are in
+  Johnson (1976), Volume II of the same series
+  ([UTDFP 1977](../../catalog/mcfadden-talvitie-1977-utdfp-transferability-mode-choice.md));
+  neither it nor McFadden (1973b) was found open in a search of 2026-11-11, so the price year
+  waits on one of them. [verified] The coefficients are a historical
   anchor. Neither paper tests their transfer; holding them as unfit to transfer rests on the
   1970s Bay Area, Washington and Twin Cities logits that failed such tests
   ([UTDFP 1977](../finding/utdfp-1977-work-mode-choice-transferability.yml)). [inference]
