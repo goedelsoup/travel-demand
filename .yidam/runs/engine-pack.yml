@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: fdf9bca6b6e8f6e857c23d29279a3a2afe9738a0f723e087394c9195dcd3a434
+input_state: 75373e48313880ead48e995f6402e73ad4d7fc450aa75649a358d9da00398397
 input:
-  commit: 0bebf6c404590d7290a73232a5cb8aefc288102d
+  commit: e9149f054f72ec74276f12e0bc475f1bda1453ad
   manifest_sha256: 0a62ed7ad14737bced5fb8f9867da912a4347f7e7020e0e6b00a35f7accdcbd9
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -136,11 +136,11 @@ input:
   - path: .yidam/corpus/pathway/suppressed-demand.yml
     sha256: ece8b144d59535b6bb8b4b48cac512d5db3e5c9b9c65d014a34fe5edbf332c96
   - path: .yidam/corpus/policy-instrument/london-congestion-charge.yml
-    sha256: a190e636c9c29a6f50cec6c455c4d656f03e321ea08b8227392cefb254dda217
+    sha256: 783af220803343a4704b62d82804e003b210ef407141ea920d523ff59499844a
   - path: .yidam/corpus/policy-instrument/road-capacity-change.yml
     sha256: f4611d2eef70545c0d1fbd1ff3445ba90155f7b0924c8ff8eda59759d08b0c81
   - path: .yidam/corpus/policy-instrument/stockholm-congestion-tax.yml
-    sha256: 47c56550707e46060cb3fd1635b772245c74a464ba81a0601655bc8c49cf7ac3
+    sha256: 72dd1b63edcd341a4f85327cad211956442379f8c935486dfaccbb066e7d660c
   - path: .yidam/corpus/travel-measure/screenline-traffic.yml
     sha256: 639722715209b2b5c096b6487972404a3b41d06a6683a1efb60ed0ec8096b78f
   - path: .yidam/corpus/travel-measure/transit-patronage.yml
@@ -149,12 +149,12 @@ input:
     sha256: bcfd95e94c120cb84ff8fecc685c7749f57b439d8f0463b3c8da4fa10cc4d512
   - path: .yidam/corpus/valuation/vkt-lane-km-elasticity.yml
     sha256: 273a5ab97a453366ec48e26d68d8832fc6da72cb70f22283e8d990282c3809e3
-  resolved_graph_sha256: 91b79efb5ce8b9c81806d825821d52aedd7b7ba6ec461f701b1d3ed0ef10aff8
+  resolved_graph_sha256: 4868be8c135c8afded549957072b78f6a6afc10e3fcfd31de36b6e92cc1c84b3
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 0b90a6f059916e8bd37a977c6d1fb0aea74140322b7eb16b9f93e26109006074
+  sha256: 01de0eb45a03b13b70b1d9e7c616ebb445c516612ed296051b9a7424bdb37129
 - path: .yidam/computed/engine-pack.json
-  sha256: e7b7cc3c1e36dab9a19f4ef33cfd01d27190422a752862c023ea5697fc851941
+  sha256: 6634eb93dfc5bf3fccb3c2f72a4970b21217a6b2782309113b53dc1204fe5fcf

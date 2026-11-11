@@ -1,6 +1,6 @@
 ---
 name: Eliasson 2014 — The Stockholm congestion charges, an overview
-description: "CTS working paper reviewing the Stockholm charges from the 2006 trial to 2013: cordon traffic −21.0% in the trial against 2005, then −18.1% to −22.1% each year 2007–2013 after permanent reintroduction; transit passengers up 4–5%. Read in full."
+description: "CTS working paper reviewing the Stockholm charges from the 2006 trial to 2013: cordon traffic −21.0% in the trial against 2005, then −18.1% to −22.1% each year 2007–2013 after permanent reintroduction; transit passengers up 4–5%. No charge is levied at night, at weekends, on holidays or in July; no count of charging days a year is given. Read in full."
 type: report
 obtained: true
 retrieved: 2026-10-18
@@ -21,13 +21,19 @@ author's journal papers.
 
 ## What was read
 
-The whole paper.
+The whole paper. Read again by its extracted text on 2026-11-11 for the days the charge runs
+(the PDF, 1,380,241 bytes, sha256 fd91daee…a7e4).
 
 ## What it establishes
 
 - **Design** (Figure 1, p.7). SEK 10 at 06:30–07:00, 09:00–15:30 and 18:00–18:30; SEK 20 at
   07:30–08:30 and 16:00–17:30; SEK 15 at the shoulders. About 15% of passages exempt after
   reintroduction.
+- **The days it runs** (p.7). "No congestion charge is levied during nights, weekends,
+  holidays on in July." Charges are for "weekdays only" (Figure 1). Table 1 compares "charged
+  weekdays 06:00‐19:00", and Figure 2 averages weekdays "excl. July". [verified] The paper
+  gives no number of charging days a year, and does not say whether the day before a holiday
+  is charged. [verified]
 - **Trial traffic** (p.8; Table 1, p.9). Cordon traffic, weekdays 06:00–19:00, "stabilized
   around 22%"; Table 1 gives −21.0% for the trial against 2005.
 - **Persistence** (p.9; Table 1). "With the reintroduction in August 2007, traffic levels were
@@ -60,7 +66,8 @@ Nothing; read in full.
 
 ## Defects
 
-None known.
+- p.7: "holidays on in July" drops a word; read as "holidays or in July", which Figure 2's
+  "excl. July" fits. [inference]
 
 ## Access constraints
 
