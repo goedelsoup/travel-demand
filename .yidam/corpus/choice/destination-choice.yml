@@ -7,6 +7,10 @@ description: |
   locations. [verified] Source:
   [Cairns, Atkins & Goodwin 2002](../../catalog/cairns-atkins-goodwin-2002-disappearing-traffic.md).
   For commuters, destination is close to fixed within a year, so it adjusts slowly. [inference]
+  In zonal practice it is the trip-distribution step: a gravity model sharing each zone's trips
+  among destinations by attraction and a friction factor of travel time, for which
+  [NCHRP 365's gamma function](../model/nchrp-365-1998-gamma-gravity-model.yml) gives default
+  coefficients by purpose. [verified]
 properties:
   dimension: destination
   decision_attributes: |

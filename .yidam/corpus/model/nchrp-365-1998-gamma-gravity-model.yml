@@ -1,0 +1,32 @@
+class: model
+label: NCHRP 365 gravity model with a gamma deterrence function
+description: |
+  The trip-distribution step of the four-step model as NCHRP Report 365 gives it for urban
+  areas without local data: trips from each zone are shared among destinations in proportion to
+  their attractions weighted by a friction factor of the travel time between them, F = a ×
+  t^b × e^(c × t), with t in minutes. [verified] Source:
+  [NCHRP 365](../../catalog/nchrp-365-1998-travel-estimation-techniques.md), Equation 4-2 and
+  Table 14, p. 41. The coefficients are composites from calibrated models of smaller US urban
+  areas, offered for use where no local survey exists; they are defaults, not measurements of
+  any one city. [verified] The scale "a" may be omitted. [verified] It cancels in the gravity
+  model's normalisation over destinations, so it is not held as a parameter. [inference] Travel time includes the terminal
+  times of Table 13, added at both ends, 1 to 5 minutes from rural to CBD. [verified] The times the
+  friction factors read are iterated with assignment until the trip tables stop changing
+  ([mode choice](../choice/mode-choice.yml) reads the same times). [verified] With b near zero,
+  home-based work deterrence is close to a negative exponential in time, about 12% less a
+  minute. [inference]
+properties:
+  model_family: four-step
+  unit_of_analysis: aggregate
+  formulation: |
+    T_ij = P_i × A_j × F_ij / Σ_k (A_k × F_ik), F_ij = a × t_ij^b × e^(c × t_ij), t_ij the
+    zone-to-zone travel time in minutes including terminal times; b and c by trip purpose from
+    Table 14. [verified] The doubly constrained form balances A_j to observed attractions;
+    which form the report uses was not read. [open]
+links:
+  - target: ../choice/destination-choice.yml
+    relationship: represents
+  - target: ../../catalog/nchrp-365-1998-travel-estimation-techniques.md
+    relationship: cites
+  - target: ../model.ont.yml
+    relationship: instance-of
