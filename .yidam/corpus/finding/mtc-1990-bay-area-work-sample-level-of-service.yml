@@ -18,6 +18,10 @@ description: |
   outside the CBDs, 4.5 in the non-core and 7.5 in the core, and not with distance. [verified]
   A bike covers a median 10.8 miles an hour in the vehicle and 9.3 over its whole time; bike is
   available to 12 miles and walk, at a median 2.78 miles an hour, to 4. [verified]
+  Taken trip by trip in kilometres, a bike's median is 17.4 km/h in the vehicle and 15.0 km/h
+  over in-vehicle and out-of-vehicle time together, the time Model 26W's bike term reads. [verified]
+  Over all 5,029 workers each shared ride's out-of-vehicle time is a median 3.0 minutes, as
+  drive alone's is. [verified]
   These are the conventions of one file, built from MTC's skims by whoever prepared it, not
   measurements of riders or cyclists. [inference] Who chose the 3.5, the 5 and 7 minutes and
   the out-of-vehicle times, and on what evidence, is [open]. They are the times and costs
