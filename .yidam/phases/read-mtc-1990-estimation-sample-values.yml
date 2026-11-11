@@ -1,0 +1,9 @@
+format_version: 1
+phase: read-mtc-1990-estimation-sample-values
+type: Investigation
+input:
+  commit: 9284fa6a5c3033ee0abfedf4d55ba6e6f993dbb6
+  manifest_sha256: ed652f8ee0bdec2f21985ddcfd9ae45db1cf5e4e1c37d20b955425dc5bef5260
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  kuten: inquiry
+  kuten_revision: 2
