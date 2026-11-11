@@ -8,28 +8,30 @@ description: |
   NCHRP 365 defines area type the same way in words, by population and employment density in
   about five classes from CBD to rural, with no thresholds. [verified]
   [NCHRP 365](../../catalog/nchrp-365-1998-travel-estimation-techniques.md), p. 13.
-  Reading the 973 distinct work zones of the 1990 estimation file by that rule, taking its zone
-  densities as per acre and with no half-mile box: 107 of the 108 core CBD zones class as CBD
-  or regional core, 91 of them regional core; of the 185 non-core CBD zones, 108 do, and the
-  rest spread across every class down to rural; and 147 of the 680 zones in neither dummy also
-  reach CBD density. [verified] Source:
+  Reading the 913 work zones of the 1990 estimation file by that rule, keyed by the column
+  named `hmzone`, which is the workplace, taking its zone densities as per acre and with no
+  half-mile box: 29 of the 30 core CBD zones class as CBD or regional core, 23 of them regional
+  core; of the 183 non-core CBD zones, 94 do, and the rest spread across every class down to
+  rural; and 117 of the 700 zones in neither dummy also reach CBD density, 12 of them regional
+  core. [verified] Source:
   [MTC 1990 data](../../catalog/larch-mtc-work-1990-mode-choice-data.md).
   So the core CBD dummy is close to MTC's density rule at 100 a acre, while the non-core one
   marks named districts that density does not pick out; Model 26W's two CBD terms cannot be
   carried to a generic city by density alone, and the non-core term not at all. [inference]
   The test rests on the densities being per acre, which no source states. [open] Read per square
-  mile, all but one of the 973 zones would class as rural and that one as suburban, which a
+  mile, all but two of the 913 zones would class as rural and those two as suburban, which a
   file of Bay Area workplaces including San Francisco's cannot be. [inference]
 properties:
   method: cross-sectional
-  effect_value: 107
-  effect_unit: of 108 core CBD work zones reaching (population + 2.5 × employment) ≥ 100 per acre
+  effect_value: 29
+  effect_unit: of 30 core CBD work zones reaching (population + 2.5 × employment) ≥ 100 per acre
   study_period: "1990"
   conditions: |
-    973 distinct work zones of the 5,029 home-to-work trips in the MTC 1990 file distributed
-    with Larch; density computed as wkpopden + 2.5 × wkempden of the zone itself, read as per
-    acre, against the thresholds of MTC Travel Model Two's 2016 script. Work-zone employment
-    density medians: core CBD 378, non-core CBD 43, neither 19. [verified]
+    913 work zones of the 5,029 home-to-work trips in the MTC 1990 file distributed with
+    Larch, keyed by `hmzone`, within which the work-zone attributes are constant; density
+    computed as wkpopden + 2.5 × wkempden of the zone itself, read as per acre, against the
+    thresholds of MTC Travel Model Two's 2016 script. Work-zone employment density medians over
+    zones: core CBD 149, non-core CBD 27, neither 17. [verified]
   standing: inference
 links:
   - target: ../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
