@@ -1,16 +1,16 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: dc95d96f682bf47633b66fae14e92df5864a11ef
+input_commit: 0bebf6c404590d7290a73232a5cb8aefc288102d
 exported:
   models: 2
-  parameter_sets: 2
-  parameters: 24
+  parameter_sets: 3
+  parameters: 33
   scenarios: 0
   fixtures: 0
   effects: 7
 models:
   - model: model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
-    sets: [table-9-3-model-26w]
+    sets: [table-9-3-model-26w, mtc-1990-estimation-sample]
   - model: model/mcfadden-1974-car-bus-logit.yml
     sets: [table-2-model-1]
 omitted_models:
@@ -45,3 +45,16 @@ omitted_parameters:
     reason: "unit 'per (min per 1-way × $/hr)' has no engine unit"
   - node: parameter/mcfadden-1974-car-bus-logit-family-income.yml
     reason: "unit 'per ($/yr)' has no engine unit"
+withheld_from_curated_sets:
+  - set: mtc-1990-estimation-sample
+    node: finding/mtc-1990-bay-area-work-sample-workers.yml
+    value: "household income, median 55.0"
+    reason: "thousands of 1990 dollars; the schema has no 1000 USD1990, and its `thousands` is a count with no price year"
+  - set: mtc-1990-estimation-sample
+    node: finding/mtc-1990-bay-area-work-sample-workers.yml
+    value: "vehicles a worker, median 1.00"
+    reason: "the schema has no veh/worker"
+  - set: mtc-1990-estimation-sample
+    node: finding/mtc-1990-bay-area-work-sample-level-of-service.yml
+    value: "drive alone's cost, 9.19 cents a mile plus 6.2 a trip outside the CBDs"
+    reason: "1990 cents a mile; the schema has no money over a distance"

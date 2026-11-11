@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 65d1cdceb1a03c817bcd3dd75c738cf0605b731943757efdb057c49ed0af6501
+input_state: fdf9bca6b6e8f6e857c23d29279a3a2afe9738a0f723e087394c9195dcd3a434
 input:
-  commit: dc95d96f682bf47633b66fae14e92df5864a11ef
-  manifest_sha256: ed652f8ee0bdec2f21985ddcfd9ae45db1cf5e4e1c37d20b955425dc5bef5260
+  commit: 0bebf6c404590d7290a73232a5cb8aefc288102d
+  manifest_sha256: 0a62ed7ad14737bced5fb8f9867da912a4347f7e7020e0e6b00a35f7accdcbd9
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
   - .yidam/capabilities/engine-pack.py
@@ -26,9 +26,15 @@ input:
   - .yidam/corpus/policy-instrument/road-capacity-change.yml
   - .yidam/corpus/travel-measure/vehicle-kilometres-travelled.yml
   - .yidam/corpus/valuation/vkt-lane-km-elasticity.yml
+  - .yidam/corpus/finding/mtc-1990-bay-area-work-sample-workers.yml
+  - .yidam/corpus/finding/mtc-1990-bay-area-work-sample-level-of-service.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 77e32bd4f55cc8868019f4e532a01266d93f7d4a8b52a143efb40106c675d6da
+    sha256: 64879161eef1dbf5af55b5f1328fe6103718fd29734d259a87ce6b6bc8c245db
+  - path: .yidam/corpus/finding/mtc-1990-bay-area-work-sample-level-of-service.yml
+    sha256: 99f9700a3218048b1732a449ed115390f20cb175e551172054ea9ab21fd7f5ec
+  - path: .yidam/corpus/finding/mtc-1990-bay-area-work-sample-workers.yml
+    sha256: e59fda53faf555151b4f56452f604ffd340785c3bfba1ead2b3110a05fd59f3b
   - path: .yidam/corpus/generalized-cost/monetary-cost.yml
     sha256: faf3f297fa0bf5b656556703e5630f61e67ca595da41a06b60c4dce8ca68a76b
   - path: .yidam/corpus/model/ACTIONS.md
@@ -38,7 +44,7 @@ input:
   - path: .yidam/corpus/model/activity-based.yml
     sha256: 6c7e9530e0675585a64396c1297ff67cf70b43d30343942bba5201bf63e7f3ca
   - path: .yidam/corpus/model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
-    sha256: a1b8431df0eb3e2c708ffb90f6d1f400da2f036395e847afe8581f864b7b947c
+    sha256: d4dbfbc869639420b8db3276835b24e7d4139dcfe23251c2856fdb7204992771
   - path: .yidam/corpus/model/mcfadden-1974-car-bus-logit.yml
     sha256: da5dc44700e4a8584e39333d01e3a903d34c7d6979ee7abdf40444cd51b2939b
   - path: .yidam/corpus/model/mixed-logit.yml
@@ -143,12 +149,12 @@ input:
     sha256: bcfd95e94c120cb84ff8fecc685c7749f57b439d8f0463b3c8da4fa10cc4d512
   - path: .yidam/corpus/valuation/vkt-lane-km-elasticity.yml
     sha256: 273a5ab97a453366ec48e26d68d8832fc6da72cb70f22283e8d990282c3809e3
-  resolved_graph_sha256: 4cdf4f5095434874aaee9732f75dc5cdad3c95ab97f0fc86e99595e4d9788d43
+  resolved_graph_sha256: 91b79efb5ce8b9c81806d825821d52aedd7b7ba6ec461f701b1d3ed0ef10aff8
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: a2a39b78859fe6c11c992ec1a9bbf18990a68657a98dee4388c46b3430f60db3
+  sha256: 0b90a6f059916e8bd37a977c6d1fb0aea74140322b7eb16b9f93e26109006074
 - path: .yidam/computed/engine-pack.json
-  sha256: 859a7f80a5a2a9004c05271bb9f91c070e2b7394ef00f9f47cdfc99280934316
+  sha256: e7b7cc3c1e36dab9a19f4ef33cfd01d27190422a752862c023ea5697fc851941

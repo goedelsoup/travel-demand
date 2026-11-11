@@ -11,6 +11,8 @@ Two parts, held to one rule:
   model it is a parameter-of and by its `parameter_set`.
 - source_terms is left out: the corpus holds no emission or forcing term, what a unit of
   activity puts into the environment.
+- Model 26W also carries a curated set, its estimation sample's values of its variables, quoted
+  from two finding nodes; values whose unit the schema lacks are withheld and listed.
 - Effects are curated below, because the corpus states them as prose. Scenarios and fixtures
   are empty: no figure a finding here reports is both in a unit the schema carries and
   something a model in the pack could reproduce.
@@ -119,8 +121,61 @@ def src(node, span, tier_span=None, note=None):
     return s
 
 
-# Sets the parameter class does not hold, by model. None here.
-CURATED_SETS = {}
+# Sets the parameter class does not hold, by model. Model 26W's estimation sample: the values of
+# its variables in the data its coefficients were fitted to, read from two finding nodes. They
+# are not coefficients, so no parameter node holds them, and every name starts `sample_`. Each
+# is quoted in the unit its finding states; one the schema has no unit for is withheld below.
+NL26W = "model/koppelman-bhat-2006-bay-area-work-nested-logit.yml"
+SAMPLE_WORKERS = "finding/mtc-1990-bay-area-work-sample-workers.yml"
+SAMPLE_LOS = "finding/mtc-1990-bay-area-work-sample-level-of-service.yml"
+_SR_IVT = "Shared ride 2 takes 5.0 minutes longer in the vehicle than drive alone and shared ride 3+ 7.0,"
+_SR_IVT_TAG = "alone's out-of-vehicle time exactly. [verified]"
+_BIKE = "Taken trip by trip in kilometres, a bike's median is 17.4 km/h in the vehicle and 15.0 km/h"
+_BIKE_TAG = "over in-vehicle and out-of-vehicle time together, the time Model 26W's bike term reads. [verified]"
+
+
+def sample(name, value, unit, tier, node, span, tier_span=None):
+    return {"name": name, "value": value, "unit": unit, "tier": tier, "source": src(node, span, tier_span)}
+
+
+CURATED_SETS = {
+    NL26W: [{
+        "id": "mtc-1990-estimation-sample",
+        "label": ("MTC 1990 Bay Area work trips: the estimation sample's values of Model 26W's "
+                  "variables over its 5,029 workers, each as its finding states it: medians, a mean, a "
+                  "share and the file's cost divisor. Typical of the data the coefficients were "
+                  "fitted to, not of a city."),
+        "parameters": [
+            sample("sample_da_ovt", 3.0, "min", "verified", SAMPLE_LOS,
+                   "3.0 minutes, mean 3.75 and 2.0 for 40% of workers, rising with the work zone, median 2.0",
+                   "4.5 in the non-core and 7.5 in the core, and not with distance. [verified]"),
+            sample("sample_sr_ovt", 3.0, "min", "verified", SAMPLE_LOS,
+                   "Over all 5,029 workers each shared ride's out-of-vehicle time is a median 3.0 minutes, as",
+                   "drive alone's is. [verified]"),
+            sample("sample_sr2_extra_ivt", 5.0, "min", "verified", SAMPLE_LOS, _SR_IVT, _SR_IVT_TAG),
+            sample("sample_sr3_extra_ivt", 7.0, "min", "verified", SAMPLE_LOS, _SR_IVT, _SR_IVT_TAG),
+            sample("sample_sr3_cost_occupancy", 3.5, "persons/veh", "inference", SAMPLE_LOS,
+                   "splits a car's cost among 3.5 riders in a shared ride of three or more [inference], where the"),
+            sample("sample_sr3_recorded_occupancy", 3.90, "persons/veh", "verified", SAMPLE_LOS,
+                   "161 who chose one record a mean of 3.90 and a median of 3 [verified]."),
+            sample("sample_cbd_share", 28.9, "%", "verified", SAMPLE_WORKERS,
+                   "one, 28.9% in either, the dummy Model 26W's CBD terms read. [verified]"),
+            sample("sample_bike_speed", 15.0, "km/h", "verified", SAMPLE_LOS, _BIKE, _BIKE_TAG),
+            sample("sample_bike_ivt_speed", 17.4, "km/h", "verified", SAMPLE_LOS, _BIKE, _BIKE_TAG),
+        ],
+    }],
+}
+
+# Values of the sample left out of the set, each for a unit the schema lacks (city-engine b1993c83).
+# Converting would put a number in the pack that no node states; they wait for a unit.
+CURATED_WITHHELD = [
+    {"set": "mtc-1990-estimation-sample", "node": SAMPLE_WORKERS, "value": "household income, median 55.0",
+     "reason": "thousands of 1990 dollars; the schema has no 1000 USD1990, and its `thousands` is a count with no price year"},
+    {"set": "mtc-1990-estimation-sample", "node": SAMPLE_WORKERS, "value": "vehicles a worker, median 1.00",
+     "reason": "the schema has no veh/worker"},
+    {"set": "mtc-1990-estimation-sample", "node": SAMPLE_LOS, "value": "drive alone's cost, 9.19 cents a mile plus 6.2 a trip outside the CBDs",
+     "reason": "1990 cents a mile; the schema has no money over a distance"},
+]
 
 SCENARIOS = []
 FIXTURES = []
@@ -591,8 +646,9 @@ def main():
             "kind": "capability",
             "name": "travel-demand/.yidam/capabilities/engine-pack.py",
             "note": (
-                "Models and parameter sets are generated from the parameter class; effects are curated in "
-                "the capability, and there are no scenarios or fixtures yet. Every span is checked "
+                "Models and parameter sets are generated from the parameter class, except Model 26W's "
+                "mtc-1990-estimation-sample, its estimation data's values of its variables, which is curated "
+                "from two finding nodes; effects are curated in the capability, and there are no scenarios or fixtures yet. Every span is checked "
                 "against the corpus at corpus_commit before the pack is written. Omissions are listed in "
                 ".yidam/computed/engine-pack-omissions.yml."
             ),
@@ -631,6 +687,9 @@ def main():
     for kind in ("models", "parameters"):
         lines.append(f"omitted_{kind}:" + ("" if omitted[kind] else " []"))
         lines += [f"  - node: {o['node']}\n    reason: {yaml_str(o['reason'])}" for o in omitted[kind]]
+    lines.append("withheld_from_curated_sets:" + ("" if CURATED_WITHHELD else " []"))
+    lines += [f"  - set: {w['set']}\n    node: {w['node']}\n    value: {yaml_str(w['value'])}\n    reason: {yaml_str(w['reason'])}"
+              for w in CURATED_WITHHELD]
     with open(os.path.join(out, "engine-pack-omissions.yml"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")
 
