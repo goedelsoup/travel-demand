@@ -73,6 +73,8 @@ reads  = [
   ".yidam/corpus/policy-instrument/road-capacity-change.yml",
   ".yidam/corpus/travel-measure/vehicle-kilometres-travelled.yml",
   ".yidam/corpus/valuation/vkt-lane-km-elasticity.yml",
+  ".yidam/corpus/finding/mtc-1990-bay-area-work-sample-workers.yml",
+  ".yidam/corpus/finding/mtc-1990-bay-area-work-sample-level-of-service.yml",
 ]
 writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
 verb   = "compute"
