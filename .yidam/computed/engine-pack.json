@@ -1,11 +1,11 @@
 {
   "pack_format": 1,
   "corpus": "travel-demand",
-  "corpus_commit": "dc95d96f682bf47633b66fae14e92df5864a11ef",
+  "corpus_commit": "1de1297527abde3f80725b8a8a4466822515e46e",
   "produced_by": {
     "kind": "capability",
     "name": "travel-demand/.yidam/capabilities/engine-pack.py",
-    "note": "Models and parameter sets are generated from the parameter class; effects are curated in the capability, and there are no scenarios or fixtures yet. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
+    "note": "Models and parameter sets are generated from the parameter class, except Model 26W's mtc-1990-estimation-sample, its estimation data's values of its variables, which is curated from two finding nodes; effects are curated in the capability, and there are no scenarios or fixtures yet. Every span is checked against the corpus at corpus_commit before the pack is written. Omissions are listed in .yidam/computed/engine-pack-omissions.yml."
   },
   "models": [
     {
@@ -299,6 +299,108 @@
                 "node": "parameter/koppelman-bhat-2006-bay-area-work-nl-vehicles-per-worker-walk.yml",
                 "span": "value: -0.774",
                 "tier_span": "−0.774, t = −5.4. [verified]"
+              }
+            }
+          ]
+        },
+        {
+          "id": "mtc-1990-estimation-sample",
+          "label": "MTC 1990 Bay Area work trips: the estimation sample's values of Model 26W's variables, medians over its 5,029 workers. Typical of the data the coefficients were fitted to, not of a city.",
+          "parameters": [
+            {
+              "name": "sample_da_ovt",
+              "value": 3.0,
+              "unit": "min",
+              "tier": "verified",
+              "source": {
+                "node": "finding/mtc-1990-bay-area-work-sample-level-of-service.yml",
+                "span": "3.0 minutes, mean 3.75 and 2.0 for 40% of workers, rising with the work zone, median 2.0",
+                "tier_span": "4.5 in the non-core and 7.5 in the core, and not with distance. [verified]"
+              }
+            },
+            {
+              "name": "sample_sr_ovt",
+              "value": 3.0,
+              "unit": "min",
+              "tier": "verified",
+              "source": {
+                "node": "finding/mtc-1990-bay-area-work-sample-level-of-service.yml",
+                "span": "Over all 5,029 workers each shared ride's out-of-vehicle time is a median 3.0 minutes, as",
+                "tier_span": "drive alone's is. [verified]"
+              }
+            },
+            {
+              "name": "sample_sr2_extra_ivt",
+              "value": 5.0,
+              "unit": "min",
+              "tier": "verified",
+              "source": {
+                "node": "finding/mtc-1990-bay-area-work-sample-level-of-service.yml",
+                "span": "Shared ride 2 takes 5.0 minutes longer in the vehicle than drive alone and shared ride 3+ 7.0,",
+                "tier_span": "alone's out-of-vehicle time exactly. [verified]"
+              }
+            },
+            {
+              "name": "sample_sr3_extra_ivt",
+              "value": 7.0,
+              "unit": "min",
+              "tier": "verified",
+              "source": {
+                "node": "finding/mtc-1990-bay-area-work-sample-level-of-service.yml",
+                "span": "Shared ride 2 takes 5.0 minutes longer in the vehicle than drive alone and shared ride 3+ 7.0,",
+                "tier_span": "alone's out-of-vehicle time exactly. [verified]"
+              }
+            },
+            {
+              "name": "sample_sr3_cost_occupancy",
+              "value": 3.5,
+              "unit": "persons/veh",
+              "tier": "inference",
+              "source": {
+                "node": "finding/mtc-1990-bay-area-work-sample-level-of-service.yml",
+                "span": "splits a car's cost among 3.5 riders in a shared ride of three or more [inference], where the"
+              }
+            },
+            {
+              "name": "sample_sr3_recorded_occupancy",
+              "value": 3.9,
+              "unit": "persons/veh",
+              "tier": "verified",
+              "source": {
+                "node": "finding/mtc-1990-bay-area-work-sample-level-of-service.yml",
+                "span": "161 who chose one record a mean of 3.90 and a median of 3 [verified]."
+              }
+            },
+            {
+              "name": "sample_cbd_share",
+              "value": 28.9,
+              "unit": "%",
+              "tier": "verified",
+              "source": {
+                "node": "finding/mtc-1990-bay-area-work-sample-workers.yml",
+                "span": "one, 28.9% in either, the dummy Model 26W's CBD terms read. [verified]"
+              }
+            },
+            {
+              "name": "sample_bike_speed",
+              "value": 15.0,
+              "unit": "km/h",
+              "tier": "verified",
+              "source": {
+                "node": "finding/mtc-1990-bay-area-work-sample-level-of-service.yml",
+                "span": "Taken trip by trip in kilometres, a bike's median is 17.4 km/h in the vehicle and 15.0 km/h",
+                "tier_span": "over in-vehicle and out-of-vehicle time together, the time Model 26W's bike term reads. [verified]"
+              }
+            },
+            {
+              "name": "sample_bike_ivt_speed",
+              "value": 17.4,
+              "unit": "km/h",
+              "tier": "verified",
+              "source": {
+                "node": "finding/mtc-1990-bay-area-work-sample-level-of-service.yml",
+                "span": "Taken trip by trip in kilometres, a bike's median is 17.4 km/h in the vehicle and 15.0 km/h",
+                "tier_span": "over in-vehicle and out-of-vehicle time together, the time Model 26W's bike term reads. [verified]"
               }
             }
           ]
