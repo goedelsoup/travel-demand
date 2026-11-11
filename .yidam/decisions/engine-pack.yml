@@ -202,6 +202,30 @@ decision: |
         does not read.
   The engine's own figures, set beside these in its prompt, are not evidence here and fitted
   nothing.
+
+  **Model 26W's estimation sample, as a second set (city-engine's prompt at b1993c83).**
+  city-engine asked whether the corpus would hold the values Koppelman and Bhat's own data carry
+  for the traveller its split prices. Two findings now hold them, read from the estimation file
+  (`finding/mtc-1990-bay-area-work-sample-workers.yml` and
+  `finding/mtc-1990-bay-area-work-sample-level-of-service.yml`).
+    - They go out as a curated set on Model 26W, `mtc-1990-estimation-sample`. They are values of
+      the model's variables, not of its parameters, so no parameter node holds them. The set
+      quotes the findings' spans in the unit they state, as effects do. An engine selects a set
+      by id, so the coefficient set is unchanged. Nothing in the set is a coefficient, and every
+      name starts `sample_`.
+    - Exported: drive alone's out-of-vehicle time, a median 3.0 min; each shared ride's, 3.0
+      min; the shared rides' extra in-vehicle time, 5.0 and 7.0 min; the occupancy the file
+      costs a shared ride 3+ at, 3.5 persons/veh, at [inference] as the node holds it, and the
+      3.90 its choosers record; the share working in a CBD zone, 28.9%; and bike speed, a
+      median 15.0 km/h over the total time the bike term reads, with 17.4 km/h in the vehicle.
+    - Withheld, each for a unit the schema lacks at city-engine b1993c83: household income, a
+      median 55.0 thousand 1990 dollars (no `1000 USD1990`); vehicles a worker, 1.00 (no
+      `veh/worker`); and the cost of driving, 9.19 cents a mile plus 6.2 a trip outside the
+      CBDs (no money a distance). The omissions file names each. The schema's `thousands` is a
+      count and names no year, so income does not go out under it.
+    - The set describes 1990 Bay Area workers and one file's conventions. That it is typical of
+      the data the coefficients were fitted to, and of no city, is the findings' [inference], and
+      the set's label says so.
 rationale: |
   - **The corpus publishes its own pack**, so a revision that breaks a quoted span fails here
     rather than in the engine's check. That is traffic-design's reason, and it holds here.
@@ -217,6 +241,11 @@ rationale: |
     income term can see that the model is incomplete. If it ran with the term ten times too
     large, nothing would show. The node is not edited to settle it; the misprint stays an
     inference until a source settles it, and the pack waits on that.
+  - **A model's variables at its data are not its parameters.** The sample's values go out in a
+    named set on the model they describe, so an engine can take them or leave them, and the
+    parameter class stays one published value of one model parameter. Nothing is converted
+    into the engine's units on the way out: a value whose unit the schema lacks waits, as
+    McFadden's coefficients do.
   - **Discrete choice serves two levels.** A logit's probabilities apply to one simulated
     traveller (micro) as readily as to a zone's travellers enumerated in aggregate (macro).
     Network loading (meso) belongs to assignment, which this corpus holds no runnable model
