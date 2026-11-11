@@ -167,10 +167,10 @@ Sorted by: kind, then alphabetically.
 | [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 7 | 2v / 5i / 0o | — | 55 |
 | [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 13 | 13v / 7i / 0o | — | 104 |
 | [suppressed-demand.yml](pathway/suppressed-demand.yml) | pathway | Suppressed Demand from Reduced Road Capacity | 8 | 3v / 0i / 0o | — | 42 |
-| [london-congestion-charge.yml](policy-instrument/london-congestion-charge.yml) | policy-instrument | London Congestion Charge | 5 | 4v / 1i / 0o | — | 30 |
+| [london-congestion-charge.yml](policy-instrument/london-congestion-charge.yml) | policy-instrument | London Congestion Charge | 5 | 6v / 2i / 0o | — | 34 |
 | [road-capacity-change.yml](policy-instrument/road-capacity-change.yml) | policy-instrument | Road Capacity Change | 8 | 5v / 5i / 1o | — | 54 |
 | [singapore-area-licence-scheme.yml](policy-instrument/singapore-area-licence-scheme.yml) | policy-instrument | Singapore Area Licence Scheme | 6 | 7v / 1i / 0o | — | 33 |
-| [stockholm-congestion-tax.yml](policy-instrument/stockholm-congestion-tax.yml) | policy-instrument | Stockholm Congestion Tax | 6 | 4v / 0i / 0o | — | 31 |
+| [stockholm-congestion-tax.yml](policy-instrument/stockholm-congestion-tax.yml) | policy-instrument | Stockholm Congestion Tax | 7 | 6v / 1i / 1o | — | 39 |
 | [business-travellers.yml](segment/business-travellers.yml) | segment | Business Travellers | 3 | 4v / 1i / 0o | — | 24 |
 | [commuters.yml](segment/commuters.yml) | segment | Commuters | 4 | 0v / 4i / 0o | — | 23 |
 | [other-non-work-travellers.yml](segment/other-non-work-travellers.yml) | segment | Other Non-Work Travellers | 2 | 2v / 1i / 0o | — | 18 |
