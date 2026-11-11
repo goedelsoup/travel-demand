@@ -19,6 +19,12 @@ description: |
   and, narrowly, over time in one region
   ([UTDFP 1977](../finding/utdfp-1977-work-mode-choice-transferability.yml)); holding
   these values as unfit to transfer extends that result to this model. [inference]
+  The workers it was fitted to have a median household income of 55.0 thousand 1990 dollars and
+  1.00 vehicle each, 28.9% of them in a CBD zone
+  ([its sample's workers](../finding/mtc-1990-bay-area-work-sample-workers.yml)), and the file
+  costs a shared ride 3+ at 3.5 riders and adds 5.0 and 7.0 minutes in the vehicle to the shared
+  rides ([its level of service](../finding/mtc-1990-bay-area-work-sample-level-of-service.yml)).
+  [verified] Those are the values its coefficients presuppose, not a city's. [inference]
 properties:
   model_family: nested-logit
   unit_of_analysis: trip
@@ -36,5 +42,13 @@ links:
     relationship: cites
   - target: ../../catalog/larch-mtc-work-1990-mode-choice-data.md
     relationship: cites
+  - target: ../finding/mtc-1990-bay-area-work-sample-workers.yml
+    relationship: estimated-on
+    claim_tag: verified
+    source: larch-mtc-work-1990-mode-choice-data
+  - target: ../finding/mtc-1990-bay-area-work-sample-level-of-service.yml
+    relationship: estimated-on
+    claim_tag: verified
+    source: larch-mtc-work-1990-mode-choice-data
   - target: ../model.ont.yml
     relationship: instance-of
