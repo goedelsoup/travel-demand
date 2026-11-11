@@ -24,10 +24,10 @@ Sorted by: kind, then alphabetically.
 |---|---|---|---|---|---|---|
 | [car-driver.yml](alternative/car-driver.yml) | alternative | Car Driver | 4 | 0v / 1i / 0o | — | 18 |
 | [rapid-transit.yml](alternative/rapid-transit.yml) | alternative | Rapid Transit | 3 | 0v / 1i / 0o | — | 16 |
-| [stochastic-user-equilibrium.yml](assignment/stochastic-user-equilibrium.yml) | assignment | Stochastic User Equilibrium | 4 | 0v / 2i / 1o | — | 23 |
+| [stochastic-user-equilibrium.yml](assignment/stochastic-user-equilibrium.yml) | assignment | Stochastic User Equilibrium | 4 | 1v / 3i / 2o | — | 29 |
 | [departure-time-choice.yml](choice/departure-time-choice.yml) | choice | Departure-Time Choice | 7 | 6v / 6i / 2o | — | 59 |
-| [destination-choice.yml](choice/destination-choice.yml) | choice | Destination Choice | 2 | 1v / 2i / 0o | — | 19 |
-| [mode-choice.yml](choice/mode-choice.yml) | choice | Mode Choice | 4 | 0v / 1i / 0o | — | 18 |
+| [destination-choice.yml](choice/destination-choice.yml) | choice | Destination Choice | 2 | 2v / 2i / 0o | — | 23 |
+| [mode-choice.yml](choice/mode-choice.yml) | choice | Mode Choice | 4 | 2v / 2i / 0o | — | 28 |
 | [parking-choice.yml](choice/parking-choice.yml) | choice | Parking Choice | 2 | 0v / 1i / 0o | — | 19 |
 | [route-choice.yml](choice/route-choice.yml) | choice | Route Choice | 2 | 0v / 1i / 0o | — | 21 |
 | [trip-participation.yml](choice/trip-participation.yml) | choice | Trip Participation | 3 | 2v / 1i / 1o | — | 23 |
@@ -42,6 +42,7 @@ Sorted by: kind, then alphabetically.
 | [cairns-2002-disappearing-traffic.yml](finding/cairns-2002-disappearing-traffic.yml) | finding | Cairns, Atkins & Goodwin 2002 — a median 11% of traffic disappears when roadspace is cut | 5 | 4v / 0i / 0o | 1v / 0i / 0o | 31 |
 | [cools-2010-rain-trip-retiming-flanders.yml](finding/cools-2010-rain-trip-retiming-flanders.yml) | finding | Cools et al. 2010 — Flemish respondents say heavy rain makes them retime trips about twice as often as change mode | 4 | 2v / 1i / 0o | — | 34 |
 | [creemers-2015-rain-hours-non-motorised-netherlands.yml](finding/creemers-2015-rain-hours-non-motorised-netherlands.yml) | finding | Creemers, Wets & Cools 2015 — in Dutch travel diaries each hour of rain so far that day lowers the odds of walking or cycling against the car, with no detected effect of rain in the trip's own hour or on public transport | 5 | 2v / 1i / 0o | — | 40 |
+| [dft-2017-england-commuting-trips-per-worker-week.yml](finding/dft-2017-england-commuting-trips-per-worker-week.yml) | finding | England's workers made 5.7 commuting journeys a week in 2013/14, down from 7.1 in 1988/92 | 4 | 5v / 2i / 0o | 1v / 0i / 0o | 37 |
 | [duranton-turner-2011-fundamental-law.yml](finding/duranton-turner-2011-fundamental-law.yml) | finding | Duranton & Turner 2011 — VKT rises one-for-one with interstate lane-km | 6 | 7v / 0i / 0o | 2v / 0i / 0o | 38 |
 | [eliasson-stockholm-trial.yml](finding/eliasson-stockholm-trial.yml) | finding | Eliasson — Stockholm charge cut cordon traffic by about a fifth, and the cut held | 7 | 8v / 2i / 0o | 1v / 0i / 0o | 47 |
 | [faber-2019-whole-day-rain-mode-choice-netherlands.yml](finding/faber-2019-whole-day-rain-mode-choice-netherlands.yml) | finding | Faber 2019 — in Dutch autumn travel diaries rain averaged over the day explains cycling's loss to the car slightly better than rain at departure, but predicts mode no better | 5 | 2v / 1i / 0o | — | 45 |
@@ -64,6 +65,7 @@ Sorted by: kind, then alphabetically.
 | [mcfadden-bart-forecast.yml](finding/mcfadden-bart-forecast.yml) | finding | McFadden — pre-BART logit forecast matched observed BART share once BART with walk access was set aside | 7 | 10v / 2i / 0o | 1v / 0i / 0o | 63 |
 | [miao-2016-shelter-heavy-rain-bus-ridership.yml](finding/miao-2016-shelter-heavy-rain-bus-ridership.yml) | finding | Miao, Welch & Sriraj 2016 — bus stop shelters offset little of the heavy-rain ridership loss in Utah | 5 | 2v / 2i / 0o | — | 37 |
 | [miao-2016-subway-heavy-rain-rail-ridership.yml](finding/miao-2016-subway-heavy-rain-rail-ridership.yml) | finding | Miao, Welch & Sriraj 2016 — Chicago subway stations lose less ridership on heavy-rain days than above-ground stations, and canopies do not help | 5 | 2v / 2i / 0o | — | 36 |
+| [mtc-1990-bay-area-work-cbd-zones-against-area-type-rule.yml](finding/mtc-1990-bay-area-work-cbd-zones-against-area-type-rule.yml) | finding | MTC 1990 Bay Area work trips — the file's core CBD zones meet MTC's later CBD density rule, but its non-core CBD dummy is a named district, not a density class | 6 | 4v / 2i / 1o | 1v / 0i / 0o | 50 |
 | [mtc-1990-bay-area-work-sample-level-of-service.yml](finding/mtc-1990-bay-area-work-sample-level-of-service.yml) | finding | MTC 1990 Bay Area work trips — the estimation file prices driving at about 9 cents a mile, splits a car's cost among 2 and 3.5 riders, and adds 5 and 7 minutes in the vehicle for the shared rides | 6 | 10v / 5i / 1o | 3v / 0i / 0o | 59 |
 | [mtc-1990-bay-area-work-sample-workers.yml](finding/mtc-1990-bay-area-work-sample-workers.yml) | finding | MTC 1990 Bay Area work trips — the estimation sample's workers have a median household income of 55 thousand 1990 dollars and one vehicle each, and 29% work in a CBD zone | 5 | 7v / 3i / 0o | 1v / 1i / 0o | 42 |
 | [nordbakke-olsen-2019-rain-car-reliance-by-sex.yml](finding/nordbakke-olsen-2019-rain-car-reliance-by-sex.yml) | finding | Nordbakke & Olsen 2019 — sex does not predict saying one always drives in rain, among Oslo and Stavanger adults who are not habitual drivers | 5 | 4v / 1i / 0o | — | 40 |
@@ -123,9 +125,10 @@ Sorted by: kind, then alphabetically.
 | [zhuhai.yml](jurisdiction/zhuhai.yml) | jurisdiction | Zhuhai | 3 | 1v / 0i / 0o | — | 16 |
 | [activity-based.yml](model/activity-based.yml) | model | Activity-Based Model | 2 | 0v / 1i / 0o | — | 20 |
 | [koppelman-bhat-2006-bay-area-work-nested-logit.yml](model/koppelman-bhat-2006-bay-area-work-nested-logit.yml) | model | Koppelman and Bhat 2006 Bay Area Work-Trip Nested Logit (Model 26W) | 6 | 8v / 2i / 0o | 2v / 0i / 0o | 54 |
-| [mcfadden-1974-car-bus-logit.yml](model/mcfadden-1974-car-bus-logit.yml) | model | McFadden 1974 Bay Area Car–Bus Logit | 3 | 6v / 2i / 1o | — | 33 |
+| [mcfadden-1974-car-bus-logit.yml](model/mcfadden-1974-car-bus-logit.yml) | model | McFadden 1974 Bay Area Car–Bus Logit | 3 | 7v / 2i / 1o | — | 37 |
 | [mixed-logit.yml](model/mixed-logit.yml) | model | Mixed Logit | 2 | 0v / 1i / 0o | — | 16 |
 | [multinomial-logit.yml](model/multinomial-logit.yml) | model | Multinomial Logit | 3 | 6v / 1i / 0o | — | 34 |
+| [nchrp-365-1998-gamma-gravity-model.yml](model/nchrp-365-1998-gamma-gravity-model.yml) | model | NCHRP 365 gravity model with a gamma deterrence function | 3 | 6v / 2i / 1o | — | 32 |
 | [nested-logit.yml](model/nested-logit.yml) | model | Nested Logit | 5 | 13v / 2i / 2o | — | 61 |
 | [koppelman-bhat-2006-bay-area-work-nl-cbd-bike.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-cbd-bike.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL bike CBD destination coefficient (Model 26W) | 4 | 1v / 0i / 0o | — | 23 |
 | [koppelman-bhat-2006-bay-area-work-nl-cbd-shared-ride-2.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-cbd-shared-ride-2.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL shared ride 2 CBD destination coefficient (Model 26W) | 4 | 1v / 0i / 0o | — | 23 |
@@ -138,11 +141,11 @@ Sorted by: kind, then alphabetically.
 | [koppelman-bhat-2006-bay-area-work-nl-constant-transit.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-constant-transit.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL transit constant (Model 26W) | 4 | 1v / 0i / 0o | — | 23 |
 | [koppelman-bhat-2006-bay-area-work-nl-constant-walk.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-constant-walk.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL walk constant (Model 26W) | 4 | 1v / 0i / 0o | — | 23 |
 | [koppelman-bhat-2006-bay-area-work-nl-cost-by-income.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-cost-by-income.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL travel cost by income coefficient (Model 26W) | 4 | 1v / 1i / 0o | — | 24 |
-| [koppelman-bhat-2006-bay-area-work-nl-employment-density-bike.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-bike.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL bike work-zone employment density coefficient (Model 26W) | 5 | 1v / 1i / 1o | — | 27 |
-| [koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-2.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-2.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL shared ride 2 work-zone employment density coefficient (Model 26W) | 5 | 2v / 1i / 1o | — | 28 |
-| [koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-3plus.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-3plus.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL shared ride 3+ work-zone employment density coefficient (Model 26W) | 5 | 2v / 1i / 1o | — | 28 |
-| [koppelman-bhat-2006-bay-area-work-nl-employment-density-transit.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-transit.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL transit work-zone employment density coefficient (Model 26W) | 5 | 1v / 1i / 1o | — | 27 |
-| [koppelman-bhat-2006-bay-area-work-nl-employment-density-walk.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-walk.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL walk work-zone employment density coefficient (Model 26W) | 5 | 1v / 1i / 1o | — | 27 |
+| [koppelman-bhat-2006-bay-area-work-nl-employment-density-bike.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-bike.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL bike work-zone employment density coefficient (Model 26W) | 5 | 2v / 2i / 1o | — | 33 |
+| [koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-2.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-2.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL shared ride 2 work-zone employment density coefficient (Model 26W) | 5 | 3v / 2i / 1o | — | 34 |
+| [koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-3plus.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-3plus.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL shared ride 3+ work-zone employment density coefficient (Model 26W) | 5 | 3v / 2i / 1o | — | 34 |
+| [koppelman-bhat-2006-bay-area-work-nl-employment-density-transit.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-transit.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL transit work-zone employment density coefficient (Model 26W) | 5 | 2v / 2i / 1o | — | 33 |
+| [koppelman-bhat-2006-bay-area-work-nl-employment-density-walk.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-walk.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL walk work-zone employment density coefficient (Model 26W) | 5 | 2v / 2i / 1o | — | 33 |
 | [koppelman-bhat-2006-bay-area-work-nl-income-bike.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-income-bike.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL bike household income coefficient (Model 26W) | 5 | 2v / 0i / 0o | — | 27 |
 | [koppelman-bhat-2006-bay-area-work-nl-income-transit.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-income-transit.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL transit household income coefficient (Model 26W) | 4 | 1v / 0i / 0o | — | 23 |
 | [koppelman-bhat-2006-bay-area-work-nl-income-walk.yml](parameter/koppelman-bhat-2006-bay-area-work-nl-income-walk.yml) | parameter | Koppelman and Bhat 2006 Bay Area work-trip NL walk household income coefficient (Model 26W) | 4 | 1v / 0i / 0o | — | 23 |
@@ -162,6 +165,12 @@ Sorted by: kind, then alphabetically.
 | [mcfadden-1974-car-bus-logit-car-bus-cost.yml](parameter/mcfadden-1974-car-bus-logit-car-bus-cost.yml) | parameter | McFadden 1974 car–bus logit cost coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
 | [mcfadden-1974-car-bus-logit-car-bus-on-vehicle-time-x-wage.yml](parameter/mcfadden-1974-car-bus-logit-car-bus-on-vehicle-time-x-wage.yml) | parameter | McFadden 1974 car–bus logit on-vehicle time coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
 | [mcfadden-1974-car-bus-logit-family-income.yml](parameter/mcfadden-1974-car-bus-logit-family-income.yml) | parameter | McFadden 1974 car–bus logit family income coefficient (Model 1) | 4 | 1v / 0i / 0o | — | 24 |
+| [nchrp-365-1998-gamma-hbo-b.yml](parameter/nchrp-365-1998-gamma-hbo-b.yml) | parameter | NCHRP 365 gamma friction factor, home-based other exponent b | 4 | 2v / 0i / 0o | — | 24 |
+| [nchrp-365-1998-gamma-hbo-c.yml](parameter/nchrp-365-1998-gamma-hbo-c.yml) | parameter | NCHRP 365 gamma friction factor, home-based other coefficient c | 4 | 2v / 0i / 0o | — | 24 |
+| [nchrp-365-1998-gamma-hbw-b.yml](parameter/nchrp-365-1998-gamma-hbw-b.yml) | parameter | NCHRP 365 gamma friction factor, home-based work exponent b | 4 | 2v / 0i / 0o | — | 24 |
+| [nchrp-365-1998-gamma-hbw-c.yml](parameter/nchrp-365-1998-gamma-hbw-c.yml) | parameter | NCHRP 365 gamma friction factor, home-based work coefficient c | 4 | 2v / 0i / 0o | — | 24 |
+| [nchrp-365-1998-gamma-nhb-b.yml](parameter/nchrp-365-1998-gamma-nhb-b.yml) | parameter | NCHRP 365 gamma friction factor, non-home-based exponent b | 3 | 2v / 0i / 0o | — | 22 |
+| [nchrp-365-1998-gamma-nhb-c.yml](parameter/nchrp-365-1998-gamma-nhb-c.yml) | parameter | NCHRP 365 gamma friction factor, non-home-based coefficient c | 3 | 2v / 0i / 0o | — | 22 |
 | [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 14 | 8v / 7i / 1o | — | 116 |
 | [fare-mode-shift.yml](pathway/fare-mode-shift.yml) | pathway | Fare Change and Transit Patronage | 6 | 2v / 1i / 0o | — | 44 |
 | [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 7 | 2v / 5i / 0o | — | 55 |
