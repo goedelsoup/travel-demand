@@ -142,8 +142,9 @@ CURATED_SETS = {
     NL26W: [{
         "id": "mtc-1990-estimation-sample",
         "label": ("MTC 1990 Bay Area work trips: the estimation sample's values of Model 26W's "
-                  "variables, medians over its 5,029 workers. Typical of the data the coefficients "
-                  "were fitted to, not of a city."),
+                  "variables over its 5,029 workers, each as its finding states it: medians, a mean, a "
+                  "share and the file's cost divisor. Typical of the data the coefficients were "
+                  "fitted to, not of a city."),
         "parameters": [
             sample("sample_da_ovt", 3.0, "min", "verified", SAMPLE_LOS,
                    "3.0 minutes, mean 3.75 and 2.0 for 40% of workers, rising with the work zone, median 2.0",
