@@ -64,6 +64,8 @@ Sorted by: kind, then alphabetically.
 | [mcfadden-bart-forecast.yml](finding/mcfadden-bart-forecast.yml) | finding | McFadden — pre-BART logit forecast matched observed BART share once BART with walk access was set aside | 7 | 10v / 2i / 0o | 1v / 0i / 0o | 63 |
 | [miao-2016-shelter-heavy-rain-bus-ridership.yml](finding/miao-2016-shelter-heavy-rain-bus-ridership.yml) | finding | Miao, Welch & Sriraj 2016 — bus stop shelters offset little of the heavy-rain ridership loss in Utah | 5 | 2v / 2i / 0o | — | 37 |
 | [miao-2016-subway-heavy-rain-rail-ridership.yml](finding/miao-2016-subway-heavy-rain-rail-ridership.yml) | finding | Miao, Welch & Sriraj 2016 — Chicago subway stations lose less ridership on heavy-rain days than above-ground stations, and canopies do not help | 5 | 2v / 2i / 0o | — | 36 |
+| [mtc-1990-bay-area-work-sample-level-of-service.yml](finding/mtc-1990-bay-area-work-sample-level-of-service.yml) | finding | MTC 1990 Bay Area work trips — the estimation file prices driving at about 9 cents a mile, splits a car's cost among 2 and 3.5 riders, and adds 5 and 7 minutes in the vehicle for the shared rides | 6 | 8v / 5i / 1o | 3v / 0i / 0o | 55 |
+| [mtc-1990-bay-area-work-sample-workers.yml](finding/mtc-1990-bay-area-work-sample-workers.yml) | finding | MTC 1990 Bay Area work trips — the estimation sample's workers have a median household income of 55 thousand 1990 dollars and one vehicle each, and 29% work in a CBD zone | 5 | 7v / 3i / 0o | 1v / 1i / 0o | 42 |
 | [nordbakke-olsen-2019-rain-car-reliance-by-sex.yml](finding/nordbakke-olsen-2019-rain-car-reliance-by-sex.yml) | finding | Nordbakke & Olsen 2019 — sex does not predict saying one always drives in rain, among Oslo and Stavanger adults who are not habitual drivers | 5 | 4v / 1i / 0o | — | 40 |
 | [novales-2021-rain-boarding-lost-time.yml](finding/novales-2021-rain-boarding-lost-time.yml) | finding | Novales et al. 2021 — heavy rain adds 1.6 seconds to boarding at a sheltered A Coruña bus stop | 4 | 4v / 1i / 0o | — | 37 |
 | [paulley-2006-fare-elasticities.yml](finding/paulley-2006-fare-elasticities.yml) | finding | Paulley et al. 2006 — UK bus fare elasticity about −0.4 short run, −1.0 long run | 6 | 3v / 0i / 0o | 2v / 0i / 0o | 34 |
@@ -120,7 +122,7 @@ Sorted by: kind, then alphabetically.
 | [utrecht.yml](jurisdiction/utrecht.yml) | jurisdiction | Utrecht | 3 | 1v / 0i / 0o | — | 16 |
 | [zhuhai.yml](jurisdiction/zhuhai.yml) | jurisdiction | Zhuhai | 3 | 1v / 0i / 0o | — | 16 |
 | [activity-based.yml](model/activity-based.yml) | model | Activity-Based Model | 2 | 0v / 1i / 0o | — | 20 |
-| [koppelman-bhat-2006-bay-area-work-nested-logit.yml](model/koppelman-bhat-2006-bay-area-work-nested-logit.yml) | model | Koppelman and Bhat 2006 Bay Area Work-Trip Nested Logit (Model 26W) | 4 | 7v / 1i / 0o | — | 40 |
+| [koppelman-bhat-2006-bay-area-work-nested-logit.yml](model/koppelman-bhat-2006-bay-area-work-nested-logit.yml) | model | Koppelman and Bhat 2006 Bay Area Work-Trip Nested Logit (Model 26W) | 6 | 8v / 2i / 0o | 2v / 0i / 0o | 54 |
 | [mcfadden-1974-car-bus-logit.yml](model/mcfadden-1974-car-bus-logit.yml) | model | McFadden 1974 Bay Area Car–Bus Logit | 3 | 6v / 2i / 1o | — | 33 |
 | [mixed-logit.yml](model/mixed-logit.yml) | model | Mixed Logit | 2 | 0v / 1i / 0o | — | 16 |
 | [multinomial-logit.yml](model/multinomial-logit.yml) | model | Multinomial Logit | 3 | 6v / 1i / 0o | — | 34 |
