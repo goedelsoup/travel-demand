@@ -1,0 +1,42 @@
+class: finding
+label: MTC 1990 Bay Area work trips — the estimation sample's workers have a median household income of 55 thousand 1990 dollars and one vehicle each, and 29% work in a CBD zone
+description: |
+  The 5,029 workers Model 26W was fitted to, read from the course's own estimation file.
+  [verified] Source: [MTC 1990 work mode choice data](../../catalog/larch-mtc-work-1990-mode-choice-data.md).
+  Household income has median 55.0 and mean 58.5 thousand 1990 dollars, 10th and 90th
+  percentiles 22.5 and 112.5, coded at fifteen bracket midpoints. [verified] Vehicles a worker
+  has median 1.00 and mean 1.33, 10th and 90th percentiles 0.50 and 2.00; 3.2% of workers have
+  none and 47.5% exactly one. [verified] 12.2% work in a core CBD zone and 16.7% in a non-core
+  one, 28.9% in either, the dummy Model 26W's CBD terms read. [verified] The median trip is 7.67
+  miles and the mean 11.73. [verified] They chose drive alone 72.3%, shared ride 2 10.3%,
+  shared ride 3+ 3.2%, transit 9.9%, bike 1.0% and walk 3.3%. [verified]
+  These are the values at which Model 26W's coefficients describe the data best, so a split at
+  them sits in the middle of what it was fitted to. [inference] They describe Bay Area workers
+  in 1990 and are typical of nothing else: no source read gives the income, vehicles or CBD
+  share of a generic city's workers, and who lives in a city is not this corpus's to hold.
+  [inference] The income is in the money Model 26W's cost-by-income term is in, so a game that
+  takes the sample's median takes it without a price year. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 55.0
+  effect_unit: median household income, thousands of 1990 dollars
+  study_period: "1990"
+  conditions: |
+    5,029 home-to-work trips, MTC San Francisco Bay Area Household Travel Survey, 1990, as
+    distributed with Larch and reproducing Koppelman and Bhat's Tables 5-1, 6-13 and 9-3. One
+    row per worker; medians and shares over all 5,029, unweighted. [verified]
+  standing: verified
+links:
+  - target: ../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
+    relationship: describes-the-sample-of
+    claim_tag: verified
+    source: larch-mtc-work-1990-mode-choice-data
+  - target: ../segment/commuters.yml
+    relationship: describes
+    claim_tag: inference
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/larch-mtc-work-1990-mode-choice-data.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of

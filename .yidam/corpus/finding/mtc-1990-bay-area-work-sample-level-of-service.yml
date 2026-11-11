@@ -1,0 +1,55 @@
+class: finding
+label: MTC 1990 Bay Area work trips — the estimation file prices driving at about 9 cents a mile, splits a car's cost among 2 and 3.5 riders, and adds 5 and 7 minutes in the vehicle for the shared rides
+description: |
+  How the course's own estimation file sets each mode's times and costs, read from the file.
+  [verified] Source: [MTC 1990 work mode choice data](../../catalog/larch-mtc-work-1990-mode-choice-data.md).
+  Outside the CBDs drive alone costs 9.19 cents a mile plus 6.2 cents a trip by least squares,
+  and its cost a mile has median 9.79 over all workers. [verified] Work zones in the CBD add
+  much more, 388 cents a trip in the core and 26 in the non-core, which reads as parking; the
+  file names no component. [inference] Its cents are 1990 cents, as Model 26W's are. [inference]
+  Shared ride 2 costs drive alone's cost divided by 2.00, and shared ride 3+ divided by 3.50,
+  on nine cases in ten and to within a few hundredths on the rest. [verified] So the file
+  splits a car's cost among 3.5 riders in a shared ride of three or more [inference], where the
+  161 who chose one record a mean of 3.90 and a median of 3 [verified].
+  Shared ride 2 takes 5.0 minutes longer in the vehicle than drive alone and shared ride 3+ 7.0,
+  as median and on two cases in three; 105 cases have shared ride 3+ faster. Both carry drive
+  alone's out-of-vehicle time exactly. [verified] Drive alone's out-of-vehicle time is a median
+  3.0 minutes, mean 3.75 and 2.0 for 40% of workers, rising with the work zone, median 2.0
+  outside the CBDs, 4.5 in the non-core and 7.5 in the core, and not with distance. [verified]
+  A bike covers a median 10.8 miles an hour in the vehicle and 9.3 over its whole time; bike is
+  available to 12 miles and walk, at a median 2.78 miles an hour, to 4. [verified]
+  These are the conventions of one file, built from MTC's skims by whoever prepared it, not
+  measurements of riders or cyclists. [inference] Who chose the 3.5, the 5 and 7 minutes and
+  the out-of-vehicle times, and on what evidence, is [open]. They are the times and costs
+  Model 26W's coefficients were estimated against, so they are the values its coefficients
+  presuppose; that makes them typical of the model's data and of no city's streets. [inference]
+properties:
+  method: cross-sectional
+  effect_value: 3.5
+  effect_unit: riders a shared ride of three or more is costed at, drive-alone cost divided by it
+  study_period: "1990"
+  conditions: |
+    The 22,033 available-alternative rows for 5,029 home-to-work trips in the Larch copy of the
+    course's estimation file, with MTC zone-to-zone level of service. Drive alone is available
+    to 4,755 workers, transit to 4,003, bike to 1,738 and walk to 1,479. Medians are over the
+    rows where a mode is available, unweighted. [verified]
+  standing: verified
+links:
+  - target: ../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
+    relationship: describes-the-sample-of
+    claim_tag: verified
+    source: larch-mtc-work-1990-mode-choice-data
+  - target: ../generalized-cost/out-of-vehicle-time.yml
+    relationship: describes
+    claim_tag: verified
+    source: larch-mtc-work-1990-mode-choice-data
+  - target: ../generalized-cost/monetary-cost.yml
+    relationship: describes
+    claim_tag: verified
+    source: larch-mtc-work-1990-mode-choice-data
+  - target: ../jurisdiction/united-states.yml
+    relationship: observed-in
+  - target: ../../catalog/larch-mtc-work-1990-mode-choice-data.md
+    relationship: cites
+  - target: ../finding.ont.yml
+    relationship: instance-of
