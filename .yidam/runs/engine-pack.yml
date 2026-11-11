@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: 9afdfc450e940e1a4d2578cd93a72882ec4b47f09e54a0963e88c73f42e7fae3
+input_state: fdf9bca6b6e8f6e857c23d29279a3a2afe9738a0f723e087394c9195dcd3a434
 input:
-  commit: 1de1297527abde3f80725b8a8a4466822515e46e
+  commit: 0bebf6c404590d7290a73232a5cb8aefc288102d
   manifest_sha256: 0a62ed7ad14737bced5fb8f9867da912a4347f7e7020e0e6b00a35f7accdcbd9
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -30,7 +30,7 @@ input:
   - .yidam/corpus/finding/mtc-1990-bay-area-work-sample-level-of-service.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: e1e07d4f3f9772cea8aa7f0ce986123749c4551e3c0f8e0353c0c9fd7a8f9412
+    sha256: 64879161eef1dbf5af55b5f1328fe6103718fd29734d259a87ce6b6bc8c245db
   - path: .yidam/corpus/finding/mtc-1990-bay-area-work-sample-level-of-service.yml
     sha256: 99f9700a3218048b1732a449ed115390f20cb175e551172054ea9ab21fd7f5ec
   - path: .yidam/corpus/finding/mtc-1990-bay-area-work-sample-workers.yml
@@ -155,6 +155,6 @@ writes:
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 43231af2e34aca51fb9a92e4cf852760d5a41c0dcead5da3fb097da19b3475d3
+  sha256: 0b90a6f059916e8bd37a977c6d1fb0aea74140322b7eb16b9f93e26109006074
 - path: .yidam/computed/engine-pack.json
-  sha256: 1b000c9618ca9d260399468e01f2bc53adc835a0ed3c6252a499e437509b06f2
+  sha256: e7b7cc3c1e36dab9a19f4ef33cfd01d27190422a752862c023ea5697fc851941

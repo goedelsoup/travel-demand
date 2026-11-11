@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "travel-demand",
-  "corpus_commit": "1de1297527abde3f80725b8a8a4466822515e46e",
+  "corpus_commit": "0bebf6c404590d7290a73232a5cb8aefc288102d",
   "produced_by": {
     "kind": "capability",
     "name": "travel-demand/.yidam/capabilities/engine-pack.py",
@@ -305,7 +305,7 @@
         },
         {
           "id": "mtc-1990-estimation-sample",
-          "label": "MTC 1990 Bay Area work trips: the estimation sample's values of Model 26W's variables, medians over its 5,029 workers. Typical of the data the coefficients were fitted to, not of a city.",
+          "label": "MTC 1990 Bay Area work trips: the estimation sample's values of Model 26W's variables over its 5,029 workers, each as its finding states it: medians, a mean, a share and the file's cost divisor. Typical of the data the coefficients were fitted to, not of a city.",
           "parameters": [
             {
               "name": "sample_da_ovt",
