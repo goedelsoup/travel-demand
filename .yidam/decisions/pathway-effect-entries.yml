@@ -1,0 +1,47 @@
+id: pathway-effect-entries
+summary: "A pathway's `effect` is a list of records whose `claim_tag` is each entry's own standing, not the coined `type: effect` that no check read"
+context: |
+  `pathway.effect` was declared `type: effect`, a type the class contract does not define.
+  Each value is a list of entries, and each entry carries a `claim_tag` and a `source`. No
+  check read any of it. Measured at the cli/v0.27.0 pin, before this change:
+    - `property-type-unknown` reported the coined type, so a dead `source`, a misspelled key
+      or a `claim_tag` of `definitely-true` would all have passed.
+    - `claim-property-undeclared` reported 12 entries, across five pathways, whose
+      `claim_tag: verified` was counted as no claim at all.
+  The engine-pack decision recorded the consequence as a candidate open question
+  (`engine-pack.yml`): a figure stated only in an entry, such as Stockholm's +4.5% transit
+  patronage, has no standing that can be quoted. It tied this to goedelsoup/yidam#1391.
+  That issue is fixed by `type: list` with `fields:` (yidam RFC-0050), which this repository
+  has been able to use since it re-vendored at cli/v0.27.0.
+decision: |
+  Declare `effect` as `type: list` with `fields:`, a closed record of the seven keys that
+  every existing entry already carries:
+    - `measure` (string, required): the travel-measure moved, by its node's file stem.
+    - `sign` (string, required): one of increases, decreases or ambiguous, the same set as
+      `direction_of_effect`.
+    - `magnitude` (number) and `unit` (string).
+    - `horizon` (string): one of short-run, long-run or unstated.
+    - `claim_tag` (claim, required): the entry's own standing.
+    - `source` (ref, required): the catalog entry the figure is read from.
+  No instance changes. Each entry's `claim_tag` is now a claim of its own, and each `source`
+  is checked to resolve.
+rationale: |
+  Measured after the change: the 12 `claim-property-undeclared` findings and the
+  `property-type-unknown` finding are gone, and lint adds none. Verified claims go from 754
+  to 766, one for each entry. Every `source` resolves, and the pathways' own `standing` is
+  unchanged.
+
+  Alternatives considered:
+    - Renaming `claim_tag` inside the entries. That would hide the standing rather than count
+      it. The entries are evidence, so their tag belongs in the claim count.
+    - Bracketed tags in each entry's `unit` text. The tag would then sit in a property that is
+      not prose, and nothing would check the `source` beside it.
+    - Leaving `magnitude`, `unit` and `horizon` optional, as here, rather than required. Every
+      entry holds them today. Requiring them would refuse a future entry that has a sign from
+      a source but no magnitude, and that is a finding the corpus should still be able to
+      hold.
+  `measure` stays a string and not a ref. The entries name a measure by its file stem, and
+  the pathway's `changes` edge already resolves the measure as a node.
+
+  Not settled here: whether the engine pack should now quote entry figures. That is the
+  engine-pack calculator's question, and it is answered when the calculator next runs.
