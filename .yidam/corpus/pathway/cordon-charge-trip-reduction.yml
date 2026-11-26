@@ -8,6 +8,8 @@ description: |
   Weekday cordon crossings fell 21.0% in the 2006 trial and 22.1% in 2013, both against 2005,
   and by between 18.1% and 21.4% in each year from 2007 to 2012. [verified]
   Public transport passengers rose around 4–5% with the charges. [verified]
+  The paper gives no year with that figure, but states it within its account of the 2006 trial,
+  as the outcome against the trial's forecast of 6%. [inference]
   Source: [Eliasson 2014](../../catalog/eliasson-2014-stockholm-charges-overview.md).
   Away from the cordon, traffic fell much less. In the trial, inner-city streets were down 8–9%,
   outer roads about 5–6%, and ring roads level on average. Road-traffic CO2, estimated from
@@ -67,7 +69,7 @@ properties:
     - measure: transit-patronage
       sign: increases
       magnitude: 4.5
-      unit: percent change in public transport passengers, Stockholm 2006 (range 4–5)
+      unit: percent change in public transport passengers, Stockholm 2006 trial (range 4–5; the trial is read from the paper's context, not stated with the figure)
       horizon: short-run
       claim_tag: verified
       source: eliasson-2014-stockholm-charges-overview
