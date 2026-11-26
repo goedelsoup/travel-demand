@@ -171,7 +171,7 @@ Sorted by: kind, then alphabetically.
 | [nchrp-365-1998-gamma-hbw-c.yml](parameter/nchrp-365-1998-gamma-hbw-c.yml) | parameter | NCHRP 365 gamma friction factor, home-based work coefficient c | 4 | 2v / 0i / 0o | — | 24 |
 | [nchrp-365-1998-gamma-nhb-b.yml](parameter/nchrp-365-1998-gamma-nhb-b.yml) | parameter | NCHRP 365 gamma friction factor, non-home-based exponent b | 3 | 2v / 0i / 0o | — | 22 |
 | [nchrp-365-1998-gamma-nhb-c.yml](parameter/nchrp-365-1998-gamma-nhb-c.yml) | parameter | NCHRP 365 gamma friction factor, non-home-based coefficient c | 3 | 2v / 0i / 0o | — | 22 |
-| [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 14 | 8v / 7i / 1o | — | 116 |
+| [cordon-charge-trip-reduction.yml](pathway/cordon-charge-trip-reduction.yml) | pathway | Cordon Charge Trip Reduction | 14 | 9v / 7i / 1o | — | 117 |
 | [fare-mode-shift.yml](pathway/fare-mode-shift.yml) | pathway | Fare Change and Transit Patronage | 6 | 2v / 1i / 0o | — | 44 |
 | [induced-demand.yml](pathway/induced-demand.yml) | pathway | Induced Demand from Road Capacity | 7 | 2v / 5i / 0o | — | 55 |
 | [peak-spreading.yml](pathway/peak-spreading.yml) | pathway | Peak Spreading | 13 | 13v / 7i / 0o | — | 104 |

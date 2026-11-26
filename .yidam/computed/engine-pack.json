@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "travel-demand",
-  "corpus_commit": "3f879794af9d2b57f09c2a2fcf11d71fa5268b5e",
+  "corpus_commit": "e2928b7829e92445a24ff72301b4dfcd8aade01d",
   "produced_by": {
     "kind": "capability",
     "name": "travel-demand/.yidam/capabilities/engine-pack.py",
@@ -572,6 +572,25 @@
         "node": "pathway/cordon-charge-trip-reduction.yml",
         "span": "22.1% in 2013, both against 2005,",
         "tier_span": "and by between 18.1% and 21.4% in each year from 2007 to 2012. [verified]"
+      }
+    },
+    {
+      "id": "stockholm-charge-raises-transit-patronage",
+      "cause": "policy-instrument/stockholm-congestion-tax.yml",
+      "mechanism": "pathway/cordon-charge-trip-reduction.yml",
+      "measure": "travel-measure/transit-patronage.yml",
+      "sign": "increase",
+      "magnitude": {
+        "value": 4.5,
+        "unit": "%",
+        "relative": true,
+        "basis": "Stockholm public transport passengers with the charges; the midpoint of the 'around 4-5%' rise Eliasson 2014 (p.15) states"
+      },
+      "tier": "verified",
+      "source": {
+        "node": "pathway/cordon-charge-trip-reduction.yml",
+        "span": "Public transport passengers rose around 4–5% with the charges. [verified]",
+        "note": "The source gives a range, around 4-5%; 4.5 is its midpoint, the value the pathway's effect list gives."
       }
     },
     {
