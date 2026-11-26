@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "travel-demand",
-  "corpus_commit": "e2928b7829e92445a24ff72301b4dfcd8aade01d",
+  "corpus_commit": "7d97893dd58dbd2a4df7cead0db2d39489d4248b",
   "produced_by": {
     "kind": "capability",
     "name": "travel-demand/.yidam/capabilities/engine-pack.py",
