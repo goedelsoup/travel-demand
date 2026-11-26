@@ -208,6 +208,15 @@ EFFECTS = [
      "tier": "verified",
      "source": src(CORDON, "22.1% in 2013, both against 2005,",
                    "and by between 18.1% and 21.4% in each year from 2007 to 2012. [verified]")},
+    {"id": "stockholm-charge-raises-transit-patronage", "cause": "policy-instrument/stockholm-congestion-tax.yml",
+     "mechanism": CORDON, "measure": "travel-measure/transit-patronage.yml",
+     "sign": "increase",
+     "magnitude": pct(4.5, "Stockholm public transport passengers with the charges; the midpoint "
+                           "of the 'around 4-5%' rise Eliasson 2014 (p.15) states"),
+     "tier": "verified",
+     "source": src(CORDON, "Public transport passengers rose around 4–5% with the charges. [verified]",
+                   note="The source gives a range, around 4-5%; 4.5 is its midpoint, the value "
+                        "the pathway's effect list gives.")},
     {"id": "london-charge-cuts-zone-vkt", "cause": LONDON,
      "mechanism": CORDON, "measure": "travel-measure/vehicle-kilometres-travelled.yml",
      "sign": "decrease",
