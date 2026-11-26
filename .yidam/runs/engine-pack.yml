@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: dcde99f5612a2c89871e21fa7e23d5dc59bf39db0f8f7354bf7c05faa9af5342
+input_state: f2c00b88ebb18adf31761c94fe1cabc47f473a2092941a540cdf1460ca18389b
 input:
-  commit: e2928b7829e92445a24ff72301b4dfcd8aade01d
+  commit: 7d97893dd58dbd2a4df7cead0db2d39489d4248b
   manifest_sha256: 0a62ed7ad14737bced5fb8f9867da912a4347f7e7020e0e6b00a35f7accdcbd9
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -142,7 +142,7 @@ input:
   - path: .yidam/corpus/parameter/nchrp-365-1998-gamma-nhb-c.yml
     sha256: cbc104a4ba45808b842ebb507b8235575aa16cb37db2dc59c4eadc9c4911116d
   - path: .yidam/corpus/pathway/cordon-charge-trip-reduction.yml
-    sha256: 1b54215c42ad1c5e5487919c911183e403e6ba649e16ede021734e91b168e88b
+    sha256: a55c7061cd6499b2c7e0202b880e1b58612baf7b1263b744fd9fad795597e37e
   - path: .yidam/corpus/pathway/fare-mode-shift.yml
     sha256: 95e67dee9a58569abe9d1016f51578a45c4c4dfb95b96303239974e1d753acd2
   - path: .yidam/corpus/pathway/induced-demand.yml
@@ -163,12 +163,12 @@ input:
     sha256: bcfd95e94c120cb84ff8fecc685c7749f57b439d8f0463b3c8da4fa10cc4d512
   - path: .yidam/corpus/valuation/vkt-lane-km-elasticity.yml
     sha256: 273a5ab97a453366ec48e26d68d8832fc6da72cb70f22283e8d990282c3809e3
-  resolved_graph_sha256: f0a63c26c7dc88975202a8c94357816adc423bdb7770397cb0b6016386dcc0fd
+  resolved_graph_sha256: ea6506e4c8b5b4dea9dc4e422a4e01b4386247b00d0b479171441108d1c4e138
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 5b64f4da1f59294c8dca56c7863675bdc803bdb92d0a18b5752f54c1d4dfbbd1
+  sha256: 1f14e4801a191f480a12c43fbffe474f52690d9ee337d910b92fe2288be247c9
 - path: .yidam/computed/engine-pack.json
-  sha256: 97904ac4ff0771aa15be0b2121499dd00ddf102d8c97673bc07647007465f974
+  sha256: c25a9303a5b00836c9a2c9e02272458a4bf85dc08e4ca5f7df368fe5d330083f

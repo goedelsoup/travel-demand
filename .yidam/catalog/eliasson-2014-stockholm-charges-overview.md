@@ -23,6 +23,8 @@ author's journal papers.
 
 The whole paper. Read again by its extracted text on 2026-11-11 for the days the charge runs
 (the PDF, 1,380,241 bytes, sha256 fd91daee…a7e4).
+Read again on 2026-11-26 at pp.15 and 27, the same file by size and hash, for the
+period of the transit figure.
 
 ## What it establishes
 
@@ -52,7 +54,15 @@ The whole paper. Read again by its extracted text on 2026-11-11 for the days the
   sketchily implemented, if at all".
 - **Elasticity**. Rose from −0.70 (2006) to −0.85 (2009 on), citing Börjesson et al. 2012.
 - **Queues** (p.11). Delay on arterials fell as in the WCTR summary.
-- **Transit** (p.15). Passengers rose "around 4-5%".
+- **Transit** (p.15, §3.7; p.27, §5.2). "Drivers switching from car to public transport meant
+  that the number of passengers in the transit system increased by around 4‐5%." No year is
+  given with the figure. [verified] §3.7 opens with "The Stockholm trial consisted not only by
+  congestion charges but also of an extension of public transit services", and p.27 restates
+  the figure as the outcome against the trial's forecast: the model predicted a 6% increase,
+  "in reality, around half of the drivers did in fact switch to public transport, leading to an
+  increase of passenger volumes of 4‐5%." [verified] So the figure is the 2006 trial's.
+  [inference] At most 0.1% of the 22% cordon reduction is ascribed to the trial's extra buses
+  (p.15, citing Eliasson et al. 2009). [verified]
 - **Referendum** (p.3, p.17). September 2006, 53% of valid votes in the city for keeping the
   charges; reintroduced permanently in August 2007.
 
