@@ -367,7 +367,7 @@ Then read each template file in `sadhana/`:
   `sadhana/root/PRACTICE.md`
 - `sadhana/config.toml`
 - every file in `sadhana/github/workflows/` — run `ls sadhana/github/workflows/` and read
-  each one; do not assume a fixed list (#589)
+  each one; do not assume a fixed list
 - `sadhana/sangha/README.md` (and PROTOCOL.md, electors.md, resolutions/, positions/) —
   **only if `governance: collective`**; skip these five reads entirely in single-elector mode
 
@@ -423,6 +423,7 @@ specific path, **overwriting yidam's own copy**:
 sadhana/root/README.md            → README.md            (overwrites yidam's)
 sadhana/root/AGENTS.md            → AGENTS.md            (overwrites yidam's)
 sadhana/root/CLAUDE.md            → .claude/CLAUDE.md    (overwrites yidam's)
+sadhana/root/claude-settings.json → .claude/settings.json (yidam keeps no copy)
 sadhana/root/mise.toml            → mise.toml            (overwrites yidam's)
 sadhana/root/mise.overrides.toml  → mise.overrides.toml  (yidam keeps no copy)
 sadhana/root/gitattributes        → .gitattributes       (overwrites yidam's)
@@ -430,9 +431,10 @@ sadhana/root/gitignore            → .gitignore           (overwrites yidam's)
 sadhana/root/PRACTICE.md          → PRACTICE.md          (yidam keeps no copy)
 ```
 
-Overwrite all six now. Do not merge yidam's content into them. `PRACTICE.md` and
-`mise.overrides.toml` install new rather than overwriting; step 8.5's `yidam regen` fills
-`PRACTICE.md`'s block.
+Overwrite all six now. Do not merge yidam's content into them. `PRACTICE.md`,
+`mise.overrides.toml` and `.claude/settings.json` install new rather than overwriting;
+step 8.5's `yidam regen` fills `PRACTICE.md`'s block. In existing-repo mode, keep an existing
+`.claude/settings.json` and run `yidam migrate scaffold` after step 8 to add the hooks.
 [why](bootstrap.evidence.md#overwrite-do-not-merge)
 
 **`.github/workflows/` — replace the directory, do not overwrite files inside it.** In
@@ -494,13 +496,13 @@ foundational_type:           # omit this field entirely if alignment is "none"
   iri: <url>                 # optional — the IRI that type has in that ontology, e.g.
                              #   BFO: http://purl.obolibrary.org/obo/BFO_0000002
                              #   UFO: https://purl.org/nemo/gufo#Relator
-                             # `export-rdf` emits it as skos:exactMatch. Omit it if you have
-                             # not looked it up; the alignment still exports without it.
+                             # `export --format rdf` emits it as skos:exactMatch. Omit it if you
+                             # have not checked it; the alignment exports without it.
 description: |
   <one sentence — what this class of thing is and why it is irreducible>
 properties:
   - name: <field>
-    type: string | date | ref | text
+    type: string | date | ref | text | number | claim | list
     description: <one line>
 edges:
   - relationship: <verb phrase>
@@ -858,10 +860,11 @@ operations and stage the result directly:
 ```
 mkdir -p .yidam/.vendor
 mv yidam/prelude .yidam/.vendor/prelude
+rm -r .yidam/.vendor/prelude/skills
 ```
 
-`yidam/sdks/` is not part of the prelude and is not vendored. A derived repository builds none
-of it, so it goes with the rest of `yidam/`.
+Neither `yidam/sdks/` nor this skill is vendored. A derived repository builds none of the
+first and never runs the second; `yidam-vendor-update` drops both.
 
 **Then vendor the domain libraries this corpus asked for, and none other.** `yidam/domains/`
 is fifteen domain libraries in three languages each, beside the prelude rather than inside it.
@@ -876,7 +879,7 @@ for d in <selected> README.md parity; do mv "yidam/domains/$d" .yidam/.vendor/do
 
 `prelude_domains` is also what `mise run yidam-vendor-update` reads: it copies exactly the
 named domains into `.yidam/.vendor/domains/` on every update. Write the field even when it is
-empty, because the empty list is a decision and the task reads it as one (#808).
+empty, because the empty list is a decision and the task reads it as one.
 
 **Then vendor the packs `prelude_sources` pins, the same way**, appending the record
 `yidam-vendor-update` writes: the pin as spelled there, and `origin` and `commit` from
@@ -933,7 +936,17 @@ origin    = "git@github.com:goedelsoup/yidam.git"
 commit    = "<40-char sha, or unknown>"
 template  = "untagged"
 committed = "<YYYY-MM-DD — the date of that commit>"
+release   = "unreleased"
 ```
+
+**Check whether the template is already behind:**
+
+```
+mise run yidam-vendor-status
+```
+
+If it names a newer release, tell the user which, and that `mise run yidam-vendor-update`
+adopts it after genesis. Do not stop. If the origin is unreachable, say so and continue.
 
 Then commit the whole vendor step as one event:
 
