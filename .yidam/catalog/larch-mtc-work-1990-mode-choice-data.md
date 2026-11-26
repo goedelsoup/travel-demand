@@ -1,6 +1,6 @@
 ---
 name: MTC 1990 Bay Area work mode choice data, as distributed with Larch (MTCwork.csv.gz)
-description: "The estimation file behind Koppelman and Bhat's work-trip mode choice models: 22,033 available-alternative rows for 5,029 San Francisco Bay Area home-to-work trips from MTC's 1990 survey, with the variable names of the course's LIMDEP command file. It reproduces Table 5-1's availabilities, shares and mean times and costs, and refitting Model 17W on it returns Table 6-13's log-likelihood, −3444.185, and every coefficient and t-statistic. Refitting Model 26W, the nested logit, returns Table 9-3's log-likelihood, −3440.601, and all 28 of its estimates to the printed precision, except the bike income coefficient, which comes out at −0.0097 where the table prints −0.0970. Motorized and bike total time is in-vehicle plus out-of-vehicle time. The work-zone employment density the coefficients multiply has mean 79.3, median 24.0 and maximum 1,068 over the 5,029 workers, and 431 on average for the 613 who work in the core CBD — far below what employees per square mile would be, so the course's printed unit cannot be the scale of the variable. The file states no units. Its workers have a median household income of 55.0 thousand 1990 dollars and a median of 1.00 vehicle a worker, and 28.9% work in a CBD zone. It prices driving at about 9 cents a mile plus a charge by work zone, gives shared ride 2 half and shared ride 3+ 1/3.5 of drive alone's cost, and 5.0 and 7.0 more minutes in the vehicle with the same out-of-vehicle time, which is a median 3.0 minutes driving alone; bikes cover a median 10.8 miles an hour in the vehicle. The 161 who chose shared ride 3+ record a mean occupancy of 3.90."
+description: "The estimation file behind Koppelman and Bhat's work-trip mode choice models: 22,033 available-alternative rows for 5,029 San Francisco Bay Area home-to-work trips from MTC's 1990 survey, with the variable names of the course's LIMDEP command file. It reproduces Table 5-1's availabilities, shares and mean times and costs, and refitting Model 17W on it returns Table 6-13's log-likelihood, −3444.185, and every coefficient and t-statistic. Refitting Model 26W, the nested logit, returns Table 9-3's log-likelihood, −3440.601, and all 28 of its estimates to the printed precision, except the bike income coefficient, which comes out at −0.0097 where the table prints −0.0970. Motorized and bike total time is in-vehicle plus out-of-vehicle time. The work-zone employment density the coefficients multiply has mean 79.3, median 24.0 and maximum 1,068 over the 5,029 workers, and 431 on average for the 613 who work in the core CBD — far below what employees per square mile would be, so the course's printed unit cannot be the scale of the variable. The file states no units. Its workers have a median household income of 55.0 thousand 1990 dollars and a median of 1.00 vehicle a worker, and 28.9% work in a CBD zone; the work zone is the column named `hmzone`, the two zone columns being swapped against their names. It prices driving at about 9 cents a mile plus a charge by work zone, gives shared ride 2 half and shared ride 3+ 1/3.5 of drive alone's cost, and 5.0 and 7.0 more minutes in the vehicle with the same out-of-vehicle time, which is a median 3.0 minutes driving alone; bikes cover a median 10.8 miles an hour in the vehicle. The 161 who chose shared ride 3+ record a mean occupancy of 3.90."
 type: dataset
 obtained: true
 retrieved: 2026-11-10
@@ -122,12 +122,24 @@ by a script, not committed: no calculator here reads it.
   2.78 miles an hour; walk is available only to 4.00 miles. Drive alone's `dist` over
   in-vehicle time is a median 30.2.
 - **Transit fare** [verified]. Transit `totcost` runs 55 to 500, median 100.
+- **Which zone column is the workplace** [verified]. The work-zone attributes `wkempden`,
+  `wkpopden`, `wkccbd` and `wknccbd` are constant within each value of `hmzone` (913 zones, none
+  with two values) and vary within 832 of the 973 values of `wkzone`. The residence attributes
+  `rsempden` and `rspopden` are constant within `wkzone` and vary within `hmzone`. So the two
+  zone columns are swapped against their names, and the workplace is `hmzone`. [inference]
+  Counted that way, 30 work zones are core CBD and 183 non-core CBD. [verified]
 
 ## What it does not establish
 
 The unit of any density variable. Which of the costs are operating cost, parking or tolls, and
 who chose the 3.5, the 5 and the 7 minutes, or the out-of-vehicle times. Who prepared the file from MTC's survey and skims, and when.
 The course's other nested logits, 23W to 31W, which were not refitted here.
+
+## Defects
+
+- **Swapped zone columns.** `hmzone` carries the work zone's attributes and `wkzone` the
+  residence's, as set out above; a reader keying work-zone density or CBD status by `wkzone`
+  gets 973 "zones" of mixed values. Per-worker figures are unaffected.
 
 ## Access constraints
 

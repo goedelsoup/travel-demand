@@ -5,6 +5,12 @@ description: |
   perceptions varying across travellers. Flows therefore spread over near-shortest routes instead
   of collapsing onto the single shortest one. [inference] With logit perception errors, the route
   split at each iteration is a multinomial logit over route costs. [inference]
+  No source in the corpus gives that logit's dispersion for any city, and the pages of
+  [NCHRP 365](../../catalog/nchrp-365-1998-travel-estimation-techniques.md) read give none.
+  [verified] As the dispersion grows, perceptions sharpen and SUE tends to deterministic user
+  equilibrium, in which every used route has the least cost. [inference] An engine that runs
+  deterministic equilibrium is therefore running SUE's limit, which no source read fixes as
+  wrong or right for a city; which of the two to run, and at what dispersion, is [open].
 properties:
   equilibrium_concept: stochastic-user-equilibrium
   temporal_resolution: static

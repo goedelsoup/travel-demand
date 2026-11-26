@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: fdf9bca6b6e8f6e857c23d29279a3a2afe9738a0f723e087394c9195dcd3a434
+input_state: bb0c2ca4493c2e78cfea1b1f52f315e19053dbaa3dc85bda2e58251ee9cfc11f
 input:
-  commit: 0bebf6c404590d7290a73232a5cb8aefc288102d
+  commit: 3f879794af9d2b57f09c2a2fcf11d71fa5268b5e
   manifest_sha256: 0a62ed7ad14737bced5fb8f9867da912a4347f7e7020e0e6b00a35f7accdcbd9
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -46,11 +46,13 @@ input:
   - path: .yidam/corpus/model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
     sha256: d4dbfbc869639420b8db3276835b24e7d4139dcfe23251c2856fdb7204992771
   - path: .yidam/corpus/model/mcfadden-1974-car-bus-logit.yml
-    sha256: da5dc44700e4a8584e39333d01e3a903d34c7d6979ee7abdf40444cd51b2939b
+    sha256: 344d05061a4461c74dfb57f61972f11ba66d8daccdf57a7a22a1cc8282026f92
   - path: .yidam/corpus/model/mixed-logit.yml
     sha256: b0ca940393621e5a89cce2b71c67361b03a3dc316ce6a85d3d3184b254d00db5
   - path: .yidam/corpus/model/multinomial-logit.yml
     sha256: 98d58dce30ebe965dc263655ce8ffb7f026ae14afea59b8a0c63fd34c1af06dc
+  - path: .yidam/corpus/model/nchrp-365-1998-gamma-gravity-model.yml
+    sha256: 595250056e53e0ef5e8786592b2b17573e45bf95f19ef15f667f330b17a52f14
   - path: .yidam/corpus/model/nested-logit.yml
     sha256: ffafc578b18a1798bb9f3a8ae62467a537ae2be5f266db8117565402d8b090c1
   - path: .yidam/corpus/parameter/ACTIONS.md
@@ -80,15 +82,15 @@ input:
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-cost-by-income.yml
     sha256: aa64c9eee94baa3b305397bd5355aec97a9431de5dbe7f85a18e4c388ac436ce
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-bike.yml
-    sha256: 76f44e9e8bccd9f87bb10e6bfb3ddb2e3d5868ff30d8ec10d3c68d58ea79d709
+    sha256: 1a26349933f7379362f28f11e7507d60843e28e41d98c91048d2a27b7ac587e3
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-2.yml
-    sha256: 4d1a258a7f2a4d5ac95539c179c4b73b1d615499a86b087e89ce91a29ecf011e
+    sha256: 6fbfc8d58a770ae6e065e160d8aef3018c9b76e57ea6b6f048082c2394853f5e
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-3plus.yml
-    sha256: a5a1a0525b7e80daa0239ef799ed1e65a3d8e50b4c6ee27813ab1ede36c06f72
+    sha256: 9ee536be7b463286eb179d9cdab7cc7f1ddaf91f1e75e6bf9d05d4a93d53fb96
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-transit.yml
-    sha256: fe4fdfee9a44b453cf9adb3b5dfc0e597845f6a385a2fee40c350f47db511d48
+    sha256: 1103bb1ba8249ff6541c6eba422f974dd627285e169bf6880123e5302c9f8538
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-walk.yml
-    sha256: e8bd9118dd68a6bba75990b9da33a51fac0138b974ff07ea7ac47ca3597ea962
+    sha256: dd4d568bae271db8e36e1c74db54568b593b9dd5fd6c6d7243a978203dbba4f7
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-income-bike.yml
     sha256: f3395759be30fe831ee785716d361f19500de789aaaff185aff0f6a8125f9974
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-income-transit.yml
@@ -127,6 +129,18 @@ input:
     sha256: 7acc336a55a4f79ff7ffef07b9c19b1306bb79b09c7575a0137afd46430ba59b
   - path: .yidam/corpus/parameter/mcfadden-1974-car-bus-logit-family-income.yml
     sha256: 4b1e5aa44aabc530061cb1de1f188d7ffa8af4674f1c6dc69c86b77de7ff5c56
+  - path: .yidam/corpus/parameter/nchrp-365-1998-gamma-hbo-b.yml
+    sha256: 69b5a695671130638f7f07dd33ce80c4a9a7f98617e3a44b45e0836e490adb50
+  - path: .yidam/corpus/parameter/nchrp-365-1998-gamma-hbo-c.yml
+    sha256: cd16c5cb0aa57db01f678922124ff8f60f6a34140ef501aabae4d5993ddac525
+  - path: .yidam/corpus/parameter/nchrp-365-1998-gamma-hbw-b.yml
+    sha256: a74522b77d4201b2deab5fc3c98ec54d82977540c139b516ad3c42a2f1acce0e
+  - path: .yidam/corpus/parameter/nchrp-365-1998-gamma-hbw-c.yml
+    sha256: b9c0d3a4677c5127a791a85b404948eefaa424ce24b066867b12b1cfcd20fd47
+  - path: .yidam/corpus/parameter/nchrp-365-1998-gamma-nhb-b.yml
+    sha256: 911556e3b3b6f0dcced1d20e682b33a8028aa30a0902e83bd79c11e476bcf019
+  - path: .yidam/corpus/parameter/nchrp-365-1998-gamma-nhb-c.yml
+    sha256: cbc104a4ba45808b842ebb507b8235575aa16cb37db2dc59c4eadc9c4911116d
   - path: .yidam/corpus/pathway/cordon-charge-trip-reduction.yml
     sha256: fb5e0154e9e36556006ff765616bf10f726ee08a8a44abfd5d01a0547afcb832
   - path: .yidam/corpus/pathway/fare-mode-shift.yml
@@ -136,11 +150,11 @@ input:
   - path: .yidam/corpus/pathway/suppressed-demand.yml
     sha256: ece8b144d59535b6bb8b4b48cac512d5db3e5c9b9c65d014a34fe5edbf332c96
   - path: .yidam/corpus/policy-instrument/london-congestion-charge.yml
-    sha256: a190e636c9c29a6f50cec6c455c4d656f03e321ea08b8227392cefb254dda217
+    sha256: 783af220803343a4704b62d82804e003b210ef407141ea920d523ff59499844a
   - path: .yidam/corpus/policy-instrument/road-capacity-change.yml
     sha256: f4611d2eef70545c0d1fbd1ff3445ba90155f7b0924c8ff8eda59759d08b0c81
   - path: .yidam/corpus/policy-instrument/stockholm-congestion-tax.yml
-    sha256: 47c56550707e46060cb3fd1635b772245c74a464ba81a0601655bc8c49cf7ac3
+    sha256: 72dd1b63edcd341a4f85327cad211956442379f8c935486dfaccbb066e7d660c
   - path: .yidam/corpus/travel-measure/screenline-traffic.yml
     sha256: 639722715209b2b5c096b6487972404a3b41d06a6683a1efb60ed0ec8096b78f
   - path: .yidam/corpus/travel-measure/transit-patronage.yml
@@ -149,12 +163,12 @@ input:
     sha256: bcfd95e94c120cb84ff8fecc685c7749f57b439d8f0463b3c8da4fa10cc4d512
   - path: .yidam/corpus/valuation/vkt-lane-km-elasticity.yml
     sha256: 273a5ab97a453366ec48e26d68d8832fc6da72cb70f22283e8d990282c3809e3
-  resolved_graph_sha256: 91b79efb5ce8b9c81806d825821d52aedd7b7ba6ec461f701b1d3ed0ef10aff8
+  resolved_graph_sha256: 558a74360ca6e6bfac3bb9901ab6310fe97e001e6fe26b0bd278dbb3b7274523
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 0b90a6f059916e8bd37a977c6d1fb0aea74140322b7eb16b9f93e26109006074
+  sha256: 8546ec764ed273086f20cef5c1cb5d0aee8cdb95c9287bdd46e0ae695eccc178
 - path: .yidam/computed/engine-pack.json
-  sha256: e7b7cc3c1e36dab9a19f4ef33cfd01d27190422a752862c023ea5697fc851941
+  sha256: df52d9128c6b1a9eb1536907866fcaa679c3966c45a609cf5420da232d6b2a7d

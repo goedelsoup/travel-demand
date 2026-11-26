@@ -16,6 +16,12 @@ properties:
     07:30–08:30 and 16:00–17:30, capped at SEK 60 per vehicle per day. Weekdays only; about 30%
     of passages exempt in the trial and about 15% after reintroduction. Schedule as of 2006–2013;
     later revisions are not covered. [verified]
+    From 2007 to 2013 nothing was charged on holidays or in July. [verified] The act in force
+    now also frees the day before most public holidays and charges only July's first five
+    weekdays. [verified] Which of those rules applied in 2007–2013 was not read. [open] On the
+    calendar that is 227–231 charged days a year for 2008–2013 if the act's day-before
+    exceptions applied, 222–228 if every day before a holiday was free, and 232 in 2026, so
+    a charging weekday is about 1/225 of a year's charges. [inference]
 links:
   - target: ../generalized-cost/monetary-cost.yml
     relationship: alters
@@ -26,6 +32,8 @@ links:
   - target: ../../catalog/eliasson-2014-stockholm-charges-overview.md
     relationship: cites
   - target: ../../catalog/eliasson-2007-stockholm-effects-summary.md
+    relationship: cites
+  - target: ../../catalog/sfs-2004-629-lag-om-trangselskatt.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of

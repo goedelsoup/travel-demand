@@ -1,0 +1,24 @@
+class: parameter
+label: NCHRP 365 gamma friction factor, home-based other exponent b
+description: |
+  The exponent b on time in the gamma friction factor F = a × t^b × e^(c × t) for home-based other trips, −1.285. [verified]
+  Source: [NCHRP 365](../../catalog/nchrp-365-1998-travel-estimation-techniques.md) Table 14,
+  p. 41, with t the travel time in minutes (Equation 4-2). A composite of calibrated models
+  for smaller US urban areas, offered as a default where no local data exist. [verified]
+properties:
+  symbol: b_hbo
+  parameter_set: Table 14
+  value: -1.285
+  unit: "dimensionless"
+  distribution: point
+  basis: fitted
+  standing: verified
+links:
+  - target: ../model/nchrp-365-1998-gamma-gravity-model.yml
+    relationship: parameter-of
+  - target: ../segment/other-non-work-travellers.yml
+    relationship: expresses
+  - target: ../../catalog/nchrp-365-1998-travel-estimation-techniques.md
+    relationship: cites
+  - target: ../parameter.ont.yml
+    relationship: instance-of

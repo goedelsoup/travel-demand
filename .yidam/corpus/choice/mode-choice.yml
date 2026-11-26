@@ -3,6 +3,16 @@ label: Mode Choice
 description: |
   Which means of travel to take for a trip or tour already decided on: car, transit, walking or
   cycling. It is the dimension where pricing and service changes show most directly. [inference]
+  The car times it reads are, in accepted four-step practice, the congested times that
+  assignment produces from the trips it splits, iterated back into distribution and mode choice
+  until the trip tables stop changing; free-flow times serve only as the first estimate.
+  [verified] Source: [NCHRP 365](../../catalog/nchrp-365-1998-travel-estimation-techniques.md),
+  chapter 1, pp. 6–7. Koppelman and Bhat's Model 26W reads in-vehicle times from network skims,
+  without saying whether they were peak or congested
+  ([their course](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md),
+  §5.4). [verified] So a split computed on empty-street times overstates the car's share where
+  streets are full, and the consistent time is the one under the traffic the split itself
+  makes. [inference]
 properties:
   dimension: mode
   decision_attributes: |

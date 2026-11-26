@@ -1,0 +1,9 @@
+format_version: 1
+phase: read-gravity-feedback-cbd-commutes
+type: Investigation
+input:
+  commit: 565e14bab2fb84f8e0b5bcb2924c5b2d9ccd0c9d
+  manifest_sha256: 0a62ed7ad14737bced5fb8f9867da912a4347f7e7020e0e6b00a35f7accdcbd9
+  config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
+  kuten: inquiry
+  kuten_revision: 2

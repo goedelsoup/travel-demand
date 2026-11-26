@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "travel-demand",
-  "corpus_commit": "0bebf6c404590d7290a73232a5cb8aefc288102d",
+  "corpus_commit": "3f879794af9d2b57f09c2a2fcf11d71fa5268b5e",
   "produced_by": {
     "kind": "capability",
     "name": "travel-demand/.yidam/capabilities/engine-pack.py",
@@ -434,6 +434,99 @@
                 "node": "parameter/mcfadden-1974-car-bus-logit-auto-constant.yml",
                 "span": "value: 0.1499",
                 "tier_span": "1974 car–bus logit](../model/mcfadden-1974-car-bus-logit.yml), Model 1: 0.1499, t = 0.165.\n  [verified]"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "node": "model/nchrp-365-1998-gamma-gravity-model.yml",
+      "label": "NCHRP 365 gravity model with a gamma deterrence function",
+      "fidelity": [
+        "macro",
+        "meso"
+      ],
+      "formulation": {
+        "node": "model/nchrp-365-1998-gamma-gravity-model.yml",
+        "span": "T_ij = P_i × A_j × F_ij / Σ_k (A_k × F_ik), F_ij = a × t_ij^b × e^(c × t_ij), t_ij the",
+        "tier_span": "Table 14. [verified]"
+      },
+      "parameter_sets": [
+        {
+          "id": "table-14",
+          "label": "Table 14 (nchrp-365-1998-travel-estimation-techniques)",
+          "parameters": [
+            {
+              "name": "hbo_b",
+              "symbol": "b_hbo",
+              "value": -1.285,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-365-1998-gamma-hbo-b.yml",
+                "span": "value: -1.285",
+                "tier_span": "The exponent b on time in the gamma friction factor F = a × t^b × e^(c × t) for home-based other trips, −1.285. [verified]"
+              }
+            },
+            {
+              "name": "hbo_c",
+              "symbol": "c_hbo",
+              "value": -0.094,
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-365-1998-gamma-hbo-c.yml",
+                "span": "value: -0.094",
+                "tier_span": "The coefficient c on time in the gamma friction factor F = a × t^b × e^(c × t) for home-based other trips, −0.094. [verified]"
+              }
+            },
+            {
+              "name": "hbw_b",
+              "symbol": "b_hbw",
+              "value": -0.02,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-365-1998-gamma-hbw-b.yml",
+                "span": "value: -0.020",
+                "tier_span": "The exponent b on time in the gamma friction factor F = a × t^b × e^(c × t) for home-based work trips, −0.020. [verified]"
+              }
+            },
+            {
+              "name": "hbw_c",
+              "symbol": "c_hbw",
+              "value": -0.123,
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-365-1998-gamma-hbw-c.yml",
+                "span": "value: -0.123",
+                "tier_span": "The coefficient c on time in the gamma friction factor F = a × t^b × e^(c × t) for home-based work trips, −0.123. [verified]"
+              }
+            },
+            {
+              "name": "nhb_b",
+              "symbol": "b_nhb",
+              "value": -1.332,
+              "unit": "1",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-365-1998-gamma-nhb-b.yml",
+                "span": "value: -1.332",
+                "tier_span": "The exponent b on time in the gamma friction factor F = a × t^b × e^(c × t) for non-home-based trips, −1.332. [verified]"
+              }
+            },
+            {
+              "name": "nhb_c",
+              "symbol": "c_nhb",
+              "value": -0.1,
+              "unit": "1/min",
+              "tier": "verified",
+              "source": {
+                "node": "parameter/nchrp-365-1998-gamma-nhb-c.yml",
+                "span": "value: -0.100",
+                "tier_span": "The coefficient c on time in the gamma friction factor F = a × t^b × e^(c × t) for non-home-based trips, −0.100. [verified]"
               }
             }
           ]
