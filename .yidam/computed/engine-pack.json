@@ -1,7 +1,7 @@
 {
   "pack_format": 1,
   "corpus": "travel-demand",
-  "corpus_commit": "3f879794af9d2b57f09c2a2fcf11d71fa5268b5e",
+  "corpus_commit": "b4522b05f3443982e0f03eb75dff9fb0db951abf",
   "produced_by": {
     "kind": "capability",
     "name": "travel-demand/.yidam/capabilities/engine-pack.py",
@@ -402,6 +402,54 @@
                 "span": "Taken trip by trip in kilometres, a bike's median is 17.4 km/h in the vehicle and 15.0 km/h",
                 "tier_span": "over in-vehicle and out-of-vehicle time together, the time Model 26W's bike term reads. [verified]"
               }
+            },
+            {
+              "name": "sample_income",
+              "value": 55.0,
+              "unit": "1000 USD1990",
+              "tier": "verified",
+              "source": {
+                "node": "finding/mtc-1990-bay-area-work-sample-workers.yml",
+                "span": "Household income has median 55.0 and mean 58.5 thousand 1990 dollars, 10th and 90th",
+                "tier_span": "percentiles 22.5 and 112.5, coded at fifteen bracket midpoints. [verified]",
+                "note": "Median household income over the 5,029 workers, coded at fifteen bracket midpoints."
+              }
+            },
+            {
+              "name": "sample_vehicles_per_worker",
+              "value": 1.0,
+              "unit": "veh/worker",
+              "tier": "verified",
+              "source": {
+                "node": "finding/mtc-1990-bay-area-work-sample-workers.yml",
+                "span": "has median 1.00 and mean 1.33, 10th and 90th percentiles 0.50 and 2.00;",
+                "tier_span": "none and 47.5% exactly one. [verified]",
+                "note": "Vehicles a worker, the variable the sentence names on the line before; its median."
+              }
+            },
+            {
+              "name": "sample_da_cost_per_mile",
+              "value": 9.19,
+              "unit": "cents1990/mi",
+              "tier": "inference",
+              "source": {
+                "node": "finding/mtc-1990-bay-area-work-sample-level-of-service.yml",
+                "span": "Outside the CBDs drive alone costs 9.19 cents a mile plus 6.2 cents a trip by least squares,",
+                "tier_span": "Its cents are 1990 cents, as Model 26W's are. [inference]",
+                "note": "Drive alone's cost outside the CBDs, by least squares on the file. The value is [verified]; that the file's cents are 1990 cents is the finding's [inference], so the parameter is at inference. Work zones in the core CBD add about 388 cents a trip and in the non-core about 26, which the finding reads as parking [inference]; the set does not carry them."
+              }
+            },
+            {
+              "name": "sample_da_cost_per_trip",
+              "value": 6.2,
+              "unit": "cents1990/trip",
+              "tier": "inference",
+              "source": {
+                "node": "finding/mtc-1990-bay-area-work-sample-level-of-service.yml",
+                "span": "Outside the CBDs drive alone costs 9.19 cents a mile plus 6.2 cents a trip by least squares,",
+                "tier_span": "Its cents are 1990 cents, as Model 26W's are. [inference]",
+                "note": "Drive alone's cost outside the CBDs, by least squares on the file. The value is [verified]; that the file's cents are 1990 cents is the finding's [inference], so the parameter is at inference. Work zones in the core CBD add about 388 cents a trip and in the non-core about 26, which the finding reads as parking [inference]; the set does not carry them."
+              }
             }
           ]
         }
@@ -450,7 +498,7 @@
       "formulation": {
         "node": "model/nchrp-365-1998-gamma-gravity-model.yml",
         "span": "T_ij = P_i × A_j × F_ij / Σ_k (A_k × F_ik), F_ij = a × t_ij^b × e^(c × t_ij), t_ij the",
-        "tier_span": "Table 14. [verified]"
+        "tier_span": "only. [verified]"
       },
       "parameter_sets": [
         {
@@ -572,6 +620,25 @@
         "node": "pathway/cordon-charge-trip-reduction.yml",
         "span": "22.1% in 2013, both against 2005,",
         "tier_span": "and by between 18.1% and 21.4% in each year from 2007 to 2012. [verified]"
+      }
+    },
+    {
+      "id": "stockholm-charge-raises-transit-patronage",
+      "cause": "policy-instrument/stockholm-congestion-tax.yml",
+      "mechanism": "pathway/cordon-charge-trip-reduction.yml",
+      "measure": "travel-measure/transit-patronage.yml",
+      "sign": "increase",
+      "magnitude": {
+        "value": 4.5,
+        "unit": "%",
+        "relative": true,
+        "basis": "Stockholm public transport passengers with the charges; the midpoint of the 'around 4-5%' rise Eliasson 2014 (p.15) states"
+      },
+      "tier": "verified",
+      "source": {
+        "node": "pathway/cordon-charge-trip-reduction.yml",
+        "span": "Public transport passengers rose around 4–5% with the charges. [verified]",
+        "note": "The source gives a range, around 4-5%; 4.5 is its midpoint, the value the pathway's effect list gives."
       }
     },
     {

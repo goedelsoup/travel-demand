@@ -1,13 +1,13 @@
 # What engine-pack left out of .yidam/computed/engine-pack.json, and why. Written by
 # .yidam/capabilities/engine-pack.py; see .yidam/decisions/engine-pack.yml.
-input_commit: 3f879794af9d2b57f09c2a2fcf11d71fa5268b5e
+input_commit: b4522b05f3443982e0f03eb75dff9fb0db951abf
 exported:
   models: 3
   parameter_sets: 4
-  parameters: 39
+  parameters: 43
   scenarios: 0
   fixtures: 0
-  effects: 7
+  effects: 8
 models:
   - model: model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
     sets: [table-9-3-model-26w, mtc-1990-estimation-sample]
@@ -26,15 +26,15 @@ omitted_models:
     reason: "no parameter node is parameter-of it"
 omitted_parameters:
   - node: parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-bike.yml
-    reason: "its node holds the unit open: the variable's median is 24 and maximum 1,068, so not employees per square mile, and per acre or per 1,000 a square mile is not stated [open]"
+    reason: "its unit, employees per commercial/industrial acre, is stated by the estimation file's dictionaries [verified], but the schema has no unit for it; per square mile would need a factor that puts a number in the pack no node states, and the acre is net land in that use, which no gross density converts to"
   - node: parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-2.yml
-    reason: "its node holds the unit open: the variable's median is 24 and maximum 1,068, so not employees per square mile, and per acre or per 1,000 a square mile is not stated [open]"
+    reason: "its unit, employees per commercial/industrial acre, is stated by the estimation file's dictionaries [verified], but the schema has no unit for it; per square mile would need a factor that puts a number in the pack no node states, and the acre is net land in that use, which no gross density converts to"
   - node: parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-3plus.yml
-    reason: "its node holds the unit open: the variable's median is 24 and maximum 1,068, so not employees per square mile, and per acre or per 1,000 a square mile is not stated [open]"
+    reason: "its unit, employees per commercial/industrial acre, is stated by the estimation file's dictionaries [verified], but the schema has no unit for it; per square mile would need a factor that puts a number in the pack no node states, and the acre is net land in that use, which no gross density converts to"
   - node: parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-transit.yml
-    reason: "its node holds the unit open: the variable's median is 24 and maximum 1,068, so not employees per square mile, and per acre or per 1,000 a square mile is not stated [open]"
+    reason: "its unit, employees per commercial/industrial acre, is stated by the estimation file's dictionaries [verified], but the schema has no unit for it; per square mile would need a factor that puts a number in the pack no node states, and the acre is net land in that use, which no gross density converts to"
   - node: parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-walk.yml
-    reason: "its node holds the unit open: the variable's median is 24 and maximum 1,068, so not employees per square mile, and per acre or per 1,000 a square mile is not stated [open]"
+    reason: "its unit, employees per commercial/industrial acre, is stated by the estimation file's dictionaries [verified], but the schema has no unit for it; per square mile would need a factor that puts a number in the pack no node states, and the acre is net land in that use, which no gross density converts to"
   - node: parameter/mcfadden-1974-car-bus-logit-bus-first-wait-x-wage.yml
     reason: "unit 'per (min per 1-way × $/hr)' has no engine unit"
   - node: parameter/mcfadden-1974-car-bus-logit-bus-transfer-wait-x-wage.yml
@@ -49,14 +49,28 @@ omitted_parameters:
     reason: "unit 'per ($/yr)' has no engine unit"
 withheld_from_curated_sets:
   - set: mtc-1990-estimation-sample
-    node: finding/mtc-1990-bay-area-work-sample-workers.yml
-    value: "household income, median 55.0"
-    reason: "thousands of 1990 dollars; the schema has no 1000 USD1990, and its `thousands` is a count with no price year"
-  - set: mtc-1990-estimation-sample
-    node: finding/mtc-1990-bay-area-work-sample-workers.yml
-    value: "vehicles a worker, median 1.00"
-    reason: "the schema has no veh/worker"
-  - set: mtc-1990-estimation-sample
-    node: finding/mtc-1990-bay-area-work-sample-level-of-service.yml
-    value: "drive alone's cost, 9.19 cents a mile plus 6.2 a trip outside the CBDs"
-    reason: "1990 cents a mile; the schema has no money over a distance"
+    node: finding/mtc-1990-bay-area-work-cbd-zones-against-area-type-rule.yml
+    value: "MTC's CBD rule: (population + 2.5 × employment) per acre of 100 or more"
+    reason: "the rule is verified, but it divides by a zone's total acres, and the 1990 file's densities are per net acre of each use [verified]; so the file cannot show that its core CBD zones meet the rule, and its non-core CBD dummy is named districts no density selects [inference]; no tier the corpus holds lets the rule set Model 26W's CBD term, and the schema has no unit for a count per acre"
+not_carried_by_the_schema:
+  - node: policy-instrument/stockholm-congestion-tax.yml
+    beside: stockholm-charge-cuts-cordon-traffic-2013
+    value: "222–228 charged days a year, 2008–2013"
+    tier: inference
+    span: "On the calendar that is 222–228 charged days a year for 2008–2013, against 232 in 2026, so"
+    tier_span: "a charging weekday then was about 1/225 of a year's charges. [inference]"
+    reason: "an effect has no field for its cause's days a year; the schema's 1/yr could carry the count as a range if one were added. The 2006 trial ran 3 January to 31 July and its days are not counted in the node"
+  - node: policy-instrument/london-congestion-charge.yml
+    beside: london-charge-cuts-zone-vkt
+    value: "249–253 charging days a year, about 250, 2003–2006"
+    tier: inference
+    span: "rules give 249 charging days in 2005 and 2006, 251 in 2004 and 253 under 2003's rules over"
+    tier_span: "a full year, so a charging weekday is about 1/250 of a year's charges. [inference]"
+    reason: "an effect has no field for its cause's days a year; the schema's 1/yr could carry it if one were added"
+  - node: finding/dft-2017-england-commuting-trips-per-worker-week.yml
+    beside: null
+    value: "5.7 one-way commuting journeys per worker a week, England, 2013/14"
+    tier: verified
+    span: "commuting trips per worker in England fell from 7.1 journeys a"
+    tier_span: "week in 1988/92 to 5.7 in 2013/14. [verified]"
+    reason: "the schema has no unit for journeys per worker a week, and no top-level place for a finding's value that is neither a model parameter nor an effect"

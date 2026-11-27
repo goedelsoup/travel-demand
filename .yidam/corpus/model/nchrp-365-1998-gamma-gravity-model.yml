@@ -14,15 +14,21 @@ description: |
   friction factors read are iterated with assignment until the trip tables stop changing
   ([mode choice](../choice/mode-choice.yml) reads the same times). [verified] With b near zero,
   home-based work deterrence is close to a negative exponential in time, about 12% less a
-  minute. [inference]
+  minute. [inference] The report constrains the trips to both ends: the formula holds each
+  zone's productions, and the table is then balanced to its attractions too. [verified]
 properties:
   model_family: four-step
   unit_of_analysis: aggregate
   formulation: |
     T_ij = P_i × A_j × F_ij / Σ_k (A_k × F_ik), F_ij = a × t_ij^b × e^(c × t_ij), t_ij the
     zone-to-zone travel time in minutes including terminal times; b and c by trip purpose from
-    Table 14. [verified] The doubly constrained form balances A_j to observed attractions;
-    which form the report uses was not read. [open]
+    Table 14; that is Equation 4-1, with its optional K_ij omitted, and it holds productions
+    only. [verified] The report then balances the table, most commonly by the Fratar method,
+    until its row and column totals match each zone's productions and attractions, so the
+    distribution it describes is doubly constrained, by a balancing step after the formula.
+    [verified] Source: NCHRP 365 pp. 37–38, 43–44 and 46. That the balanced table is the
+    doubly constrained gravity model's is the standard result for biproportional balancing.
+    [inference]
 links:
   - target: ../choice/destination-choice.yml
     relationship: represents

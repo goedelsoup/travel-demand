@@ -195,7 +195,9 @@ The MNL theory chapters (1–4), chapter 5 before section 5.4 and beyond p. 75, 
   ([MTC work data](larch-mtc-work-1990-mode-choice-data.md)). [verified] So the label is not the
   variable's scale: a coefficient of 0.0023 moves utility by 0.0023 per unit of that variable,
   about 1.0 across the core CBD's mean, not 0.0023 per employee a square mile. [inference]
-  Whether the unit is employees per acre or thousands per square mile is not stated. [open]
+  The course does not state the unit; the file's own data dictionaries do, employment per
+  commercial/industrial acre ([data dictionaries](koppelman-bhat-2004-mtc-work-1990-data-dictionaries.md)),
+  so the printed label is a mislabel. [verified]
 - Table 9-9 labels income in "1000 1989 dollars"; every other table says 1990.
 - Each page's header carries the January 31, 2006 date, although the title page says the course
   was modified on June 30, 2006.

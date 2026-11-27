@@ -5,18 +5,22 @@ description: |
   [Bay Area work-trip nested logit](../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml):
   0.0015, t = 1.2. [verified] Source: [Koppelman and Bhat 2006](../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md) Table 9-3, p. 183.
   The label is not the variable's scale, whose median is 24 and maximum 1,068 in the estimation data. [inference] [MTC data](../../catalog/larch-mtc-work-1990-mode-choice-data.md).
-  Per acre or per 1,000 a square mile is not stated. [open]
+  The estimation file's own dictionaries state the variable as employment per
+  commercial/industrial acre in the work zone
+  ([data dictionaries](../../catalog/koppelman-bhat-2004-mtc-work-1990-data-dictionaries.md)),
+  so the coefficient is per (employees per commercial/industrial acre), and the course's printed
+  per square mile is a mislabel. [verified] The acre is net, the zone's land in that use, not
+  the zone's whole area, and the file gives no zone areas, so no factor turns it into a gross
+  density. [verified] That this is the variable as MTC built it, and not only as the course
+  team documented it, rests on those two files agreeing. [inference]
   MTC's own 1978 disaggregate models stated theirs per square kilometre
   ([Ben-Akiva, Sherman and Kullman](../../catalog/ben-akiva-sherman-kullman-1978-non-home-based-models.md)),
-  a reading this file's scale rules out, and MTC's later zonal data and area-type rule work in
-  acres. [verified] Read per acre, the core CBD zones reach MTC's CBD density
-  ([the CBD test](../finding/mtc-1990-bay-area-work-cbd-zones-against-area-type-rule.yml)), so
-  per acre fits best, but no source states it. [inference]
+  a reading this file's scale rules out. [verified]
 properties:
   symbol: empden_bike
   parameter_set: Table 9-3 Model 26W
   value: 0.0015
-  unit: "per (employees / square mile)"
+  unit: "per (employees / commercial-industrial acre)"
   distribution: point
   basis: fitted
   standing: verified
@@ -28,6 +32,8 @@ links:
   - target: ../../catalog/koppelman-bhat-2006-self-instructing-course-mode-choice.md
     relationship: cites
   - target: ../../catalog/larch-mtc-work-1990-mode-choice-data.md
+    relationship: cites
+  - target: ../../catalog/koppelman-bhat-2004-mtc-work-1990-data-dictionaries.md
     relationship: cites
   - target: ../parameter.ont.yml
     relationship: instance-of

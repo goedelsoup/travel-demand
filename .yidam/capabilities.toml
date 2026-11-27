@@ -75,6 +75,8 @@ reads  = [
   ".yidam/corpus/valuation/vkt-lane-km-elasticity.yml",
   ".yidam/corpus/finding/mtc-1990-bay-area-work-sample-workers.yml",
   ".yidam/corpus/finding/mtc-1990-bay-area-work-sample-level-of-service.yml",
+  ".yidam/corpus/finding/mtc-1990-bay-area-work-cbd-zones-against-area-type-rule.yml",
+  ".yidam/corpus/finding/dft-2017-england-commuting-trips-per-worker-week.yml",
 ]
 writes = [".yidam/computed/engine-pack.json", ".yidam/computed/engine-pack-omissions.yml"]
 verb   = "compute"

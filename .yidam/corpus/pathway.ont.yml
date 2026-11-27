@@ -18,10 +18,39 @@ properties:
     values: [increases, decreases, ambiguous]
     description: The sign of the effect on the measure the pathway changes.
   - name: effect
-    type: effect
+    type: list
     description: |
-      Structured effect — a list of entries, each with `measure`, `sign`, `magnitude`, `unit`,
-      `horizon`, `claim_tag` and `source`.
+      Structured effect — a list of entries, each a measured change with its own standing and
+      source. An entry's `claim_tag` is that entry's standing, not the pathway's. Why it is
+      declared this way: `.yidam/decisions/pathway-effect-entries.yml`.
+    fields:
+      - name: measure
+        type: string
+        required: true
+        description: The travel-measure the entry moves, by its node's file stem.
+      - name: sign
+        type: string
+        values: [increases, decreases, ambiguous]
+        required: true
+        description: The sign of the change in the measure.
+      - name: magnitude
+        type: number
+        description: The size of the change, in the entry's own `unit`.
+      - name: unit
+        type: string
+        description: What `magnitude` is measured in, including the population and comparison.
+      - name: horizon
+        type: string
+        values: [short-run, long-run, unstated]
+        description: How long after the change the magnitude was observed.
+      - name: claim_tag
+        type: claim
+        required: true
+        description: The entry's own evidence standing.
+      - name: source
+        type: ref
+        required: true
+        description: The catalog entry the magnitude is read from, by its file stem.
   - name: standing
     type: claim
     description: The evidence standing of the pathway as a whole.

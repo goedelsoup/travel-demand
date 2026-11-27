@@ -25,6 +25,7 @@ The generated half follows traffic-design's engine-pack capability. The method, 
 leaves out, is in .yidam/decisions/engine-pack.yml.
 """
 
+import itertools
 import json
 import os
 import re
@@ -69,13 +70,14 @@ UNITS.update({
 # Parameter nodes left out although their unit and span would carry, each with the reason. A
 # value its own node reads as a misprint is not handed to an engine until the node settles it:
 # an incomplete model is visible to the engine, a wrong coefficient is not.
-DENSITY_OPEN = ("its node holds the unit open: the variable's median is 24 and maximum 1,068, "
-                "so not employees per square mile, and per acre or per 1,000 a square mile is "
-                "not stated [open]")
+DENSITY_OPEN = ("its unit, employees per commercial/industrial acre, is stated by the estimation "
+                "file's dictionaries [verified], but the schema has no unit for it; per square mile "
+                "would need a factor that puts a number in the pack no node states, and the acre is "
+                "net land in that use, which no gross density converts to")
 WITHHELD = {
     # Bike income came in once the refit of Model 26W settled its misprint at −0.0097 (e6ae762).
-    # The density terms stay out while their unit is open: under the printed unit an engine
-    # would scale them several hundredfold, and nothing would show it.
+    # The density terms stay out for their unit: under the course's printed per square mile an
+    # engine would scale them several hundredfold, and nothing would show it.
     **{f"parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-{alt}.yml": DENSITY_OPEN
        for alt in ("shared-ride-2", "shared-ride-3plus", "transit", "bike", "walk")},
 }
@@ -134,8 +136,16 @@ _BIKE = "Taken trip by trip in kilometres, a bike's median is 17.4 km/h in the v
 _BIKE_TAG = "over in-vehicle and out-of-vehicle time together, the time Model 26W's bike term reads. [verified]"
 
 
-def sample(name, value, unit, tier, node, span, tier_span=None):
-    return {"name": name, "value": value, "unit": unit, "tier": tier, "source": src(node, span, tier_span)}
+_DA_COST = "Outside the CBDs drive alone costs 9.19 cents a mile plus 6.2 cents a trip by least squares,"
+_DA_COST_YEAR = "Its cents are 1990 cents, as Model 26W's are. [inference]"
+_DA_COST_NOTE = ("Drive alone's cost outside the CBDs, by least squares on the file. The value is [verified]; "
+                 "that the file's cents are 1990 cents is the finding's [inference], so the parameter is at "
+                 "inference. Work zones in the core CBD add about 388 cents a trip and in the non-core about "
+                 "26, which the finding reads as parking [inference]; the set does not carry them.")
+
+
+def sample(name, value, unit, tier, node, span, tier_span=None, note=None):
+    return {"name": name, "value": value, "unit": unit, "tier": tier, "source": src(node, span, tier_span, note)}
 
 
 CURATED_SETS = {
@@ -162,19 +172,61 @@ CURATED_SETS = {
                    "one, 28.9% in either, the dummy Model 26W's CBD terms read. [verified]"),
             sample("sample_bike_speed", 15.0, "km/h", "verified", SAMPLE_LOS, _BIKE, _BIKE_TAG),
             sample("sample_bike_ivt_speed", 17.4, "km/h", "verified", SAMPLE_LOS, _BIKE, _BIKE_TAG),
+            # In the units city-engine's schema carries from cb44e0e6, spelled as the findings
+            # state the values, so nothing is converted on the way out.
+            sample("sample_income", 55.0, "1000 USD1990", "verified", SAMPLE_WORKERS,
+                   "Household income has median 55.0 and mean 58.5 thousand 1990 dollars, 10th and 90th",
+                   "percentiles 22.5 and 112.5, coded at fifteen bracket midpoints. [verified]",
+                   "Median household income over the 5,029 workers, coded at fifteen bracket midpoints."),
+            sample("sample_vehicles_per_worker", 1.00, "veh/worker", "verified", SAMPLE_WORKERS,
+                   "has median 1.00 and mean 1.33, 10th and 90th percentiles 0.50 and 2.00;",
+                   "none and 47.5% exactly one. [verified]",
+                   "Vehicles a worker, the variable the sentence names on the line before; its median."),
+            sample("sample_da_cost_per_mile", 9.19, "cents1990/mi", "inference", SAMPLE_LOS,
+                   _DA_COST, _DA_COST_YEAR, _DA_COST_NOTE),
+            sample("sample_da_cost_per_trip", 6.2, "cents1990/trip", "inference", SAMPLE_LOS,
+                   _DA_COST, _DA_COST_YEAR, _DA_COST_NOTE),
         ],
     }],
 }
 
-# Values of the sample left out of the set, each for a unit the schema lacks (city-engine b1993c83).
-# Converting would put a number in the pack that no node states; they wait for a unit.
+# Values left out of the curated set, each with the reason. Converting would put a number in the
+# pack that no node states; a value whose use rests on a unit a node holds open waits for it.
 CURATED_WITHHELD = [
-    {"set": "mtc-1990-estimation-sample", "node": SAMPLE_WORKERS, "value": "household income, median 55.0",
-     "reason": "thousands of 1990 dollars; the schema has no 1000 USD1990, and its `thousands` is a count with no price year"},
-    {"set": "mtc-1990-estimation-sample", "node": SAMPLE_WORKERS, "value": "vehicles a worker, median 1.00",
-     "reason": "the schema has no veh/worker"},
-    {"set": "mtc-1990-estimation-sample", "node": SAMPLE_LOS, "value": "drive alone's cost, 9.19 cents a mile plus 6.2 a trip outside the CBDs",
-     "reason": "1990 cents a mile; the schema has no money over a distance"},
+    {"set": "mtc-1990-estimation-sample", "node": "finding/mtc-1990-bay-area-work-cbd-zones-against-area-type-rule.yml",
+     "value": "MTC's CBD rule: (population + 2.5 × employment) per acre of 100 or more",
+     "reason": ("the rule is verified, but it divides by a zone's total acres, and the 1990 file's densities "
+                "are per net acre of each use [verified]; so the file cannot show that its core CBD zones meet "
+                "the rule, and its non-core CBD dummy is named districts no density selects [inference]; no "
+                "tier the corpus holds lets the rule set Model 26W's CBD term, and the schema has no unit for "
+                "a count per acre")},
+]
+
+# Figures a node holds that the schema has no place for: no field, or no unit, to carry them.
+# Each is quoted and checked like any source, so the engine can see what a slot would hold.
+UNCARRIED = [
+    {"node": "policy-instrument/stockholm-congestion-tax.yml", "beside": "stockholm-charge-cuts-cordon-traffic-2013",
+     "value": "222–228 charged days a year, 2008–2013", "tier": "inference",
+     "source": src("policy-instrument/stockholm-congestion-tax.yml",
+                   "On the calendar that is 222–228 charged days a year for 2008–2013, against 232 in 2026, so",
+                   "a charging weekday then was about 1/225 of a year's charges. [inference]"),
+     "reason": ("an effect has no field for its cause's days a year; the schema's 1/yr could carry the count "
+                "as a range if one were added. The 2006 trial ran 3 January to 31 July and its days are not "
+                "counted in the node")},
+    {"node": LONDON, "beside": "london-charge-cuts-zone-vkt",
+     "value": "249–253 charging days a year, about 250, 2003–2006", "tier": "inference",
+     "source": src(LONDON, "rules give 249 charging days in 2005 and 2006, 251 in 2004 and 253 under 2003's rules over",
+                   "a full year, so a charging weekday is about 1/250 of a year's charges. [inference]",
+                   "TfL states no count; the node counts the calendar under each year's rules."),
+     "reason": "an effect has no field for its cause's days a year; the schema's 1/yr could carry it if one were added"},
+    {"node": "finding/dft-2017-england-commuting-trips-per-worker-week.yml", "beside": None,
+     "value": "5.7 one-way commuting journeys per worker a week, England, 2013/14", "tier": "verified",
+     "source": src("finding/dft-2017-england-commuting-trips-per-worker-week.yml",
+                   "commuting trips per worker in England fell from 7.1 journeys a",
+                   "week in 1988/92 to 5.7 in 2013/14. [verified]",
+                   "One-way direct journeys home to usual workplace or back, not days at work."),
+     "reason": ("the schema has no unit for journeys per worker a week, and no top-level place for a "
+                "finding's value that is neither a model parameter nor an effect")},
 ]
 
 SCENARIOS = []
@@ -208,6 +260,15 @@ EFFECTS = [
      "tier": "verified",
      "source": src(CORDON, "22.1% in 2013, both against 2005,",
                    "and by between 18.1% and 21.4% in each year from 2007 to 2012. [verified]")},
+    {"id": "stockholm-charge-raises-transit-patronage", "cause": "policy-instrument/stockholm-congestion-tax.yml",
+     "mechanism": CORDON, "measure": "travel-measure/transit-patronage.yml",
+     "sign": "increase",
+     "magnitude": pct(4.5, "Stockholm public transport passengers with the charges; the midpoint "
+                           "of the 'around 4-5%' rise Eliasson 2014 (p.15) states"),
+     "tier": "verified",
+     "source": src(CORDON, "Public transport passengers rose around 4–5% with the charges. [verified]",
+                   note="The source gives a range, around 4-5%; 4.5 is its midpoint, the value "
+                        "the pathway's effect list gives.")},
     {"id": "london-charge-cuts-zone-vkt", "cause": LONDON,
      "mechanism": CORDON, "measure": "travel-measure/vehicle-kilometres-travelled.yml",
      "sign": "decrease",
@@ -591,7 +652,8 @@ def models(graph, omitted):
 
 def check(pack, graph):
     problems = []
-    for location, source, tier in cited(pack):
+    uncarried = ((f"uncarried/{u['node']}", u["source"], u["tier"]) for u in UNCARRIED)
+    for location, source, tier in itertools.chain(cited(pack), uncarried):
         problem = span_problem(source, tier)
         if problem:
             problems.append(f"{location} ({source['node']}): {problem}")
@@ -690,6 +752,13 @@ def main():
     lines.append("withheld_from_curated_sets:" + ("" if CURATED_WITHHELD else " []"))
     lines += [f"  - set: {w['set']}\n    node: {w['node']}\n    value: {yaml_str(w['value'])}\n    reason: {yaml_str(w['reason'])}"
               for w in CURATED_WITHHELD]
+    lines.append("not_carried_by_the_schema:" + ("" if UNCARRIED else " []"))
+    for u in UNCARRIED:
+        lines += [f"  - node: {u['node']}", f"    beside: {u['beside'] or 'null'}",
+                  f"    value: {yaml_str(u['value'])}", f"    tier: {u['tier']}",
+                  f"    span: {yaml_str(u['source']['span'])}",
+                  f"    tier_span: {yaml_str(u['source']['tier_span'])}",
+                  f"    reason: {yaml_str(u['reason'])}"]
     with open(os.path.join(out, "engine-pack-omissions.yml"), "w", encoding="utf-8") as fh:
         fh.write("\n".join(lines) + "\n")
 

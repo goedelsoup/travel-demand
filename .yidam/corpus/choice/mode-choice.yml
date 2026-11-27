@@ -13,6 +13,15 @@ description: |
   §5.4). [verified] So a split computed on empty-street times overstates the car's share where
   streets are full, and the consistent time is the one under the traffic the split itself
   makes. [inference]
+  Neither work mode-choice model the corpus holds transfers to a generic city.
+  [McFadden's 1974 car–bus logit](../model/mcfadden-1974-car-bus-logit.yml) and
+  [Koppelman and Bhat's Model 26W](../model/koppelman-bhat-2006-bay-area-work-nested-logit.yml)
+  are each estimated on one Bay Area sample, of the early 1970s and of 1990, and no source read
+  tests either one's values elsewhere. [verified] The nearest evidence is that 1970s work-trip
+  logits failed statistical tests of transfer between cities
+  ([UTDFP 1977](../finding/utdfp-1977-work-mode-choice-transferability.yml)), so both are held
+  unfit to transfer, and neither is the better choice for a city that is not the Bay Area of its
+  year. [inference] No source read gives a work mode-choice model meant to transfer. [open]
 properties:
   dimension: mode
   decision_attributes: |
@@ -24,5 +33,7 @@ links:
     relationship: chooses-among
   - target: ../segment/commuters.yml
     relationship: made-by
+  - target: ../finding/utdfp-1977-work-mode-choice-transferability.yml
+    relationship: cites
   - target: ../choice.ont.yml
     relationship: instance-of

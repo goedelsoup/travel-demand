@@ -1,5 +1,5 @@
 class: finding
-label: MTC 1990 Bay Area work trips — the file's core CBD zones meet MTC's later CBD density rule, but its non-core CBD dummy is a named district, not a density class
+label: MTC 1990 Bay Area work trips — the file's CBD dummies are named districts, and its net densities cannot show that its core CBD zones meet MTC's later CBD density rule
 description: |
   A density rule a generic city's blocks can be read by is MTC Travel Model Two's: (population
   + 2.5 × employment) per acre over a box half a mile either side, CBD from 100 and regional
@@ -9,27 +9,34 @@ description: |
   about five classes from CBD to rural, with no thresholds. [verified]
   [NCHRP 365](../../catalog/nchrp-365-1998-travel-estimation-techniques.md), p. 13.
   Reading the 913 work zones of the 1990 estimation file by that rule, keyed by the column
-  named `hmzone`, which is the workplace, taking its zone densities as per acre and with no
-  half-mile box: 29 of the 30 core CBD zones class as CBD or regional core, 23 of them regional
+  named `hmzone`, which is the workplace, summing its zone densities as wkpopden + 2.5 ×
+  wkempden, with no half-mile box: 29 of the 30 core CBD zones class as CBD or regional core, 23 of them regional
   core; of the 183 non-core CBD zones, 94 do, and the rest spread across every class down to
   rural; and 117 of the 700 zones in neither dummy also reach CBD density, 12 of them regional
   core. [verified] Source:
   [MTC 1990 data](../../catalog/larch-mtc-work-1990-mode-choice-data.md).
-  So the core CBD dummy is close to MTC's density rule at 100 a acre, while the non-core one
-  marks named districts that density does not pick out; Model 26W's two CBD terms cannot be
-  carried to a generic city by density alone, and the non-core term not at all. [inference]
-  The test rests on the densities being per acre, which no source states. [open] Read per square
-  mile, all but two of the 913 zones would class as rural and those two as suburban, which a
-  file of Bay Area workplaces including San Francisco's cannot be. [inference]
+  The file's dictionaries state those densities per acre, but per net acre of each use:
+  population per residential acre and employment per commercial/industrial acre. [verified]
+  [Data dictionaries](../../catalog/koppelman-bhat-2004-mtc-work-1990-data-dictionaries.md).
+  MTC's rule divides both by the zone's total acres, so the sum tested here is the rule's
+  measure only where a zone is all residential and all commercial at once; elsewhere it is
+  higher, since each use's land is no more than the zone's. [inference] The counts are
+  therefore upper bounds on how many zones the rule would class as CBD: the 89 non-core CBD
+  zones below 100 stay below it, so the non-core dummy marks named districts — the dictionary
+  names them, "non_core SF CBD or San Jose CBD or Oakland CBD" — that density does not pick out;
+  and that the core CBD zones meet the rule is not shown, since net densities of 100 or more
+  need not be gross ones. [inference] Model 26W's two CBD terms cannot be carried to a generic
+  city by MTC's density rule, the non-core term not at all, and the core term not until a
+  zone's gross density can be read from the 1990 file, which gives no zone areas. [inference]
 properties:
   method: cross-sectional
   effect_value: 29
-  effect_unit: of 30 core CBD work zones reaching (population + 2.5 × employment) ≥ 100 per acre
+  effect_unit: of 30 core CBD work zones whose net densities, population per residential acre + 2.5 × employment per commercial/industrial acre, reach 100
   study_period: "1990"
   conditions: |
     913 work zones of the 5,029 home-to-work trips in the MTC 1990 file distributed with
     Larch, keyed by `hmzone`, within which the work-zone attributes are constant; density
-    computed as wkpopden + 2.5 × wkempden of the zone itself, read as per acre, against the
+    computed as wkpopden + 2.5 × wkempden of the zone itself, each per net acre of its use, against the
     thresholds of MTC Travel Model Two's 2016 script. Work-zone employment density medians over
     zones: core CBD 149, non-core CBD 27, neither 17. [verified]
   standing: inference
@@ -43,6 +50,8 @@ links:
   - target: ../../catalog/mtc-travel-model-two-code-link-area-type.md
     relationship: cites
   - target: ../../catalog/larch-mtc-work-1990-mode-choice-data.md
+    relationship: cites
+  - target: ../../catalog/koppelman-bhat-2004-mtc-work-1990-data-dictionaries.md
     relationship: cites
   - target: ../../catalog/nchrp-365-1998-travel-estimation-techniques.md
     relationship: cites

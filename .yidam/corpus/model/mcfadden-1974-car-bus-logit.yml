@@ -13,11 +13,19 @@ description: |
   survey and the 1970 Census. [verified] Which year's prices its money terms are in is [open];
   the sample is described in McFadden (1973b), an unpublished BART Impact Study report not
   found open. UTDFP's 1977 volume uses a 161-person "Work Travel Survey, East Bay" sample,
-  probably this one [inference], and does not date it either. The surveys' methods are in
+  probably this one [inference], and does not date it. The surveys' methods are in
   Johnson (1976), Volume II of the same series
   ([UTDFP 1977](../../catalog/mcfadden-talvitie-1977-utdfp-transferability-mode-choice.md));
-  neither it nor McFadden (1973b) was found open in a search of 2026-11-11, so the price year
-  waits on one of them. [verified] The coefficients are a historical
+  neither it nor McFadden (1973b) was found open in searches of 2026-11-11 and 2026-11-27.
+  [verified] The survey is dated 1972 elsewhere: the same volume gives "a 1972 home interview
+  survey of 213 people" on auto against bus commuting
+  ([UTDFP 1977](../../catalog/mcfadden-talvitie-1977-utdfp-validation-pre-post-bart.md)), and
+  McFadden recalls a 1972 survey before UTDFP's larger one of 1973
+  ([McFadden 2002](../../catalog/mcfadden-2002-path-to-discrete-choice-models.md)). [verified]
+  Neither cites this paper; that its 213 households are that survey rests on the match of
+  size, choice set, place and period. [inference] So the survey year is 1972 at inference. The
+  price year is still stated by no source read: that the cents are nominal 1972 cents would
+  follow from the survey year and is not written anywhere. [open] The coefficients are a historical
   anchor. Neither paper tests their transfer; holding them as unfit to transfer rests on the
   1970s Bay Area, Washington and Twin Cities logits that failed such tests
   ([UTDFP 1977](../finding/utdfp-1977-work-mode-choice-transferability.yml)). [inference]
@@ -32,6 +40,10 @@ links:
   - target: ../choice/mode-choice.yml
     relationship: represents
   - target: ../../catalog/mcfadden-1974-measurement-urban-travel-demand.md
+    relationship: cites
+  - target: ../../catalog/mcfadden-talvitie-1977-utdfp-validation-pre-post-bart.md
+    relationship: cites
+  - target: ../../catalog/mcfadden-2002-path-to-discrete-choice-models.md
     relationship: cites
   - target: ../model.ont.yml
     relationship: instance-of
