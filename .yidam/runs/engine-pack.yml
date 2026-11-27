@@ -5,9 +5,9 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: f2c00b88ebb18adf31761c94fe1cabc47f473a2092941a540cdf1460ca18389b
+input_state: ec6422961886cc1c2ccfca55c8ed9faea6dded5ee49b12533850f4dee33cd60b
 input:
-  commit: 7d97893dd58dbd2a4df7cead0db2d39489d4248b
+  commit: 2883b40b1b54225c1176d23e99ff96e0b4abdfa8
   manifest_sha256: 0a62ed7ad14737bced5fb8f9867da912a4347f7e7020e0e6b00a35f7accdcbd9
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
@@ -154,7 +154,7 @@ input:
   - path: .yidam/corpus/policy-instrument/road-capacity-change.yml
     sha256: f4611d2eef70545c0d1fbd1ff3445ba90155f7b0924c8ff8eda59759d08b0c81
   - path: .yidam/corpus/policy-instrument/stockholm-congestion-tax.yml
-    sha256: 72dd1b63edcd341a4f85327cad211956442379f8c935486dfaccbb066e7d660c
+    sha256: 8928e50bb0027f14ee87f1d75d1e88f64f5963d24ff6dd05c3536f2b49209e31
   - path: .yidam/corpus/travel-measure/screenline-traffic.yml
     sha256: 639722715209b2b5c096b6487972404a3b41d06a6683a1efb60ed0ec8096b78f
   - path: .yidam/corpus/travel-measure/transit-patronage.yml
@@ -163,12 +163,12 @@ input:
     sha256: bcfd95e94c120cb84ff8fecc685c7749f57b439d8f0463b3c8da4fa10cc4d512
   - path: .yidam/corpus/valuation/vkt-lane-km-elasticity.yml
     sha256: 273a5ab97a453366ec48e26d68d8832fc6da72cb70f22283e8d990282c3809e3
-  resolved_graph_sha256: ea6506e4c8b5b4dea9dc4e422a4e01b4386247b00d0b479171441108d1c4e138
+  resolved_graph_sha256: c6f370669ba3be541c25344dd6d6156d2e1881617fe8265630416c1806fd33c6
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 1f14e4801a191f480a12c43fbffe474f52690d9ee337d910b92fe2288be247c9
+  sha256: 64f6cdfca19221cc76aa8e529d7086303e6efb800746b04341a7842879bc74b9
 - path: .yidam/computed/engine-pack.json
-  sha256: c25a9303a5b00836c9a2c9e02272458a4bf85dc08e4ca5f7df368fe5d330083f
+  sha256: ea77e7babd85b41f69842bf93782b1d41360df2de30e66f849540c852fdc085c
