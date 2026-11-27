@@ -5,10 +5,10 @@ verb: compute
 run:
 - python3
 - .yidam/capabilities/engine-pack.py
-input_state: ec6422961886cc1c2ccfca55c8ed9faea6dded5ee49b12533850f4dee33cd60b
+input_state: 7592704f90127aa22a3c84307ad899e6d54b9e39a125b6aff9e66611f4d6747d
 input:
-  commit: 2883b40b1b54225c1176d23e99ff96e0b4abdfa8
-  manifest_sha256: 0a62ed7ad14737bced5fb8f9867da912a4347f7e7020e0e6b00a35f7accdcbd9
+  commit: b4522b05f3443982e0f03eb75dff9fb0db951abf
+  manifest_sha256: 030932904da60ace85889badbd08db4c5a0fb855d63aa600cd6508629ed7501c
   config_sha256: 0df69c1223e58102ce44f76ece43de0c885a20cb15ac8f9308df9adec5ce3047
   reads:
   - .yidam/capabilities/engine-pack.py
@@ -28,9 +28,15 @@ input:
   - .yidam/corpus/valuation/vkt-lane-km-elasticity.yml
   - .yidam/corpus/finding/mtc-1990-bay-area-work-sample-workers.yml
   - .yidam/corpus/finding/mtc-1990-bay-area-work-sample-level-of-service.yml
+  - .yidam/corpus/finding/mtc-1990-bay-area-work-cbd-zones-against-area-type-rule.yml
+  - .yidam/corpus/finding/dft-2017-england-commuting-trips-per-worker-week.yml
   files:
   - path: .yidam/capabilities/engine-pack.py
-    sha256: 9dc2213b2c99e1b2f5ddcdcfa19047a47eba0fbcc3bf49e23a8ce3b0bf45307a
+    sha256: 3277a93ae81e32596ee132819241027c802e43ffa08701fb2573d602c702f7ae
+  - path: .yidam/corpus/finding/dft-2017-england-commuting-trips-per-worker-week.yml
+    sha256: c4edb4e5e1bbaf90f40bea4da126e673fff9701ab4bb9580efa491734002b284
+  - path: .yidam/corpus/finding/mtc-1990-bay-area-work-cbd-zones-against-area-type-rule.yml
+    sha256: f4b85204e897b32b0471196fd69dd3de9e7e00f68427063a48d5f444e2594888
   - path: .yidam/corpus/finding/mtc-1990-bay-area-work-sample-level-of-service.yml
     sha256: 99f9700a3218048b1732a449ed115390f20cb175e551172054ea9ab21fd7f5ec
   - path: .yidam/corpus/finding/mtc-1990-bay-area-work-sample-workers.yml
@@ -46,13 +52,13 @@ input:
   - path: .yidam/corpus/model/koppelman-bhat-2006-bay-area-work-nested-logit.yml
     sha256: d4dbfbc869639420b8db3276835b24e7d4139dcfe23251c2856fdb7204992771
   - path: .yidam/corpus/model/mcfadden-1974-car-bus-logit.yml
-    sha256: 344d05061a4461c74dfb57f61972f11ba66d8daccdf57a7a22a1cc8282026f92
+    sha256: 5c26988611f244732a676fcec4a9cec66b7f262dd4a4ad4c2357adf0bf883579
   - path: .yidam/corpus/model/mixed-logit.yml
     sha256: b0ca940393621e5a89cce2b71c67361b03a3dc316ce6a85d3d3184b254d00db5
   - path: .yidam/corpus/model/multinomial-logit.yml
     sha256: 98d58dce30ebe965dc263655ce8ffb7f026ae14afea59b8a0c63fd34c1af06dc
   - path: .yidam/corpus/model/nchrp-365-1998-gamma-gravity-model.yml
-    sha256: 595250056e53e0ef5e8786592b2b17573e45bf95f19ef15f667f330b17a52f14
+    sha256: 6f6c1567495fd3efd3786fec4674ffbd4d42e4b0b94a37f5643ce96f50051194
   - path: .yidam/corpus/model/nested-logit.yml
     sha256: ffafc578b18a1798bb9f3a8ae62467a537ae2be5f266db8117565402d8b090c1
   - path: .yidam/corpus/parameter/ACTIONS.md
@@ -82,15 +88,15 @@ input:
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-cost-by-income.yml
     sha256: aa64c9eee94baa3b305397bd5355aec97a9431de5dbe7f85a18e4c388ac436ce
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-bike.yml
-    sha256: 1a26349933f7379362f28f11e7507d60843e28e41d98c91048d2a27b7ac587e3
+    sha256: 8702ae8fb353912da2c97b8e4c5665947ad445b7fcc41255b11adb6316e965b7
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-2.yml
-    sha256: 6fbfc8d58a770ae6e065e160d8aef3018c9b76e57ea6b6f048082c2394853f5e
+    sha256: a8f2d0f754b4edb356b247c550e6bf8c2ba6c82b0663112df1d85de267b113a8
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-shared-ride-3plus.yml
-    sha256: 9ee536be7b463286eb179d9cdab7cc7f1ddaf91f1e75e6bf9d05d4a93d53fb96
+    sha256: 1dc816ab2680395a4909953993bbb5d3f1363c7c4962a7b8ddf4d4f26c351f58
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-transit.yml
-    sha256: 1103bb1ba8249ff6541c6eba422f974dd627285e169bf6880123e5302c9f8538
+    sha256: 30bd9fa25e9aee07f7fda845301c999f87e7c72355565eb1ffdb25f83295a690
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-employment-density-walk.yml
-    sha256: dd4d568bae271db8e36e1c74db54568b593b9dd5fd6c6d7243a978203dbba4f7
+    sha256: 5d8858cf99a675c51de98df749b5d2015b028b6c080c5803f6bae41b0a66eed1
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-income-bike.yml
     sha256: f3395759be30fe831ee785716d361f19500de789aaaff185aff0f6a8125f9974
   - path: .yidam/corpus/parameter/koppelman-bhat-2006-bay-area-work-nl-income-transit.yml
@@ -163,12 +169,12 @@ input:
     sha256: bcfd95e94c120cb84ff8fecc685c7749f57b439d8f0463b3c8da4fa10cc4d512
   - path: .yidam/corpus/valuation/vkt-lane-km-elasticity.yml
     sha256: 273a5ab97a453366ec48e26d68d8832fc6da72cb70f22283e8d990282c3809e3
-  resolved_graph_sha256: c6f370669ba3be541c25344dd6d6156d2e1881617fe8265630416c1806fd33c6
+  resolved_graph_sha256: 505a310558852f04150510b40dc54cffb84c269ba0ad693785c752251e5e9543
 writes:
 - .yidam/computed/engine-pack.json
 - .yidam/computed/engine-pack-omissions.yml
 outputs:
 - path: .yidam/computed/engine-pack-omissions.yml
-  sha256: 64f6cdfca19221cc76aa8e529d7086303e6efb800746b04341a7842879bc74b9
+  sha256: 971836ff3fc6bb7fe47566fd19672dace3f33c323717d8156eb9e3135ef936cd
 - path: .yidam/computed/engine-pack.json
-  sha256: ea77e7babd85b41f69842bf93782b1d41360df2de30e66f849540c852fdc085c
+  sha256: 719d38ffc7ca5456384f9e72c1f26f320ce9ce6c8e00b8cc5727d475559e6200
