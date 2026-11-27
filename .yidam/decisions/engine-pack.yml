@@ -226,6 +226,34 @@ decision: |
     - The set describes 1990 Bay Area workers and one file's conventions. That it is typical of
       the data the coefficients were fitted to, and of no city, is the findings' [inference], and
       the set's label says so.
+
+  **The sample's money and vehicles, and what the schema still cannot hold (city-engine
+  c84b3330, schema cb44e0e6).** The schema now carries `1000 USD1990`, `veh/worker`,
+  `cents1990/mi` and `cents1990/trip`, spelled as the nodes state the values.
+    - Exported in `mtc-1990-estimation-sample`, under the engine's names: `sample_income`, 55.0
+      `1000 USD1990`, and `sample_vehicles_per_worker`, 1.00 `veh/worker`, both [verified] as the
+      workers finding holds them; `sample_da_cost_per_mile`, 9.19 `cents1990/mi`, and
+      `sample_da_cost_per_trip`, 6.2 `cents1990/trip`, at [inference]. The finding states the
+      file's costs in cents and verifies their values, but that they are 1990 cents rests on the
+      file's year and Model 26W's 1990 money, not on a line of the source, so they go out at
+      inference and not at the verified tier the engine named.
+    - Withheld: MTC's CBD rule. Its (population + 2.5 jobs) per acre is per total acre, and the
+      1990 file's densities are per net residential and net commercial/industrial acre, as its
+      data dictionaries state. The rule's threshold applied to the file's densities is therefore
+      not the rule, and the fit of the core CBD dummy is no longer shown. No tier lets the
+      threshold set Model 26W's CBD term, and the schema has no per-acre unit for it.
+    - Still withheld: the five employment density terms. Their unit is now [verified], per
+      employee per net commercial/industrial acre, but the schema has no such unit, and a
+      per-square-mile conversion would state a figure no node states and would still be net.
+    - Not carried, each with its checked span in the omissions file under
+      `not_carried_by_the_schema`: London's charging days, 249 to 253 a year, and Stockholm's,
+      222 to 228, each beside its traffic effect, since an effect has no field for days a year;
+      and England's 5.7 one-way commuting journeys per worker a week, for which the schema has
+      no unit.
+    - McFadden 1974's coefficients stay out. His survey is now dated 1972 at inference, but no
+      source read states the year of his cents, and the schema has no money unit of 1972.
+  The engine's probe figures in the prompt, at the game's traveller and the sample's, are about
+  the engine and fitted nothing.
 rationale: |
   - **The corpus publishes its own pack**, so a revision that breaks a quoted span fails here
     rather than in the engine's check. That is traffic-design's reason, and it holds here.
