@@ -58,7 +58,9 @@ by a script, not committed: no calculator here reads it.
   Francisco's CBD would average 431 jobs a square mile, under one job an acre, and the median
   Bay Area workplace 24, one job in every 27 acres. The numbers fit employees per acre (431 an
   acre is about 276,000 a square mile) or thousands of employees per square mile; which one is
-  not stated in this file or in the course. [open]
+  not stated in this file or in the course. The file's data dictionaries, read later, state it:
+  employment per commercial/industrial acre, net of the zone's other land
+  ([data dictionaries](koppelman-bhat-2004-mtc-work-1990-data-dictionaries.md)). [verified]
 
 - **Model 26W reproduces from it** [verified]. A nested logit with 17W's utilities, drive
   alone the base, nested root → {motorized → {drive alone, transit, shared ride → {SR2, SR3+}},
