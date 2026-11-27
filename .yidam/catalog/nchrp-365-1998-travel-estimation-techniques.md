@@ -1,6 +1,6 @@
 ---
 name: NCHRP Report 365 — Travel Estimation Techniques for Urban Planning (TRB 1998)
-description: "The Transportation Research Board's handbook of default four-step parameters for urban areas without local data. Table 14 gives gamma-function friction factor coefficients F = a·t^b·e^(c·t) for home-based work (b = −0.020, c = −0.123), home-based other (−1.285, −0.094) and non-home-based trips (−1.332, −0.100), with t in minutes, from calibrated models for smaller urban areas. Table 13 gives terminal times by area type. Chapter 2 defines area type as a rough measure of land-use intensity from population and employment density, in about five classes from CBD to rural, with no thresholds. Chapter 1 says the accepted procedure starts from free-flow times and iterates congested times from assignment back into distribution and mode choice until the trip tables stop changing. Chapters 1 and 2 in part and pp. 39–41 of chapter 4 read."
+description: "The Transportation Research Board's handbook of default four-step parameters for urban areas without local data. Table 14 gives gamma-function friction factor coefficients F = a·t^b·e^(c·t) for home-based work (b = −0.020, c = −0.123), home-based other (−1.285, −0.094) and non-home-based trips (−1.332, −0.100), with t in minutes, from calibrated models for smaller urban areas. Table 13 gives terminal times by area type. Chapter 2 defines area type as a rough measure of land-use intensity from population and employment density, in about five classes from CBD to rural, with no thresholds. Chapter 1 says the accepted procedure starts from free-flow times and iterates congested times from assignment back into distribution and mode choice until the trip tables stop changing. Its gravity model, Equation 4-1, is production-constrained, and the trip table is then balanced, usually by the Fratar method, until its row and column totals match each zone's productions and attractions, so the distribution it describes is doubly constrained by procedure. Chapters 1 and 2 in part, chapter 4's trip-distribution section (pp. 36–44) and its case study (p. 46) read."
 type: report
 obtained: true
 retrieved: 2026-11-11
@@ -29,8 +29,12 @@ f875f5cc…e8af8), by its extracted text, with Table 14 and the trip-length equa
 against the page images. Read: chapter 1's account of iterating the model steps (pp. 6–7),
 chapter 2's definition of area type (p. 13), and chapter 4's trip-distribution section on
 terminal times, average trip length and friction factors (pp. 39–41: Tables 13 and 14,
-Equation 4-2, Figure 6). The rest was not read: trip generation, mode choice, time of day,
-assignment, and Table 15's friction factor values.
+Equation 4-2, Figure 6). Read again 2026-11-27, from the same file as the Wayback Machine
+holds it (TRB's server reset every connection; same sha256), by its text layer with every
+quotation checked against the page image: chapter 4's account of the gravity model and of
+creating trip tables (pp. 36–38 and 43–44: Equation 4-1, Figure 5) and its case study (p. 46).
+The rest was not read: trip generation, mode choice, time of day, assignment, and Table 15's
+friction factor values.
 
 ## What it establishes
 
@@ -47,6 +51,22 @@ assignment, and Table 15's friction factor values.
 
   They are drawn from "several calibrated models for smaller urban areas" (Figure 6); for
   impedances of 1 to 60 minutes they give the factors of Table 15. [verified]
+- **The gravity model's form** (Equation 4-1, pp. 37–38). T_ij = P_i × (A_j F_ij K_ij /
+  Σ_k A_k F_ik K_ik), with P_i the productions of zone i, A_j the attractions of zone j, F_ij
+  the friction factor and K_ij "an optional trip-distribution adjustment factor for
+  interchanges between zone i and zone j". [verified] The formula holds each zone's
+  productions and not its attractions. [verified]
+- **Balancing to both ends** (pp. 43–44). Under "Creation of trip tables": the distribution
+  "includes iterations to balance the matrices to ensure that the total attractions and
+  productions (row and column totals) match the total productions and attractions in each
+  zone", and "The most common way to balance the zonal productions and attractions is the
+  Fratar method." [verified] The case study (p. 46) set "the balanced productions and
+  attractions by trip purpose" as "the row and column control totals" and applied the Fratar
+  method so that they matched. [verified] The report never says singly or doubly constrained;
+  the second constraint is a balancing step after the formula, not adjusted attractions inside
+  it. [verified] The two give the same table where the balancing converges, as biproportional
+  fitting of a production-constrained table to both margins is the doubly constrained gravity
+  model's solution. [inference]
 - **Terminal times** (Table 13, p. 40). Minutes added at each trip end by area type: CBD 5,
   CBD fringe 4, urban 3, suburban 2, rural 1. [verified]
 - **Average work trip length** (p. 40). "15 to 20 minutes in smaller communities, up to as
