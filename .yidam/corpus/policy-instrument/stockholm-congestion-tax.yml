@@ -18,10 +18,12 @@ properties:
     later revisions are not covered. [verified]
     From 2007 to 2013 nothing was charged on holidays or in July. [verified] The act in force
     now also frees the day before most public holidays and charges only July's first five
-    weekdays. [verified] Which of those rules applied in 2007–2013 was not read. [open] On the
-    calendar that is 227–231 charged days a year for 2008–2013 if the act's day-before
-    exceptions applied, 222–228 if every day before a holiday was free, and 232 in 2026, so
-    a charging weekday is about 1/225 of a year's charges. [inference]
+    weekdays. [verified] In 2007–2013 there were no such exceptions. The annex in force from 1
+    August 2007 levied nothing on any day before a holiday or in July, and nothing changed it
+    until 7 September 2015. [verified] Source:
+    [SFS 2007:616](../../catalog/sfs-2007-616-andring-lag-om-trangselskatt.md).
+    On the calendar that is 222–228 charged days a year for 2008–2013, against 232 in 2026, so
+    a charging weekday then was about 1/225 of a year's charges. [inference]
 links:
   - target: ../generalized-cost/monetary-cost.yml
     relationship: alters
@@ -34,6 +36,8 @@ links:
   - target: ../../catalog/eliasson-2007-stockholm-effects-summary.md
     relationship: cites
   - target: ../../catalog/sfs-2004-629-lag-om-trangselskatt.md
+    relationship: cites
+  - target: ../../catalog/sfs-2007-616-andring-lag-om-trangselskatt.md
     relationship: cites
   - target: ../policy-instrument.ont.yml
     relationship: instance-of

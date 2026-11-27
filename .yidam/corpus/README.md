@@ -179,7 +179,7 @@ Sorted by: kind, then alphabetically.
 | [london-congestion-charge.yml](policy-instrument/london-congestion-charge.yml) | policy-instrument | London Congestion Charge | 5 | 6v / 2i / 0o | — | 34 |
 | [road-capacity-change.yml](policy-instrument/road-capacity-change.yml) | policy-instrument | Road Capacity Change | 8 | 5v / 5i / 1o | — | 54 |
 | [singapore-area-licence-scheme.yml](policy-instrument/singapore-area-licence-scheme.yml) | policy-instrument | Singapore Area Licence Scheme | 6 | 7v / 1i / 0o | — | 33 |
-| [stockholm-congestion-tax.yml](policy-instrument/stockholm-congestion-tax.yml) | policy-instrument | Stockholm Congestion Tax | 7 | 6v / 1i / 1o | — | 39 |
+| [stockholm-congestion-tax.yml](policy-instrument/stockholm-congestion-tax.yml) | policy-instrument | Stockholm Congestion Tax | 8 | 7v / 1i / 0o | — | 43 |
 | [business-travellers.yml](segment/business-travellers.yml) | segment | Business Travellers | 3 | 4v / 1i / 0o | — | 24 |
 | [commuters.yml](segment/commuters.yml) | segment | Commuters | 4 | 0v / 4i / 0o | — | 23 |
 | [other-non-work-travellers.yml](segment/other-non-work-travellers.yml) | segment | Other Non-Work Travellers | 2 | 2v / 1i / 0o | — | 18 |
