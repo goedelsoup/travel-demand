@@ -43,7 +43,10 @@ The chapter names no author. A project report, not peer reviewed as read.
     68540b25d6370595a3aa5a7f0b2da3a49d7f23453c56863e8c762de6f2efcae9), page 154;
   - Part IV, Chapter 4 (361,952 bytes, sha256
     a87a92d64f70974edea92c02eec8d3dc60a2f28e4d98c4818081a52748b0f5c7), the footnote on page
-    334.
+    334;
+  - Part IV, Chapter 6 (57,529 bytes, sha256
+    807bc51ef428b85507ec95d6d6f124c6af365ea761eea03a3dc59122c9e675d8), page 399, read
+    2026-11-27 for the date of the auto–bus survey.
 
 ## What it establishes
 
@@ -109,7 +112,13 @@ The chapter names no author. A project report, not peer reviewed as read.
 - **Survey years elsewhere in the volume.** Part III, Chapter 1 (page 154) estimates on "a
   sample of workers taken in the San Francisco Bay Area during 1975". Part IV, Chapter 4 (page
   334, footnote): "Of about 100 working travelers in 1972 only about twenty percent had the same
-  origin and destination in 1975 (UTDFP panel travel survey)."
+  origin and destination in 1975 (UTDFP panel travel survey)." Part IV, Chapter 6 (page 399),
+  summarising Johnson's attitudes studies (Vol. VI): "The first study examined choices between
+  auto and bus commuting; it was based on a 1972 home interview survey of 213 people." The
+  second used "a 1975 mailback follow-up survey of 125 people". [verified] The page does not
+  cite McFadden (1974); that its 213 are the 213 households of
+  [McFadden 1974](mcfadden-1974-measurement-urban-travel-demand.md), pre-BART, auto against
+  bus, in the Bay Area, rests on the match of size, choice set, place and period. [inference]
 - **The 2001 lecture's figures are these.** McFadden's Table 1 of 2001, 631 subjects, BART
   6.3% (s.e. 2.5%) against 6.2%, bus 14.9% (3.7%) against 12.2%, auto alone 55.8% (11.4%)
   against 59.9%, carpool 22.9% (10.7%) against 21.7%
