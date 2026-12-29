@@ -6,7 +6,7 @@ facilities.
 
 This is a yidam-derived repository: a living knowledge artifact whose git history is the
 knowledge graph. It has already been bootstrapped — there is no bootstrap mode here, and
-`.yidam/.vendor/prelude/skills/bootstrap.md` is history, not an instruction.
+yidam no longer vendors the skill that did it.
 
 Read [AGENTS.md](../AGENTS.md) before taking substantive action. It names the prelude files
 that govern conduct here and the gate that CI runs.
