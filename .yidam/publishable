@@ -1,0 +1,18 @@
+Who may read this corpus: anyone.
+
+It is published to be read at https://tonpa.rigp.ai/goedelsoup/travel-demand, and as a bundle that other corpora can install.
+The bundle is attached to a release here when a `v*` tag is pushed.
+
+Why that is acceptable:
+
+- This repository is already public, so publishing shows nothing that was not already readable.
+- It is about how travellers choose whether, where, how and when to go. The people it names are the authors of work it
+  cites.
+- The papers and reports it studies are not included. What is published is notes on them: figures, page references and
+  short quotations. Some of them are paywalled, and some may not be redistributed.
+- The repository, though not the bundle, carries five files of road travel times from a public US research programme,
+  SHRP 2. They describe stretches of road, not travellers.
+
+The repository's MIT licence covers what was written here. It does not cover the sources studied or the travel-time files.
+
+Published copies cannot be recalled.
